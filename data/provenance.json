@@ -1,0 +1,10 @@
+{
+  "records": 5000,
+  "kinds": {
+    "quiz": 4186,
+    "poll": 814
+  },
+  "sourceSha256": "f821cbee1f5b1de2927ab554d1eb13aef769524f1983e30cea6709219d8fb2d5",
+  "csvSha256": "9ccba2604b8db1492dd3830e40407b87990077b9399aed70d0665e2375bf5cbe",
+  "note": "Forráshű export. Nem 5000 tartalmilag különálló tudáskérdés, a szavazókártyák és ismétlődő szövegek is megmaradnak a stabil ID-k miatt."
+}

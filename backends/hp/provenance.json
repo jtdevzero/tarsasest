@@ -1,0 +1,68 @@
+{
+  "siteProject": "appgprj_6ad8e86c7078819199dca03a80319445",
+  "version": 34,
+  "commit": "550e5a06543356203286a6e6b4c5e891224bc183",
+  "liveOrigin": "https://maeste-filmrandi.turcsi.chatgpt.site",
+  "files": [
+    {
+      "path": "migrations/0001_initial.sql",
+      "sha256": "bef18a146c0ce45fdab735552b4845602096eeef37649e01778705fe364f80d4",
+      "bytes": 881
+    },
+    {
+      "path": "migrations/0002_library.sql",
+      "sha256": "6e55162fa2843e23b224ebd2d94ab5a4d4cddb5a98ff0b93b7a2ff655fc69c46",
+      "bytes": 297
+    },
+    {
+      "path": "migrations/0003_decision.sql",
+      "sha256": "1a8030622c826e7646b9ff298edc3ec7e5627503a6813a6873e933a8f54ebbf8",
+      "bytes": 636
+    },
+    {
+      "path": "migrations/0004_media_and_rounds.sql",
+      "sha256": "7a86d49c50ba2b81b1e0224493aee4bcc9c5d35d732be254120fbb12d5b09e99",
+      "bytes": 977
+    },
+    {
+      "path": "migrations/0005_hp_quiz.sql",
+      "sha256": "0be3d1e8bc0632ac66ae71c8b832f3d7d48521acef61dfc0b41d0208fe1a2d3c",
+      "bytes": 1111
+    },
+    {
+      "path": "server/access.mjs",
+      "sha256": "7dc4bd0ba60f38c0c117ae600cd35b1ef7004679e28c471bc81eb9ea3ab3c52d",
+      "bytes": 3139
+    },
+    {
+      "path": "server/decisions.mjs",
+      "sha256": "bd2d559fdf91ea3540d8cd3b5f2fbec055f01311de4b6c760a6ec4a5faa44cc6",
+      "bytes": 10236
+    },
+    {
+      "path": "server/hp-questions.mjs",
+      "sha256": "aad8d2acf8ba60aa5c22c4e3632a1150322f4271495381a06d06af8181e2db78",
+      "bytes": 13209
+    },
+    {
+      "path": "server/hp.mjs",
+      "sha256": "78db05c7b308b7df4195e4272887e1063c6af4d1cf984da107912a6c352bc8eb",
+      "bytes": 15668
+    },
+    {
+      "path": "server/local.mjs",
+      "sha256": "1585eeade1ba797e6bf1a374ada49f38fab0e373bb62ee168d2f1b43a873e9d7",
+      "bytes": 6803
+    },
+    {
+      "path": "server/worker.mjs",
+      "sha256": "cde91b329fa376b0e931ba08d5da7d5a9db0ef2e5d47ec91918010c3ea91b22d",
+      "bytes": 41429
+    },
+    {
+      "path": "tests/hp.test.mjs",
+      "sha256": "f2698b0186eaf1d1430e395a1bd725c1d2cb7ea4820026ea1e5f090550b924f8",
+      "bytes": 11126
+    }
+  ]
+}

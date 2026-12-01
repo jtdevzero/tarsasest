@@ -1,0 +1,55 @@
+# Társasest · önálló repó
+
+A Társasest és Páros est külön fejleszthető, magyar nyelvű játékklubja. A 4. fázis átemeli a működő termékeket, és létrehozza az új közös belépőt, játékleírásokat, UI-tokeneket és adatátvételi alapot.
+
+**GitHub-cél:** `jtdevzero/tarsasest`, a felhasználó döntése alapján nyilvános. Az integráció az új repó létrehozását `createRepository` jogosultság hiányában elutasította. Ez a munkapéldány valódi helyi Git-repóként és feltölthető forráscsomagként készül el. A cél-URL nem kész publikálási bizonyíték.
+
+## Mi működik ebben a fázisban?
+
+- Új közös kezdőlap és katalógus: 20 társas játék, 14 páros játék és külön Kvízaréna.
+- Ékezetfüggetlen keresés, létszám/idő/nehézség/korhatár/kapcsolat szűrők, üres állapot, világos és sötét nézet, külön keretes névsor.
+- A kiválasztott játék pontos saját útvonala nyílik meg, teljes dokumentumváltással. A két globális játékállapot nem töltődik egymásra.
+- A meglévő játékok és 5000 rekordos kvízbank megőrzött forrása. A 20 társasjáték-borító változatlan; 14 új, kis méretű saját SVG párosborító.
+- Ellenőrzött adatátvételi csomag nevekhez, témához, helyi kvíz v1/v2/v3 mentésekhez; külön hozzájárulással két páros opt-in tárhoz. Az eredeti kulcsok megmaradnak, az ismételt import nem dupláz.
+- Külön HP-backend forrás és helyi SQLite-os teszt, a korábban kimaradt böngészős integráció bevonásához.
+
+**Az átállás még nem kész:** az átvett kvízcsomag új játékmagban való folytatása és az új kvíz/páros körképernyők tényleges bekötése az 5. fázis része. A titkos páros válaszok/határok csak memóriában élnek. Online token, titkos szerep és más monorepó-alkalmazás adata nem kerül az átvételi csomagba.
+
+## Futtatás
+
+Node.js 24 és Python 3 szükséges. A két meglévő devfüggőség Playwright 1.63.0 és axe-core 4.10.2; új runtime-csomag nincs.
+
+```sh
+npm ci
+npx playwright install chromium
+npm run build
+npm start
+```
+
+Az előnézet a buildet szolgálja ki a 3000-es porton. `npm run build -- --...` helyett a Python-build kapcsolói közvetlenül használhatók:
+
+```sh
+python3 scripts/build.py --base /tarsasest/
+python3 scripts/build.py --base /onismeret/ --out /tmp/tarsasest-base-proof
+```
+
+A frontend relatív modulútvonalai mindkét projekt-prefixen és a `/` gyökéren is működnek. A régi `/tarsas/`, `/paros/` és játékalútvonalak megmaradnak az új repo gyökeréhez képest. A build csak a konkrét régi GitHub Pages visszahivatkozást állítja át az új base pathra; a meglévő API-origin változatlan.
+
+## Ellenőrzés
+
+```sh
+python3 scripts/verify-import.py
+npm test
+npm run test:legacy
+npm run test:hp:server
+npm run test:hp
+npm run test:paros
+npm run test:browser
+TARSAS_TEST_ORIGIN=http://127.0.0.1:3000 node tarsas/tests/visual-feedback-flow.cjs
+```
+
+A [QA és státusz](docs/phase-4/QA.md), [architektúra](docs/phase-4/ARCHITEKTURA.md) és [átemelési nyilvántartás](migration/source-manifest.json) rögzíti a tényleges bizonyítékokat. A `shared/core/contracts.d.ts` szerződésdeklaráció, **nem** lefuttatott TypeScript-típusellenőrzés: nincs tsc/Vite vagy új keretrendszer-függőség.
+
+## Adatok és kiadás
+
+A mostani éles oldalak és háttérszolgáltatások változatlanok. Nem történt adatbázis-migráció, Site-deploy, új publikus alkalmazásindítás vagy hozzáférésváltás. A GitHub repó létrejötte után a forrás feltölthető, de a régi URL-ek kivezetése és az új Pages élesítése külön kiadási kapu. A külső API ugyanazon `jtdevzero.github.io` originről tudja fogadni a kéréseket; új domain vagy előnézeti origin külön CORS-ellenőrzést kíván.

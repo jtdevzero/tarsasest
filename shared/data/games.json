@@ -1,0 +1,775 @@
+[
+  {
+    "id": "impostor",
+    "product": "club",
+    "title": "Impostor",
+    "description": "Egy valaki nem tudja a titkos szót. Ki az?",
+    "minPlayers": 3,
+    "maxPlayers": 24,
+    "minutes": 10,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "blöff",
+      "beszélgetős"
+    ],
+    "href": "tarsas/#impostor",
+    "cover": "tarsas/images/covers/cover-00.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "never",
+    "product": "club",
+    "title": "Én még soha nem…",
+    "description": "Vallomások, kínos sztorik, nevetés.",
+    "minPlayers": 2,
+    "maxPlayers": 24,
+    "minutes": 10,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "beszélgetős",
+      "laza"
+    ],
+    "href": "tarsas/#never",
+    "cover": "tarsas/images/covers/cover-01.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "likely",
+    "product": "club",
+    "title": "Ki a legvalószínűbb?",
+    "description": "Háromra mindenki mutat valakire.",
+    "minPlayers": 3,
+    "maxPlayers": 24,
+    "minutes": 10,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "beszélgetős",
+      "laza"
+    ],
+    "href": "tarsas/#likely",
+    "cover": "tarsas/images/covers/cover-02.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "bomb",
+    "product": "club",
+    "title": "Szóbomba",
+    "description": "Mondj egy szót, és add tovább, mielőtt robban!",
+    "minPlayers": 2,
+    "maxPlayers": 24,
+    "minutes": 5,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "pörgős",
+      "szavak"
+    ],
+    "href": "tarsas/#bomb",
+    "cover": "tarsas/images/covers/cover-03.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "wolf",
+    "product": "club",
+    "title": "Vérfarkas",
+    "description": "Mesélő app titkos szerepekkel, Maffia témában is.",
+    "minPlayers": 5,
+    "maxPlayers": 24,
+    "minutes": 30,
+    "difficulty": "Összetettebb",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "blöff",
+      "taktika"
+    ],
+    "href": "tarsas/#wolf",
+    "cover": "tarsas/images/covers/cover-04.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "codes",
+    "product": "club",
+    "title": "Kódnevek",
+    "description": "Két csapat, egyszavas tippek, 25 kártya.",
+    "minPlayers": 4,
+    "maxPlayers": 24,
+    "minutes": 20,
+    "difficulty": "Közepes",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "szavak",
+      "taktika"
+    ],
+    "href": "tarsas/#codes",
+    "cover": "tarsas/images/covers/cover-05.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "taboo",
+    "product": "club",
+    "title": "Kerülőút",
+    "description": "Magyarázd el a szót a tiltott kifejezések nélkül!",
+    "minPlayers": 4,
+    "maxPlayers": 24,
+    "minutes": 20,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "csapat",
+      "pörgős",
+      "szavak"
+    ],
+    "href": "tarsas/#taboo",
+    "cover": "tarsas/images/covers/cover-06.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "act",
+    "product": "club",
+    "title": "Mutasd!",
+    "description": "Mutogasd el a feladványt, a csapatod találja ki!",
+    "minPlayers": 4,
+    "maxPlayers": 24,
+    "minutes": 20,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "csapat",
+      "pörgős",
+      "mozgás"
+    ],
+    "href": "tarsas/#act",
+    "cover": "tarsas/images/covers/cover-07.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "wave",
+    "product": "club",
+    "title": "Közös hullám",
+    "description": "Két külön szóból induljatok, amíg ugyanazt nem mondjátok.",
+    "minPlayers": 2,
+    "maxPlayers": 24,
+    "minutes": 10,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "kooperatív",
+      "nyugodt",
+      "szavak"
+    ],
+    "href": "tarsas/#wave",
+    "cover": "tarsas/images/covers/cover-08.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "story",
+    "product": "club",
+    "title": "Sztorilánc",
+    "description": "Csak az előző mondatot látod. Mi sül ki a közös történetből?",
+    "minPlayers": 3,
+    "maxPlayers": 24,
+    "minutes": 20,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "kreatív",
+      "nyugodt",
+      "kooperatív"
+    ],
+    "href": "tarsas/#story",
+    "cover": "tarsas/images/covers/cover-09.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "bluff",
+    "product": "club",
+    "title": "Kamulexikon",
+    "description": "Írj hihető kamut, és találd meg az igazat!",
+    "minPlayers": 3,
+    "maxPlayers": 12,
+    "minutes": 25,
+    "difficulty": "Közepes",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "blöff",
+      "beszélgetés",
+      "baráti"
+    ],
+    "href": "tarsas/#bluff",
+    "cover": "tarsas/images/covers/cover-10.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "scale",
+    "product": "club",
+    "title": "Skála",
+    "description": "Egy titkos pont, egy példa: eltaláljátok, mire gondolt?",
+    "minPlayers": 3,
+    "maxPlayers": 24,
+    "minutes": 15,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "csapat",
+      "beszélgetős",
+      "családi"
+    ],
+    "href": "tarsas/#scale",
+    "cover": "tarsas/images/covers/cover-11.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "estimate",
+    "product": "club",
+    "title": "Becsüld meg!",
+    "description": "Titkos számtippek: a legközelebbi válasz nyer.",
+    "minPlayers": 2,
+    "maxPlayers": 24,
+    "minutes": 15,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "versengő",
+      "kvíz",
+      "családi"
+    ],
+    "href": "tarsas/#estimate",
+    "cover": "tarsas/images/covers/cover-12.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "dreams",
+    "product": "club",
+    "title": "Álomképek",
+    "description": "Egy kép, egy sejtelmes mondat. Melyikre gondolt a mesélő?",
+    "minPlayers": 3,
+    "maxPlayers": 6,
+    "minutes": 20,
+    "difficulty": "Közepes",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "kreatív",
+      "asszociáció",
+      "beszélgetős"
+    ],
+    "href": "tarsas/#dreams",
+    "cover": "tarsas/images/covers/cover-13.webp",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "activity18",
+    "product": "club",
+    "title": "Activity 18+",
+    "description": "Csapatjáték felnőtteknek: mondd, mutasd, rajzold!",
+    "minPlayers": 2,
+    "maxPlayers": 24,
+    "minutes": 20,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "mode": "offline",
+    "tags": [
+      "partijáték"
+    ],
+    "href": "tarsas/activity18/",
+    "cover": "tarsas/images/club-covers/cover-14.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "homlok",
+    "product": "club",
+    "title": "Homlokra!",
+    "description": "Találd ki, ki került a homlokodra.",
+    "minPlayers": 2,
+    "maxPlayers": 24,
+    "minutes": 10,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "partijáték"
+    ],
+    "href": "tarsas/homlok/",
+    "cover": "tarsas/images/club-covers/cover-15.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "harry-potter",
+    "product": "club",
+    "title": "Harry Potter-kvíz",
+    "description": "Egyéni vagy közös varázslatos próbatétel.",
+    "minPlayers": 1,
+    "maxPlayers": 8,
+    "minutes": 15,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "online",
+    "tags": [
+      "partijáték"
+    ],
+    "href": "tarsas/harry-potter/",
+    "cover": "tarsas/images/club-covers/cover-16.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline",
+      "online"
+    ]
+  },
+  {
+    "id": "atkozott",
+    "product": "club",
+    "title": "Átkozott döntések",
+    "description": "Két kellemetlen helyzet. Te melyiket választanád?",
+    "minPlayers": 2,
+    "maxPlayers": 24,
+    "minutes": 10,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "mode": "offline",
+    "tags": [
+      "partijáték"
+    ],
+    "href": "tarsas/atkozott/",
+    "cover": "tarsas/images/club-covers/cover-17.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "quickfive",
+    "product": "club",
+    "title": "5 másodperced van!",
+    "description": "Mondj hármat, mielőtt lejár az öt másodperc!",
+    "minPlayers": 2,
+    "maxPlayers": 16,
+    "minutes": 15,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "partijáték"
+    ],
+    "href": "tarsas/quickfive/",
+    "cover": "tarsas/images/club-covers/cover-18.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "arcade",
+    "product": "club",
+    "title": "Mini Arcade",
+    "description": "Rövid reakció-, célzó- és memóriakihívások.",
+    "minPlayers": 2,
+    "maxPlayers": 16,
+    "minutes": 20,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "mode": "offline",
+    "tags": [
+      "partijáték"
+    ],
+    "href": "tarsas/arcade/",
+    "cover": "tarsas/images/club-covers/cover-19.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "closer",
+    "product": "pair",
+    "title": "Közelebb hozzád",
+    "description": "Kérdések, amelyekből beszélgetés lesz. Lépésről lépésre személyesebben.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 20,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "hasAdultPack": false,
+    "mode": "offline",
+    "tags": [
+      "Beszélgetés"
+    ],
+    "href": "paros/#closer",
+    "cover": "shared/ui/pair-covers/closer.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "radar",
+    "product": "pair",
+    "title": "Flörtradar",
+    "description": "Külön választotok, együtt fedezitek fel, miben vagytok egy hullámhosszon.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 10,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "hasAdultPack": true,
+    "mode": "offline",
+    "tags": [
+      "Titkos választás"
+    ],
+    "href": "paros/#radar",
+    "cover": "shared/ui/pair-covers/radar.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "truth",
+    "product": "pair",
+    "title": "Igazság vagy kihívás",
+    "description": "Őszinte mondatok és játékos, romantikus ötletek. Bármelyik kör passzolható.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 15,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "hasAdultPack": true,
+    "mode": "offline",
+    "tags": [
+      "Kihívás"
+    ],
+    "href": "paros/#truth",
+    "cover": "shared/ui/pair-covers/truth.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "match",
+    "product": "pair",
+    "title": "Igen, nem, talán",
+    "description": "Kíváncsiság, közös ötletek. A végén kizárólag a kölcsönös igenek látszanak.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 10,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "hasAdultPack": true,
+    "mode": "offline",
+    "tags": [
+      "Titkos választás"
+    ],
+    "href": "paros/#match",
+    "cover": "shared/ui/pair-covers/match.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "honest",
+    "product": "pair",
+    "title": "Szexről őszintén",
+    "description": "Nyugodt beszélgetés a közelségről, vágyakról, határokról és figyelemről.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 25,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "hasAdultPack": true,
+    "mode": "offline",
+    "tags": [
+      "Beszélgetés"
+    ],
+    "href": "paros/#honest",
+    "cover": "shared/ui/pair-covers/honest.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "quiz",
+    "product": "pair",
+    "title": "Mennyire ismersz?",
+    "description": "Mit választanál te, és mit gondolsz a másikról? Titkos tippek, közös felfedés.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 15,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "hasAdultPack": false,
+    "mode": "offline",
+    "tags": [
+      "Kvíz"
+    ],
+    "href": "paros/#quiz",
+    "cover": "shared/ui/pair-covers/quiz.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "memories",
+    "product": "pair",
+    "title": "Emlékösvény",
+    "description": "Közös történetek, elfelejtett apróságok és pillanatok, amiket újra felidéznétek.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 20,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "hasAdultPack": false,
+    "mode": "offline",
+    "tags": [
+      "Beszélgetés"
+    ],
+    "href": "paros/#memories",
+    "cover": "shared/ui/pair-covers/memories.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "future",
+    "product": "pair",
+    "title": "Jövőnk mozaikja",
+    "description": "Kis közös tervek és nagy ötletek. Miről álmodtok, és mi lehet az első lépés?",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 25,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "hasAdultPack": false,
+    "mode": "offline",
+    "tags": [
+      "Beszélgetés"
+    ],
+    "href": "paros/#future",
+    "cover": "shared/ui/pair-covers/future.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "bucket",
+    "product": "pair",
+    "title": "Közös bakancslista",
+    "description": "Válasszatok titokban programötleteket. A közös listára csak a két igen kerül.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 10,
+    "difficulty": "Könnyű",
+    "adult": false,
+    "hasAdultPack": false,
+    "mode": "offline",
+    "tags": [
+      "Titkos választás"
+    ],
+    "href": "paros/#bucket",
+    "cover": "shared/ui/pair-covers/bucket.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "spin",
+    "product": "pair",
+    "title": "Pajzán pörgető",
+    "description": "Egy pörgetés: mit, hol és meddig. Ti döntitek el, belefér-e.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 15,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "hasAdultPack": true,
+    "mode": "offline",
+    "tags": [
+      "Kihívás"
+    ],
+    "href": "paros/#spin",
+    "cover": "shared/ui/pair-covers/spin.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "dice",
+    "product": "pair",
+    "title": "Póz- és helyszínkocka",
+    "description": "Egy dobás: póz, hely a lakásban és időtartam. Csak ha mindkettőtöknek belefér.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 30,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "hasAdultPack": true,
+    "mode": "offline",
+    "tags": [
+      "Kihívás"
+    ],
+    "href": "paros/#dice",
+    "cover": "shared/ui/pair-covers/dice.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "jackpot",
+    "product": "pair",
+    "title": "Vágyjackpot",
+    "description": "Három neonfényes kocka, közös feladatok és a saját jackpototok. Egy telefon, két játékos.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 30,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "hasAdultPack": true,
+    "mode": "offline",
+    "tags": [
+      "Kihívás"
+    ],
+    "href": "paros/#jackpot",
+    "cover": "shared/ui/pair-covers/jackpot.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "wish",
+    "product": "pair",
+    "title": "Titkos kívánság",
+    "description": "Mindketten titokban leírtok egy kívánságot. Csak akkor derül ki, ha ugyanarra vágytok.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 5,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "hasAdultPack": true,
+    "mode": "offline",
+    "tags": [
+      "Titkos választás"
+    ],
+    "href": "paros/#wish",
+    "cover": "shared/ui/pair-covers/wish.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "scene",
+    "product": "pair",
+    "title": "Szerepjáték",
+    "description": "Két szerep, egy helyszín, egy kezdőmondat és egy csavar félidőben. Ti írjátok tovább.",
+    "minPlayers": 2,
+    "maxPlayers": 2,
+    "minutes": 40,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "hasAdultPack": true,
+    "mode": "offline",
+    "tags": [
+      "Kihívás"
+    ],
+    "href": "paros/#scene",
+    "cover": "shared/ui/pair-covers/scene.svg",
+    "adapter": "legacy-document",
+    "modes": [
+      "offline"
+    ]
+  },
+  {
+    "id": "arena",
+    "product": "arena",
+    "title": "Kvízaréna",
+    "description": "Közös képernyőn vagy a saját telefonotokon. Tudás, gyorsaság, nevetés.",
+    "minPlayers": 1,
+    "maxPlayers": 24,
+    "minutes": 15,
+    "difficulty": "Választható",
+    "adult": false,
+    "mode": "online",
+    "tags": [
+      "kvíz"
+    ],
+    "href": "tarsas/kozos-kviz/",
+    "cover": null,
+    "adapter": "legacy-document",
+    "modes": [
+      "offline",
+      "online"
+    ]
+  }
+]

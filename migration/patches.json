@@ -1,0 +1,26 @@
+[
+  {
+    "path": "tarsas/tests/visual-feedback-flow.cjs",
+    "reason": "QA-01: 30 mp-es körben rögzített 7,5 mp válaszidő = 750 pont; 4 válasz/fő = 3000. Külön teszteredet támogatása.",
+    "before": "e943fdfed96baa0bda6726d5375609aac1d9dac8186ad1ecf7ca50d34f86314c",
+    "after": "492683d83b6a419e318f45701cd26d7f3e6dbcc47940e198468196207f425fa4"
+  },
+  {
+    "path": "tarsas/harry-potter/tests/online.test.cjs",
+    "reason": "HP integráció: pollingos felületnél networkidle helyett konkrét DOM/phase feltétel; valódi külön backenddel fut, nem skip.",
+    "before": "b628dbd8287a377a8f5c604c277e4b854686446e411cdc26cde8b707678a52ee",
+    "after": "9c969fee5ba6f70cbb97bba400074edd3609cb571ba5fc92200e2fd9351c7d52"
+  },
+  {
+    "path": "docs/tarsas-development/phase-3/DESIGN_SYSTEM.md",
+    "reason": "A téves SVG-audit nyilvántartásának javítása közvetlen XML-vizsgálat alapján.",
+    "before": "4ab32393db0634a8b9e3c05bc564bfaa5b432c23c454dacd9dc3ac54a4870c15",
+    "after": "5c3e749c963c1d886c031a099f259a2960880e90d702a5a9acd540f9279700b4"
+  },
+  {
+    "path": "docs/tarsas-development/phase-3/QA.md",
+    "reason": "A téves SVG-hibajegy visszavonása a QA-nyilvántartásban.",
+    "before": "950b46df96aa2edd3e86c69f6818eef633371c4e37614a38c97b9d53f0dfff42",
+    "after": "c27652d27563a4c40095cfdae1590767597b3c68dc1b2fe8773af929ea0a05b8"
+  }
+]

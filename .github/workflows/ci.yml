@@ -1,0 +1,42 @@
+name: Társasest önálló repó – ellenőrzés
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+concurrency:
+  group: tarsasest-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Hiánytalan átemelés és build
+        run: |
+          python3 scripts/verify-import.py
+          npm run build
+          npm test
+      - run: npm run test:legacy
+      - run: npm run test:hp:server
+      - run: npm run test:hp
+      - run: npm run test:paros
+      - name: Build előnézete
+        run: python3 -m http.server 3000 --bind 127.0.0.1 --directory dist > /tmp/tarsasest-preview.log 2>&1 &
+      - run: npm run test:browser
+      - name: Kép, hang, rezgési hívás és időalapú pontozás
+        env:
+          TARSAS_TEST_ORIGIN: http://127.0.0.1:3000
+        run: node tarsas/tests/visual-feedback-flow.cjs
+      - name: Képernyőképek
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tarsasest-qa
+          path: test-artifacts/
+          if-no-files-found: warn
