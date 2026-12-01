@@ -14,7 +14,7 @@ if out == ROOT or out in ROOT.parents or (out.exists() and not (out / '.tarsases
 out.parent.mkdir(parents=True, exist_ok=True)
 stage = pathlib.Path(tempfile.mkdtemp(prefix='.tarsasest-build-', dir=out.parent))
 extensions = {'.html', '.css', '.js', '.mjs', '.json', '.svg', '.webp', '.png', '.jpg', '.woff2', '.webmanifest', '.md', '.txt'}
-roots = ['index.html', 'app.mjs', 'shared', 'tarsas', 'paros', 'assets', 'parliamo/fonts', 'fonts', 'licenses', 'docs/tarsas-development']
+roots = ['index.html', 'app.mjs', 'offline.mjs', 'shared', 'tarsas', 'paros', 'assets', 'parliamo/fonts', 'fonts', 'licenses', 'docs/tarsas-development']
 try:
     for name in roots:
         source = ROOT / name
@@ -31,6 +31,20 @@ try:
                 back = posixpath.relpath('tarsas', str(relative.parent)).rstrip('/') + '/'
                 data = data.replace(b'https://jtdevzero.github.io/onismeret/tarsas/', back.encode())
             target.write_bytes(data)
+    # A natív játékalap zárt statikus függőséghalmaza. Nincs API, token vagy személyes adat.
+    assets = {'index.html', 'app.mjs', 'offline.mjs'}
+    assets.update(str(f.relative_to(stage)) for f in (stage / 'shared').rglob('*') if f.is_file())
+    assets.update(str(f.relative_to(stage)) for f in (stage / 'parliamo/fonts').glob('*') if f.is_file())
+    catalog = json.loads((stage / 'shared/data/games.json').read_text())
+    assets.update(g['cover'] for g in catalog if g.get('cover'))
+    assets.update(['tarsas/images/club-hero-v2.webp', 'tarsas/images/club-pairs-v2.webp'])
+    assets.update('tarsas/kozos-kviz/' + f for f in ['local-logic.mjs', 'scoring.mjs', 'questions.js', 'bank.mjs?v=73', 'question-copy.mjs?v=73', 'bank/questions.mjs', 'pictures.mjs'])
+    assets.update(str(f.relative_to(stage)) for f in (stage / 'tarsas/kozos-kviz/images').glob('person-*.webp'))
+    assets = sorted(assets)
+    payload = ''.join(path + hashlib.sha256((stage / path.split('?')[0]).read_bytes()).hexdigest() for path in assets)
+    version = hashlib.sha256(payload.encode()).hexdigest()[:16]
+    template = (ROOT / 'scripts/shell-sw.js').read_text()
+    (stage / 'sw.js').write_text(template.replace('__ASSETS__', json.dumps(assets, ensure_ascii=False)).replace('__VERSION__', json.dumps(version)))
     info = {'generator': 'tarsasest-static-v1', 'base': args.base, 'files': {}}
     for file in sorted(stage.rglob('*')):
         if file.is_file():

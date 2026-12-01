@@ -1,19 +1,23 @@
 # Társasest · önálló repó
 
-A Társasest és Páros est külön fejleszthető, magyar nyelvű játékklubja. A 4. fázis átemeli a működő termékeket, és létrehozza az új közös belépőt, játékleírásokat, UI-tokeneket és adatátvételi alapot.
+A Társasest és Páros est külön fejleszthető, magyar nyelvű játékklubja. Az új közös belépő és katalógus mellett az 5. fázisban saját helyi kvíz, Közelebb hozzád és Flörtradar alapjáték működik. A többi játék megőrzött dokumentumadapterben indul.
 
-**GitHub-cél:** `jtdevzero/tarsasest`, a felhasználó döntése alapján nyilvános. Az integráció az új repó létrehozását `createRepository` jogosultság hiányában elutasította. Ez a munkapéldány valódi helyi Git-repóként és feltölthető forráscsomagként készül el. A cél-URL nem kész publikálási bizonyíték.
+**GitHub-cél:** `jtdevzero/tarsasest`, a felhasználó döntése alapján nyilvános. A kezdeti `createRepository` elutasítás után a felhasználó által létrehozott repó elérhetővé vált. A forrás és a tesztek feltölthetők; a repó megléte önmagában nem éles alkalmazás vagy sikeres CI bizonyítéka.
 
 ## Mi működik ebben a fázisban?
 
 - Új közös kezdőlap és katalógus: 20 társas játék, 14 páros játék és külön Kvízaréna.
 - Ékezetfüggetlen keresés, létszám/idő/nehézség/korhatár/kapcsolat szűrők, üres állapot, világos és sötét nézet, külön keretes névsor.
-- A kiválasztott játék pontos saját útvonala nyílik meg, teljes dokumentumváltással. A két globális játékállapot nem töltődik egymásra.
+- A megőrzött játékok pontos saját útvonala nyílik meg, teljes dokumentumváltással. A két globális játékállapot nem töltődik egymásra.
 - A meglévő játékok és 5000 rekordos kvízbank megőrzött forrása. A 20 társasjáték-borító változatlan; 14 új, kis méretű saját SVG párosborító.
 - Ellenőrzött adatátvételi csomag nevekhez, témához, helyi kvíz v1/v2/v3 mentésekhez; külön hozzájárulással két páros opt-in tárhoz. Az eredeti kulcsok megmaradnak, az ismételt import nem dupláz.
 - Külön HP-backend forrás és helyi SQLite-os teszt, a korábban kimaradt böngészős integráció bevonásához.
 
-**Az átállás még nem kész:** az átvett kvízcsomag új játékmagban való folytatása és az új kvíz/páros körképernyők tényleges bekötése az 5. fázis része. A titkos páros válaszok/határok csak memóriában élnek. Online token, titkos szerep és más monorepó-alkalmazás adata nem kerül az átvételi csomagba.
+- Natív helyi kvíz: 15/30 másodperc, legfeljebb 1000 időarányos pont, képfelismerés, külön 18+ szavazás, mentés és konkrét importált v1/v2/v3 parti folytatása. Régi parti régi pontszabállyal folytatódik.
+- Két páros alapjáték 48–48 forráshű lappal: fokozatos beszélgetés és két teljes titkos válaszblokk. Privát válasz/eredmény csak RAM, háttérbe lépéskor letakarva.
+- Verziózott, scope-hoz kötött natív offline-csomag. Az aktív lapot frissítés nem tölti újra. A teljes letöltésről külön állapotjelzés tájékoztat.
+
+**Az átállás még nem teljes:** a további páros csomagok és kártyajelölések a megőrzött teljes alkalmazásban érhetők el. A többtelefonos kvíz továbbra is az eredeti online adaptert és szervert használja; új backend nincs telepítve. Az új repo CI- és publikálási státuszát a fázisnyilvántartás rögzíti. Lásd az [5. fázis nyilvántartását](docs/phase-5/ROADMAP.md).
 
 ## Futtatás
 
@@ -45,6 +49,7 @@ npm run test:hp:server
 npm run test:hp
 npm run test:paros
 npm run test:browser
+npm run test:native
 TARSAS_TEST_ORIGIN=http://127.0.0.1:3000 node tarsas/tests/visual-feedback-flow.cjs
 ```
 
