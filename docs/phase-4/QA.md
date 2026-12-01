@@ -19,7 +19,7 @@ A főrepóból átemelt **296 fájl** és a külön HP-forrásból átemelt **12
 | `npm run test:hp` | 3 teszt, 0 kihagyás; külön eredetű valós lokális API-val több kliens, visszacsatlakozás, pontozás és egyéni kvíz; sikeres |
 | `npm run test:paros` | Tartalmi/játékmagtesztek, 334 funkcionális, 72 jackpot-böngészős és 60 a11y ellenőrzés; sikeres |
 | Közös keret böngészős mátrixa | 112 elrendezés, 28 axe vizsgálat, 0 észlelt automatikus sértés a 320/375/390/430/768/1024/1440 és fekvő 844 px nézetekben, két témával |
-| Közös keret működési utak | Keresés, kombinált szűrés, üres találat, névsor/téma újratöltése, ismételt import, titok-kizárás; sikeres |
+| Közös keret működési utak | Keresés, kombinált szűrés, üres találat, névsor/téma újratöltése, ismételt import, titok-kizárás, billentyűzetes ugrás, ismételt véletlen játék és HP-visszalink; sikeres |
 | QA-01 képes kvíz és feedback | Rögzített idővel 7,5/30 mp = 750 pont, végén 3000/fő; kétfős képes kör, hangnémítás, Web Audio/rezgési hívás, látható robbanás és hibás kép újrapróbálása; sikeres |
 | SVG/CSV | 20 eredeti + 14 új SVG érvényes XML; CSV 5000 rekorddal és 5000 stabil ID-val, a forrásbankból generálva |
 | Titkos forrás/adat | Nincs token, `.env`, valódi adatbázis vagy személyes munkamenet az átadási körben |

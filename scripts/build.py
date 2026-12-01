@@ -1,5 +1,5 @@
 """Függőségmentes, külön base pathon is használható statikus többbelépős build."""
-import argparse, hashlib, json, os, pathlib, shutil, tempfile
+import argparse, hashlib, json, os, pathlib, posixpath, shutil, tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
@@ -27,8 +27,9 @@ try:
             target = stage / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             data = file.read_bytes()
-            if file.suffix in ['.html', '.js', '.mjs']:
-                data = data.replace(b'https://jtdevzero.github.io/onismeret/tarsas/', (args.base + 'tarsas/').encode())
+            if file.suffix == '.html':
+                back = posixpath.relpath('tarsas', str(relative.parent)).rstrip('/') + '/'
+                data = data.replace(b'https://jtdevzero.github.io/onismeret/tarsas/', back.encode())
             target.write_bytes(data)
     info = {'generator': 'tarsasest-static-v1', 'base': args.base, 'files': {}}
     for file in sorted(stage.rglob('*')):

@@ -7,7 +7,7 @@ test('statikus többbelépős build három base pathon: régi útvonalak, scope 
   assert.equal(info.base,base);
   for(const file of ['index.html','app.mjs','shared/data/games.json','tarsas/index.html','paros/index.html','tarsas/kozos-kviz/helyi.html','tarsas/homlok/index.html','tarsas/quickfive/index.html','tarsas/arcade/index.html','tarsas/harry-potter/index.html'])assert.ok(existsSync(path.join(out,file)),file);
   assert.equal(existsSync(path.join(out,'backends')),false);assert.equal(existsSync(path.join(out,'node_modules')),false);
-  assert.ok(readFileSync(path.join(out,'tarsas/harry-potter/index.html'),'utf8').includes(base+'tarsas/'));
+  const hp=readFileSync(path.join(out,'tarsas/harry-potter/index.html'),'utf8');const back=hp.match(/href="([^"]+)" class="back"/)[1];assert.equal(new URL(back,`https://example.test${base}tarsas/harry-potter/`).pathname,base+'tarsas/');
   const sw=readFileSync(path.join(out,'paros/sw.js'),'utf8');assert.ok(sw.includes('paros-v45'));
  }}finally{rmSync(dir,{recursive:true,force:true});}
 });

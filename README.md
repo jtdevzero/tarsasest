@@ -33,7 +33,7 @@ python3 scripts/build.py --base /tarsasest/
 python3 scripts/build.py --base /onismeret/ --out /tmp/tarsasest-base-proof
 ```
 
-A frontend relatív modulútvonalai mindkét projekt-prefixen és a `/` gyökéren is működnek. A régi `/tarsas/`, `/paros/` és játékalútvonalak megmaradnak az új repo gyökeréhez képest. A build csak a konkrét régi GitHub Pages visszahivatkozást állítja át az új base pathra; a meglévő API-origin változatlan.
+A frontend relatív modulútvonalai mindkét projekt-prefixen és a `/` gyökéren is működnek. A régi `/tarsas/`, `/paros/` és játékalútvonalak megmaradnak az új repo gyökeréhez képest. A build csak a konkrét régi GitHub Pages visszahivatkozást teszi prefixfüggetlen, relatív hivatkozássá; a meglévő API-origin változatlan.
 
 ## Ellenőrzés
 

@@ -1,5 +1,6 @@
 import {filterGames,launchURL} from './shared/core/catalog.mjs';
 const content=document.querySelector('#content'),shell=document.querySelector('#shell');
+document.querySelector('.skip').addEventListener('click',event=>{event.preventDefault();content.focus();content.scrollIntoView();});
 const base=new URL('./',import.meta.url),filters={query:'',players:'',minutes:'',difficulty:'',mode:'',audience:'',type:''};
 let games=[],preview=null,epoch=0;
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -33,6 +34,7 @@ document.addEventListener('change',async e=>{
  if(e.target.id==='import-file'){const file=e.target.files[0];if(!file)return;const expected=beginImport();try{if(file.size>2_000_000)throw Error('Legfeljebb 2 MB-os fájlt válassz.');await showPreview(await file.text(),expected);}catch(error){importError(error,expected);}}
 });
 document.addEventListener('click',async e=>{
+ if(e.target.closest('a[href="#random"]')){e.preventDefault();const items=games.filter(g=>g.product==='club'&&!g.adult);if(items.length)location.assign(launchURL(items[crypto.getRandomValues(new Uint32Array(1))[0]%items.length],base));return;}
  const id=e.target.id;
  if(id==='reset-filters'){Object.keys(filters).forEach(k=>filters[k]='');render();}
  if(id==='save-names'){const names=[...new Set(document.querySelector('#names').value.split(',').map(n=>n.trim()).filter(Boolean))];if(names.length>24||names.some(n=>n.length>24)){document.querySelector('#name-status').textContent='Legfeljebb 24 nevet adj meg, egyenként legfeljebb 24 karakterrel.';return;}try{localStorage.setItem('tarsasest.players.v1',JSON.stringify(names));document.querySelector('#name-status').textContent='A névsort megjegyeztük.';}catch{document.querySelector('#name-status').textContent='A névsor most nem menthető.';}}
