@@ -47,3 +47,5 @@ A kezdetben blokkolt új nyilvános repó időközben elérhető: `https://githu
 Kiegészítő P0-védelem: ismeretlen saját kérdésbank-verzió és nem biztonságos egész revíziószám elutasítva. A teszt igazolja, hogy olvasás/írás sem írja felül az ilyen eredeti mentést. Az örökölt v1/v2/v3 import továbbra is a saját validált adapterén jön át.
 
 Külön felületi témateszt: Filmek és Földrajz, könnyű nehézség; mindkét új partiban mind a8 kiválasztott kérdés kizárólag a kért témába és szintbe tartozott. A labor-LCP minták változékonysága miatt éles gyorsasági következtetést nem állítunk.
+
+Távoli végső bizonyíték: #3 PR-CI és a `053a9786fd17a1aa192d3ba1166eff0dd2c38380` main teljes ellenőrzése sikeres (`46669485048`, `46670535897`). Az új frontend publikálását a Pages-adminisztráció HTTP 403-as integrációs korlátja blokkolja, ezért nincs éles UI-ellenőrzési állítás. A régi éles service workerek olvasó visszaellenőrzése HTTP 200: `tarsas-v73`, `paros-v45`.
