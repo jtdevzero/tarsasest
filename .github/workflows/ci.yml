@@ -33,6 +33,7 @@ jobs:
       - name: Build előnézete
         run: python3 -m http.server 3000 --bind 127.0.0.1 --directory dist > /tmp/tarsasest-preview.log 2>&1 &
       - run: npm run test:browser
+      - run: npm run test:performance
       - run: npm run test:native
       - name: Kép, hang, rezgési hívás és időalapú pontozás
         env:

@@ -50,6 +50,7 @@ npm run test:hp
 npm run test:paros
 npm run test:browser
 npm run test:native
+npm run test:performance
 TARSAS_TEST_ORIGIN=http://127.0.0.1:3000 node tarsas/tests/visual-feedback-flow.cjs
 ```
 

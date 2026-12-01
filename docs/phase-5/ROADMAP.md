@@ -13,7 +13,8 @@ A 4. fázis lezárt auditja történeti állapot. Ez a nyilvántartás az azt k�
 | PAIR-07 | P0 | Flörtradar: 2 teljes titkos blokk után közös eredmény; passz kimarad; válasz/eredmény kizárólag RAM | Tesztelt | `pair-session.mjs`, `pair-base.mjs` | 48 lap forráshű, 2×5 valódi válasz; Escape/pagehide és újratöltés |
 | SIGNAL-08 | P2 | Kért hang és rezgési API-jelzés; külön privát páros opt-in; kikapcsolva is látható visszajelzés | Tesztelt | `shared/runtime/ui.mjs`, `app.mjs` | Fizikai készüléken még nem tesztelt; API-teszt QA-ban |
 | OFFLINE-09 | P0 | A natív kvíz és két páros alapjáték sikeres letöltés után újranyitható hálózat nélkül; más cache és személyes tár érintetlen | Tesztelt | `offline.mjs`, `scripts/shell-sw.js`, `scripts/build.py` | Valódi Service Worker Chromiumban; frissítés nem kényszeríti újra az aktív lapot |
-| REMOTE-10 | P0 | Új nyilvános `jtdevzero/tarsasest` feltöltése, CI, Pages, éles visszamérés | Folyamatban | GitHub integráció | A kezdeti jogosultsági korlát után az inicializált publikus repó már elérhető. CI/PR és publikálás külön ellenőrzendő. |
+| REMOTE-10 | P0 | Új nyilvános `jtdevzero/tarsasest` feltöltése, CI, Pages, éles visszamérés | Folyamatban | GitHub integráció | #1 beolvasztva, PR- és main-CI sikeres. Pages még nem aktív; új éles URL nincs igazolva. |
+| LOAD-14 | P1 | Hideg kezdőlapi CLS javítása; közvetlen játéklink első képkockája megfelelő elrendezésben/témában; méréssel védett regresszió | Tesztelt | `bootstrap.js`, `app.mjs`, `shared/ui/app.css`, `shared/ui/game.css`, `tests/framework/performance.cjs` | 3–3 hideg mérés, kezdőlap ~0,1095 → <0,001 CLS; kvíz <0,002; külön javító PR |
 | PAIR-11 | P2 | További 12 páros játék és csomag/saját jelölés natív átállítása | Tervezett | Megőrzött `paros/` adapter | A teljes régi játék elérhető; nincs elveszett tartalom |
 | ONLINE-12 | P3 | Natív online TV/telefon állapotgép, nem versenyző TV-szerep és jogosult szobalezárás | Tervezett | `BACKEND-ROLE-01`, `BACKEND-CLOSE-02` | E ciklusban backend és éles hozzáférés nem változott |
 
@@ -32,3 +33,5 @@ A szavazatok és páros válaszok nem kerülnek új tárolókulcsba. A nevek kü
 Az offline-csomag csak a natív alkalmazás zárt statikus függőséghalmazát tartalmazza; API-válasz, POST, token, személyes adat és régi alkalmazás-dokumentum nem kerül bele. Gyorsítótár-törlés csak a saját scope saját cache-prefixét érinti. Új verzió a nyitott lapok bezárása után aktiválódik. A régi játékok saját service workerei megmaradnak.
 
 A pontos teszteredményeket és a futtatási korlátokat a [QA-jegyzőkönyv](QA.md) rögzíti. A fázis commitja/PR-je a Git-előzményben és a kiadási bejegyzésben követhető.
+
+2026-12-01: meglévő kvíz-API csak olvasható ellenőrzése: `/api/health` HTTP200, `{"status":"ok","storage":"ready"}`; GitHub Pages Origin fejlécére `Access-Control-Allow-Origin: https://jtdevzero.github.io`. Ez állapot- és CORS-bizonyíték, nem helyettesít többkészülékes élő szobatesztet. Új backend-telepítés nem történt.

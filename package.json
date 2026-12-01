@@ -13,7 +13,8 @@
     "test:hp": "HP_BACKEND_ROOT=backends/hp node --test tarsas/harry-potter/tests/*.test.cjs",
     "test:hp:server": "node --test backends/hp/tests/hp.test.mjs",
     "test:browser": "node tests/framework/browser.cjs",
-    "test:native": "node tests/framework/native-browser.cjs"
+    "test:native": "node tests/framework/native-browser.cjs",
+    "test:performance": "node tests/framework/performance.cjs"
   },
   "devDependencies": {
     "axe-core": "4.10.2",

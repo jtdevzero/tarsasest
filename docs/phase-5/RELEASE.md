@@ -6,7 +6,9 @@
 - Natív játékmenetek és QA: `6262dbc`.
 - Távoli inicializálás összekapcsolása: `1f57c98`.
 - PR: https://github.com/jtdevzero/tarsasest/pull/1
-- PR-CI: folyamatban; ez a bejegyzés nem sikeres távoli ellenőrzés állítása.
-- Main merge és main-CI: még nem igazolt.
+- PR-CI: sikeres, https://github.com/jtdevzero/tarsasest/actions/runs/46647695842 .
+- Main merge: `3e5eca245f1eeb6262ba2800a1c5098daf3c6838`; main-CI sikeres: https://github.com/jtdevzero/tarsasest/actions/runs/46665979933 .
 - Pages: kézi, pontos commitra sikeres main-CI-t megkövetelő workflow előkészítve; nincs automatikus kiadás és nincs igazolt új éles URL.
 - Az eredeti https://jtdevzero.github.io/onismeret/tarsas/ és külön backend e ciklusban változatlan.
+
+Követő javítás: a hideg betöltéskor mért CLS célzott javítása, forráskód- és képernyőváltás helyfoglalásával, sötét téma felvillanásának megelőzésével, hat laborfutás és új CI-lépés mellett. A javító PR/main eredménye a GitHub Checks alatt ellenőrizhető; a workflow előkészítése továbbra sem jelent Pages-publikálást.
