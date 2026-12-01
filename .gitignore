@@ -1,0 +1,10 @@
+node_modules
+dist/
+test-artifacts/
+.data/
+.env
+.env.*
+*.sqlite*
+*.pem
+*.key
+*.site-release.tar

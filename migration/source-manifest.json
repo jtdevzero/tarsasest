@@ -1,0 +1,1487 @@
+{
+  "sourceRepository": "https://github.com/jtdevzero/onismeret",
+  "sourceCommit": "8bc797da6ee6976587e1d5e536f011eeaa8f548f",
+  "targetRepository": "https://github.com/jtdevzero/tarsasest",
+  "files": [
+    {
+      "path": "assets/party-premium.css",
+      "sha256": "2ce978702fed7d0339fd1d9914b0da6b5b54fc6f4fc2a0901f854f5278a41630",
+      "bytes": 1207
+    },
+    {
+      "path": "docs/tarsas-development/README.md",
+      "sha256": "b00c57a144c4f8700d0b492f37cdde2735d09a06e1a267a4a492506afc5e4388",
+      "bytes": 78184
+    },
+    {
+      "path": "docs/tarsas-development/phase-1/ELSO_KIADAS.md",
+      "sha256": "378dc07a3a08648b5615861935ba6c749d6ee26bc671bb3a26f77f3586012c7f",
+      "bytes": 6243
+    },
+    {
+      "path": "docs/tarsas-development/phase-1/LELTAR.md",
+      "sha256": "c889030afa41459fa5d94e686d789c9b77a88cb0a8772fa416ac9bfe8f2c7c09",
+      "bytes": 17997
+    },
+    {
+      "path": "docs/tarsas-development/phase-1/MEGTARTASI_TERKEP.md",
+      "sha256": "27e635306aae4dc8912e14ef4074a05126e7fd217ea60efebefd3fcbb8efd885",
+      "bytes": 7026
+    },
+    {
+      "path": "docs/tarsas-development/phase-1/README.md",
+      "sha256": "567e7cca529354c8fca5bb041d0ee45ce274bde1c2a56669488644bbee3123c8",
+      "bytes": 5893
+    },
+    {
+      "path": "docs/tarsas-development/phase-1/collect-runtime.mjs",
+      "sha256": "7cc755adf91d245c98d16f0582e637294af273f65601fd71f1defac3efc8bdb0",
+      "bytes": 2101
+    },
+    {
+      "path": "docs/tarsas-development/phase-1/content-snapshot.json",
+      "sha256": "5d1c6a6f62181cf9aef6e42e9aae7f242bffc51795f8d3300b50e88b2cc7dc21",
+      "bytes": 2516
+    },
+    {
+      "path": "docs/tarsas-development/phase-1/file-snapshot.json",
+      "sha256": "193186d4e1fd20901d90f7b7c14dd311caeadd85c56894cde94ddb76c179be18",
+      "bytes": 29453
+    },
+    {
+      "path": "docs/tarsas-development/phase-1/runtime-snapshot.json",
+      "sha256": "663e2d7e6d0aa4b670189c0cee10b0271e5a86356aca2361dd1f3da3bc763c34",
+      "bytes": 22140
+    },
+    {
+      "path": "docs/tarsas-development/phase-1/verification.json",
+      "sha256": "952d8e3eefd5cf38e57a71bebe2d4109dc5ee62a3cd83245741e4c1bee6e4f0b",
+      "bytes": 3421
+    },
+    {
+      "path": "docs/tarsas-development/phase-2/FELHASZNALOI_UTAK.md",
+      "sha256": "e351ea38fbacaac3f94fd89cf1e60df60f888d0c39497c32d81e0585e4524d36",
+      "bytes": 12342
+    },
+    {
+      "path": "docs/tarsas-development/phase-2/JATEK_ES_ADATSZERZODES.md",
+      "sha256": "7492b7e49e92352502b4d66b6dc55896e515ed9d6fe665392f5f3b6b5f0f58d0",
+      "bytes": 15295
+    },
+    {
+      "path": "docs/tarsas-development/phase-2/KEPERNYOTERKEP.md",
+      "sha256": "2caa7daceae1611d3e801da75ca1c3a12f61fd5d410539c358fd73a6dc25ea04",
+      "bytes": 12413
+    },
+    {
+      "path": "docs/tarsas-development/phase-2/R1_ELFOGADAS_ES_ATADAS.md",
+      "sha256": "caccf1fe24befc3db92e67dc9d211a560ae1636a6ace6126bcf3f574b13df63e",
+      "bytes": 10298
+    },
+    {
+      "path": "docs/tarsas-development/phase-2/README.md",
+      "sha256": "ce500b8680d5da5e802781c5b24b23a0135a91712bbe90e23eb3a3de51be02f5",
+      "bytes": 5321
+    },
+    {
+      "path": "docs/tarsas-development/phase-2/screen-map.json",
+      "sha256": "594e4542f917c17b5ae1b2e4f00e1f549ddcd7493b75099efbaba8986f46f6b2",
+      "bytes": 26065
+    },
+    {
+      "path": "docs/tarsas-development/phase-3/DESIGN_SYSTEM.md",
+      "sha256": "4ab32393db0634a8b9e3c05bc564bfaa5b432c23c454dacd9dc3ac54a4870c15",
+      "bytes": 6682
+    },
+    {
+      "path": "docs/tarsas-development/phase-3/QA.md",
+      "sha256": "950b46df96aa2edd3e86c69f6818eef633371c4e37614a38c97b9d53f0dfff42",
+      "bytes": 6496
+    },
+    {
+      "path": "docs/tarsas-development/phase-3/README.md",
+      "sha256": "2d4f6bc20209f9e27cef70d5d754134f2c48cf0bd93edd05fa09860b2725f486",
+      "bytes": 5532
+    },
+    {
+      "path": "docs/tarsas-development/phase-3/design.css",
+      "sha256": "638f84d0beb3a5f45511e647fef6985a6d226c6f73c5946bc6d9cf1229328b76",
+      "bytes": 21856
+    },
+    {
+      "path": "docs/tarsas-development/phase-3/design.js",
+      "sha256": "98fcdf6f2cf1b55393bc3005190ef41f87c604afbdf52b186facbf6d37e52520",
+      "bytes": 36744
+    },
+    {
+      "path": "docs/tarsas-development/phase-3/index.html",
+      "sha256": "fb59cbef0e9e909b9053f50ada17336b6b28ee7317859542b103a8c6034c3a73",
+      "bytes": 1793
+    },
+    {
+      "path": "docs/tarsas-development/phase-3/tokens.css",
+      "sha256": "321d721f9d200f4fcfbbcd6cb66aa4cab6eb82e5b706e67410014b33afa3a063",
+      "bytes": 1718
+    },
+    {
+      "path": "docs/tarsas-development/phase-3/verification.json",
+      "sha256": "134dd27f89382c4ea9dcf747036a2a4eed096e5f3774ca30724eafa3f87c1b30",
+      "bytes": 2202
+    },
+    {
+      "path": "docs/tarsas-development/phase-3/verify.cjs",
+      "sha256": "2ffd96f1f472b03aac5817a292d3c4b5c107957aa4fb2c1d06ab62f035e0d011",
+      "bytes": 7855
+    },
+    {
+      "path": "fonts/Cardo-OFL.txt",
+      "sha256": "92ce54449ee36b52774fabeee931379025648c6c29448e8316ab9146a765092a",
+      "bytes": 4543
+    },
+    {
+      "path": "fonts/OFL.txt",
+      "sha256": "cd3384cafac6f2bddc3955273958a2e029f97027c8037ac539ef5744a77b579e",
+      "bytes": 4504
+    },
+    {
+      "path": "parliamo/fonts/atkinson-hyperlegible-latin-400-normal.woff2",
+      "sha256": "b09653e3ba9d95e26da5c408979f40451990a4573ce5f96abe6982e2fcb09e6c",
+      "bytes": 17184
+    },
+    {
+      "path": "parliamo/fonts/atkinson-hyperlegible-latin-700-normal.woff2",
+      "sha256": "d8e8b1e0e929651439e25e23ade4b9d6cac073f2444aadb8e8b85431726c2036",
+      "bytes": 17616
+    },
+    {
+      "path": "parliamo/fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2",
+      "sha256": "c98c35da484b425641ddbf886f46345a6d1f2ea3f3b750a3f6fe17348e829c2b",
+      "bytes": 9328
+    },
+    {
+      "path": "parliamo/fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2",
+      "sha256": "5e9c826c0db36b8d150c1cfa05d5df42e6a274400ceacf4aaaf31cc438c20ddd",
+      "bytes": 9392
+    },
+    {
+      "path": "parliamo/fonts/figtree-latin-ext.woff2",
+      "sha256": "bf7828e2c258cffcfa50a048ee388a36b95bc16b452e8d36fa797635dbe15965",
+      "bytes": 10280
+    },
+    {
+      "path": "parliamo/fonts/figtree-latin.woff2",
+      "sha256": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+      "bytes": 20156
+    },
+    {
+      "path": "parliamo/fonts/fonts.css",
+      "sha256": "a10d17ff82b92c7144a01d37bb0b535411e627f699949d95ac4156c6e3db741d",
+      "bytes": 3221
+    },
+    {
+      "path": "parliamo/fonts/young-serif-latin-ext.woff2",
+      "sha256": "9e6eb8e5e38f9dcbab1ea58e2f30a4d6dfdb5b3bb602bfbff9305bca1d4060f6",
+      "bytes": 17268
+    },
+    {
+      "path": "parliamo/fonts/young-serif-latin.woff2",
+      "sha256": "6ba68b9927ad2a640d32cbea050ffc2b5d0ae6cbaa785afe470da9d6bf0ef39f",
+      "bytes": 26992
+    },
+    {
+      "path": "paros/FEJLESZTESI_NAPLO.md",
+      "sha256": "cb249fbe5bb532240f61920a44e77d70884c1b83f50e819ab9ae9d2405ce4e95",
+      "bytes": 10899
+    },
+    {
+      "path": "paros/MASODIK_TELEFON_TERV.md",
+      "sha256": "2bdef36b0d7305107554ea36d3622874a0a0fd19ea0d847af4100c0415909474",
+      "bytes": 3162
+    },
+    {
+      "path": "paros/QA_KEZI_ATVETEL.md",
+      "sha256": "3a92e7646fdeefc81b9e184c50486c7c8a7b6007f4f88ad122aa4619842c9a0a",
+      "bytes": 4196
+    },
+    {
+      "path": "paros/README.md",
+      "sha256": "7b6db5652f93e8de0577690d65a713adb6a325f0f570422fa28d0a59f24c63be",
+      "bytes": 6947
+    },
+    {
+      "path": "paros/TARTALOM.md",
+      "sha256": "bb4cbe335562b290551310e4616978333b9308dc6df398388a009172f08065de",
+      "bytes": 3713
+    },
+    {
+      "path": "paros/app.js",
+      "sha256": "ea9cb8b80aec3479a4baedd1bddd35dfa892a440620ef008562a5cd080083d00",
+      "bytes": 78588
+    },
+    {
+      "path": "paros/data.js",
+      "sha256": "fa559aa0389b4a15b16bd6b44eec6807db977182cc0d6c3d16bcf052529a9c7a",
+      "bytes": 100127
+    },
+    {
+      "path": "paros/icon.svg",
+      "sha256": "5469f5fbacc21a2e608d65ad627fe50433e69d7aacd6f3273388d6ec659d4556",
+      "bytes": 319
+    },
+    {
+      "path": "paros/images/README.md",
+      "sha256": "cb6e25169d8c67cfcdda6c17d8cecebb378ef263f7feba03843a6c153152377d",
+      "bytes": 673
+    },
+    {
+      "path": "paros/images/evening-editorial-v2.webp",
+      "sha256": "68d3ffb8ac0b595c7f51094b5ef6bc057af80b2632bc54677b41f89742637d54",
+      "bytes": 155222
+    },
+    {
+      "path": "paros/images/together-photo.webp",
+      "sha256": "c7c26321b1caa4b42051a7184d80a3da825bdc0d2bf0253244008b3414d2eda8",
+      "bytes": 156444
+    },
+    {
+      "path": "paros/index.html",
+      "sha256": "73e554cd5c510d147c54de23b629e29af51ba1402238ac948cfa486d2d1a111a",
+      "bytes": 1696
+    },
+    {
+      "path": "paros/jackpot-3d.js",
+      "sha256": "cb5f5e6a45ec05694226360ad4d2cc4ef9fcd2b0a3e9e3ae9b6bd93d9f42d703",
+      "bytes": 5173
+    },
+    {
+      "path": "paros/jackpot-core.js",
+      "sha256": "88b95ba615595105f8fa0cc3440a5c8c5df5a348801e17a632a12e02dbd9a90d",
+      "bytes": 5164
+    },
+    {
+      "path": "paros/manifest.webmanifest",
+      "sha256": "70c032e3ac4b731c8245029b75960e595d01c382e6ee49506db86222d6e5f14b",
+      "bytes": 309
+    },
+    {
+      "path": "paros/premium.css",
+      "sha256": "601c41278bea4d18297ae80a07b49d11c9b3286dd06565e99b237de1286889d3",
+      "bytes": 11715
+    },
+    {
+      "path": "paros/style.css",
+      "sha256": "c9242b8755edb64edca5678c4699a8ea9a7618f5f5e97b2609a4f0cff20ae9a3",
+      "bytes": 22815
+    },
+    {
+      "path": "paros/sw.js",
+      "sha256": "63bd57e2673419eb02b7cef1c2a2f2ab82c769d254ba807238e2ed2b139e8693",
+      "bytes": 1160
+    },
+    {
+      "path": "paros/tests/a11y.cjs",
+      "sha256": "eae85d7eefa716f4d22116d88c3e4fef258cc719115c48d223c319fb9fa5c79b",
+      "bytes": 3796
+    },
+    {
+      "path": "paros/tests/content.test.cjs",
+      "sha256": "334286416f988f6091b80d07f20ecaf40a3a9806981426ea111ffdf0e8ad9b95",
+      "bytes": 4079
+    },
+    {
+      "path": "paros/tests/jackpot-browser.cjs",
+      "sha256": "419f6f96c25ab4b58f45aa79cec2105785d55b8dea3e037491e764571de9c078",
+      "bytes": 10695
+    },
+    {
+      "path": "paros/tests/jackpot.test.cjs",
+      "sha256": "e8eef533ac45a26773532cd369d238b32d99478180d53b71021f6e2de8e6e2f5",
+      "bytes": 2852
+    },
+    {
+      "path": "paros/tests/run.cjs",
+      "sha256": "83f79387675d5a58e723a496f51bd6bae1a280c5e8ebe775f213afe4556ca904",
+      "bytes": 39223
+    },
+    {
+      "path": "paros/tests/screenshots.cjs",
+      "sha256": "1c8ef1c7303803051d603f3a501b1b4cba0bb23afe05b4e4c7f431b87890923e",
+      "bytes": 2757
+    },
+    {
+      "path": "paros/vendor/README.md",
+      "sha256": "ef244f689abccbe427143adf97733469021b13745ed4e3f0e3d1b0683cfb2ff4",
+      "bytes": 466
+    },
+    {
+      "path": "paros/vendor/THREE-LICENSE.txt",
+      "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d",
+      "bytes": 1081
+    },
+    {
+      "path": "paros/vendor/three-r160.min.js",
+      "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+      "bytes": 669884
+    },
+    {
+      "path": "tarsas/REDESIGN_AUDIT_2026-11-29.md",
+      "sha256": "a68a3d17f806ac19ba7bf39d680b5cd75d0b0d104fc0e837a7da8d2061b201c9",
+      "bytes": 24145
+    },
+    {
+      "path": "tarsas/activity18/.nojekyll",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    {
+      "path": "tarsas/activity18/README.md",
+      "sha256": "243ab80001ced8a99f616340bb7d7594477ef8b5c50261173c27b8767978d078",
+      "bytes": 7487
+    },
+    {
+      "path": "tarsas/activity18/app.js",
+      "sha256": "ad58497a29e257d6d08cbb4fa8dd3a7c70ca477903d651471d879916d4145602",
+      "bytes": 37667
+    },
+    {
+      "path": "tarsas/activity18/custom-pack.js",
+      "sha256": "21589a037ec6ea62a0267c9039ba700fa077c925dcf378055ffc62f2af792616",
+      "bytes": 2690
+    },
+    {
+      "path": "tarsas/activity18/difficulty.js",
+      "sha256": "e55010d7f5d04653b1865b443a8c036d28cf1cc479191e614d1de52108cebc12",
+      "bytes": 3346
+    },
+    {
+      "path": "tarsas/activity18/favicon.svg",
+      "sha256": "1db52537433bcb6612d93d12e45211e15803ba3358d47cd6cdada210ff75f318",
+      "bytes": 255
+    },
+    {
+      "path": "tarsas/activity18/game.js",
+      "sha256": "2141de43538b3ad24710e104d1bc433e1b379e44ea928ad51331ed3b5b216f32",
+      "bytes": 21611
+    },
+    {
+      "path": "tarsas/activity18/icon.svg",
+      "sha256": "855395e76c7a094252f87375bd84acb21c69c71f68e9fbc5ee009aed7abd4612",
+      "bytes": 313
+    },
+    {
+      "path": "tarsas/activity18/index.html",
+      "sha256": "eecfda2d6071f695fad45898bc184dd4f5bf950afa93d2eefd10d02171c6b492",
+      "bytes": 20436
+    },
+    {
+      "path": "tarsas/activity18/manifest.webmanifest",
+      "sha256": "3d57304cc303a06b50821cfc62631322d73ccc33a1a37b31f3794dbfd6b831af",
+      "bytes": 428
+    },
+    {
+      "path": "tarsas/activity18/offline.js",
+      "sha256": "03575371f34a4f64a9485ce4dc60bfa655345e1ef8bc4f9708b3c6a48f36d1cf",
+      "bytes": 3148
+    },
+    {
+      "path": "tarsas/activity18/package.json",
+      "sha256": "efd0add56ee31b54809989be406650dd9974cde89db98e2ad7609ddeb18b00dd",
+      "bytes": 205
+    },
+    {
+      "path": "tarsas/activity18/prompt-metadata.js",
+      "sha256": "08559e98cde292eec55cdef282540e321a393c1b96f44c72668a787503136e62",
+      "bytes": 42631
+    },
+    {
+      "path": "tarsas/activity18/prompts.js",
+      "sha256": "e6e9cabbdb8dd0c9848f4b9a503ebd1b8d41a3f806048a4acc5d03df6c8c3685",
+      "bytes": 27160
+    },
+    {
+      "path": "tarsas/activity18/styles.css",
+      "sha256": "a8eeeeea1c1281412c8a10e42929cac0612c97cb761b8a47e3fa631100d106fb",
+      "bytes": 41885
+    },
+    {
+      "path": "tarsas/activity18/sw.js",
+      "sha256": "e0156f9a69d798b30d0d379a820083a7af725f82ac5d84d6486547d68d57586b",
+      "bytes": 2680
+    },
+    {
+      "path": "tarsas/activity18/tests/features.test.js",
+      "sha256": "e4dc979a4ebbf4378fb180bc7d17763174c8aad8b6c0b69d4eca1850bc310f0f",
+      "bytes": 14766
+    },
+    {
+      "path": "tarsas/activity18/tests/game.test.js",
+      "sha256": "235c7b5996b639ad918be9030243624a3c749e1a9c14e77f54c530f0965a0b12",
+      "bytes": 30353
+    },
+    {
+      "path": "tarsas/activity18/tests/helpers.test.js",
+      "sha256": "edd3335f7d0c51e9cc98642277144024e3c742ff85d671e5f68a30277ab2d730",
+      "bytes": 3842
+    },
+    {
+      "path": "tarsas/activity18/tests/offline.test.js",
+      "sha256": "0b4c2267ef6bdda5bc57a7a59905bc38bf3a34fa695c4a56a8ea05d675bce39f",
+      "bytes": 9117
+    },
+    {
+      "path": "tarsas/app.js",
+      "sha256": "94a5b1e883fe6c7bd6a7dec39f86d6fae2e8cb203b8a8494da2924d0c867d3ad",
+      "bytes": 62839
+    },
+    {
+      "path": "tarsas/arcade-shared.css",
+      "sha256": "406caf738c08a99a8c7989b561677b0fa2b759794ac28238488710886e704f63",
+      "bytes": 4402
+    },
+    {
+      "path": "tarsas/arcade/app.mjs",
+      "sha256": "171650b6c8c1f44ae7f6c57f196979ea38e61b65ff21d4881f3d6593c7845624",
+      "bytes": 7921
+    },
+    {
+      "path": "tarsas/arcade/index.html",
+      "sha256": "60f346120392a0cda7986920516a1e2a49a440ed040fe5e8df6ab5a7c8f5fb39",
+      "bytes": 525
+    },
+    {
+      "path": "tarsas/arcade/logic.mjs",
+      "sha256": "76b5882f83ecbc24b3ba80947c0173e35cefc44bed8a8508f099f950b8ccfdba",
+      "bytes": 765
+    },
+    {
+      "path": "tarsas/atkozott/index.html",
+      "sha256": "76ca80e8e50ca7386b0599647fcddd79f6fab2438961006c2ac44392ea90be9b",
+      "bytes": 63800
+    },
+    {
+      "path": "tarsas/data.js",
+      "sha256": "3fc6b523b0b33881a30e22008750dc00f6b3c17b21ef6c81f305ac4e26628437",
+      "bytes": 19954
+    },
+    {
+      "path": "tarsas/enhancements.js",
+      "sha256": "e08f9dd4f7611730c2058a3a18d9cf04308ce30e00cea9c7c324c1aa4cd41457",
+      "bytes": 50950
+    },
+    {
+      "path": "tarsas/family-theme.css",
+      "sha256": "8c8e7df07570eb18f3bb0a77971316989937f675cbd8e404811f64f517b707e2",
+      "bytes": 8215
+    },
+    {
+      "path": "tarsas/gameplay.css",
+      "sha256": "f3b31ccc47da647807fbb38a36d9c33af09a237fdef446ee2bd7985b79572c0a",
+      "bytes": 5440
+    },
+    {
+      "path": "tarsas/games-bluff.js",
+      "sha256": "8e4b7bd02025c128e9068daf76f1ec4b7ffbc562c762f8d256dbfb95b3387091",
+      "bytes": 14035
+    },
+    {
+      "path": "tarsas/games-dreams.js",
+      "sha256": "a534361d1f4d6c670453e97a7d03237d861c21203c1c3bad7e6da3fec7071e1d",
+      "bytes": 9778
+    },
+    {
+      "path": "tarsas/games-party.js",
+      "sha256": "bcc8d4fe238748df3ccede4b7bb1228dfe09af8b1917daac3ff4e36a4e3ff87d",
+      "bytes": 20440
+    },
+    {
+      "path": "tarsas/games-quiz.js",
+      "sha256": "32e5dbcf37729341768259effae76ec3bce0666df6cef028283ecfa91f31311c",
+      "bytes": 19873
+    },
+    {
+      "path": "tarsas/games-social.js",
+      "sha256": "e73e5dcdd93ec658c6f196b56cf018d6b0153f3cbef9615474e13741da21bdb9",
+      "bytes": 16125
+    },
+    {
+      "path": "tarsas/harry-potter/README.md",
+      "sha256": "6133b309efc98701848cdd69ea5ce6ed860c7db2d9d727d9a739913eb3eafad7",
+      "bytes": 3193
+    },
+    {
+      "path": "tarsas/harry-potter/app.js",
+      "sha256": "941a424ce1d418bc443cf02f55212609b70a2a8ad16aab1694b23f1baa82818c",
+      "bytes": 31007
+    },
+    {
+      "path": "tarsas/harry-potter/images/castle-hero.webp",
+      "sha256": "aac23bd1774f155a5336d9e564b13d616ce7f76d6eb0e7fb0d3629b426c36582",
+      "bytes": 189822
+    },
+    {
+      "path": "tarsas/harry-potter/images/castle-night-photo.webp",
+      "sha256": "b77c7e13a50cf0d39b8216ec7baac1a8de8c13aa761101972b6e1190d14e3be7",
+      "bytes": 64204
+    },
+    {
+      "path": "tarsas/harry-potter/images/diary.svg",
+      "sha256": "7e567a1b2f67757f95da37a22c68a0209e333f01793e53bd567990ef392ebe97",
+      "bytes": 815
+    },
+    {
+      "path": "tarsas/harry-potter/images/diary.webp",
+      "sha256": "6b3c0898597301bbe6bf73229796bdd337c48e6122036e9b0c4de7feff055b20",
+      "bytes": 50078
+    },
+    {
+      "path": "tarsas/harry-potter/images/goblet.svg",
+      "sha256": "5f4767d4eb04f233a319964f45418cb1492962d05ae2c146812f7db913f8d0f1",
+      "bytes": 810
+    },
+    {
+      "path": "tarsas/harry-potter/images/goblet.webp",
+      "sha256": "0bb0b6ccfd52de3f9acfb6b14c765270aefbc39ca85f5a1a2c3ea6a92dbce634",
+      "bytes": 35520
+    },
+    {
+      "path": "tarsas/harry-potter/images/hallows.svg",
+      "sha256": "60b596bfbcb8e416bae5a51dde9dcc27ffcc49fa55d6677feebdb3fb8b1bc583",
+      "bytes": 678
+    },
+    {
+      "path": "tarsas/harry-potter/images/hallows.webp",
+      "sha256": "ff2d58125e9d697c18cbc479a043a3ae591b95f9900024b6c57b8f96c90d938d",
+      "bytes": 31780
+    },
+    {
+      "path": "tarsas/harry-potter/images/locket.svg",
+      "sha256": "8da08b96d60de4fc58083ec9c2225e42a1161c10c337ccb2e3d67dcb67486e89",
+      "bytes": 870
+    },
+    {
+      "path": "tarsas/harry-potter/images/locket.webp",
+      "sha256": "b565ab26fc5f0a0a7b3612c516631321e8135291504abffb109ea48dc9f11620",
+      "bytes": 47156
+    },
+    {
+      "path": "tarsas/harry-potter/images/map.svg",
+      "sha256": "529f7b06170f3e3f4d4103acae7ccf4046ec87c3751ab7b8cb6bee0dc5199846",
+      "bytes": 1078
+    },
+    {
+      "path": "tarsas/harry-potter/images/map.webp",
+      "sha256": "44e1ee9dacf94ddddcbe52498d9970a6cd25d361aa44858862ffd1d91c9d5d11",
+      "bytes": 66558
+    },
+    {
+      "path": "tarsas/harry-potter/images/owl.svg",
+      "sha256": "68535c105d6089e5614415325d17b45a6c98a74adc0fc69554ef611a2363720c",
+      "bytes": 1069
+    },
+    {
+      "path": "tarsas/harry-potter/images/owl.webp",
+      "sha256": "db8e640922335e479cf483ca3d40119559dbfa7711a169111416f9afa7115ff6",
+      "bytes": 40606
+    },
+    {
+      "path": "tarsas/harry-potter/images/potion.svg",
+      "sha256": "7b903c335478f81525993aaa5bbee33ccf7a594f162ed5c9bf6d3a6237555847",
+      "bytes": 901
+    },
+    {
+      "path": "tarsas/harry-potter/images/potion.webp",
+      "sha256": "2a091c9be14c79399bcfec76d45e3a150fdb08bfc663cbca51f1791397532c0e",
+      "bytes": 40928
+    },
+    {
+      "path": "tarsas/harry-potter/images/quill.svg",
+      "sha256": "4ad40a9cc6dc10bbfaf558b296752ee3a4c681df8913816bb0c7f2ac04765ad4",
+      "bytes": 826
+    },
+    {
+      "path": "tarsas/harry-potter/images/quill.webp",
+      "sha256": "e177cdd3ff0a41636fd24bce4d4a930244b50fc4665836dd660e1a982a8e1ec4",
+      "bytes": 40510
+    },
+    {
+      "path": "tarsas/harry-potter/index.html",
+      "sha256": "9160d2ac724dda5a698abb1617388ae319674d1963a7370797ef713ccf6d98c0",
+      "bytes": 1734
+    },
+    {
+      "path": "tarsas/harry-potter/questions.js",
+      "sha256": "779954d04b02e714f8d9db9c048607440176df02bb38c4ab2a06bbcc738ff02b",
+      "bytes": 8500
+    },
+    {
+      "path": "tarsas/harry-potter/style.css",
+      "sha256": "433ad639520c891f1eccfae541da5c2eb76f8a5bce4d6e276d946a91aa82ea20",
+      "bytes": 16053
+    },
+    {
+      "path": "tarsas/harry-potter/tests/online.test.cjs",
+      "sha256": "b628dbd8287a377a8f5c604c277e4b854686446e411cdc26cde8b707678a52ee",
+      "bytes": 12965
+    },
+    {
+      "path": "tarsas/harry-potter/tests/solo.test.cjs",
+      "sha256": "ba6d8fb1796a282283948aa1b8a4f2ffe67dff4904b57c2a8e817766e77f8837",
+      "bytes": 4858
+    },
+    {
+      "path": "tarsas/homlok/.gitignore",
+      "sha256": "385a4cb3cd0b1b43e6f7ec28744241af41bd274b1889cb4e75912b0f79890e76",
+      "bytes": 58
+    },
+    {
+      "path": "tarsas/homlok/.nojekyll",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    {
+      "path": "tarsas/homlok/README.md",
+      "sha256": "f705be5e797d96ad1305280116cbbc4fcef5350e45b65ee123a658183f8b2066",
+      "bytes": 6605
+    },
+    {
+      "path": "tarsas/homlok/app.js",
+      "sha256": "758586f38392944bb7a1c7204d13f31dc763ababfdf6d2a2ec6fdbc244124ae4",
+      "bytes": 30351
+    },
+    {
+      "path": "tarsas/homlok/data.js",
+      "sha256": "e9ba4e66d12fd7b446d22398f89464b05b7dc9816aa61fffd48cb2e537b45325",
+      "bytes": 13792
+    },
+    {
+      "path": "tarsas/homlok/favicon.svg",
+      "sha256": "f666a9333a45e11da36a2fc93512b6f18babac6b7d7e8b06860ffa32f1af1106",
+      "bytes": 211
+    },
+    {
+      "path": "tarsas/homlok/game-core.js",
+      "sha256": "620dd2fee3c0be3c73c8900b10b1d81d1e15f39a42e593cd6bc5c83b9f2c9ff8",
+      "bytes": 4832
+    },
+    {
+      "path": "tarsas/homlok/index.html",
+      "sha256": "748c2711499e385c00fd04fc582eec60f317d4114398d5e58ab5a7e239341e09",
+      "bytes": 14886
+    },
+    {
+      "path": "tarsas/homlok/manifest.webmanifest",
+      "sha256": "0b3117f83e0920b1379cedcdbfc89c5bf6360dcf97588e6f893006da95d557f5",
+      "bytes": 367
+    },
+    {
+      "path": "tarsas/homlok/package.json",
+      "sha256": "ad6085920e8976eb1fb99292a28677203ac077c2f36d89707e0e6b63fef43522",
+      "bytes": 308
+    },
+    {
+      "path": "tarsas/homlok/party-history.js",
+      "sha256": "58648463c66f2fd61b0b23fd7c34edd0a34ab36663685599aef16c69273fdce0",
+      "bytes": 3180
+    },
+    {
+      "path": "tarsas/homlok/round-recorder.js",
+      "sha256": "63ffb595aaf7b1c18ef31f833064757dbb2a6bd14f5aa18e5eb032a4548ceae3",
+      "bytes": 12819
+    },
+    {
+      "path": "tarsas/homlok/scripts/serve.mjs",
+      "sha256": "e3331a3f8ad24006529a6cfce7eca6eab77a0cc357b7ef08096bcb018d05376a",
+      "bytes": 3201
+    },
+    {
+      "path": "tarsas/homlok/service-worker.js",
+      "sha256": "8a494acb625ca67813e6648fa9bbf04e6cfc1abb00c0916d3e374d1ef35abc2f",
+      "bytes": 1479
+    },
+    {
+      "path": "tarsas/homlok/styles.css",
+      "sha256": "0b78dddec542c27e2f3d38a5e88a4e3df776105486ce6e5675bee701bf4bb5cf",
+      "bytes": 30008
+    },
+    {
+      "path": "tarsas/homlok/test/decks.test.js",
+      "sha256": "0d188fdd73a082b75cc34bc8b588ae3e5619bb25c51a59607ebc2f4eaa3b4c6a",
+      "bytes": 1453
+    },
+    {
+      "path": "tarsas/homlok/test/game-core.test.js",
+      "sha256": "deddf050b8384174450ba8c275d644ce6f15134311020f9d14aaa50cb507d30d",
+      "bytes": 5633
+    },
+    {
+      "path": "tarsas/homlok/test/party-history.test.js",
+      "sha256": "81899ba7a8d25469fe6ebea74bc3328de912cf1b8a817a962d82ef23d5f65841",
+      "bytes": 11353
+    },
+    {
+      "path": "tarsas/homlok/test/round-recorder.test.js",
+      "sha256": "252ce2e0f71347728445ca80955ede991cdd0c04c53d69a0c47c50931272905b",
+      "bytes": 12348
+    },
+    {
+      "path": "tarsas/icons/icon-192.png",
+      "sha256": "790b222a0874c436ff135649d5b7358b4ae2d7ad376d3ebe5c0f1e2d7497ccac",
+      "bytes": 19614
+    },
+    {
+      "path": "tarsas/icons/icon-512.png",
+      "sha256": "6f555c8969d4e37a5abe356ccc9d7c98b2e4b2216d426a68f7eea6cde4574226",
+      "bytes": 104618
+    },
+    {
+      "path": "tarsas/icons/icon-maskable-512.png",
+      "sha256": "6def6ab28401ff2b24565f5fc27a85748aad23aeed3c0a4724916a06d6afd2f3",
+      "bytes": 107315
+    },
+    {
+      "path": "tarsas/images/README.md",
+      "sha256": "56a4cf5d7fd3d6b402bd31f61eb2f88702057e7f1f7edc9de3120858d39f2168",
+      "bytes": 2704
+    },
+    {
+      "path": "tarsas/images/club-avatars-v2.webp",
+      "sha256": "e1e9b8ce94378106dafed83631612a8ed3085a4bcd661d0fd1406b274d868dd6",
+      "bytes": 245086
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-00.svg",
+      "sha256": "76a6dbeb60ee9eb2efd92b6448c33bdbf588dc00094d5ece3c208742d0d0fdcc",
+      "bytes": 1694
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-01.svg",
+      "sha256": "86806919e42b7deff4ac577ccb10ecdaa9bc8c8d2844b4b175928468546f74b1",
+      "bytes": 1691
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-02.svg",
+      "sha256": "312e5f42232b1f7679f075ef623290a982ec750bd14b9aaa5126c935c4332715",
+      "bytes": 1668
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-03.svg",
+      "sha256": "9cc4c23cd78975ab316244b5f3df434db5c21493c24b4c3c0e808fd152eb204d",
+      "bytes": 1672
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-04.svg",
+      "sha256": "d3cab6e567770f469037bfaacbc5cfed93958b35ebd1b04f71022cbcfd694345",
+      "bytes": 1692
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-05.svg",
+      "sha256": "0a27dcb48568212041d883a5047ff616293588dfeaa47e7ad9fa80936f2d53bf",
+      "bytes": 1689
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-06.svg",
+      "sha256": "f7da159a38b107625905f40d37c30350ef1e9f09b37badcd5cc378a96548589a",
+      "bytes": 1696
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-07.svg",
+      "sha256": "0908d444ee3b193a32cd97822b23d2b63922fdccd612e346bc992147064386b3",
+      "bytes": 1702
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-08.svg",
+      "sha256": "727b4f3710a5f4d8059f808e5f6388e9541dbca0bc5990ba8cfa692aabf1c639",
+      "bytes": 1671
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-09.svg",
+      "sha256": "3c14ecebcdb3dac4360d5c81be85f08aa3620196cb6ffbe274bbcb59c6cb42bf",
+      "bytes": 1674
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-10.svg",
+      "sha256": "b70e58e18a4b13341f9373a940c81c324fc92885b940c5d64f2a2a47debfc8e2",
+      "bytes": 1736
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-11.svg",
+      "sha256": "e1cfbefa5ffbc356de99659e48e84e1ea86cd63bf05dfe9db6a3f62f5ff51d73",
+      "bytes": 1680
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-12.svg",
+      "sha256": "0f4032677328dc7e49ef33940d6471f81044ab3d909131f36ca63c89190e965e",
+      "bytes": 1705
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-13.svg",
+      "sha256": "931a6e624a5c3d02cfc5064ef6a5a90632cdb623bd11fa65e5eed8d70eebe912",
+      "bytes": 1682
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-14.svg",
+      "sha256": "05ea6173a166993b66e6e5732a74a83e5e06edbc02d805541ac39ceae7fcf973",
+      "bytes": 1717
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-15.svg",
+      "sha256": "d932788bc1bd5d8eaebf036d1a031bc7eabcbf7ad3f7d4619cc3fa9aa3e2da4a",
+      "bytes": 1711
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-16.svg",
+      "sha256": "bbad3b2f7dc5e61013188af4aae47db61715c15d481161a57897e8167c019039",
+      "bytes": 1678
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-17.svg",
+      "sha256": "6221c2c0b11693d2082a08bf93f796849912ef06c890c78f4699fd2a25b68ed8",
+      "bytes": 1696
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-18.svg",
+      "sha256": "24d929015c5667c11eee98106777fee9d047108df94a90dd71ca813fa9c783d2",
+      "bytes": 1033
+    },
+    {
+      "path": "tarsas/images/club-covers/cover-19.svg",
+      "sha256": "a7e22c618967a55fdbfdf5fbe537bb76b82b06fe389819157159c6d86b371398",
+      "bytes": 985
+    },
+    {
+      "path": "tarsas/images/club-hero-v2.webp",
+      "sha256": "7e5de3b0add3c5fb2630b7a8aa4f843e175357d1facd069617112c6501011f47",
+      "bytes": 186274
+    },
+    {
+      "path": "tarsas/images/club-pairs-v2.webp",
+      "sha256": "8c5765ff6e263161e69bff96bd83550f314c8a7997b9c9f3039656e583f2bf44",
+      "bytes": 183656
+    },
+    {
+      "path": "tarsas/images/covers/cover-00.webp",
+      "sha256": "e7a9bd8017e0b2921fbd4fe2d25fb0d7e9463b2c30c3a9085a4a634ee259d439",
+      "bytes": 20994
+    },
+    {
+      "path": "tarsas/images/covers/cover-01.webp",
+      "sha256": "0ac186535a8f2b8bf7eebc26e44bea61425e3c43410d827682566eebe1fe072e",
+      "bytes": 18514
+    },
+    {
+      "path": "tarsas/images/covers/cover-02.webp",
+      "sha256": "cd814699b66de039247519be55f28e4c8e0cbcbb984e943361c79d4267a1b6fc",
+      "bytes": 10498
+    },
+    {
+      "path": "tarsas/images/covers/cover-03.webp",
+      "sha256": "da009437005968d7d2905e6ff01968c106b3122e90aeead6153ebe70a1b87f8c",
+      "bytes": 15958
+    },
+    {
+      "path": "tarsas/images/covers/cover-04.webp",
+      "sha256": "a642015fa731919340019e69d3b1920db083a450d924c69e4bd0ef686e970fe3",
+      "bytes": 12072
+    },
+    {
+      "path": "tarsas/images/covers/cover-05.webp",
+      "sha256": "3fd614f4bb1bf85ea6b8ae7ee202468fa6fc456f3e49db256ec8fef8667a5e1c",
+      "bytes": 18254
+    },
+    {
+      "path": "tarsas/images/covers/cover-06.webp",
+      "sha256": "ec271d0f4d84f5399c042741c14a10c9dc90f95d70d1a8da0a4cfba94eed8b76",
+      "bytes": 12204
+    },
+    {
+      "path": "tarsas/images/covers/cover-07.webp",
+      "sha256": "77fae7ff5ebb0db852af5efb483b35a6a60b2da3e2ee817c025547bda97fcfd4",
+      "bytes": 9434
+    },
+    {
+      "path": "tarsas/images/covers/cover-08.webp",
+      "sha256": "3816aa0f21230c640c6b221fe27d15c925ea2bdb2afb2177efe985b2fdfc3404",
+      "bytes": 12950
+    },
+    {
+      "path": "tarsas/images/covers/cover-09.webp",
+      "sha256": "8b1da730c71d7b8c12ecac6fef73713583e4540138e80e49f127950c29b670d2",
+      "bytes": 19320
+    },
+    {
+      "path": "tarsas/images/covers/cover-10.webp",
+      "sha256": "ce9f4216c96ff3f1e949b96000972c24134d3f1eda32bdd4ee69c8868eae8af9",
+      "bytes": 21762
+    },
+    {
+      "path": "tarsas/images/covers/cover-11.webp",
+      "sha256": "4c8e1789d2260bb7fb48daa27cd0cd60ad59fecc883dc882b2c01aa99e49fe16",
+      "bytes": 11552
+    },
+    {
+      "path": "tarsas/images/covers/cover-12.webp",
+      "sha256": "3b923075e3f51c086fb4c6b7526a747db12687bb10b0c00c9e06e43da2fbfe82",
+      "bytes": 17976
+    },
+    {
+      "path": "tarsas/images/covers/cover-13.webp",
+      "sha256": "43f1781f28a089a68fc230377a1965bd830fcbaa25a9451d7601907847647e70",
+      "bytes": 18688
+    },
+    {
+      "path": "tarsas/images/covers/cover-14.webp",
+      "sha256": "4028d0f93a38eb0e9abae7b02c42ed2b2a61336342dc8e33a1d7ec2ac4c2d976",
+      "bytes": 13750
+    },
+    {
+      "path": "tarsas/images/covers/cover-15.webp",
+      "sha256": "4f2cb5707fc1fcdd49214271c320148370d0d12f27ee2dce50c0ff02e26aa58e",
+      "bytes": 12064
+    },
+    {
+      "path": "tarsas/images/dreams-atlas.webp",
+      "sha256": "d129ab11fcf28b8629839125427568a062202b04dd1192f5f028ff163221d43c",
+      "bytes": 592310
+    },
+    {
+      "path": "tarsas/images/friends-night-hero.webp",
+      "sha256": "247ec284e2ea255a8c437ea6a426e105755ed4e9a5d9ca0dc41458f3336370aa",
+      "bytes": 95484
+    },
+    {
+      "path": "tarsas/images/game-covers.webp",
+      "sha256": "81be680f64f462d45942170157dd0bcbdda0a5a59c5ec66e9e31b1e87eac4be8",
+      "bytes": 243758
+    },
+    {
+      "path": "tarsas/images/game-night-photo.webp",
+      "sha256": "c94657350dd145b5284274ec464866681d661c8b722ece89b8fee935f28d8bf8",
+      "bytes": 88178
+    },
+    {
+      "path": "tarsas/images/pair-night.webp",
+      "sha256": "8a9b6786d7b9eabebe2ff0828e88984aa78b467960cdf6676836030e2703a256",
+      "bytes": 116676
+    },
+    {
+      "path": "tarsas/images/party-hero.webp",
+      "sha256": "c7f1375f36a72c5386f97d396b517ac85fba8c1beacc72b0be5397869691caac",
+      "bytes": 223992
+    },
+    {
+      "path": "tarsas/images/studio-avatars.webp",
+      "sha256": "fa8edb1af0a21812a353b26fe60e475e3c3fda963e98b52ff8859e57ec4f1cf6",
+      "bytes": 300062
+    },
+    {
+      "path": "tarsas/images/studio-covers.webp",
+      "sha256": "0188c5a734991c194c9cfa28cf8c5e5cd9b5d0caa9ebf1cef56a19e12abd6cb9",
+      "bytes": 287414
+    },
+    {
+      "path": "tarsas/images/studio-hero.webp",
+      "sha256": "b1265ed981607e515eb2eecff9d862fbff7d19ec97d66d3c40e14bd6e6fe750b",
+      "bytes": 63496
+    },
+    {
+      "path": "tarsas/images/together-photo.webp",
+      "sha256": "c7c26321b1caa4b42051a7184d80a3da825bdc0d2bf0253244008b3414d2eda8",
+      "bytes": 156444
+    },
+    {
+      "path": "tarsas/index.html",
+      "sha256": "dd9b61cce33faa535dc754eee9b27b25b8b6a7413a03785d6b6d8b07dfd39a0e",
+      "bytes": 2881
+    },
+    {
+      "path": "tarsas/kozos-kviz/0001_avatars.sql",
+      "sha256": "31524b6824ced09218a9dc1cd28411cf602757321cfa9f620f9e910067b812b7",
+      "bytes": 130
+    },
+    {
+      "path": "tarsas/kozos-kviz/0002_api_limits.sql",
+      "sha256": "2c86d822d2f4fecd169f7ac6febb1179b814c90fa3aad53049b1f329df1dd6cd",
+      "bytes": 222
+    },
+    {
+      "path": "tarsas/kozos-kviz/README.md",
+      "sha256": "aefa43f786eb566e6ba1286c409ee50fee30ca6ec142011506c5616eec8bb62e",
+      "bytes": 4006
+    },
+    {
+      "path": "tarsas/kozos-kviz/answer-flow-browser.cjs",
+      "sha256": "50e7f52429a5be122334001a53bd852179dd55d20755bc74b73c0ba8b9f86b48",
+      "bytes": 3154
+    },
+    {
+      "path": "tarsas/kozos-kviz/app.js",
+      "sha256": "1c2e7351419026ea468d8bbc000467030f77cb6affe2d63862a9bc89d99e2997",
+      "bytes": 24977
+    },
+    {
+      "path": "tarsas/kozos-kviz/bank-browser.cjs",
+      "sha256": "d813e6ff367a4f8acde2e3d4fd8d9fa99357b1dfe24d76e6e9454ca77d76d13f",
+      "bytes": 2657
+    },
+    {
+      "path": "tarsas/kozos-kviz/bank-browser.mjs",
+      "sha256": "7c0ff4596ab4adf589e4038f067af011b77ed0d1387e43eae6487546227ad8a6",
+      "bytes": 2289
+    },
+    {
+      "path": "tarsas/kozos-kviz/bank.mjs",
+      "sha256": "8c98117e50084fc2dae91792659de05e4987f63dd75a6e150007788686b3705a",
+      "bytes": 2346
+    },
+    {
+      "path": "tarsas/kozos-kviz/bank.test.mjs",
+      "sha256": "d949ca7366e7f1160691550d013ed684b04f7e687069d1736103ee2096897b69",
+      "bytes": 1457
+    },
+    {
+      "path": "tarsas/kozos-kviz/bank/provenance.json",
+      "sha256": "c1d69bafbfa861c98dcaced74db7005a2dd3bc926361521e4615ed54d2d1a7c3",
+      "bytes": 302
+    },
+    {
+      "path": "tarsas/kozos-kviz/bank/questions.mjs",
+      "sha256": "f821cbee1f5b1de2927ab554d1eb13aef769524f1983e30cea6709219d8fb2d5",
+      "bytes": 1368804
+    },
+    {
+      "path": "tarsas/kozos-kviz/copy-badges-browser.cjs",
+      "sha256": "8aaf1c635351d191f2a61630843bcc7455a73a7708f3c0f47349967307682e35",
+      "bytes": 2651
+    },
+    {
+      "path": "tarsas/kozos-kviz/design-browser.cjs",
+      "sha256": "7da811abbc7abe369a7cab4a9450b5a040c743bf40db9f5336cdee8e0ea35a03",
+      "bytes": 3126
+    },
+    {
+      "path": "tarsas/kozos-kviz/entry-theme-browser.cjs",
+      "sha256": "e0c4a47157976224b6944ebe8843f94908c89166722161328db684e080bba1bf",
+      "bytes": 3568
+    },
+    {
+      "path": "tarsas/kozos-kviz/helyi.html",
+      "sha256": "9c362e3a550644920e14822c2492da1af05e4e0273dc7845e44fbebd17993357",
+      "bytes": 1244
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/README.md",
+      "sha256": "0cb702d74a4cd40a40926dd419af48340c25b313221eb798e08bbfe6ea882dc3",
+      "bytes": 973
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/category-atlas.webp",
+      "sha256": "a8d1f5c4eed7d122d4662ee223b037d66890111358c2c1a7750bf3b4e2960831",
+      "bytes": 317942
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/person-beethoven.webp",
+      "sha256": "681566f783a0198f817a90f2a3f95a4aed17c542bdaf0498f443e2030ce2529d",
+      "bytes": 78456
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/person-curie.webp",
+      "sha256": "0f1e6234f07b0123847c628c9fb22991aa78bab3d85f6f69c9b37bb2b8efda72",
+      "bytes": 54286
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/person-darwin.webp",
+      "sha256": "0a0eace3ec9894de9b62f99fa8331e1d766e4c4a4d17c5596a917fdc07e17714",
+      "bytes": 26778
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/person-einstein.webp",
+      "sha256": "cef2714405d5d54e000efa3bc193e1f88d87a59689833f4a934c5fd0fe5de150",
+      "bytes": 18994
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/person-lovelace.webp",
+      "sha256": "85d25e1b4bfc78cbc42e3b5c8591d054f43055eff6c838d99eec129718afbca5",
+      "bytes": 74888
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/person-mozart.webp",
+      "sha256": "a3d5dab36c3c4c608d96d54087226237e630f2975f0d452e7c2d84ac0197ef02",
+      "bytes": 23582
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/person-newton.webp",
+      "sha256": "935a109b52e41b00305b3fc1e6c9e77ba56891987025ffa528905828075b7e72",
+      "bytes": 30542
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/person-tesla.webp",
+      "sha256": "cbf1c39a2ba31887481a67884127236e78bb6a3d608d2ffd26c655bb0912edda",
+      "bytes": 62112
+    },
+    {
+      "path": "tarsas/kozos-kviz/images/portrait-sources.json",
+      "sha256": "c7a4faf927edd525b8fb08171931368a4a28dd561678498b1b846dbee1536566",
+      "bytes": 5086
+    },
+    {
+      "path": "tarsas/kozos-kviz/index.html",
+      "sha256": "8147c5499ad98584ea1a4aeccebc146a6ca889cb82034295fc8972cf2fe9bd5a",
+      "bytes": 1394
+    },
+    {
+      "path": "tarsas/kozos-kviz/kerdesek.html",
+      "sha256": "e7aa297b4197246d9aeb5d33d010682c4bccca63d419c24c7ae88cad0d8abd47",
+      "bytes": 2059
+    },
+    {
+      "path": "tarsas/kozos-kviz/local-app.mjs",
+      "sha256": "b53f1787cf87e4a36f774d0fa5f2bcf69d735f55de83f5fcd34bc72fa3f793aa",
+      "bytes": 14560
+    },
+    {
+      "path": "tarsas/kozos-kviz/local-browser.cjs",
+      "sha256": "1945f2d3e4f88c39699cf4c2031e9745b91ba7eee211dc760b9d43049970a034",
+      "bytes": 3212
+    },
+    {
+      "path": "tarsas/kozos-kviz/local-logic.mjs",
+      "sha256": "aecdb5982088f6d5e79a4b90282e35c1e8ed2cd927bbcb753b2ff0fd0e225dbf",
+      "bytes": 5316
+    },
+    {
+      "path": "tarsas/kozos-kviz/local-sessions.mjs",
+      "sha256": "402de53ecc43f70c9ce6bd6506c524aa0cd2f57c746f7b730b6f8e9b32622d3a",
+      "bytes": 2437
+    },
+    {
+      "path": "tarsas/kozos-kviz/local-sessions.test.mjs",
+      "sha256": "91de877c7c9d413e15003a9ca43ae7caa15371b155739cb8c8e2a86f83a8c3b5",
+      "bytes": 2254
+    },
+    {
+      "path": "tarsas/kozos-kviz/local.test.mjs",
+      "sha256": "a7d30116025950ca5240cedbc284d20d091a69469dc6bf73a122f8521e685204",
+      "bytes": 2605
+    },
+    {
+      "path": "tarsas/kozos-kviz/managed-browser.mjs",
+      "sha256": "abd57b19ed64954fcc0aebe2ead3b6437807fbb056b18a3671d88f73013e70ee",
+      "bytes": 8548
+    },
+    {
+      "path": "tarsas/kozos-kviz/managed.test.mjs",
+      "sha256": "92f88c230e6d65a6641a0ec85e98a5fe8067c782d73c031484e776dcdb18da17",
+      "bytes": 9373
+    },
+    {
+      "path": "tarsas/kozos-kviz/managed/README.md",
+      "sha256": "77feb27d2a587148f3dd6a2a319484fcb776fc1f80f9dc361a73fda35d07b5e5",
+      "bytes": 5123
+    },
+    {
+      "path": "tarsas/kozos-kviz/managed/bundle-check.mjs",
+      "sha256": "db47347908dfae0ff1d46fdc33066629730a034305c40311ccaacee89dc7e2c0",
+      "bytes": 3217
+    },
+    {
+      "path": "tarsas/kozos-kviz/managed/bundle.mjs",
+      "sha256": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
+      "bytes": 3187
+    },
+    {
+      "path": "tarsas/kozos-kviz/managed/catalog.mjs",
+      "sha256": "2719d771fec01fedca629c9efd05d1922c8bfddef593237d80a4687ca462cf66",
+      "bytes": 335
+    },
+    {
+      "path": "tarsas/kozos-kviz/managed/legacy-packs.json",
+      "sha256": "78194a7a6e117ccb9aa1072d1ba3b6cc579231f96d1a941f8ab6535a2f09c398",
+      "bytes": 40655
+    },
+    {
+      "path": "tarsas/kozos-kviz/managed/package.mjs",
+      "sha256": "7bed9aba94a37e05baa054ac7710e7a073998c36312158694c1b35bd7c5caabd",
+      "bytes": 794
+    },
+    {
+      "path": "tarsas/kozos-kviz/managed/stage.mjs",
+      "sha256": "3546c1757a3f8d0354abf65c12e512654d5da22b9c33ea29dff564d1e90c59d7",
+      "bytes": 2925
+    },
+    {
+      "path": "tarsas/kozos-kviz/pictures.mjs",
+      "sha256": "5e9225ad359d539bf587cb4ebc3c82c0ff950e9dd2839d26a39a3de39af67005",
+      "bytes": 3192
+    },
+    {
+      "path": "tarsas/kozos-kviz/pictures.test.mjs",
+      "sha256": "efedf24be330f03df7902ee794ad4a2a19a6d47951ef78f698a5296a775da96e",
+      "bytes": 1562
+    },
+    {
+      "path": "tarsas/kozos-kviz/play-screen.css",
+      "sha256": "1d82ca88f857bf2a1949475f4ddb7c271f3264483c4570745e3f80885b70c1e3",
+      "bytes": 5211
+    },
+    {
+      "path": "tarsas/kozos-kviz/question-copy.mjs",
+      "sha256": "116017043b0f5bf188ddb8a3ea1ab28a3717bdbd80a3828137c461bdf7701aaa",
+      "bytes": 686
+    },
+    {
+      "path": "tarsas/kozos-kviz/question-copy.test.mjs",
+      "sha256": "a5b0d6129ec52a6dd60479486ca3c5b25f027530b4069766cedd8051de9951f4",
+      "bytes": 2566
+    },
+    {
+      "path": "tarsas/kozos-kviz/questions.js",
+      "sha256": "a2cdd169642f67d95cea79f615666d1de538638778e91400a10ed0d9589ddb9e",
+      "bytes": 6836
+    },
+    {
+      "path": "tarsas/kozos-kviz/quiz-theme.css",
+      "sha256": "757cdd74165a8228e07f5ea158c840876e02c550b9f50fd18177819868fbee73",
+      "bytes": 3257
+    },
+    {
+      "path": "tarsas/kozos-kviz/room-bank.mjs",
+      "sha256": "f17f13860f0c9684bafff955ee6c5f417768ea1f965599fcf6f0da6ee2c80695",
+      "bytes": 2109
+    },
+    {
+      "path": "tarsas/kozos-kviz/room-screen.css",
+      "sha256": "59389809bd49bf5642f6a4a472669542a7db42e39a36141eb2849660c60269e6",
+      "bytes": 5962
+    },
+    {
+      "path": "tarsas/kozos-kviz/schema-deploy.sql",
+      "sha256": "6d4a66568fb66f3483024e2dedd296496d761cacdca114a798c6809dfe1fe4bf",
+      "bytes": 1212
+    },
+    {
+      "path": "tarsas/kozos-kviz/schema.sql",
+      "sha256": "2f7b8bf46a8e1bc75fa1ab9269b14c11c80cf0143e045f7541052248652e6667",
+      "bytes": 841
+    },
+    {
+      "path": "tarsas/kozos-kviz/scoring-browser.cjs",
+      "sha256": "9d297959795b5b6148c43300eb7e3c6bca7e8f42f512a1a77fc94f1c7921e69a",
+      "bytes": 1499
+    },
+    {
+      "path": "tarsas/kozos-kviz/scoring.mjs",
+      "sha256": "7131e19675d61ba663fa6fe5567e345cd100547b7f1ce2bcab710eabe4b8e314",
+      "bytes": 475
+    },
+    {
+      "path": "tarsas/kozos-kviz/scoring.test.mjs",
+      "sha256": "29aed1001edcd0d21aeccaa48028eb1e97e7ef6fb68a2379c5aae82c8c328958",
+      "bytes": 1799
+    },
+    {
+      "path": "tarsas/kozos-kviz/screen-topics-browser.cjs",
+      "sha256": "c030b096de1acdcdb97685a3f4e3205a262a969229b1cd26c8bfd2c4e51a79dc",
+      "bytes": 5315
+    },
+    {
+      "path": "tarsas/kozos-kviz/style.css",
+      "sha256": "a802e07cdde9d3deac0fdec5e3144d3a2e309f63f64601d24cd9b8679eec136a",
+      "bytes": 19690
+    },
+    {
+      "path": "tarsas/kozos-kviz/test.mjs",
+      "sha256": "011e57a83aec09a62519578f99a243941be134b9b750c7cb7ad8f601df7bba2b",
+      "bytes": 15166
+    },
+    {
+      "path": "tarsas/kozos-kviz/tv-browser.cjs",
+      "sha256": "2b974908b0fc89278d6fb0995c1afb0c5764ffd33b517f54bbefbb52087ddb6c",
+      "bytes": 3367
+    },
+    {
+      "path": "tarsas/kozos-kviz/worker.js",
+      "sha256": "331e52347b8e1608eaaced232b1058818b16c9514ce53c054066d96445eacc49",
+      "bytes": 16492
+    },
+    {
+      "path": "tarsas/kozos-kviz/wrangler.toml",
+      "sha256": "0655ffeb1f17b4ea0db15845428f612d342c855af06e5ba0407caa847f5b5da5",
+      "bytes": 235
+    },
+    {
+      "path": "tarsas/launcher.css",
+      "sha256": "2cd8be02aba4934e856dc82528a7e3d08c5691ff41b6714303dce6d17f793639",
+      "bytes": 3566
+    },
+    {
+      "path": "tarsas/launcher.js",
+      "sha256": "d4a7835c1aebd8915f8c6e8055fb2de50d4621b96059bc1b8914be74519ace1c",
+      "bytes": 8785
+    },
+    {
+      "path": "tarsas/manifest.webmanifest",
+      "sha256": "f14ce316a8ee3c5dc79588a9c1b2e4c53dcb16b7f3c58bcf9b675272aa891d62",
+      "bytes": 663
+    },
+    {
+      "path": "tarsas/nightfall.css",
+      "sha256": "ec1a6eeee59fa4fb0fe3f33c9e9b88252aa51600648d144dcc8ef785333ff4bd",
+      "bytes": 15445
+    },
+    {
+      "path": "tarsas/premium.css",
+      "sha256": "80ecbbd1def07c631985aa631f658b7867e3043cf754bcbfb242391597061d58",
+      "bytes": 17062
+    },
+    {
+      "path": "tarsas/profiles.css",
+      "sha256": "c1c27ff35c297a910f904584153950680612af031ed80185745557739941ba83",
+      "bytes": 1580
+    },
+    {
+      "path": "tarsas/profiles.js",
+      "sha256": "0589d9d832a691424ffe7bdc2c7ee6111e231a7e18ab1ac67f19ad4c26ce903e",
+      "bytes": 4760
+    },
+    {
+      "path": "tarsas/quickfive/app.mjs",
+      "sha256": "342e23f1c3dc40867aa74b751c9723e81257f285040502ecd05375b77ffed957",
+      "bytes": 4846
+    },
+    {
+      "path": "tarsas/quickfive/index.html",
+      "sha256": "ee3ea30aa8e13567320df26e549da66c91c6734cc30fa5692f243c1229c528af",
+      "bytes": 534
+    },
+    {
+      "path": "tarsas/quickfive/logic.mjs",
+      "sha256": "16b3df4833106ed7442e5079060b0bd95ba5fac1b4968ba2fef12bc7c5e15548",
+      "bytes": 3633
+    },
+    {
+      "path": "tarsas/shared-session.js",
+      "sha256": "b29353b925a9de8d990754ca961d18d334d1aaaad9b651fee1a9fe3d162d8373",
+      "bytes": 1642
+    },
+    {
+      "path": "tarsas/signals.js",
+      "sha256": "ddd192f2bd23ee1fcefbb58196152e4d909512bc3b259cdb6e9f278131481422",
+      "bytes": 1300
+    },
+    {
+      "path": "tarsas/studio.css",
+      "sha256": "ae071d33798da6bf8d6f4c67e18807c8c278a2a134fa61095fe30c8cb3b28a57",
+      "bytes": 45917
+    },
+    {
+      "path": "tarsas/style.css",
+      "sha256": "5160018bdf973fcfda89e8f04c2670914224a65b2a8314999ddb6d74ea41272f",
+      "bytes": 35692
+    },
+    {
+      "path": "tarsas/sw.js",
+      "sha256": "51377758135da2b3f8ba577fee8196ef2caac97835168dbdddcd67e52e194105",
+      "bytes": 5875
+    },
+    {
+      "path": "tarsas/tests/gameplay-studio.test.cjs",
+      "sha256": "fab895b7ae556a184ab9d87655597fb3bc10a075710221a807f60014df058969",
+      "bytes": 1724
+    },
+    {
+      "path": "tarsas/tests/launchpad.test.cjs",
+      "sha256": "6e663f32c8a2a81ca4e4e0c128d50ef05de4eeb56bab4976c8722b087c685e0f",
+      "bytes": 11828
+    },
+    {
+      "path": "tarsas/tests/mobile-smoke.cjs",
+      "sha256": "9b5ede824d08c0469411474fcffd5852c55569ba394f453cccb5ca347075a8fd",
+      "bytes": 10516
+    },
+    {
+      "path": "tarsas/tests/new-games-browser.cjs",
+      "sha256": "3c9852418969c832bbcf8c842a359538c94cb451f88170058757f6fa25153877",
+      "bytes": 2237
+    },
+    {
+      "path": "tarsas/tests/new-games.test.mjs",
+      "sha256": "d5c9454b9d2c9cc490ca04a6cb751940d005c3b9bfd097f93a24ffc9592afbb7",
+      "bytes": 2495
+    },
+    {
+      "path": "tarsas/tests/profiles.test.cjs",
+      "sha256": "eec6035ac169619ea27124a88679e05cbbc0af74590e11e4026986a63a4cc7df",
+      "bytes": 1864
+    },
+    {
+      "path": "tarsas/tests/studio-entry.test.cjs",
+      "sha256": "e4ffd50a1ea7006b3a0d2cace4ff6b454bf8a71aa70d7c6606d2be4281403874",
+      "bytes": 2560
+    },
+    {
+      "path": "tarsas/tests/theme-feedback-browser.cjs",
+      "sha256": "a95457760d731fbe8bb4c317243b8086855b50fc0f86d761b2f9fac90f61e829",
+      "bytes": 2598
+    },
+    {
+      "path": "tarsas/tests/updates.test.cjs",
+      "sha256": "23503047575b3ddea8f1876b52e6c230291efa783fdb995f7046231c7a416f93",
+      "bytes": 2235
+    },
+    {
+      "path": "tarsas/tests/v2-smoke.test.cjs",
+      "sha256": "df53caacfe93b39cc7becbfc9e0fdf8e5f5be5b0de8ffd1b62c34ed72286470a",
+      "bytes": 9099
+    },
+    {
+      "path": "tarsas/tests/viewport-audit.cjs",
+      "sha256": "bf33138b6e54ff510bcf630a5b23ea03d76dd42600323d579a1c15b11683020d",
+      "bytes": 2812
+    },
+    {
+      "path": "tarsas/tests/visual-feedback-flow.cjs",
+      "sha256": "e943fdfed96baa0bda6726d5375609aac1d9dac8186ad1ecf7ca50d34f86314c",
+      "bytes": 3463
+    },
+    {
+      "path": "tarsas/theme.css",
+      "sha256": "b24adf1a5195e907c70e4738214c0a950ec27c0792fb7bf902d51abaa27fe9af",
+      "bytes": 10551
+    },
+    {
+      "path": "tarsas/theme.js",
+      "sha256": "d1d33f784aab1c92a08b05dd1faae0b431184ab23edc48f15f3fdfefcdaeb66b",
+      "bytes": 1997
+    },
+    {
+      "path": "tarsas/tools/audit-local-links.mjs",
+      "sha256": "46b0d456800cff7e8bc40bfd4fbce0b874fba1672ca046e21f491c35ba54bcde",
+      "bytes": 2009
+    },
+    {
+      "path": "tarsas/tools/build-club-covers.mjs",
+      "sha256": "3cc4bc2a2c7cf632d6a3c0b7dbae5fd8b5e291453698f00474350c0de5cc82a6",
+      "bytes": 4437
+    },
+    {
+      "path": "tarsas/tools/import-quiz-bank.mjs",
+      "sha256": "2ff14f05321a1024a5341311bc8619576308d4e234cfe9aca032ba6e369f4013",
+      "bytes": 1177
+    },
+    {
+      "path": "tarsas/updates.js",
+      "sha256": "96ebbaa6a7528915a3ff8a32a898ed3fc2afeab0cf7a61efd0407060d357ab53",
+      "bytes": 2284
+    },
+    {
+      "path": "tests/tarsas-browser.cjs",
+      "sha256": "abe4bd93b329e52d4b16cbe84e7558080f42a2138f6e56f1781827f25878cc5c",
+      "bytes": 12945
+    },
+    {
+      "path": "tests/tarsas.test.cjs",
+      "sha256": "42d4a094b8163852d5db8df464fc6369e9abc1b9da49e0e7c54fcf33e3054662",
+      "bytes": 32903
+    }
+  ]
+}

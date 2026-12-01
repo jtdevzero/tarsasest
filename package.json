@@ -1,0 +1,25 @@
+{
+  "name": "tarsasest",
+  "private": true,
+  "description": "Társasest és Páros est – önálló alkalmazásalap",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "start": "python3 -m http.server 3000 --bind 0.0.0.0 --directory dist",
+    "test": "node --test tests/framework/*.test.mjs",
+    "test:legacy": "npm run test:tarsas && node --test tarsas/kozos-kviz/*.test.mjs tarsas/kozos-kviz/test.mjs",
+    "test:tarsas": "node tests/tarsas.test.cjs && node --test tarsas/tests/new-games.test.mjs && npm run test:activity18",
+    "test:activity18": "npm --prefix tarsas/activity18 test",
+    "test:paros": "node --test paros/tests/content.test.cjs paros/tests/jackpot.test.cjs && node paros/tests/run.cjs && node paros/tests/jackpot-browser.cjs && node paros/tests/a11y.cjs",
+    "test:hp": "HP_BACKEND_ROOT=backends/hp node --test tarsas/harry-potter/tests/*.test.cjs",
+    "test:hp:server": "node --test backends/hp/tests/hp.test.mjs",
+    "test:browser": "node tests/framework/browser.cjs",
+    "test:native": "node tests/framework/native-browser.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2",
+    "playwright": "1.63.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

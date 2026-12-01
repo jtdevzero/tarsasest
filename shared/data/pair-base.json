@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "sourceSha256": "fa559aa0389b4a15b16bd6b44eec6807db977182cc0d6c3d16bcf052529a9c7a",
+  "closer": [
+    {
+      "id": "closer-9f92cbb444a3d7d41058",
+      "text": "Mi az az apróság, amitől rögtön vonzóbb lesz számodra valaki?",
+      "level": 2
+    },
+    {
+      "id": "closer-1f4ddff773c9cd5cc706",
+      "text": "Mikor érezted legutóbb, hogy igazán figyelnek rád?",
+      "level": 3
+    },
+    {
+      "id": "closer-564b6453b56b28093b25",
+      "text": "Milyen lenne számodra egy tökéletes közös vasárnap?",
+      "level": 1
+    },
+    {
+      "id": "closer-f0a8f6551af6aee3ebab",
+      "text": "Melyik történetedet mesélnéd el, hogy jobban megismerjelek?",
+      "level": 2
+    },
+    {
+      "id": "closer-eda0339bace4efd949eb",
+      "text": "Milyen bók maradt meg benned sokáig?",
+      "level": 1
+    },
+    {
+      "id": "closer-15f8aa7ff8d0c42f1716",
+      "text": "Milyen helyzetben érzed leginkább önmagadnak magad?",
+      "level": 3
+    },
+    {
+      "id": "closer-1bf89ac74aa6ae9516b7",
+      "text": "Mivel lehet téged megnyugtatni egy nehéz nap után?",
+      "level": 2
+    },
+    {
+      "id": "closer-47d7244b8ea5d357f2e9",
+      "text": "Milyen közös emléket szeretnél egy év múlva felidézni?",
+      "level": 1
+    },
+    {
+      "id": "closer-68290d6a725be0b09e57",
+      "text": "Milyen apró gesztusból érzed, hogy fontos vagy?",
+      "level": 2
+    },
+    {
+      "id": "closer-b2cc9b1c3217f8412a49",
+      "text": "Mi lepett meg bennem kellemesen?",
+      "level": 1
+    },
+    {
+      "id": "closer-f83aac0209ae01541a3a",
+      "text": "Mit tanultál az utóbbi időben saját magadról?",
+      "level": 3
+    },
+    {
+      "id": "closer-e71bf2436b5f0ef26368",
+      "text": "Melyik szokásodat szeretnéd, ha jobban megérteném?",
+      "level": 3
+    },
+    {
+      "id": "closer-e3640683f65df17de172",
+      "text": "Mit jelent neked a minőségi együtt töltött idő?",
+      "level": 2
+    },
+    {
+      "id": "closer-5f08de4ff50703cc24d6",
+      "text": "Milyen programon lennél szívesen kezdő velem együtt?",
+      "level": 1
+    },
+    {
+      "id": "closer-9ff76997f92c012ee29c",
+      "text": "Miből veszed észre, hogy valaki mellett biztonságban vagy?",
+      "level": 3
+    },
+    {
+      "id": "closer-fdf5d24e6a55ae341db3",
+      "text": "Melyik gyerekkori örömödet hoznád vissza egy napra?",
+      "level": 1
+    },
+    {
+      "id": "closer-17d2eb169c226311c60a",
+      "text": "Hogyan szereted jelezni, ha egy kis egyedüllétre van szükséged?",
+      "level": 3
+    },
+    {
+      "id": "closer-c8a346b6db9fe72d8e16",
+      "text": "Milyen utazást terveznél kettőnknek, ha csak egy hétvégénk lenne?",
+      "level": 1
+    },
+    {
+      "id": "closer-820918ecae924ed99286",
+      "text": "Melyik értékedből nem szeretnél engedni egy kapcsolatban?",
+      "level": 3
+    },
+    {
+      "id": "closer-9fef86c9a6a134140e02",
+      "text": "Mit szeretnél, hogy gyakrabban kérdezzenek meg tőled?",
+      "level": 3
+    },
+    {
+      "id": "closer-1ee44ada55216e7c0b74",
+      "text": "Mikor nevettél utoljára felszabadultan valakivel?",
+      "level": 2
+    },
+    {
+      "id": "closer-0922bc63dbe50cb44384",
+      "text": "Milyen közös hagyományt találnál ki nekünk?",
+      "level": 1
+    },
+    {
+      "id": "closer-37752ea6a4e070afdb1d",
+      "text": "Mitől lesz szerinted egy hétköznapi találkozás emlékezetes?",
+      "level": 2
+    },
+    {
+      "id": "closer-529737ad2714e1d3fc4f",
+      "text": "Mit szeretnél ma megtudni rólam?",
+      "level": 1
+    },
+    {
+      "id": "closer-817f81d8148895e3c38d",
+      "text": "Milyen apró közös sikerre lennél büszke?",
+      "level": 1
+    },
+    {
+      "id": "closer-21f0d5b422c206cec0c8",
+      "text": "Milyen helyzetben szeretsz segítséget kérni?",
+      "level": 3
+    },
+    {
+      "id": "closer-4b47788d2a8e918798b3",
+      "text": "Mi volt egy váratlanul jó találkozás az életedben?",
+      "level": 2
+    },
+    {
+      "id": "closer-0550371a4a1e1c05eca4",
+      "text": "Milyen szokásod mögött van egy fontos történet?",
+      "level": 3
+    },
+    {
+      "id": "closer-cd198af42575717760cb",
+      "text": "Hogyan mutatod ki, hogy megbízol valakiben?",
+      "level": 3
+    },
+    {
+      "id": "closer-0078eec14e1350f8d0f8",
+      "text": "Milyen helyet mutatnál meg nekem a szülővárosodból?",
+      "level": 1
+    },
+    {
+      "id": "closer-99cb23a782a777d078a7",
+      "text": "Mivel tudnál ma örömet szerezni saját magadnak?",
+      "level": 2
+    },
+    {
+      "id": "closer-96c2ffca7cd1faca40bf",
+      "text": "Mikor szeretsz előre tervezni, és mikor inkább sodródni?",
+      "level": 2
+    },
+    {
+      "id": "closer-55edcc8123acf3b1fd62",
+      "text": "Melyik közös témánkról beszélgetnél még sokáig?",
+      "level": 1
+    },
+    {
+      "id": "closer-3b4a40c2d38ff97a9d25",
+      "text": "Milyen hibádból tanultál valami kedveset magadról?",
+      "level": 3
+    },
+    {
+      "id": "closer-81f0cdad96fc6227d4dd",
+      "text": "Mit jelent számodra egy figyelmes kérdés?",
+      "level": 2
+    },
+    {
+      "id": "closer-49aa9b26c53e3d4dab86",
+      "text": "Milyen közös pillanatból szeretnél többet?",
+      "level": 2
+    },
+    {
+      "id": "closer-9b405b3599a18193b67d",
+      "text": "Melyik étel juttat eszedbe egy jó gyerekkori napot?",
+      "level": 1
+    },
+    {
+      "id": "closer-3feba6cdcfbf97872dfe",
+      "text": "Milyen apró dolog dobta fel a hetedet?",
+      "level": 1
+    },
+    {
+      "id": "closer-22cc73408ed8a0074c87",
+      "text": "Melyik évszakban érzed magad a legjobban, és miért?",
+      "level": 1
+    },
+    {
+      "id": "closer-96f997f19b0d53aacc0f",
+      "text": "Milyen hobbit kezdenél el, ha holnap lenne rá időd?",
+      "level": 1
+    },
+    {
+      "id": "closer-99604f54066af95fecd2",
+      "text": "Mit csinálok, amitől úgy érzed, hogy figyelek rád?",
+      "level": 2
+    },
+    {
+      "id": "closer-ed6d8a6cf45e3bad28d3",
+      "text": "Mikor érezted legutóbb, hogy büszke vagyok rád?",
+      "level": 2
+    },
+    {
+      "id": "closer-015c2cef15e4f59ac298",
+      "text": "Milyen szokásomat hiányolnád, ha egy hétre elutaznék?",
+      "level": 2
+    },
+    {
+      "id": "closer-3c12e617daa85584d3ad",
+      "text": "Melyik közös beszélgetésünk változtatott valamin benned?",
+      "level": 2
+    },
+    {
+      "id": "closer-1f5195e64b5075dcc0d8",
+      "text": "Mitől félsz a legjobban egy kapcsolatban?",
+      "level": 3
+    },
+    {
+      "id": "closer-3d690d032a396becae04",
+      "text": "Mi az, amit még sosem mertél kimondani nekem?",
+      "level": 3
+    },
+    {
+      "id": "closer-47cdcf6ea9a5d8429f7f",
+      "text": "Melyik régi sebed hat még ma is arra, ahogy szeretsz?",
+      "level": 3
+    },
+    {
+      "id": "closer-e6849293e5cca3af4183",
+      "text": "Mit szeretnél, ha jobban értenék abból, ahogy gyerekként szerettek?",
+      "level": 3
+    }
+  ],
+  "radar": [
+    {
+      "id": "radar-7c35766431c04537a7e6",
+      "text": "Milyen találkozás vonz jobban?",
+      "level": 1,
+      "options": [
+        "Lassan kialakuló vonzalom",
+        "Azonnali szikra"
+      ]
+    },
+    {
+      "id": "radar-93476e6aa029f4f89af3",
+      "text": "Egy szabad estére inkább…",
+      "level": 1,
+      "options": [
+        "Otthoni beszélgetés",
+        "Közös kimozdulás"
+      ]
+    },
+    {
+      "id": "radar-fe2f53b35eb5d3666b7d",
+      "text": "Milyen randi illik hozzád?",
+      "level": 1,
+      "options": [
+        "Előre megtervezett",
+        "Spontán"
+      ]
+    },
+    {
+      "id": "radar-91101bfe71912a332cf9",
+      "text": "Mit választanál?",
+      "level": 1,
+      "options": [
+        "Hosszú séta",
+        "Közös főzés"
+      ]
+    },
+    {
+      "id": "radar-d7a724b06becd393623e",
+      "text": "Egy üzenetben inkább…",
+      "level": 1,
+      "options": [
+        "Kedves szavak",
+        "Játékos humor"
+      ]
+    },
+    {
+      "id": "radar-b3bad74a04b8237e0cca",
+      "text": "Közös programként…",
+      "level": 1,
+      "options": [
+        "Valami új kipróbálása",
+        "Egy régi kedvenc"
+      ]
+    },
+    {
+      "id": "radar-74794d5a71cb365f21cc",
+      "text": "A figyelmesség, ami közelebb áll hozzád…",
+      "level": 1,
+      "options": [
+        "Apró ajándék",
+        "Rám szánt idő"
+      ]
+    },
+    {
+      "id": "radar-a15c945ee76f0df40f41",
+      "text": "Egy találkozó ideális kezdése…",
+      "level": 1,
+      "options": [
+        "Nyugodt kávézás",
+        "Vidám közös program"
+      ]
+    },
+    {
+      "id": "radar-691837022384221ffc8f",
+      "text": "Hogyan ismerkedsz szívesebben?",
+      "level": 1,
+      "options": [
+        "Ketten beszélgetve",
+        "Közös társaságban"
+      ]
+    },
+    {
+      "id": "radar-9e585c708ad1676a11c5",
+      "text": "Milyen közös utazás vonz?",
+      "level": 1,
+      "options": [
+        "Természet és csend",
+        "Város és felfedezés"
+      ]
+    },
+    {
+      "id": "radar-41aca81f14d91fbd568c",
+      "text": "Egy romantikus este inkább…",
+      "level": 1,
+      "options": [
+        "Gyertyafény és zene",
+        "Pokróc és csillagok"
+      ]
+    },
+    {
+      "id": "radar-d432fa319edb7066d66a",
+      "text": "A vonzalom nálad inkább…",
+      "level": 1,
+      "options": [
+        "Beszélgetésből nő ki",
+        "Gesztusokból indul"
+      ]
+    },
+    {
+      "id": "radar-2c5b52a97dcbe9d7ae7d",
+      "text": "Milyen közös élményt választanál?",
+      "level": 1,
+      "options": [
+        "Tánc",
+        "Kreatív alkotás"
+      ]
+    },
+    {
+      "id": "radar-98123edf4fc66d5a752a",
+      "text": "Mit szeretsz jobban?",
+      "level": 1,
+      "options": [
+        "Meglepetést kapni",
+        "Együtt tervezni"
+      ]
+    },
+    {
+      "id": "radar-7c11502b2de6e4d66d0b",
+      "text": "Mi esik jobban egy nehéz nap után?",
+      "level": 1,
+      "options": [
+        "Meghallgatás",
+        "Közös figyelemelterelés"
+      ]
+    },
+    {
+      "id": "radar-ac4151807be1c70e4c0f",
+      "text": "Hétvégi hangulat…",
+      "level": 1,
+      "options": [
+        "Lassú reggel",
+        "Korai kaland"
+      ]
+    },
+    {
+      "id": "radar-caec265d9680f4d94a81",
+      "text": "Egy közös meglepetéshez inkább…",
+      "level": 1,
+      "options": [
+        "Humor illik",
+        "Meghittség illik"
+      ]
+    },
+    {
+      "id": "radar-4b54498492f2a19f9b51",
+      "text": "Melyik helyzetben kapcsolódsz könnyebben?",
+      "level": 1,
+      "options": [
+        "Séta közben",
+        "Egymással szemben ülve"
+      ]
+    },
+    {
+      "id": "radar-6c39e37b94a6da89319a",
+      "text": "Egy szabad hétvégére…",
+      "level": 1,
+      "options": [
+        "Egy nagy program",
+        "Sok apró élmény"
+      ]
+    },
+    {
+      "id": "radar-6d70379d3b6ae2f8d631",
+      "text": "Melyik gesztus érint meg jobban?",
+      "level": 1,
+      "options": [
+        "Egy személyes üzenet",
+        "Egy váratlan figyelmesség"
+      ]
+    },
+    {
+      "id": "radar-7c9178c2e54833eac5bb",
+      "text": "Egy randin inkább…",
+      "level": 1,
+      "options": [
+        "Felfedeznék egy új helyet",
+        "Újranéznék egy kedvenc helyet"
+      ]
+    },
+    {
+      "id": "radar-6e25493bf400137144f3",
+      "text": "Egy közös játéknál…",
+      "level": 1,
+      "options": [
+        "Összedolgoznék",
+        "Barátságosan versenyeznék"
+      ]
+    },
+    {
+      "id": "radar-4a2d80054f7e608a7458",
+      "text": "Milyen zene illene az estéhez?",
+      "level": 1,
+      "options": [
+        "Nyugodt dallamok",
+        "Vidám ritmusok"
+      ]
+    },
+    {
+      "id": "radar-36c0e294e782fe435047",
+      "text": "Egy beszélgetésben inkább…",
+      "level": 1,
+      "options": [
+        "Kérdezek",
+        "Történetet mesélek"
+      ]
+    },
+    {
+      "id": "radar-cd0f21c1d5fd3bfa61a6",
+      "text": "Egy esős estén inkább…",
+      "level": 1,
+      "options": [
+        "Film és takaró",
+        "Társasjáték és tea"
+      ]
+    },
+    {
+      "id": "radar-090552d7e1fd8bbd9fe1",
+      "text": "Születésnapra inkább…",
+      "level": 1,
+      "options": [
+        "Nagy buli",
+        "Csendes vacsora kettesben"
+      ]
+    },
+    {
+      "id": "radar-af52c2e9454f4a9c0c88",
+      "text": "Reggelente inkább…",
+      "level": 1,
+      "options": [
+        "Kávé ágyba",
+        "Közös reggeli az asztalnál"
+      ]
+    },
+    {
+      "id": "radar-83221079ea419e94f258",
+      "text": "Az ideális randi hossza…",
+      "level": 1,
+      "options": [
+        "Pár óra",
+        "Egy egész nap"
+      ]
+    },
+    {
+      "id": "radar-e64709f7acef26c42dd4",
+      "text": "Kalandnak inkább…",
+      "level": 1,
+      "options": [
+        "Hegyi túra",
+        "Városnézés"
+      ]
+    },
+    {
+      "id": "radar-0485dda4ee472e34ed55",
+      "text": "Egy ajándékban inkább…",
+      "level": 1,
+      "options": [
+        "A meglepetés",
+        "A hasznosság"
+      ]
+    },
+    {
+      "id": "radar-a4aec96d9c271189cf7d",
+      "text": "Veszekedés után inkább…",
+      "level": 1,
+      "options": [
+        "Rögtön kibeszélem",
+        "Előbb lehiggadok"
+      ]
+    },
+    {
+      "id": "radar-58ebd8dc34b669a20368",
+      "text": "Egy közös estén inkább…",
+      "level": 1,
+      "options": [
+        "Főzünk",
+        "Rendelünk"
+      ]
+    },
+    {
+      "id": "radar-67546addc31a759c1bf4",
+      "text": "Nyáron inkább…",
+      "level": 1,
+      "options": [
+        "Strand",
+        "Erdő"
+      ]
+    },
+    {
+      "id": "radar-d9d9a43cf3a2577cd030",
+      "text": "Egy üzenetre inkább…",
+      "level": 1,
+      "options": [
+        "Azonnal válaszolok",
+        "Ráérősen válaszolok"
+      ]
+    },
+    {
+      "id": "radar-eb83380140ce6564498d",
+      "text": "A közös fotókon inkább…",
+      "level": 1,
+      "options": [
+        "Komolyak vagyunk",
+        "Bolondozunk"
+      ]
+    },
+    {
+      "id": "radar-71b04be0ced16507edd1",
+      "text": "Hétköznap este inkább…",
+      "level": 1,
+      "options": [
+        "Sorozat",
+        "Séta"
+      ]
+    },
+    {
+      "id": "radar-af71841435fd081b3c1f",
+      "text": "Indulás előtt inkább…",
+      "level": 1,
+      "options": [
+        "Tervezett utazás",
+        "Last minute út"
+      ]
+    },
+    {
+      "id": "radar-c91aae9aff9e90cfaed3",
+      "text": "Egy bulin inkább…",
+      "level": 1,
+      "options": [
+        "Táncolok",
+        "Beszélgetek"
+      ]
+    },
+    {
+      "id": "radar-412f085fc2bb6718bbde",
+      "text": "A meglepetéseket…",
+      "level": 1,
+      "options": [
+        "Imádom",
+        "Inkább tudom előre"
+      ]
+    },
+    {
+      "id": "radar-df8a1ac92110f73b876b",
+      "text": "Közös hobbiként inkább…",
+      "level": 1,
+      "options": [
+        "Sport",
+        "Alkotás"
+      ]
+    },
+    {
+      "id": "radar-53d76b72f7d6df05b6fb",
+      "text": "Egy kávézóban inkább…",
+      "level": 1,
+      "options": [
+        "Ablak mellett",
+        "Csendes sarokban"
+      ]
+    },
+    {
+      "id": "radar-494b4602c0aa2b57bbd2",
+      "text": "Háziállatnak inkább…",
+      "level": 1,
+      "options": [
+        "Kutya",
+        "Macska"
+      ]
+    },
+    {
+      "id": "radar-a9e393247351069edf7c",
+      "text": "Közlekedésben inkább…",
+      "level": 1,
+      "options": [
+        "Repülő",
+        "Vonat"
+      ]
+    },
+    {
+      "id": "radar-c4d34241355e22aefec2",
+      "text": "A lakásban inkább…",
+      "level": 1,
+      "options": [
+        "Sok növény",
+        "Kevés tárgy"
+      ]
+    },
+    {
+      "id": "radar-0268ec1a593be1344405",
+      "text": "Pihenőnapon inkább…",
+      "level": 1,
+      "options": [
+        "Alszom egy nagyot",
+        "Korán kelek"
+      ]
+    },
+    {
+      "id": "radar-4f11c2c30b7d5f7f1b53",
+      "text": "Nassolni inkább…",
+      "level": 1,
+      "options": [
+        "Édes",
+        "Sós"
+      ]
+    },
+    {
+      "id": "radar-3cd6f6d6b3ec49035bc3",
+      "text": "Egy filmnél inkább…",
+      "level": 1,
+      "options": [
+        "Sírok",
+        "Nevetek"
+      ]
+    },
+    {
+      "id": "radar-56961fee0fffe761fba4",
+      "text": "A hétvégén inkább…",
+      "level": 1,
+      "options": [
+        "Barátokkal",
+        "Csak kettesben"
+      ]
+    }
+  ]
+}

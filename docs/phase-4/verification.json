@@ -1,0 +1,48 @@
+{
+  "recordedAt": "2026-12-01T10:06:40.497943+00:00",
+  "sourceCommit": "8bc797da6ee6976587e1d5e536f011eeaa8f548f",
+  "importedFiles": 296,
+  "hpImportedFiles": 12,
+  "trackedSourcePatches": 4,
+  "coreAndBuildTests": 10,
+  "frameworkLayouts": 112,
+  "frameworkAxeRuns": 28,
+  "legacyTests": {
+    "tarsas": 28,
+    "newGameLogic": 6,
+    "activity": 69,
+    "quiz": 45
+  },
+  "pair": {
+    "functional": 334,
+    "jackpotBrowser": 72,
+    "axeChecks": 60
+  },
+  "hpServerTests": 6,
+  "hpFrontendTests": 3,
+  "hpFrontendSkipped": 0,
+  "validSvgFiles": 34,
+  "csvRows": 5000,
+  "sourceRepositoryStatus": "local Git repository; GitHub creation blocked by integration permission",
+  "deployment": "not published; existing applications unchanged",
+  "limits": [
+    "Chromium emulation, no physical iPhone/Android/Safari certification",
+    "No full manual screen-reader audit",
+    "No new Web Vitals measurements",
+    "contracts.d.ts declarations only; no TypeScript compiler executed",
+    "Import archives validated data; new game-runtime restoration is a later phase"
+  ],
+  "frameworkSourceSha256": {
+    "app.mjs": "7e0b195f30265c75a6998a6f77cd3781ae676a94357d389647f8996dd712cb42",
+    "shared/ui/app.css": "a7d0e600d9bcfb911c73e274497b5f7d4c5678f961dabdd12c86b466a2921ac9",
+    "shared/core/catalog.mjs": "919d94d9b45c522064ab6fa5bae329835736c9376281a8984a943d0b07cfc2ff",
+    "shared/core/migration.mjs": "1835e5f1dbaf7dcc85b1f08366fe6c6bf0644c3bad17199576c8272e774bc221",
+    "shared/data/games.json": "5e9dec0a35d4acb3c3f462c54c8e5715a2f4d806c19ace7747e6790c3f3e70d6"
+  },
+  "additionalVerifiedFlows": [
+    "Billentyűzetes ugrólink friss dokumentumból: nem vált hibás hash-route-ra",
+    "Véletlen játék indítása, böngészős visszalépés és újabb indítás",
+    "HP visszalink: gyökéren futó build és három telepítési prefix helyes célútvonala",
+    "Későn beérkező import nézetváltás után; hibás JSON és szimulált tárhelyhiba magyar visszajelzése"
+  ]
+}
