@@ -15,3 +15,7 @@ A gyökér `sw.js` a build során készül, a 78 natív erőforrás tartalmábó
 ## Jelenlegi korlát
 
 A kézi kiadási workflow elkészült, de ez nem jelent aktivált Pages-szolgáltatást vagy végrehajtott publikálást. Új éles backendhez továbbra is külön telepítési döntés és hozzáférés kell; a meglévő online adapter az eredeti API-t használja.
+
+## Ellenőrzött hozzáférési blokkoló
+
+2026-12-01: az új Pages bekapcsolását a GitHub-integráció HTTP 403-mal (`Resource not accessible by integration`) megtagadta. A repó forrása/PR-jei és CI-je elérhető, a Pages-adminisztráció külön jogosultság. A tulajdonosnak a Settings → Pages → Source: GitHub Actions beállítást kell elvégeznie. Ezután előbb `GET /repos/jtdevzero/tarsasest/pages` állapotellenőrzés, majd a pontos sikeres main commitra kézi workflow-indítás szükséges. A hozzáférési korlát nem kerülhető meg automatikus enablementtel vagy másik fiókkal. Titok/PAT bekérése nem szükséges ehhez a kézi beállításhoz.

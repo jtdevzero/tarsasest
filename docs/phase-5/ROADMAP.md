@@ -13,7 +13,7 @@ A 4. fázis lezárt auditja történeti állapot. Ez a nyilvántartás az azt k�
 | PAIR-07 | P0 | Flörtradar: 2 teljes titkos blokk után közös eredmény; passz kimarad; válasz/eredmény kizárólag RAM | Tesztelt | `pair-session.mjs`, `pair-base.mjs` | 48 lap forráshű, 2×5 valódi válasz; Escape/pagehide és újratöltés |
 | SIGNAL-08 | P2 | Kért hang és rezgési API-jelzés; külön privát páros opt-in; kikapcsolva is látható visszajelzés | Tesztelt | `shared/runtime/ui.mjs`, `app.mjs` | Fizikai készüléken még nem tesztelt; API-teszt QA-ban |
 | OFFLINE-09 | P0 | A natív kvíz és két páros alapjáték sikeres letöltés után újranyitható hálózat nélkül; más cache és személyes tár érintetlen | Tesztelt | `offline.mjs`, `scripts/shell-sw.js`, `scripts/build.py` | Valódi Service Worker Chromiumban; frissítés nem kényszeríti újra az aktív lapot |
-| REMOTE-10 | P0 | Új nyilvános `jtdevzero/tarsasest` feltöltése, CI, Pages, éles visszamérés | Folyamatban | GitHub integráció | #1 beolvasztva, PR- és main-CI sikeres. Pages még nem aktív; új éles URL nincs igazolva. |
+| REMOTE-10 | P0 | Új nyilvános `jtdevzero/tarsasest` feltöltése, CI, Pages, éles visszamérés | Blokkolt | GitHub integráció | #1–#3 beolvasztva, PR- és pontos main-CI sikeres. A Pages bekapcsolását az integráció HTTP 403-mal elutasította; felhasználói Settings → Pages → Source: GitHub Actions beállítás kell. Új éles URL nincs igazolva. |
 | LOAD-14 | P1 | Hideg kezdőlapi CLS javítása; közvetlen játéklink első képkockája megfelelő elrendezésben/témában; méréssel védett regresszió | Tesztelt | `bootstrap.js`, `app.mjs`, `shared/ui/app.css`, `shared/ui/game.css`, `tests/framework/performance.cjs` | 3–3 hideg mérés, kezdőlap ~0,1095 → <0,001 CLS; kvíz <0,002; külön javító PR |
 | PAIR-11 | P2 | További 12 páros játék és csomag/saját jelölés natív átállítása | Tervezett | Megőrzött `paros/` adapter | A teljes régi játék elérhető; nincs elveszett tartalom |
 | ONLINE-12 | P3 | Natív online TV/telefon állapotgép, nem versenyző TV-szerep és jogosult szobalezárás | Tervezett | `BACKEND-ROLE-01`, `BACKEND-CLOSE-02` | E ciklusban backend és éles hozzáférés nem változott |
@@ -35,3 +35,11 @@ Az offline-csomag csak a natív alkalmazás zárt statikus függőséghalmazát 
 A pontos teszteredményeket és a futtatási korlátokat a [QA-jegyzőkönyv](QA.md) rögzíti. A fázis commitja/PR-je a Git-előzményben és a kiadási bejegyzésben követhető.
 
 2026-12-01: meglévő kvíz-API csak olvasható ellenőrzése: `/api/health` HTTP200, `{"status":"ok","storage":"ready"}`; GitHub Pages Origin fejlécére `Access-Control-Allow-Origin: https://jtdevzero.github.io`. Ez állapot- és CORS-bizonyíték, nem helyettesít többkészülékes élő szobatesztet. Új backend-telepítés nem történt.
+
+## Commit/PR és kiadási megfeleltetés
+
+- LOCAL-01, SAVE-02 alap, QUIZ-03, PICTURE-04, POLL-05, PAIR-06, PAIR-07, SIGNAL-08, OFFLINE-09: `6262dbc`, [#1](https://github.com/jtdevzero/tarsasest/pull/1).
+- LOAD-14: `7c5bf61`, [#2](https://github.com/jtdevzero/tarsasest/pull/2).
+- SAVE-02 tartalomverzió-védelem: `af2a341`, [#3](https://github.com/jtdevzero/tarsasest/pull/3).
+- Ellenőrzött alkalmazás-main: `053a9786fd17a1aa192d3ba1166eff0dd2c38380`; teljes CI sikeres: https://github.com/jtdevzero/tarsasest/actions/runs/46670535897 . Mindhárom PR és a hozzájuk tartozó main-futások sikeresek.
+- E feladatok forrása nyilvános a GitHubon; az alkalmazás új Pages-publikálása és éles visszaellenőrzése a 403-as beállítási blokkoló miatt még nem teljesült. A további tervezett feladatokhoz még nincs implementációs commit.
