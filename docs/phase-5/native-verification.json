@@ -17,7 +17,7 @@
   "sourceSha256": {
     "bootstrap.js": "fd3708729e62d0fab0cc80fe6e72b414c03d806138a4d3cb2c8f882f03b76e4c",
     "app.mjs": "c900a0b73d09f0f676f9821d1acdceb0ba647f13b5c68b533961d5b8d020da77",
-    "shared/core/quiz-session.mjs": "8d7069ac901daaeccff21e29caf31b1c3e29e48df0fcf22542b67e95c7161edd",
+    "shared/core/quiz-session.mjs": "c1a42772912e1313eb94695061bf649fee159bfe080c21d7ade60abb6a46135e",
     "shared/core/pair-session.mjs": "aa0cb65bd6bd94af979beef6219d18282dacccf784d27e0258312831bdf87e01",
     "shared/runtime/local-quiz.mjs": "7bc319034e44b475c3077452266175fc6484e50f767b2187ef7671af7877c426",
     "shared/runtime/pair-base.mjs": "1b3692be5e4c424cedd8cdf5ab691a7b941768ad95d64af56db0795d3171c6a3",

@@ -12,3 +12,5 @@
 - Az eredeti https://jtdevzero.github.io/onismeret/tarsas/ és külön backend e ciklusban változatlan.
 
 Követő javítás: a hideg betöltéskor mért CLS célzott javítása, forráskód- és képernyőváltás helyfoglalásával, sötét téma felvillanásának megelőzésével, hat laborfutás és új CI-lépés mellett. A javító PR/main eredménye a GitHub Checks alatt ellenőrizhető; a workflow előkészítése továbbra sem jelent Pages-publikálást.
+
+A betöltési javítás #2 PR-je beolvasztva: `48366544c88553da5fc7475b11ef50dc68ee7e59`; PR-CI sikeres: https://github.com/jtdevzero/tarsasest/actions/runs/46667849853 . Követő külön javítás: saját kvízmentés ismeretlen tartalomverziójának és nem biztonságos revíziószámának elutasítása, az eredeti adat megőrzésével;22 sikeres magteszt.

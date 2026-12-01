@@ -4,9 +4,9 @@
     {
       "route": "home",
       "run": 1,
-      "lcpMs": 556,
+      "lcpMs": 3280,
       "cls": 0.0007390778998559597,
-      "loadEventMs": 412,
+      "loadEventMs": 2694.800000000745,
       "resourceRequests": 20,
       "encodedResourceBytes": 401431,
       "scriptBytes": 23296
@@ -14,9 +14,9 @@
     {
       "route": "home",
       "run": 2,
-      "lcpMs": 192,
+      "lcpMs": 1000,
       "cls": 0.0007390778998559597,
-      "loadEventMs": 81.80000000074506,
+      "loadEventMs": 944.2999999970198,
       "resourceRequests": 20,
       "encodedResourceBytes": 401431,
       "scriptBytes": 23296
@@ -24,9 +24,9 @@
     {
       "route": "home",
       "run": 3,
-      "lcpMs": 236,
-      "cls": 0.0008089239362121822,
-      "loadEventMs": 148.39999999850988,
+      "lcpMs": 428,
+      "cls": 0.0007390778998559597,
+      "loadEventMs": 258.69999999925494,
       "resourceRequests": 20,
       "encodedResourceBytes": 401431,
       "scriptBytes": 23296
@@ -34,33 +34,41 @@
     {
       "route": "play-quiz",
       "run": 1,
-      "lcpMs": 316,
-      "cls": 0.0017162744864278971,
-      "loadEventMs": 112,
+      "lcpMs": 256,
+      "cls": 0.001657583514319661,
+      "loadEventMs": 68.39999999850988,
       "resourceRequests": 24,
-      "encodedResourceBytes": 1546768,
-      "scriptBytes": 1433929
+      "encodedResourceBytes": 1546856,
+      "scriptBytes": 1434017
     },
     {
       "route": "play-quiz",
       "run": 2,
-      "lcpMs": 204,
-      "cls": 0.0018030106002986778,
-      "loadEventMs": 93.69999999925494,
+      "lcpMs": 2624,
+      "cls": 0.001657583514319661,
+      "loadEventMs": 263.30000000074506,
       "resourceRequests": 24,
-      "encodedResourceBytes": 1546768,
-      "scriptBytes": 1433929
+      "encodedResourceBytes": 1546856,
+      "scriptBytes": 1434017
     },
     {
       "route": "play-quiz",
       "run": 3,
-      "lcpMs": 220,
+      "lcpMs": 1160,
       "cls": 0.001657583514319661,
-      "loadEventMs": 76.20000000298023,
+      "loadEventMs": 1005,
       "resourceRequests": 24,
-      "encodedResourceBytes": 1546768,
-      "scriptBytes": 1433929
+      "encodedResourceBytes": 1546856,
+      "scriptBytes": 1434017
     }
   ],
-  "inp": "Nem mért; nincs reprezentatív interakciós minta."
+  "inp": "Nem mért; nincs reprezentatív interakciós minta.",
+  "sourceSha256": {
+    "bootstrap.js": "fd3708729e62d0fab0cc80fe6e72b414c03d806138a4d3cb2c8f882f03b76e4c",
+    "app.mjs": "c900a0b73d09f0f676f9821d1acdceb0ba647f13b5c68b533961d5b8d020da77",
+    "shared/ui/app.css": "04e8383a1e94b72af2500d15af5c4618d10544a8ee10721e1de828fb5a604790",
+    "shared/ui/game.css": "9b5ee09e7eb303dff2ad46af8d890ab66941f9ffb486207becc514177130dd0c",
+    "shared/core/quiz-session.mjs": "c1a42772912e1313eb94695061bf649fee159bfe080c21d7ade60abb6a46135e",
+    "tests/framework/performance.cjs": "4ec378d55472c322a7988032180a50610feb52e49e3007037d3a0004561a6843"
+  }
 }
