@@ -5,7 +5,7 @@ A 4. fázis lezárt auditja történeti állapot. Ez a nyilvántartás az azt k�
 | ID | Prioritás | Feladat és elfogadás | Állapot | Érintett fájlok | Bizonyíték / publikálás |
 |---|---|---|---|---|---|
 | LOCAL-01 | P0 | A–D válasz valóban kattintható; csak egy végleges válasz; idő és pont a megőrzött magból | Tesztelt | `shared/core/quiz-session.mjs`, `shared/runtime/local-quiz.mjs` | `runtime.test.mjs`, `native-browser.cjs`; kiadás még nincs |
-| SAVE-02 | P0 | Konkrét saját/importált parti folytatható; félkész parti nem írható felül; v1/v2 100 pontos szabály megmarad | Tesztelt | `quiz-session.mjs`, `save-index.mjs`, `app.mjs` | Tárhelyhiba, régi kulcs, archiválás, v2 import tesztek; kiadás még nincs |
+| SAVE-02 | P0 | Konkrét saját/importált parti folytatható; félkész parti nem írható felül; v1/v2 100 pontos szabály megmarad; ismeretlen bankverzió nem írható át | Tesztelt | `quiz-session.mjs`, `save-index.mjs`, `app.mjs` | Tárhelyhiba, régi kulcs, archiválás, v2 import tesztek; kiadás még nincs |
 | QUIZ-03 | P1 | 15/30 mp, maximum1000; 4 élénk gomb; csak A–D; világos és sötét; aktív kérdés egy képernyő | Tesztelt | `shared/ui/game.css`, `shared/runtime/local-quiz.mjs` | 7 előírt szélesség + fekvő emuláció; QA-futtatás külön rögzítve |
 | PICTURE-04 | P0 | Kép nélküli kérdésre nem ketyeg az óra; hiba és újrapróbálás | Tesztelt | `local-quiz.mjs` | Hálózati képhiba + újrapróbálás Playwrightban |
 | POLL-05 | P0 | Külön 18+; nincs óra, pont vagy szavazat-mentés; telefonátadáskor előző válasz rejtett | Tesztelt | `quiz-session.mjs`, `local-quiz.mjs` | Mag- és tényleges kétjátékos böngészős teszt |

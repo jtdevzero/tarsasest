@@ -75,3 +75,11 @@ test('Flörtradar: mindkét teljes titkos blokk után eredmény, passz kimarad, 
 test('takaráskor a félkész választás elvész, a lezárt privát kör nem nyitható újra',()=>{
   const s=createPairSession('radar',pair.radar);openPair(s);selectPair(s,1);coverPair(s);assert.equal(s.selected,null);assert.equal(confirmPair(s),false);openPair(s);assert.equal(s.phase,'answer');clearPair(s);assert.equal(openPair(s),false);assert.equal(confirmPair(s),false);
 });
+
+test('ismeretlen kérdésbank-verzió és pontatlan revíziószám nem írható felül',()=>{
+  for(const patch of [{contentVersion:'future-bank-99'},{revision:1e30}]){
+    const s=createSession(['Te']),raw=JSON.stringify({...s,...patch}),store=new Store({[ACTIVE_KEY]:raw});
+    assert.throws(()=>readSession(store),/verziója/);assert.throws(()=>writeSession(store,s),/verziója/);
+    assert.equal(store.getItem(ACTIVE_KEY),raw);
+  }
+});
