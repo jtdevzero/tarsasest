@@ -1,0 +1,66 @@
+{
+  "environment": "Helyi HTTP, Chromium 390×844, hideg böngészőkontextus, nincs CPU/hálózati lassítás, service worker blokkolva; nem éles/valódi mobil mérés",
+  "runs": [
+    {
+      "route": "home",
+      "run": 1,
+      "lcpMs": 556,
+      "cls": 0.0007390778998559597,
+      "loadEventMs": 412,
+      "resourceRequests": 20,
+      "encodedResourceBytes": 401431,
+      "scriptBytes": 23296
+    },
+    {
+      "route": "home",
+      "run": 2,
+      "lcpMs": 192,
+      "cls": 0.0007390778998559597,
+      "loadEventMs": 81.80000000074506,
+      "resourceRequests": 20,
+      "encodedResourceBytes": 401431,
+      "scriptBytes": 23296
+    },
+    {
+      "route": "home",
+      "run": 3,
+      "lcpMs": 236,
+      "cls": 0.0008089239362121822,
+      "loadEventMs": 148.39999999850988,
+      "resourceRequests": 20,
+      "encodedResourceBytes": 401431,
+      "scriptBytes": 23296
+    },
+    {
+      "route": "play-quiz",
+      "run": 1,
+      "lcpMs": 316,
+      "cls": 0.0017162744864278971,
+      "loadEventMs": 112,
+      "resourceRequests": 24,
+      "encodedResourceBytes": 1546768,
+      "scriptBytes": 1433929
+    },
+    {
+      "route": "play-quiz",
+      "run": 2,
+      "lcpMs": 204,
+      "cls": 0.0018030106002986778,
+      "loadEventMs": 93.69999999925494,
+      "resourceRequests": 24,
+      "encodedResourceBytes": 1546768,
+      "scriptBytes": 1433929
+    },
+    {
+      "route": "play-quiz",
+      "run": 3,
+      "lcpMs": 220,
+      "cls": 0.001657583514319661,
+      "loadEventMs": 76.20000000298023,
+      "resourceRequests": 24,
+      "encodedResourceBytes": 1546768,
+      "scriptBytes": 1433929
+    }
+  ],
+  "inp": "Nem mért; nincs reprezentatív interakciós minta."
+}

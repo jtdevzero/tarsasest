@@ -14,7 +14,7 @@ if out == ROOT or out in ROOT.parents or (out.exists() and not (out / '.tarsases
 out.parent.mkdir(parents=True, exist_ok=True)
 stage = pathlib.Path(tempfile.mkdtemp(prefix='.tarsasest-build-', dir=out.parent))
 extensions = {'.html', '.css', '.js', '.mjs', '.json', '.svg', '.webp', '.png', '.jpg', '.woff2', '.webmanifest', '.md', '.txt'}
-roots = ['index.html', 'app.mjs', 'offline.mjs', 'shared', 'tarsas', 'paros', 'assets', 'parliamo/fonts', 'fonts', 'licenses', 'docs/tarsas-development']
+roots = ['index.html', 'bootstrap.js', 'app.mjs', 'offline.mjs', 'shared', 'tarsas', 'paros', 'assets', 'parliamo/fonts', 'fonts', 'licenses', 'docs/tarsas-development']
 try:
     for name in roots:
         source = ROOT / name
@@ -32,7 +32,7 @@ try:
                 data = data.replace(b'https://jtdevzero.github.io/onismeret/tarsas/', back.encode())
             target.write_bytes(data)
     # A natív játékalap zárt statikus függőséghalmaza. Nincs API, token vagy személyes adat.
-    assets = {'index.html', 'app.mjs', 'offline.mjs'}
+    assets = {'index.html', 'bootstrap.js', 'app.mjs', 'offline.mjs'}
     assets.update(str(f.relative_to(stage)) for f in (stage / 'shared').rglob('*') if f.is_file())
     assets.update(str(f.relative_to(stage)) for f in (stage / 'parliamo/fonts').glob('*') if f.is_file())
     catalog = json.loads((stage / 'shared/data/games.json').read_text())

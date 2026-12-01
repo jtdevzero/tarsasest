@@ -9,9 +9,10 @@ Dátum: 2026-12-01 UTC. Helyi build, Node.js 24, Python 3, Playwright Chromium, 
 | `python3 scripts/verify-import.py` | 296 főrepós + 12 HP-fájl, 4 nyilvántartott eltérés; sikeres |
 | `npm test` | 21 sikeres, 0 hiba, 0 kihagyott; három base path: `/`, `/tarsasest/`, `/onismeret/` |
 | `npm run test:native` | 176 elrendezés, 44 axe-ellenőrzés, 9 funkcionális folyamatcsoport, 0 JS-hiba |
+| `npm run test:performance` | 6 hideg laborfutás + késleltetett közvetlen sötét játékindítás; minden CLS 0,1 alatt |
 | `npm run test:browser` | 112 közös felületi elrendezés, 28 axe-ellenőrzés, keresés/szűrés/név/téma/import/navigáció; 0 JS-hiba |
 | `npm run test:legacy` | Megőrzött Társasest-, új játék-, Activity18- és kvízszerver-regresszió sikeres |
-| `npm run build` | 265 statikus fájl; backend, teszt és node_modules nem kerül a webes csomagba |
+| `npm run build` | 266 statikus fájl; backend, teszt és node_modules nem kerül a webes csomagba |
 
 A natív teszt 320, 375, 390, 430, 768, 1024, 1440 px szélességen és 844×390 fekvő nézetben vizsgálja mindkét témát. Kvíz: leghosszabb kérdés, felfedés, leghosszabb válasz, képes kérdés, szavazás és összesítés. Páros: beállítás, beszélgetés, takarás, válaszadás, eredmény. Aktív kérdésnél nincs vízszintes vagy függőleges túlcsordulás; páros képernyőn a függőleges görgetés szándékosan megengedett. A beállítások és végeredmények szintén görgethetők.
 
@@ -33,9 +34,11 @@ A gépi natív jelentés: [native-verification.json](native-verification.json). 
 
 ## Méretek és mérési korlátok
 
-Az offline-csomag zárt listája 77 statikus erőforrás, megközelítőleg 2,62 MB tömörítés nélküli tartalom. Ez buildből összegzett fájlméret; nem mobilhálózati adatforgalom vagy Core Web Vitals-mérés. A letöltés a normál oldalbetöltés után indul, és csak teljes siker után jelez offline-kész állapotot. Futó parti közben nincs kényszerített service worker-aktiválás.
+Az offline-csomag zárt listája 78 statikus erőforrás, megközelítőleg 2,62 MB tömörítés nélküli tartalom. Ez buildből összegzett fájlméret; nem mobilhálózati adatforgalom vagy Core Web Vitals-mérés. A letöltés a normál oldalbetöltés után indul, és csak teljes siker után jelez offline-kész állapotot. Futó parti közben nincs kényszerített service worker-aktiválás.
 
-LCP/INP/CLS éles mérés e ciklusban nincs. Fizikai iPhone, Android, Safari, VoiceOver/TalkBack, valódi TV/projektor és teljes kérdésbank-tényellenőrzés még nincs. Az axe nem bizonyít teljes WCAG 2.2 AA megfelelést. A régi többtelefonos backend e ciklusban nem változott, új 2/5/8 készülékes élő teszt nem történt. A 4. fázis HP- és teljes régi páros teszteredménye történeti; e fázis új privát pilotját külön teszteltük.
+Éles Core Web Vitals-mérés továbbra sincs. Helyi laborban 3–3 hideg Chromium-kontextust mértünk 390×844 nézetben, service worker nélkül, CPU-/hálózati lassítás nélkül. A kezdőlap betöltési CLS-e javítás előtt mindhárom mintában ~0,1095 volt; a forrás a helyfoglalás nélküli aszinkron tartalom miatt felugró lábléc. A javítás tartalomhelyet foglal, és közvetlen játéklinknél már az első képkockára beállítja a játékelrendezést és a mentett témát.
+
+A [laboreredmény](performance-verification.json) javítás utáni mintái: kezdőlap CLS 0,00074–0,00082, kvízbeállítás CLS 0,00166–0,00181. LCP a hat helyi mintában 192–556 ms. Ezek nem éles vagy valódi mobilos eredmények; INP-t nem mértünk. A főoldal script-erőforrásai megközelítőleg 23 KB, a kvízbeállítás a megőrzött teljes kérdésbankkal megközelítőleg 1,43 MB tömörítés nélkül. A bank későbbi bontása teljesítményfeladat marad, tartalomvesztés nélkül. A CI új `test:performance` lépése minden hideg mintában legfeljebb 0,1 CLS-t vár, és késleltetett katalógusbetöltéssel külön ellenőrzi a közvetlen játéklink első elrendezését/sötét témáját. Fizikai iPhone, Android, Safari, VoiceOver/TalkBack, valódi TV/projektor és teljes kérdésbank-tényellenőrzés még nincs. Az axe nem bizonyít teljes WCAG 2.2 AA megfelelést. A régi többtelefonos backend e ciklusban nem változott, új 2/5/8 készülékes élő teszt nem történt. A megőrzött HP- és teljes régi páros tesztsor a #1 PR és a main CI-jében is sikeres; az új privát pilotot ezen felül külön teszteltük. A CI-státusz és lépései ellenőrizhetők; a távoli artifact ZIP letöltését a szolgáltatás 403-mal elutasította, ezért a távoli képeket külön nem ellenőriztük.
 
 ## Kiadás
 

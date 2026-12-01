@@ -10,7 +10,7 @@ Cél: nyilvános `jtdevzero/tarsasest`. Az eredeti `onismeret` Pages, a külön 
 
 ## Offline és frissítés
 
-A gyökér `sw.js` a build során készül, a 77 natív erőforrás tartalmából képzett SHA-256 verzióval. Scope-alapú `tarsasest.shell.<scope>.<version>` cache, kizárólag saját statikus allowlist, nincs API-cache vagy személyes adat. A telepítés csak teljes letöltéskor sikeres. A régi alkalmazások saját scope-ja és cache-e megmarad. Nincs automatikus `skipWaiting`; új kiadáskor a meglévő kliens továbbjátssza a betöltött verziót, az új a régi lapok bezárása után aktiválódik. A régi cache-verziók `tarsas-v73` és `paros-v45` ebben a fázisban nem változtak.
+A gyökér `sw.js` a build során készül, a 78 natív erőforrás tartalmából képzett SHA-256 verzióval. Scope-alapú `tarsasest.shell.<scope>.<version>` cache, kizárólag saját statikus allowlist, nincs API-cache vagy személyes adat. A telepítés csak teljes letöltéskor sikeres. A régi alkalmazások saját scope-ja és cache-e megmarad. Nincs automatikus `skipWaiting`; új kiadáskor a meglévő kliens továbbjátssza a betöltött verziót, az új a régi lapok bezárása után aktiválódik. A régi cache-verziók `tarsas-v73` és `paros-v45` ebben a fázisban nem változtak.
 
 ## Jelenlegi korlát
 
