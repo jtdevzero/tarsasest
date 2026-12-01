@@ -14,7 +14,7 @@ if out == ROOT or out in ROOT.parents or (out.exists() and not (out / '.tarsases
 out.parent.mkdir(parents=True, exist_ok=True)
 stage = pathlib.Path(tempfile.mkdtemp(prefix='.tarsasest-build-', dir=out.parent))
 extensions = {'.html', '.css', '.js', '.mjs', '.json', '.svg', '.webp', '.png', '.jpg', '.woff2', '.webmanifest', '.md', '.txt'}
-roots = ['index.html', 'app.mjs', 'shared', 'tarsas', 'paros', 'assets', 'parliamo/fonts', 'fonts', 'docs/tarsas-development']
+roots = ['index.html', 'app.mjs', 'shared', 'tarsas', 'paros', 'assets', 'parliamo/fonts', 'fonts', 'licenses', 'docs/tarsas-development']
 try:
     for name in roots:
         source = ROOT / name

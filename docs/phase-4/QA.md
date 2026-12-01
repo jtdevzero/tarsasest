@@ -11,7 +11,7 @@ A főrepóból átemelt **296 fájl** és a külön HP-forrásból átemelt **12
 | Parancs / vizsgálat | Eredmény |
 |---|---|
 | `python3 scripts/verify-import.py` | 296 + 12 fájl, 4 nyilvántartott eltérés; sikeres |
-| `npm run build` | 252 statikus fájl; backend, node_modules és tesztkönyvtár nem része a webbuildnek |
+| `npm run build` | A statikus build a fontlicenceket is viszi; backend, node_modules és tesztkönyvtár nem része a webbuildnek |
 | `npm test` | 10 teszt: közös mag és három base pathos build; sikeres |
 | Base path | `/`, `/tarsasest/`, `/onismeret/`; minden megőrzött belépő és külön PWA-scope megmarad |
 | `npm run test:legacy` | 28 társas regresszió + 6 új játéklogika + 69 Activity-eset + 45 kvíz/backend eset; sikeres |
