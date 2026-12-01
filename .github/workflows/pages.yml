@@ -1,0 +1,41 @@
+name: Társasest – kézi Pages-kiadás
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages-production
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: A pontos main commit sikeres CI-jének ellenőrzése
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow ci.yml --branch main --event push --commit "$GITHUB_SHA" --status success --json databaseId --jq length)
+          test "$count" -gt 0 || { echo 'Ehhez a main commithoz még nincs sikeres teljes CI.'; exit 1; }
+      - uses: actions/configure-pages@v5
+      - name: Forrásellenőrzés és függőségmentes build
+        run: |
+          python3 scripts/verify-import.py
+          python3 scripts/build.py --base /tarsasest/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publikálás
+        id: deployment
+        uses: actions/deploy-pages@v4
