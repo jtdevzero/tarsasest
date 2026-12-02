@@ -1,6 +1,6 @@
-/* Shared final colour layer. Light: lavender paper. Dark: midnight violet/plum. */
-html[data-theme=light]{--club-bg:#f8f4ff;--club-surface:#fffaff;--club-raised:#e9def7;--club-ink:#30243e;--club-muted:#625070;--club-line:#b6a2cb;--club-accent:#642cce;--club-button:#642cce;--club-button-ink:#fffaff;--club-focus:#1563a4;color-scheme:light}
-html[data-theme=dark]{--club-bg:#241b39;--club-surface:#322747;--club-raised:#45365d;--club-ink:#fff3fa;--club-muted:#dbc6e5;--club-line:#9682b1;--club-accent:#f3c466;--club-button:#efc16a;--club-button-ink:#31223f;--club-focus:#8cdded;color-scheme:dark}
+/* Shared final colour layer. Light: warm club paper. Dark: midnight violet/plum. */
+html[data-theme=light]{--club-bg:#f5efe5;--club-surface:#fffaf2;--club-raised:#eae2f6;--club-ink:#2c213a;--club-muted:#64586d;--club-line:#b6a2cb;--club-accent:#642cce;--club-button:#642cce;--club-button-ink:#fffaf2;--club-focus:#1563a4;color-scheme:light}
+html[data-theme=dark]{--club-bg:#20182e;--club-surface:#30243f;--club-raised:#40314f;--club-ink:#fff3fa;--club-muted:#dbc6e5;--club-line:#9682b1;--club-accent:#f3c466;--club-button:#efc16a;--club-button-ink:#31223f;--club-focus:#8cdded;color-scheme:dark}
 html[data-theme]{--bg:var(--club-bg);--card:var(--club-surface);--card2:var(--club-raised);--text:var(--club-ink);--muted:var(--club-muted);--line:var(--club-line)}
 html[data-theme] body,html[data-theme] body[data-view]{background:var(--club-bg);color:var(--club-ink)}
 html[data-theme] :is(.panel,.bigcard,.profile-card,.portal-library,.club-navigation,.crew,.night-overview,.card,.game.cover-card){background:var(--club-surface);color:var(--club-ink);border-color:var(--club-line)}
@@ -53,3 +53,26 @@ html[data-theme] :is(.score,.tally){background:var(--club-surface);color:var(--c
 html[data-theme] body[data-view] .timer{color:var(--club-ink);text-shadow:none}
 html[data-theme=light] .score .r{color:#ae263f}html[data-theme=light] .score .b{color:#175cb4}
 html[data-theme] .arena-hero .btn.primary{background:#f4c452;border-color:#f4c452;color:#302043}
+/* Standalone family games use the selected club palette too, including their former fixed night surfaces. */
+html[data-theme] body:is(:has(#lobby),:has(#home-screen),:has(#categories),:has(#app):has(.brand)){
+ --tarsas-night:var(--club-bg);--tarsas-surface:var(--club-surface);--tarsas-surface-2:var(--club-raised);--tarsas-border:var(--club-line);--tarsas-gold:var(--club-button);--tarsas-ink:var(--club-ink);--tarsas-muted:var(--club-muted);
+ --bg:var(--club-bg);--surface:var(--club-surface);--surface-raised:var(--club-raised);--paper:var(--club-bg);--white:var(--club-surface);--ink:var(--club-ink);--text:var(--club-ink);--muted:var(--club-muted);--line:var(--club-line);--gold:var(--club-button);--lime:var(--club-button);
+ background:var(--club-bg);color:var(--club-ink)
+}
+html[data-theme] body:is(:has(#lobby),:has(#home-screen),:has(#categories),:has(#app):has(.brand)) :is(.site-header,.home-screen,.results-screen,.panel,.question,.setup-panel,.party-strip,.how-to,.deck-card,.custom-editor,.result-panel,.finish-panel,.round-video-panel,.round-details,.result-stats>div){background:var(--club-surface);color:var(--club-ink);border-color:var(--club-line);box-shadow:none}
+html[data-theme] body:is(:has(#lobby),:has(#home-screen),:has(#categories),:has(#app):has(.brand)) :is(.answer:not(.correct):not(.wrong),.choice,.chip:not(.active),.button-light,.icon-button,.exclude-button){background:var(--club-raised);color:var(--club-ink);border-color:var(--club-line)}
+html[data-theme] body:is(:has(#lobby),:has(#home-screen),:has(#categories),:has(#app):has(.brand)) :is(.start-button,.button-primary,.next,.chip.active,.choice.selected){background:var(--club-button);color:var(--club-button-ink);border-color:var(--club-button)}
+html[data-theme] body:has(#home-screen) :is(.hero-copy p,.setup-footnote,.how-to p,.helper,.party-progress){color:var(--club-muted)}
+html[data-theme] body:has(#categories) :is(p,.choice span,.head a,.eyebrow){color:var(--club-ink)}
+html[data-theme] body:has(#app):has(.brand) .answer.correct{background:#176841;color:#fff}
+html[data-theme] body:has(#app):has(.brand) .answer.wrong{background:#9c2445;color:#fff}
+html[data-theme] body:has(#home-screen) .title-spark{color:var(--club-button)}
+html[data-theme] body:has(#app):has(.brand) :is(a.back,.film>span){color:var(--club-ink)}
+html[data-theme] body:has(#app):has(.brand) button.active{background:var(--club-button);color:var(--club-button-ink)}
+/* Text over the photographic castle always keeps its own light foreground. */
+html[data-theme] .wizard-hero{--ink:#fff7ed;--text:#fff7ed;--muted:#e4dae8;color:#fff7ed}
+html[data-theme] .wizard-hero :is(h1,.eyebrow){color:#fff7ed}
+html[data-theme] .wizard-hero :is(.lead,.wizard-stats){color:#e4dae8}
+html[data-theme] body:has(#home-screen) .star-two{color:var(--club-button)}
+html[data-theme] body:has(#home-screen) .subtle{background:var(--club-raised);color:var(--club-ink);opacity:1;border-color:var(--club-line)}
+@media(prefers-reduced-motion:reduce){html[data-theme] *,html[data-theme] *::before,html[data-theme] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

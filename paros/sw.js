@@ -1,7 +1,7 @@
 'use strict';
-const CACHE='paros-v45';
-const SHELL=['../tarsas/theme.js?v=66','./','index.html','style.css?v=26','data.js?v=14','app.js?v=35','images/evening-editorial-v2.webp','premium.css?v=35','manifest.webmanifest','icon.svg','jackpot-core.js?v=1','jackpot-3d.js?v=1','vendor/three-r160.min.js'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
+const CACHE='paros-v46';
+const SHELL=['../shared/runtime/legacy-navigation.mjs','../shared/ui/legacy.css','theme.css?v=46','../parliamo/fonts/fonts.css','../parliamo/fonts/figtree-latin.woff2','../parliamo/fonts/figtree-latin-ext.woff2','../tarsas/theme.js?v=66','./','index.html','style.css?v=26','data.js?v=14','app.js?v=35','images/evening-editorial-v2.webp','premium.css?v=35','manifest.webmanifest','icon.svg','jackpot-core.js?v=1','jackpot-3d.js?v=1','vendor/three-r160.min.js'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('paros-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
  const req=e.request,u=new URL(req.url);

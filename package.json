@@ -15,7 +15,9 @@
     "test:browser": "node tests/framework/browser.cjs",
     "test:native": "node tests/framework/native-browser.cjs",
     "test:performance": "node tests/framework/performance.cjs",
-    "test:online": "node tests/framework/online-browser.cjs"
+    "test:online": "node tests/framework/online-browser.cjs",
+    "test:catalog": "node tests/framework/legacy-browser.cjs && node tests/framework/family-browser.cjs",
+    "audit:questions": "node scripts/audit-quiz-bank.mjs"
   },
   "devDependencies": {
     "axe-core": "4.10.2",

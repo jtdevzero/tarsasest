@@ -1,0 +1,17 @@
+{
+  "layouts": 64,
+  "a11y": 16,
+  "flows": [
+    "Kezdőlapi csatlakozás egy lépésben, közvetlenül a kódmezőre; frissítés után is",
+    "2 telefon: TV-n minden válasz, külön kijelző, egyidejű válaszadás, körváltás, host újratöltés és kapcsolatvesztés/visszacsatlakozás, lezárás",
+    "5 telefon: TV-n minden válasz, külön kijelző, egyidejű válaszadás, körváltás, host újratöltés és kapcsolatvesztés/visszacsatlakozás, lezárás",
+    "8 telefon: TV-n minden válasz, külön kijelző, egyidejű válaszadás, körváltás, host újratöltés és kapcsolatvesztés/visszacsatlakozás, lezárás",
+    "Teljes 8 kérdéses telefonos parti;  minden kliens ugyanazt a szerver-ranglistát mutatja",
+    "18+ szavazás: külön vendégbeleegyezés, űrlapmegőrzés hiba után, passz és anonim összesítés, óra/pontmentes mód",
+    "Képes online kör: aránytartó portré, megfelelő payload és működő indítás",
+    "Elveszett válasz-visszajelzés: elavult GET sem oldja fel a zárolást, egyeztetés alatt nincs új beküldés, szerveren egyszeri rögzítés, nincs hamis sajátválasz-jelölés",
+    "Régi API-n a TV-adapter megmarad, új kijelzőszerep nem aktiválódik képességjelzés nélkül"
+  ],
+  "errors": [],
+  "environment": "Playwright Chromium, külön tárolójú böngészőkontextusok + valódi helyi HTTP/SQLite; nem fizikai telefon és nem éles backend"
+}

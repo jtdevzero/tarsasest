@@ -1,0 +1,26 @@
+/* The same warm pair palette as the native pair screens; scene/jackpot art keeps its own colours. */
+@import url('../parliamo/fonts/fonts.css');
+html[data-theme=light]{color-scheme:light;--bg:#fff0e7;--panel:#fff9f1;--raised:#f6dfd8;--line:#c69a9d;--text:#452432;--muted:#79505e;--accent:#a72d4a;--on-accent:#fff9f1;--rose:#a72d4a;--premium-ink:var(--text);--premium-muted:var(--muted);--premium-focus:#a72d4a;--premium-shadow:0 12px 34px #5b263312}
+html[data-theme=dark]{color-scheme:dark;--bg:#301b2a;--panel:#422636;--raised:#573244;--line:#aa7c91;--text:#fff2e8;--muted:#e5bfcc;--accent:#ffb1ba;--on-accent:#492032;--rose:#ffb1ba;--premium-ink:var(--text);--premium-muted:var(--muted);--premium-focus:#ffdf83;--premium-shadow:0 12px 34px #1c0c2230}
+html[data-theme] body{font-family:Figtree,system-ui,sans-serif;background:var(--bg);color:var(--text)}
+html[data-theme] .top{background:var(--panel);border-color:var(--line);flex-wrap:wrap;gap:8px}
+html[data-theme] :is(.panel,.card:not(.jackpot-machine),.game,.game:nth-child(2n),.hero:not(.jackpot-intro),.evening-planner,.fold){background:var(--panel);color:var(--text);border-color:var(--line)}
+html[data-theme] .game:hover{background:var(--raised);border-color:var(--accent)}
+html[data-theme] :is(.brand,.settings-link,.symbol,.scene-detail,.follow,.privacy-note,.handoff-hint,.handoff-prompt){color:var(--text)}
+html[data-theme] :is(.muted,.counter,.game .desc,.game .meta,.eyebrow,.small.muted){color:var(--muted)}
+html[data-theme] :is(.btn:not(.primary):not(.selected),.choices button:not(.selected),.halt-row .btn,.card-tools .btn){background:var(--raised);color:var(--text);border-color:var(--line)}
+html[data-theme] :is(.btn.primary,.btn.selected,.choices button.selected){background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+html[data-theme] .btn.primary:hover:not(:disabled){background:var(--accent);filter:brightness(.96)}
+html[data-theme] :is(input:not([type=checkbox]):not([type=range]),select,textarea){background:var(--panel);color:var(--text);border-color:var(--line)}
+html[data-theme] :is(input,textarea)::placeholder{color:var(--muted);opacity:1}
+html[data-theme] :is(.check,.tag){color:var(--text)}
+html[data-theme] .tag{background:var(--raised);border-color:var(--line)}
+html[data-theme] .theme-toggle{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--raised);color:var(--text);font:700 20px Figtree,system-ui}
+html[data-theme] :is(button,a,input,select,textarea,summary):focus-visible{outline:3px solid var(--premium-focus);outline-offset:3px}
+html[data-theme] .jackpot-machine :is(.eyebrow,.jackpot-topline){color:#ffe1b7}
+html[data-theme=light] :is(.pair-hero-copy,.pair-hero-copy p,.pair-hero-copy .eyebrow,.pair-hero-meta){color:var(--text)}
+html[data-theme] .handoff-lock{border-color:var(--line);color:var(--accent)}
+html[data-theme] :is(#offline,.photo-credit){color:var(--muted);opacity:1}
+html[data-theme] main .hero p{color:var(--text)}
+html[data-theme] main .hero p.muted{color:var(--muted)}
+html[data-theme] .jackpot-machine{--text:#fff2e8;--muted:#e5bfcc;--accent:#ffb1ba;--on-accent:#492032;--line:#aa7c91;--raised:#573244;--panel:#422636;color:var(--text)}

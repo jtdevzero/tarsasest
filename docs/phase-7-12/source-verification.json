@@ -1,0 +1,28 @@
+{
+  "sourceSha256": {
+    "index.html": "b1144525298728a348e4b2533ff979fe5a7e5f0db719311c6156e112eb47d923",
+    "app.mjs": "b529f7d45f43daa3b23bd06d198ff4011b3ca42a00f8358d25a6720183e7f09c",
+    "scripts/build.py": "37cb6406c7092d1b98f0e8d0aa36450be91852b9324821a5216112bc8fce85fe",
+    "shared/runtime/local-quiz.mjs": "24e54f933bcf5c159c40a2158c43b4ebce840fc6e6e2ab56cedf9e5e105afa4c",
+    "shared/runtime/online-quiz.mjs": "fd461e705b8c1f4f17833f90a894ae7fe631b7e47f5a5149415f8913a74981ba",
+    "tarsas/theme.css": "58ca0a049521b65e5f1fcd410cf0ff06e9f95d4c115bb33562b4b74daf5cbd25",
+    "paros/theme.css": "cdd4be9fb220eadec850852535c66492133104af4042650a9f14537fe50f3e19",
+    "tarsas/arcade/app.mjs": "85a533f0d4bf0ffe4ae69a07f90e8b9c61112dda823092f6e44e332891ffe7e1",
+    "tarsas/kozos-kviz/question-copy.mjs": "f458b58ed5c30353613ba13ed839c8891aae1d7906e4741922c7bfa840836b25",
+    "tarsas/kozos-kviz/room-bank.mjs": "8017a9f1d97bbb9e446d1d323d32f8b41c6fa94a6f44b7ecd3fc1f6581c83d23"
+  },
+  "localVerification": {
+    "corePassed": 39,
+    "rootLayouts": 112,
+    "rootAxe": 28,
+    "nativeLayouts": 176,
+    "nativeAxe": 44,
+    "onlineLayouts": 64,
+    "onlineAxe": 16,
+    "legacyEntryLayouts": 544,
+    "familyAxe": 48,
+    "pairAxe": 60,
+    "physicalDevices": false
+  },
+  "remoteCI": "A pontos commit GitHub Checks eredménye igazolja; a helyi eredmény nem távoli siker."
+}

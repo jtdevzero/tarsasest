@@ -1,0 +1,342 @@
+{
+  "checks": [
+    {
+      "path": "tarsas/#settings",
+      "theme": "light",
+      "width": 320,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#settings",
+      "theme": "dark",
+      "width": 320,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#impostor",
+      "theme": "light",
+      "width": 320,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#impostor",
+      "theme": "dark",
+      "width": 320,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/activity18/",
+      "theme": "light",
+      "width": 320,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/activity18/",
+      "theme": "dark",
+      "width": 320,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/homlok/",
+      "theme": "light",
+      "width": 320,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/homlok/",
+      "theme": "dark",
+      "width": 320,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/harry-potter/",
+      "theme": "light",
+      "width": 320,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/harry-potter/",
+      "theme": "dark",
+      "width": 320,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/atkozott/",
+      "theme": "light",
+      "width": 320,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/atkozott/",
+      "theme": "dark",
+      "width": 320,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/kozos-kviz/kerdesek.html",
+      "theme": "light",
+      "width": 320,
+      "background": "rgb(241, 245, 255)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/kozos-kviz/kerdesek.html",
+      "theme": "dark",
+      "width": 320,
+      "background": "rgb(22, 12, 48)",
+      "violations": []
+    },
+    {
+      "path": "paros/#settings",
+      "theme": "light",
+      "width": 320,
+      "background": "rgb(255, 240, 231)",
+      "violations": []
+    },
+    {
+      "path": "paros/#settings",
+      "theme": "dark",
+      "width": 320,
+      "background": "rgb(48, 27, 42)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#settings",
+      "theme": "light",
+      "width": 390,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#settings",
+      "theme": "dark",
+      "width": 390,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#impostor",
+      "theme": "light",
+      "width": 390,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#impostor",
+      "theme": "dark",
+      "width": 390,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/activity18/",
+      "theme": "light",
+      "width": 390,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/activity18/",
+      "theme": "dark",
+      "width": 390,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/homlok/",
+      "theme": "light",
+      "width": 390,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/homlok/",
+      "theme": "dark",
+      "width": 390,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/harry-potter/",
+      "theme": "light",
+      "width": 390,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/harry-potter/",
+      "theme": "dark",
+      "width": 390,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/atkozott/",
+      "theme": "light",
+      "width": 390,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/atkozott/",
+      "theme": "dark",
+      "width": 390,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/kozos-kviz/kerdesek.html",
+      "theme": "light",
+      "width": 390,
+      "background": "rgb(241, 245, 255)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/kozos-kviz/kerdesek.html",
+      "theme": "dark",
+      "width": 390,
+      "background": "rgb(22, 12, 48)",
+      "violations": []
+    },
+    {
+      "path": "paros/#settings",
+      "theme": "light",
+      "width": 390,
+      "background": "rgb(255, 240, 231)",
+      "violations": []
+    },
+    {
+      "path": "paros/#settings",
+      "theme": "dark",
+      "width": 390,
+      "background": "rgb(48, 27, 42)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#settings",
+      "theme": "light",
+      "width": 1440,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#settings",
+      "theme": "dark",
+      "width": 1440,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#impostor",
+      "theme": "light",
+      "width": 1440,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/#impostor",
+      "theme": "dark",
+      "width": 1440,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/activity18/",
+      "theme": "light",
+      "width": 1440,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/activity18/",
+      "theme": "dark",
+      "width": 1440,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/homlok/",
+      "theme": "light",
+      "width": 1440,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/homlok/",
+      "theme": "dark",
+      "width": 1440,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/harry-potter/",
+      "theme": "light",
+      "width": 1440,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/harry-potter/",
+      "theme": "dark",
+      "width": 1440,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/atkozott/",
+      "theme": "light",
+      "width": 1440,
+      "background": "rgb(245, 239, 229)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/atkozott/",
+      "theme": "dark",
+      "width": 1440,
+      "background": "rgb(32, 24, 46)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/kozos-kviz/kerdesek.html",
+      "theme": "light",
+      "width": 1440,
+      "background": "rgb(241, 245, 255)",
+      "violations": []
+    },
+    {
+      "path": "tarsas/kozos-kviz/kerdesek.html",
+      "theme": "dark",
+      "width": 1440,
+      "background": "rgb(22, 12, 48)",
+      "violations": []
+    },
+    {
+      "path": "paros/#settings",
+      "theme": "light",
+      "width": 1440,
+      "background": "rgb(255, 240, 231)",
+      "violations": []
+    },
+    {
+      "path": "paros/#settings",
+      "theme": "dark",
+      "width": 1440,
+      "background": "rgb(48, 27, 42)",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "physicalDevices": false
+}

@@ -40,5 +40,71 @@
     "reason": "6. fázis: önálló főforrás, natív polling és képességjelzett, még nem telepített backendbővítés dokumentálása.",
     "before": "77feb27d2a587148f3dd6a2a319484fcb776fc1f80f9dc361a73fda35d07b5e5",
     "after": "e00b53a4a8e2a7cf2b24695255c38edd5d1f4ff514d41bff9d39cb697b5035b7"
+  },
+  {
+    "path": "paros/index.html",
+    "before": "73e554cd5c510d147c54de23b629e29af51ba1402238ac948cfa486d2d1a111a",
+    "reason": "7–12. fázis: valódi, közös tokenekhez igazított világos/sötét Páros est témaréteg.",
+    "after": "02ce0416d731f80b5392011da26dcc6dfb499e49177aab0dbc87be908ca37917"
+  },
+  {
+    "path": "paros/sw.js",
+    "before": "63bd57e2673419eb02b7cef1c2a2f2ab82c769d254ba807238e2ed2b139e8693",
+    "reason": "7–12. fázis: v46, témaréteg/fontok/adapter cache, futó privát játékot nem megszakító aktiválás.",
+    "after": "6c910a15c69a7941dbd510140d78b8c829a12b49cf0dcfeb166e82786d2aa93d"
+  },
+  {
+    "path": "tarsas/sw.js",
+    "before": "51377758135da2b3f8ba577fee8196ef2caac97835168dbdddcd67e52e194105",
+    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai.",
+    "after": "be4460ed7dd5bb717f60fd1ed7475e67fa5a0aff363d6c77adc46ca2acf7fccc"
+  },
+  {
+    "path": "tarsas/theme.css",
+    "before": "b24adf1a5195e907c70e4738214c0a950ec27c0792fb7bf902d51abaa27fe9af",
+    "reason": "7–12. fázis: közös krém/padlizsán paletta és különálló játékok mért kontrasztjavításai.",
+    "after": "58ca0a049521b65e5f1fcd410cf0ff06e9f95d4c115bb33562b4b74daf5cbd25"
+  },
+  {
+    "path": "tarsas/kozos-kviz/question-copy.mjs",
+    "before": "116017043b0f5bf188ddb8a3ea1ab28a3717bdbd80a3828137c461bdf7701aaa",
+    "reason": "7–12. fázis: 173 hiányzó nehézség szerkesztői besorolása; nyers rekord/ID/megoldás változatlan.",
+    "after": "f458b58ed5c30353613ba13ed839c8891aae1d7906e4741922c7bfa840836b25"
+  },
+  {
+    "path": "tarsas/arcade/app.mjs",
+    "before": "171650b6c8c1f44ae7f6c57f196979ea38e61b65ff21d4881f3d6593c7845624",
+    "reason": "7–12. fázis: háromdobásos kosárkihívás és négy minijátékos bajnokság, billentyűzetes/érintős vezérlés.",
+    "after": "85a533f0d4bf0ffe4ae69a07f90e8b9c61112dda823092f6e44e332891ffe7e1"
+  },
+  {
+    "path": "tarsas/arcade/logic.mjs",
+    "before": "76b5882f83ecbc24b3ba80947c0173e35cefc44bed8a8508f099f950b8ccfdba",
+    "reason": "7–12. fázis: határolt kosárpontozás, hibás érték elutasítása.",
+    "after": "80f3461286ee077084fb3f5a26d03c0dc903e26d001f366c07e83764e4453039"
+  },
+  {
+    "path": "tarsas/arcade/index.html",
+    "before": "60f346120392a0cda7986920516a1e2a49a440ed040fe5e8df6ab5a7c8f5fb39",
+    "reason": "7–12. fázis: kis méretű saját CSS-kosárpálya, aránytartó mozgással és reduced-motion támogatással.",
+    "after": "c0cccea95b1c42f0f76010b22fd8adcb89a55b3e93877233406e885730d9a6a2"
+  },
+  {
+    "path": "tarsas/index.html",
+    "before": "dd9b61cce33faa535dc754eee9b27b25b8b6a7413a03785d6b6d8b07dfd39a0e",
+    "reason": "7–12. fázis: v74 portálbelépők és egyező offline cache-verzió.",
+    "after": "54df4bdc7fa38631a25ee2c266249a37c79997a4351ec037e2614fd0cd98ff88"
+  },
+  {
+    "path": "tarsas/theme.js",
+    "before": "d1d33f784aab1c92a08b05dd1faae0b431184ab23edc48f15f3fdfefcdaeb66b",
+    "reason": "7–12. fázis: natív és adapteres krém/padlizsán böngészőszín egységesítése.",
+    "after": "9531b0fa21d399d3951e066539ae71f023f7c8521de32be95f440bcad073702f"
+  },
+  {
+    "path": "tarsas/kozos-kviz/room-bank.mjs",
+    "before": "f17f13860f0c9684bafff955ee6c5f417768ea1f965599fcf6f0da6ee2c80695",
+    "reason": "7–12. fázis: játéktípusonként elkülönített kategória-metaadat; régi kliensek mezői változatlanok.",
+    "after": "8017a9f1d97bbb9e446d1d323d32f8b41c6fa94a6f44b7ecd3fc1f6581c83d23"
   }
 ]

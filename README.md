@@ -17,9 +17,9 @@ A Társasest és Páros est külön fejleszthető, magyar nyelvű játékklubja.
 - Két páros alapjáték 48–48 forráshű lappal: fokozatos beszélgetés és két teljes titkos válaszblokk. Privát válasz/eredmény csak RAM, háttérbe lépéskor letakarva.
 - Verziózott, scope-hoz kötött natív offline-csomag. Az aktív lapot frissítés nem tölti újra. A teljes letöltésről külön állapotjelzés tájékoztat.
 
-**Az átállás még nem teljes:** a további páros csomagok és kártyajelölések a megőrzött teljes alkalmazásban érhetők el. A többtelefonos kvíz továbbra is az eredeti online adaptert és szervert használja; új backend nincs telepítve. Az új repo CI- és publikálási státuszát a fázisnyilvántartás rögzíti. Lásd az [5. fázis nyilvántartását](docs/phase-5/ROADMAP.md).
+**Aktuális kiadási állapot:** az önálló frontend forrása tesztelt; az új Pages-cél tulajdonosi aktiválásra vár. A meglévő kvízbackend 11-es verziója publikált és tényleges API-/kétböngészős próbán sikeres. Nem versenyző TV-szerep és jogosult szobalezárás működik. A mostani végső tartalmi metadata külön következő kiadásban kerül élesbe. [7–12. fázis és nyitott elfogadási pontok](docs/phase-7-12/ROADMAP.md).
 
-Az új online kliens forrása a 6. fázisban elkészült: közvetlen kódos csatlakozás, avatarok, lobby, telefonos kérdés/ranglista és képességjelzett TV-szerep. A meglévő éles backend új funkciói még nem telepítettek. A régi API-n a TV-adapter megmarad; az elérést ténylegesen ellenőrizni kell. [6. fázis állapota és kiadási terv](docs/phase-6/ROADMAP.md).
+A két páros alapjáték natív; a további csomagok és játékok teljes dokumentumadapterben, eredeti logikájukkal maradnak. Közös klub-visszalépés, valódi világos/sötét téma és 34 belépő 544 elrendezési esete ellenőrzött. A Mini Arcade négy minijátékot, köztük háromdobásos kosárkihívást tartalmaz. A kérdésbank 173 hiányzó nehézsége besorolt; a nyers bank változatlan. Fizikai készülékes QA és teljes külső tényellenőrzés még nincs.
 
 ## Futtatás
 
@@ -53,6 +53,8 @@ npm run test:paros
 npm run test:browser
 npm run test:native
 npm run test:online
+npm run test:catalog
+npm run audit:questions
 npm run test:performance
 TARSAS_TEST_ORIGIN=http://127.0.0.1:3000 node tarsas/tests/visual-feedback-flow.cjs
 ```
@@ -61,4 +63,4 @@ A [QA és státusz](docs/phase-4/QA.md), [architektúra](docs/phase-4/ARCHITEKTU
 
 ## Adatok és kiadás
 
-A mostani éles oldalak és háttérszolgáltatások változatlanok. Nem történt adatbázis-migráció, Site-deploy, új publikus alkalmazásindítás vagy hozzáférésváltás. A GitHub repó létrejötte után a forrás feltölthető, de a régi URL-ek kivezetése és az új Pages élesítése külön kiadási kapu. A külső API ugyanazon `jtdevzero.github.io` originről tudja fogadni a kéréseket; új domain vagy előnézeti origin külön CORS-ellenőrzést kíván.
+Az eredeti onismeret-oldalak változatlanok. A meglévő, public kvíz Site kódfrissítést kapott, azonos DB-kötéssel és migrációs journallal. Új adatbázisséma, hozzáférésváltás vagy adattörlés nem történt. A GitHub repó létrejötte után a forrás feltölthető, de a régi URL-ek kivezetése és az új Pages élesítése külön kiadási kapu. A külső API ugyanazon `jtdevzero.github.io` originről tudja fogadni a kéréseket; új domain vagy előnézeti origin külön CORS-ellenőrzést kíván.
