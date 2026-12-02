@@ -1,6 +1,6 @@
 # A meglévő kvíz Sites-backendjének kiadása
 
-A fő forrás az `onismeret` repó `tarsas/kozos-kviz/` könyvtára. Ugyanaz a Worker futtatható saját Cloudflare-fiókban vagy a már meglévő Sites-projekt DB-kötésével. Az utóbbihoz nem kell saját Cloudflare-fiók, de a Sites maga is szerveroldali futtatást és D1-tárolást ad. A telefonok 1,8 másodperces REST-lekérdezéssel szinkronizálnak; ez nem WebSocket/P2P.
+Az önálló fejlesztés fő forrása a `jtdevzero/tarsasest` repó `tarsas/kozos-kviz/` könyvtára. Ugyanaz a Worker futtatható saját Cloudflare-fiókban vagy a már meglévő Sites-projekt DB-kötésével. Az utóbbihoz nem kell saját Cloudflare-fiók, de a Sites maga is szerveroldali futtatást és D1-tárolást ad. A megőrzött kliens 1,8, az új natív kliens 1,5 másodperces REST-lekérdezéssel szinkronizál; ez nem WebSocket/P2P.
 
 ## Megőrzött adatok és jogosultságok
 
@@ -33,3 +33,9 @@ A helyi tesztmátrix 2/5/8 külön tokennel, mindkét online módban vizsgálja 
 ## V72 pontozás
 
 Az új kvízekben 15 vagy 30 másodperc választható (alapértelmezés: 30). Helyes válaszért `round(1000 × (1 − eltelt_ms / teljes_ms))` pont jár; hibás vagy lejárt válaszért 0. A többtelefonos szerver saját beérkezési idejéből számol. Félidőben 500 pont jár mindkét módban. Az új helyi játékok ugyanazt a képletet használják; a korábbi mentések és régi klienssel indított szobák korábbi szabályukat őrzik. A szavazás továbbra is időkorlát és pont nélkül fut.
+
+## 6. fázis – előkészített protokollbővítés
+
+A `catalog.features.displayHost` és `closeRoom` képességjelzés mögött nem versenyző TV-szerep és adatmegőrző házigazdai lezárás készült. Nincs új SQL-oszlop, táblamigráció vagy adattörlés. A kérdéssorrend verziózott JSON-jában szerepel az opcionális kijelzőazonosító és lezárási idő. A régi szobák játszó házigazdája változatlan. A lezárt szoba régi kliense is HTTP 410-et kap.
+
+Ez a kód nem jelent új éles telepítést. Az önálló repó `AGENTS.md` alapján új éles backend-kiadáshoz külön döntés kell. A cél továbbra is az ugyanazon meglévő Site és DB-kötés; új Site és közönségváltás nincs. A staging provenance az önálló `jtdevzero/tarsasest` forráscommitját rögzíti. Lásd `docs/phase-6/DEPLOYMENT.md`.

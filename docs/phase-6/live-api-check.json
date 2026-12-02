@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-01T15:33:11.684766+00:00",
+  "endpoint": "https://tarsasest-kozos-kviz.turcsi.chatgpt.site/api/catalog",
+  "method": "GET",
+  "origin": "https://jtdevzero.github.io",
+  "httpStatus": 403,
+  "body": "error code: 1010",
+  "scope": "Automatikus urllib HTTP-kérés; nem fizikai telefonos vagy felhasználói böngészős teszt. Nem bizonyítja, hogy minden böngészőből elérhetetlen.",
+  "productionModified": false
+}

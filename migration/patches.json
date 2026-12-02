@@ -22,5 +22,23 @@
     "reason": "A téves SVG-hibajegy visszavonása a QA-nyilvántartásban.",
     "before": "950b46df96aa2edd3e86c69f6818eef633371c4e37614a38c97b9d53f0dfff42",
     "after": "c27652d27563a4c40095cfdae1590767597b3c68dc1b2fe8773af929ea0a05b8"
+  },
+  {
+    "path": "tarsas/kozos-kviz/worker.js",
+    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás.",
+    "before": "331e52347b8e1608eaaced232b1058818b16c9514ce53c054066d96445eacc49",
+    "after": "74220d62abf4fa7d65d53cc2d4688185781a9381c4941520c0af6feda90de767"
+  },
+  {
+    "path": "tarsas/kozos-kviz/managed/stage.mjs",
+    "reason": "6. fázis: a staging provenance az önálló, ténylegesen használt jtdevzero/tarsasest forrást nevezze meg.",
+    "before": "3546c1757a3f8d0354abf65c12e512654d5da22b9c33ea29dff564d1e90c59d7",
+    "after": "2d54a772d8a667bbf3a6ca71dcfdaee57881f1c80de794d28657a243e3a9cff0"
+  },
+  {
+    "path": "tarsas/kozos-kviz/managed/README.md",
+    "reason": "6. fázis: önálló főforrás, natív polling és képességjelzett, még nem telepített backendbővítés dokumentálása.",
+    "before": "77feb27d2a587148f3dd6a2a319484fcb776fc1f80f9dc361a73fda35d07b5e5",
+    "after": "e00b53a4a8e2a7cf2b24695255c38edd5d1f4ff514d41bff9d39cb697b5035b7"
   }
 ]

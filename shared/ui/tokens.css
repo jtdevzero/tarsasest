@@ -1,4 +1,4 @@
-/* Tervezési tokenek. A futó alkalmazások még nem importálják. */
+/* A közös alkalmazás és a natív játékképernyők megosztott tokenjei. */
 :root {
   color-scheme: light;
   --canvas:#f5efe5; --surface:#fffaf2; --surface-alt:#eae2f6;
