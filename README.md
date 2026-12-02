@@ -19,6 +19,8 @@ A Társasest és Páros est külön fejleszthető, magyar nyelvű játékklubja.
 
 **Az átállás még nem teljes:** a további páros csomagok és kártyajelölések a megőrzött teljes alkalmazásban érhetők el. A többtelefonos kvíz továbbra is az eredeti online adaptert és szervert használja; új backend nincs telepítve. Az új repo CI- és publikálási státuszát a fázisnyilvántartás rögzíti. Lásd az [5. fázis nyilvántartását](docs/phase-5/ROADMAP.md).
 
+Az új online kliens forrása a 6. fázisban elkészült: közvetlen kódos csatlakozás, avatarok, lobby, telefonos kérdés/ranglista és képességjelzett TV-szerep. A meglévő éles backend új funkciói még nem telepítettek. A régi API-n a TV-adapter megmarad; az elérést ténylegesen ellenőrizni kell. [6. fázis állapota és kiadási terv](docs/phase-6/ROADMAP.md).
+
 ## Futtatás
 
 Node.js 24 és Python 3 szükséges. A két meglévő devfüggőség Playwright 1.63.0 és axe-core 4.10.2; új runtime-csomag nincs.
@@ -50,6 +52,7 @@ npm run test:hp
 npm run test:paros
 npm run test:browser
 npm run test:native
+npm run test:online
 npm run test:performance
 TARSAS_TEST_ORIGIN=http://127.0.0.1:3000 node tarsas/tests/visual-feedback-flow.cjs
 ```

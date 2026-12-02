@@ -27,7 +27,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       return json({ status: 'ok', storage: 'ready' });
     } catch { return fail('Az adatbázis nem érhető el.', 503); }
   }
-  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
+  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
   if (!['GET', 'POST'].includes(method)) return fail('Nem támogatott kérés.', 405);
   if (method === 'POST' && Number(request.headers.get('content-length') || 0) > 4096)
     return fail('A kérés túl nagy.', 413);
@@ -50,6 +50,11 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       const pack = Number.isInteger(payload.pack) && PACKS[payload.pack] ? payload.pack : 0;
       let order;try{order=payload.source==='bank'?bankRound(payload):questionsForPack(pack);}catch(error){return fail(error.message);}
       if(payload.source!=='bank'&&payload.timeLimit!==undefined){try{order={version:2,source:'legacy',scoring:'time1000',durationMs:timeLimitMs(payload.timeLimit),kind:PACKS[pack]?.adult?'poll':'quiz',refs:order,title:PACKS[pack].title};}catch(error){return fail(error.message);}}
+      if(payload.hostRole!==undefined&&!['player','display'].includes(payload.hostRole))return fail('Érvénytelen házigazdai szerep.');
+      if(payload.hostRole==='display'){
+        if(payload.mode!=='stage'||Array.isArray(order))return fail('A kijelzőszerep közös képernyős, új pontozású szobához választható.');
+        order={...order,displayHostId:playerId};
+      }
       if(payload.source!=='bank'&&PACKS[pack]?.adult&&payload.adultConfirmed!==true)return fail('A 18+ módhoz önkéntes nagykorú részvétel szükséges.');
       for (let attempts = 0; attempts < 4; attempts++) {
         const roomCode = code();
@@ -71,16 +76,22 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if (!room) return fail('Nincs ilyen szoba.', 404);
       if (now - room.created_at >= ROOM_LIFETIME) return fail('Ez a szoba lejárt. Indítsatok újat!', 410);
       const spec=JSON.parse(room.question_order);
+      if(Object.hasOwn(spec,'closedAt'))return fail('A házigazda lezárta ezt a szobát.',410);
+      const displayId=spec.displayHostId||'';
       if((spec.kind==='poll'||Array.isArray(spec)&&PACKS[room.pack]?.adult)&&payload.adultConfirmed!==true)return fail('A 18+ szobához minden játékos önkéntes nagykorú részvétele szükséges.');
       if (room.status !== 'lobby') return fail('A játék már elkezdődött.', 409);
-      const count = await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=?').bind(roomCode).first();
+      const count = displayId?await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).first():await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=?').bind(roomCode).first();
       if (count.n >= 24) return fail('A szoba megtelt.', 409);
-      const existing = await env.DB.prepare('SELECT id FROM players WHERE room_code=? AND name=? COLLATE NOCASE').bind(roomCode, name).first();
+      const existing = displayId?await env.DB.prepare('SELECT id FROM players WHERE room_code=? AND name=? COLLATE NOCASE AND id<>?').bind(roomCode,name,displayId).first():await env.DB.prepare('SELECT id FROM players WHERE room_code=? AND name=? COLLATE NOCASE').bind(roomCode, name).first();
       if (existing) return fail('Ez a név már foglalt ebben a szobában.', 409);
       const playerToken = token();
       // Recheck capacity and duplicate names inside the write itself: two joins may
       // have passed the optimistic checks above at the same time.
-      const inserted = await env.DB.prepare(`INSERT INTO players(id,room_code,name,token,joined_at,avatar)
+      const inserted = displayId?await env.DB.prepare(`INSERT INTO players(id,room_code,name,token,joined_at,avatar)
+        SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM rooms WHERE code=? AND status='lobby' AND created_at > ?)
+        AND (SELECT COUNT(*) FROM players WHERE room_code=? AND id<>?) < 24
+        AND NOT EXISTS (SELECT 1 FROM players WHERE room_code=? AND name=? COLLATE NOCASE AND id<>?)`)
+        .bind(token(),roomCode,name,playerToken,now,avatar(payload.avatar),roomCode,now-ROOM_LIFETIME,roomCode,displayId,roomCode,name,displayId).run():await env.DB.prepare(`INSERT INTO players(id,room_code,name,token,joined_at,avatar)
         SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM rooms WHERE code=? AND status='lobby' AND created_at > ?)
         AND (SELECT COUNT(*) FROM players WHERE room_code=?) < 24
         AND NOT EXISTS (SELECT 1 FROM players WHERE room_code=? AND name=? COLLATE NOCASE)`)
@@ -88,7 +99,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if (inserted.meta?.changes === 0 || inserted.changes === 0) return fail('A szoba megtelt, a név foglalt, vagy a játék már elkezdődött.', 409);
       return json({ code: roomCode, token: playerToken });
     }
-    const match = path.match(/^\/rooms\/([A-HJ-NP-Z2-9]{6})(?:\/(start|answer|reveal|next))?$/);
+    const match = path.match(/^\/rooms\/([A-HJ-NP-Z2-9]{6})(?:\/(start|answer|reveal|next|close))?$/);
     if (!match) return fail('Ismeretlen végpont.', 404);
     const [, roomCode, action] = match;
     const room = await env.DB.prepare('SELECT * FROM rooms WHERE code=?').bind(roomCode).first();
@@ -99,6 +110,20 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     if (!player) return fail('Érvénytelen játékosazonosító.', 401);
     const host = request.headers.get('x-host-token') === room.host_token;
     const spec=JSON.parse(room.question_order),modern=!Array.isArray(spec)&&spec.version===2;
+    if(action==='close'){
+      if(method!=='POST')return fail('A művelethez POST szükséges.',405);
+      if(!host)return fail('Csak a házigazda zárhatja le a szobát.',403);
+      if(Object.hasOwn(spec,'closedAt'))return json({closed:true});
+      // A lezárás nem töröl játékost, választ vagy pontot; a régi kliens 410-et kap.
+      const closedSpec=modern?{...spec,closedAt:now}:{version:2,source:'legacy',refs:spec,closedAt:now};
+      const changed=await env.DB.prepare("UPDATE rooms SET status='finished',question_order=? WHERE code=? AND host_token=? AND question_order=?")
+        .bind(JSON.stringify(closedSpec),roomCode,room.host_token,room.question_order).run();
+      if(changed.meta?.changes===0||changed.changes===0)return fail('A szoba közben megváltozott. Próbáld újra!',409);
+      return json({closed:true});
+    }
+    if(Object.hasOwn(spec,'closedAt'))return fail('A házigazda lezárta ezt a szobát.',410);
+    const displayId=modern?spec.displayHostId||'':'';
+
     const order=modern?spec.refs:spec;
     if(!Array.isArray(order)||!order.length)return fail('A szoba kérdéssorrendje sérült.',503);
     const resolve=ref=>typeof ref==='string'?bankQuestion(ref):QUESTIONS[ref];
@@ -112,6 +137,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     if (action) {
       if (method !== 'POST') return fail('A művelethez POST szükséges.', 405);
       if (action === 'answer') {
+        if(displayId===player.id)return fail('A közös kijelző nem válaszoló játékos.',403);
         if (room.status !== 'question' || expired) return fail('Ez a kör már lezárult.', 409);
         if((modern||env.REQUIRE_ROUND_MATCH||payload.round!==undefined)&&payload.round!==room.round)return fail('Ez már egy másik kérdés. Frissítsd a kört!',409);
         const choice=isVote&&payload.choice===null?-1:payload.choice;
@@ -133,6 +159,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       } else {
         if (!host) return fail('Csak a házigazda vezérelheti a játékot.', 403);
         if(action!=='start'&&(modern||env.REQUIRE_ROUND_MATCH||payload.round!==undefined)&&payload.round!==room.round)return fail('A kör közben megváltozott. Frissítsd a játékot!',409);
+        if(action==='start'&&displayId){const count=await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).first();if(!count.n)return fail('Várjatok legalább egy válaszoló játékosra.',409);}
         if (action === 'start' && room.status === 'lobby') await env.DB.prepare("UPDATE rooms SET status='question',round_started=? WHERE code=? AND status='lobby'").bind(now, roomCode).run();
         else if (action === 'reveal' && room.status === 'question') {
           // A delayed reveal must never close a newer question that started
@@ -146,11 +173,12 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
         else return fail('Ez a művelet most nem végezhető el.', 409);
       }
     } else if (method !== 'GET') return fail('A művelet nem támogatott.', 405);
-    const updated = await env.DB.prepare('SELECT status,round,round_started,mode FROM rooms WHERE code=?').bind(roomCode).first();
+    const updated = await env.DB.prepare('SELECT status,round,round_started,mode,question_order FROM rooms WHERE code=?').bind(roomCode).first();
+    if(Object.hasOwn(JSON.parse(updated.question_order),'closedAt'))return fail('A házigazda lezárta ezt a szobát.',410);
     const players = (await env.DB.prepare('SELECT id,name,avatar FROM players WHERE room_code=? ORDER BY joined_at,id').bind(roomCode).all()).results;
     const answers = (await env.DB.prepare('SELECT player_id,round,choice,answered_at,round_started FROM answers WHERE room_code=?').bind(roomCode).all()).results;
     const revealed = updated.status === 'reveal' || updated.status === 'finished';
-    const leaderboard = players.map(p => {
+    const leaderboard = players.filter(p=>p.id!==displayId).map(p => {
       const score = answers.reduce((sum, a) => {
         if (a.player_id !== p.id || a.round>updated.round || (a.round === updated.round && !revealed)) return sum;
         const question = resolve(order[a.round]);
@@ -165,6 +193,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     const result = { code: roomCode, mode: updated.mode, status: updated.status, round: updated.round, total: order.length,
       durationMs:duration,maxPoints:timed?1000:150,scoring:timed?'time1000':'legacy',
       deadline: duration?updated.round_started + duration:0, serverTime: now, host, you: player.id,
+      role:displayId===player.id?'display':'player',features:{displayHost:true,closeRoom:true},
       revision:updated.round*4+({lobby:0,question:1,reveal:2,finished:3}[updated.status]||0),vote:!!current.adult,adult:isAdult,
       pack: modern?spec.title:PACKS[room.pack]?.title || PACKS[0].title,
       players: leaderboard.map(({ name, avatar, score, id }) => ({ name, avatar, score, isYou: id === player.id })),
