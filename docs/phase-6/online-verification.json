@@ -9,6 +9,7 @@
     "Teljes 8 kérdéses telefonos parti;  minden kliens ugyanazt a szerver-ranglistát mutatja",
     "18+ szavazás: külön vendégbeleegyezés, űrlapmegőrzés hiba után, passz és anonim összesítés, óra/pontmentes mód",
     "Képes online kör: aránytartó portré, megfelelő payload és működő indítás",
+    "Elveszett válasz-visszajelzés: elavult GET sem oldja fel a zárolást, egyeztetés alatt nincs új beküldés, szerveren egyszeri rögzítés, nincs hamis sajátválasz-jelölés",
     "Régi API-n a TV-adapter megmarad, új kijelzőszerep nem aktiválódik képességjelzés nélkül"
   ],
   "errors": [],
@@ -18,11 +19,11 @@
     "bootstrap.js": "5285efd32838775f44fca4c5873a249887cfd418f4fdc52a2519b43fc3f786cf",
     "index.html": "417da4b9e2237d75635739df7566910c9f558f9f61077ff74085f5813b24085f",
     "shared/core/room-client.mjs": "d72b508a40e3d95d836a4ae07dfac5df9befc89168f9d81a8060b15e80a7c299",
-    "shared/runtime/online-quiz.mjs": "ee824fe1925114b7ae90d9fb2b0a1bfb587ed4e5d5fa4d80852c3e77fc3ae6bb",
+    "shared/runtime/online-quiz.mjs": "564ab5bf8428a5d79d631790706245d5564dd4e8a6a2a26a303c0aadf80648ba",
     "shared/ui/room.css": "a928068ff91a0c61ae96eee6ad3a101d86ff32befd69862a78989c365d8c4461",
     "tarsas/kozos-kviz/worker.js": "74220d62abf4fa7d65d53cc2d4688185781a9381c4941520c0af6feda90de767",
     "tarsas/kozos-kviz/managed/stage.mjs": "2d54a772d8a667bbf3a6ca71dcfdaee57881f1c80de794d28657a243e3a9cff0",
-    "tests/framework/online-browser.cjs": "51435eec4ba0847e5dda2c12025bbfb0a970b6bdfc301b1b847fef2b555b4455"
+    "tests/framework/online-browser.cjs": "c7aa58c3b594b5385e978631c69d63a1e4dfa7dd0f835cc9875340c091ff4f2d"
   },
-  "verificationNote": "Az online böngészős futás után kizárólag két aggregált szavazatszám HTML-escape-je változott. A teljes végleges forrást a PR-CI ismét ellenőrzi."
+  "verificationNote": "A végleges online klienssel futtatott helyi teszt; fókuszmegőrzés és elveszett POST-visszajelzés mellett későn érkező, POST előtti GET regressziójával. A távoli CI eredményét külön a GitHub Checks igazolja."
 }

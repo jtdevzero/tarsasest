@@ -6,7 +6,7 @@
 |---|---|
 | `npm test` | 35 sikeres, 0 hiba, 0 kihagyott; mag, build, 2/5/8-as szerver, auth/lezárási verseny, valódi csomagolt Worker |
 | `npm run test:legacy` | 28 Társasest + 6 új játék + 69 Activity18 + 45 kvízteszt sikeres |
-| `npm run test:online` | 64 online elrendezési eset, 16 axe-vizsgálat, 8 funkcionális folyamatcsoport, 0 JS-hiba |
+| `npm run test:online` | 64 online elrendezési eset, 16 axe-vizsgálat, 9 funkcionális folyamatcsoport, 0 JS-hiba |
 | `npm run test:browser` | 112 közös felületi elrendezés, 28 axe-vizsgálat, navigáció/név/téma/import sikeres |
 | `npm run test:native` | Korábbi helyi kvíz/páros kör: 176 elrendezés, 44 axe-vizsgálat, 0 JS-hiba |
 | `npm run test:performance` | 6 hideg Chromium-minta, minden CLS 0,1 alatt; közvetlen sötét játékindítás ellenőrzött |
@@ -20,6 +20,7 @@ A távoli CI az összes fenti ellenőrzést és a teljes megőrzött Páros est/
 - Közvetlen kezdőlapi csatlakozás a `#join-online` kódmezőre, újratöltés után is.
 - 2, 5 és 8 válaszoló saját kontextusban, külön nem versenyző TV-vel: minden válasz ugyanabban a sorrendben látszik, a kijelző kimarad a ranglistából, nem válaszolhat és nem foglal játékoshelyet.
 - Egyidejű válaszok, egyszeri rögzítés, szerveroldali felfedés/pontozás, tiltott nem-host műveletek, lejárt/régi körre adott válasz elutasítása.
+- Más játékos válaszszáma nem cseréli le a válaszgomb DOM-csomópontját és nem veszi el a billentyűzetfókuszt. Elveszett POST-visszajelzésnél új beküldés előtt GET-egyeztetés történik; egy korábban indult, későn beérkező GET sem oldhatja fel ezt a zárolást. A teszt szerveroldalon pontosan egy választ talál.
 - Házigazda reload és hálózatvesztés/visszacsatlakozás, azonos szoba és belépő megőrzésével.
 - Teljes 8 kérdéses telefonos parti; minden kliens azonos szerver-ranglistát mutat. A `finished` állapot `round=total` konvenciójának korábban kimaradt kezelését regressziós teszt rögzíti.
 - Hosszú, 24 karakteres név lobbyban és eredményben 320 px-en is tördelődik.

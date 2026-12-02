@@ -9,7 +9,7 @@ Az 5. fázis helyi játékai és a dokumentumadapterek megmaradnak. Az új klien
 | R6-03 | P0 | Kijelző nem válaszol, nem pontozódik, nem foglal helyet; TV-n mind a négy válasz látszik | Tesztelt | `worker.js`, 2/5/8-as szerver- és böngészős menet | Új backend szükséges |
 | R6-04 | P0 | Csak hiteles házigazda zárhat le; adatmegőrzés, idempotencia, késői válasz/körváltás elutasítása | Tesztelt | `room-server.test.mjs`, Worker `close` végpont | Új backend szükséges |
 | R6-05 | P0 | Régi API mellett nincs hamis kijelzőígéret; régi TV-adapter, szerepek, régi szobák megmaradnak | Tesztelt | Képességjelzés és változatlan régi 45 kvízteszt | Visszafelé kompatibilis |
-| R6-06 | P0 | Reload, hálózatvesztés, host visszatérés, dupla/lejárt válasz, elavult state-védelem | Tesztelt | Külön Chromium-tárak + valódi helyi HTTP/SQLite | Emuláció, nem fizikai készülék |
+| R6-06 | P0 | Reload, hálózatvesztés, host visszatérés, dupla/lejárt válasz, elavult state-védelem, fókuszmegőrzés és bizonytalan beküldés egyeztetése | Tesztelt | Külön Chromium-tárak + valódi helyi HTTP/SQLite | Emuláció, nem fizikai készülék |
 | R6-07 | P0 | Meglévő Site és DB-identitás, helyes újrepo-provenance, működő csomagolt Worker | Tesztelt | `room-package.test.mjs`, `managed/stage.mjs` | Szintetikus csomagteszt; nem deploy |
 | R6-08 | P1 | Kezdőlapi kódos csatlakozás egy lépésben, két téma, 7 szélesség + fekvő nézet, 44 px avatarcél | Tesztelt | `#join-online`, 64 online elrendezés, 16 axe-vizsgálat | Fizikai Safari még nincs |
 | R6-09 | P0 | Új frontend Pages-kiadás és valós URL-ellenőrzés | Blokkolt | GitHub Pages admin API 403; tulajdonosi Source: GitHub Actions beállítás | Nincs igazolt új éles URL |
@@ -30,3 +30,7 @@ A commit/PR és távoli CI eredménye a kiadási bejegyzésben és a GitHub Chec
 ## Tartalom és grafika
 
 A meglévő 5000 rekordos bank és 8 kép változatlan. A 12 korábban elkészült karaktert használjuk, új képgenerálás nélkül; az atlasz 1152×864, 4×3 négyzetes cella, torzítás nélkül. Az aktív TV/telefon képernyő a közös élénk A–D rendszert és Figtree betűt használja.
+
+## Forráskiadási nyilvántartás
+
+PR: https://github.com/jtdevzero/tarsasest/pull/5 . Első jelölt: `e38e81da72367581be25f29b9eaa9ba0a7e31fd0`, sikeres CI: https://github.com/jtdevzero/tarsasest/actions/runs/46871379496 . Az utána beépített fókusz- és bizonytalan válaszbeküldési javítás 35 magteszten és 64 elrendezési / 16 axe / 9 online folyamatcsoporton helyben sikeres; a végleges PR-fej CI-je a Checks alatt ellenőrizendő. Forrásmerge önmagában nem éles telepítés.
