@@ -31,15 +31,15 @@
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",
-    "reason": "6. fázis: a staging provenance az önálló, ténylegesen használt jtdevzero/tarsasest forrást nevezze meg.",
+    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal.",
     "before": "3546c1757a3f8d0354abf65c12e512654d5da22b9c33ea29dff564d1e90c59d7",
-    "after": "2d54a772d8a667bbf3a6ca71dcfdaee57881f1c80de794d28657a243e3a9cff0"
+    "after": "5967a9e0c7bd34f778b778833c8dfbbc9157f9476fff9c3134ffcb92b07d9921"
   },
   {
     "path": "tarsas/kozos-kviz/managed/README.md",
     "reason": "6. fázis: önálló főforrás, natív polling és képességjelzett, még nem telepített backendbővítés dokumentálása.",
     "before": "77feb27d2a587148f3dd6a2a319484fcb776fc1f80f9dc361a73fda35d07b5e5",
-    "after": "e00b53a4a8e2a7cf2b24695255c38edd5d1f4ff514d41bff9d39cb697b5035b7"
+    "after": "f60b1fff1c11b3da4b5e7d775bc461f913ef1da81badf3ecc6c3fb3cc450c77b"
   },
   {
     "path": "paros/index.html",
@@ -106,5 +106,11 @@
     "before": "f17f13860f0c9684bafff955ee6c5f417768ea1f965599fcf6f0da6ee2c80695",
     "reason": "7–12. fázis: játéktípusonként elkülönített kategória-metaadat; régi kliensek mezői változatlanok.",
     "after": "8017a9f1d97bbb9e446d1d323d32f8b41c6fa94a6f44b7ecd3fc1f6581c83d23"
+  },
+  {
+    "path": "tarsas/kozos-kviz/managed/bundle.mjs",
+    "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
+    "reason": "12. fázis: ugyanazon Site /club/ frontend-csomagja; könyvtárindex, SVG/font/manifest MIME, régi gyökér és API megőrzése.",
+    "after": "6bba938f7e5d36c45eafc49616cf2969e2a83ce62e048909f0c418c7dc66283b"
   }
 ]

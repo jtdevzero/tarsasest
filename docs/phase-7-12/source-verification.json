@@ -1,15 +1,21 @@
 {
   "sourceSha256": {
-    "index.html": "b1144525298728a348e4b2533ff979fe5a7e5f0db719311c6156e112eb47d923",
-    "app.mjs": "b529f7d45f43daa3b23bd06d198ff4011b3ca42a00f8358d25a6720183e7f09c",
-    "scripts/build.py": "37cb6406c7092d1b98f0e8d0aa36450be91852b9324821a5216112bc8fce85fe",
+    "index.html": "8b94eb31dd83858473f56b3dab68b5ee55bedd6ea5259d953dec7ffc8d51b2a9",
+    "app.mjs": "11ab66e7b57fea7ee0da330d103be0f8116a6070e00ae6d5f3c72fde4f745105",
+    "scripts/build.py": "5fd621b0fbb0be0fb163c4dd3c04abc5703487232b7eef6a3cf9ed8822e9cd74",
     "shared/runtime/local-quiz.mjs": "24e54f933bcf5c159c40a2158c43b4ebce840fc6e6e2ab56cedf9e5e105afa4c",
     "shared/runtime/online-quiz.mjs": "fd461e705b8c1f4f17833f90a894ae7fe631b7e47f5a5149415f8913a74981ba",
     "tarsas/theme.css": "58ca0a049521b65e5f1fcd410cf0ff06e9f95d4c115bb33562b4b74daf5cbd25",
     "paros/theme.css": "cdd4be9fb220eadec850852535c66492133104af4042650a9f14537fe50f3e19",
     "tarsas/arcade/app.mjs": "85a533f0d4bf0ffe4ae69a07f90e8b9c61112dda823092f6e44e332891ffe7e1",
     "tarsas/kozos-kviz/question-copy.mjs": "f458b58ed5c30353613ba13ed839c8891aae1d7906e4741922c7bfa840836b25",
-    "tarsas/kozos-kviz/room-bank.mjs": "8017a9f1d97bbb9e446d1d323d32f8b41c6fa94a6f44b7ecd3fc1f6581c83d23"
+    "tarsas/kozos-kviz/room-bank.mjs": "8017a9f1d97bbb9e446d1d323d32f8b41c6fa94a6f44b7ecd3fc1f6581c83d23",
+    "manifest.webmanifest": "3a13155c02e3a9220cc4c8130c3273263aa13563de5641582a469eb788dd45ca",
+    "bootstrap.js": "8b0d16d430175dc3bcbd3375648685c7b8833fbdb41babe237f1d53ad86d2b6b",
+    "shared/core/theme.mjs": "e549c9bc7dcbbe0a85b46aece4bde0a8152e5c0c7363c3a13f20699fcb77e9a3",
+    "shared/runtime/ui.mjs": "12317bd38d25c44cfcba6cda35b1de91cba8f2dcbdb651da0ce4e52c44e9d28c",
+    "tarsas/kozos-kviz/managed/stage.mjs": "5967a9e0c7bd34f778b778833c8dfbbc9157f9476fff9c3134ffcb92b07d9921",
+    "tarsas/kozos-kviz/managed/bundle.mjs": "6bba938f7e5d36c45eafc49616cf2969e2a83ce62e048909f0c418c7dc66283b"
   },
   "localVerification": {
     "corePassed": 39,

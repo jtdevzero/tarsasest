@@ -1,7 +1,8 @@
+import {updateThemeColor} from '../core/theme.mjs';
 export const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const button=(label,action,kind='primary',attrs='')=>`<button type="button" class="${kind}" data-action="${action}" ${attrs}>${esc(label)}</button>`;
 export const header=(title)=>`<header class="game-head"><strong>${esc(title)}</strong><div class="row">${button('◐','theme','secondary','aria-label="Világos és sötét nézet váltása"')}${button('Kilépés','exit','secondary')}</div></header>`;
-export function toggleTheme(){const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('tarsas.theme.v1',next);}catch{}}
+export function toggleTheme(){const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;updateThemeColor();try{localStorage.setItem('tarsas.theme.v1',next);}catch{}}
 export function exitDialog(root,{title,description,confirm='Kilépés',onConfirm}){
   const dialog=document.createElement('dialog');dialog.className='game-dialog';dialog.setAttribute('aria-labelledby','game-exit-title');dialog.innerHTML=`<h2 id="game-exit-title">${esc(title)}</h2><p>${esc(description)}</p><div class="stack">${button('Maradok','stay')}${button(confirm,'leave','secondary')}</div>`;
   dialog.addEventListener('click',event=>{const action=event.target.closest('[data-action]')?.dataset.action;if(action==='stay'){dialog.close();dialog.remove();}if(action==='leave'){dialog.close();dialog.remove();onConfirm();}});

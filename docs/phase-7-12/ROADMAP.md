@@ -6,6 +6,7 @@ A felhasználó 2026-12-02-án jóváhagyta az összes hátralévő lépést, a 
 |---|---|---|---|---|---|
 | R7-01 | P0 | Ugyanazon Site és DB, TV/lezárási képesség, régi szobák kompatibilitása | Élesben ellenőrzött | v11, `aabc95563e82c5929db07dfab3d1406760b73cb8`; health/catalog, 2/5/8 token és valódi kétböngészős menet | Publikált a meglévő címen |
 | R7-02 | P0 | Új frontend Pages, pontos sikeres main kiadása, élő URL/cache/útvonal-ellenőrzés | Blokkolt | Pages olvasó API 404, létrehozás korábbi 403; tulajdonosi Source: GitHub Actions kell | Még nincs új Pages-kiadás |
+| R7-03 | P0 | A teljes új frontend ugyanazon public Site `/club/` útvonalán, régi gyökér/API megőrzésével | Tesztelt | Hash-ellenőrzött build, csomagolt HTML/JS/SVG/font, tiltott forrásútvonal 404 | A sikeres main után kiadandó |
 | R8-01 | P1 | 34 megőrzött játék belépője, közös klub-visszalépés, nincs globális runtime-keverés | Tesztelt | `legacy-navigation.mjs`, buildadapter; 544 elrendezés | Új frontend kiadására vár |
 | R8-02 | P2 | 5 másodperces valódi kör/pont; Arcade háromdobásos kosár, érintés és billentyűzet, helyes ranglista | Tesztelt | `arcade/{app,logic}.mjs`, `basket.css`; pontozás és végigjátszási regresszió | Új frontend kiadására vár |
 | R9-01 | P1 | Valódi világos/sötét Páros est, közös paletta, fotókontraszt, reduced-motion | Tesztelt | `paros/theme.css`, `tarsas/theme.css`; 60 Páros est + 48 családi képernyő axe | Új frontend kiadására vár |
@@ -20,3 +21,5 @@ A felhasználó 2026-12-02-án jóváhagyta az összes hátralévő lépést, a 
 | R12-02 | P5 | Magyar átadási riport, build/Git-csomag és hash-ek, ismert korlátok | Folyamatban | `QA.md`, `DESIGN_SYSTEM.md`, végső átadási csomag | Nem helyettesíti az éles ellenőrzést |
 
 A státuszok nem jelentik az összes régi játék natív újraírását: a megőrzött dokumentumadapter tudatos, működő integráció. A 544 elrendezés a belépő/beállító képernyőket fedi; a játékszabályokat és privát folyamatokat külön tesztek vizsgálják. Külső tényellenőrzés és fizikai QA nélkül nem állítunk teljes termékelfogadást.
+
+A Pages-adminisztrációt nem kerüljük meg: az új frontend elérhetővé tételéhez a felhasználó által jóváhagyott meglévő Sites-kiadási hozzáférést használjuk. A `/club/` útvonal ugyanannak a GitHub-forrásnak hash-ellenőrzött buildje; nem második kódbázis és nem új Site. Kiadás után a tényleges státuszt a PR/kiadási bejegyzés és az átadási manifest rögzíti.

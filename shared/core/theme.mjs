@@ -1,0 +1,1 @@
+export function updateThemeColor(){const meta=document.querySelector('meta[name="theme-color"]');if(!meta)return;const color=getComputedStyle(document.querySelector('#shell')||document.documentElement).getPropertyValue('--canvas').trim();if(/^#[\da-f]{6}$/i.test(color))meta.content=color;}

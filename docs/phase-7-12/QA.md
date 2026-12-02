@@ -25,3 +25,9 @@ Két elkülönített Chromium-kontextus a ténylegesen közzétett Site-felület
 ## Nyitott elfogadási pontok
 
 Pages tulajdonosi aktiválás és tényleges frontend-kiadás/URL/cache visszaellenőrzés. A végleges tartalmi metadata backendkiadása a sikeres main után. Fizikai iPhone/Android/Safari/VoiceOver/TalkBack/TV és valós készülékes 2/5/8-as próba nincs. INP és valós mobilos Web Vitals nincs. A bank teljes külső tény-/nyelvi lektorálása nincs. Az axe nem WCAG-tanúsítvány.
+
+## Nyilvános frontend a meglévő Site-on
+
+A hash-ellenőrzött `/club/` build ugyanazon backend Worker statikus csomagjába kerül. A régi `/` kvíz, az `/api/` és a DB/journal megmarad. A csomagteszt HTML-, JS-, SVG- és WOFF2-választ, prefix átirányítást és tiltott forrásútvonal 404-et ellenőriz; a gzip méret 10 MiB alatt kell legyen. A forrás csak a pontos pusholt Site-commitból csomagolható/menthető. Az új native gyökér scope-hoz kötött webmanifesttel, meglévő ikonokkal és témához igazodó böngészőszínnel telepíthető; a meglévő PWA-k saját scope-ja megmarad. A tényleges éles eredmény a kiadási bejegyzésben szerepel.
+
+A helyi teljes klubcsomag mért mérete ~15,34 MB Worker-forrás, ~7,45 MB gzip. Ez a kiszolgáló telepítési csomagja, nem a böngészőnek egyben letöltött JavaScript; a látogató az egyes szükséges HTML/JS/kép/font erőforrásokat kéri. A helyi, lassítás nélküli hat hideg minta LCP-je 100–220 ms, CLS-e 0,00074–0,00166; nem éles telefonos mérés, INP nincs.

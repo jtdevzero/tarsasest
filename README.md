@@ -17,7 +17,7 @@ A Társasest és Páros est külön fejleszthető, magyar nyelvű játékklubja.
 - Két páros alapjáték 48–48 forráshű lappal: fokozatos beszélgetés és két teljes titkos válaszblokk. Privát válasz/eredmény csak RAM, háttérbe lépéskor letakarva.
 - Verziózott, scope-hoz kötött natív offline-csomag. Az aktív lapot frissítés nem tölti újra. A teljes letöltésről külön állapotjelzés tájékoztat.
 
-**Aktuális kiadási állapot:** az önálló frontend forrása tesztelt; az új Pages-cél tulajdonosi aktiválásra vár. A meglévő kvízbackend 11-es verziója publikált és tényleges API-/kétböngészős próbán sikeres. Nem versenyző TV-szerep és jogosult szobalezárás működik. A mostani végső tartalmi metadata külön következő kiadásban kerül élesbe. [7–12. fázis és nyitott elfogadási pontok](docs/phase-7-12/ROADMAP.md).
+**Aktuális kiadási állapot:** az önálló frontend forrása tesztelt; az új Pages-cél tulajdonosi aktiválásra vár. A meglévő public Site `/club/` útvonalára ugyanennek a forrásnak a teljes buildje kiadható; aktuális státusz a kiadási bejegyzésben. A meglévő kvízbackend 11-es verziója publikált és tényleges API-/kétböngészős próbán sikeres. Nem versenyző TV-szerep és jogosult szobalezárás működik. A mostani végső tartalmi metadata külön következő kiadásban kerül élesbe. [7–12. fázis és nyitott elfogadási pontok](docs/phase-7-12/ROADMAP.md).
 
 A két páros alapjáték natív; a további csomagok és játékok teljes dokumentumadapterben, eredeti logikájukkal maradnak. Közös klub-visszalépés, valódi világos/sötét téma és 34 belépő 544 elrendezési esete ellenőrzött. A Mini Arcade négy minijátékot, köztük háromdobásos kosárkihívást tartalmaz. A kérdésbank 173 hiányzó nehézsége besorolt; a nyers bank változatlan. Fizikai készülékes QA és teljes külső tényellenőrzés még nincs.
 
