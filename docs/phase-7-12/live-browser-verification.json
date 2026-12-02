@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-02T12:29:35.903Z",
+  "physicalDevices": false,
+  "origin": "https://tarsasest-kozos-kviz.turcsi.chatgpt.site",
+  "flows": [
+    "Valódi éles UI: host, vendég, négy válasz, beküldés, felfedés; saját QA-szoba lezárva"
+  ],
+  "result": "passed"
+}

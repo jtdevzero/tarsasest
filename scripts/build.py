@@ -14,7 +14,7 @@ if out == ROOT or out in ROOT.parents or (out.exists() and not (out / '.tarsases
 out.parent.mkdir(parents=True, exist_ok=True)
 stage = pathlib.Path(tempfile.mkdtemp(prefix='.tarsasest-build-', dir=out.parent))
 extensions = {'.html', '.css', '.js', '.mjs', '.json', '.svg', '.webp', '.png', '.jpg', '.woff2', '.webmanifest', '.md', '.txt'}
-roots = ['index.html', 'bootstrap.js', 'app.mjs', 'offline.mjs', 'shared', 'tarsas', 'paros', 'assets', 'parliamo/fonts', 'fonts', 'licenses', 'docs/tarsas-development']
+roots = ['index.html', 'manifest.webmanifest', 'bootstrap.js', 'app.mjs', 'offline.mjs', 'shared', 'tarsas', 'paros', 'assets', 'parliamo/fonts', 'fonts', 'licenses', 'docs/tarsas-development']
 try:
     for name in roots:
         source = ROOT / name
@@ -22,7 +22,7 @@ try:
             if not file.is_file() or file.suffix not in extensions:
                 continue
             relative = file.relative_to(ROOT)
-            if any(p in ['tests', 'test', 'node_modules', '.git', 'managed'] for p in relative.parts) or '.test.' in file.name or 'browser' in file.name or file.name in ['worker.js', 'test.mjs']:
+            if any(p in ['tests', 'test', 'node_modules', '.git', 'managed'] for p in relative.parts) or '.test.' in file.name or ('browser' in file.name and file.name != 'bank-browser.mjs') or file.name in ['worker.js', 'test.mjs']:
                 continue
             target = stage / relative
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -30,9 +30,13 @@ try:
             if file.suffix == '.html':
                 back = posixpath.relpath('tarsas', str(relative.parent)).rstrip('/') + '/'
                 data = data.replace(b'https://jtdevzero.github.io/onismeret/tarsas/', back.encode())
+                if str(relative) in ['tarsas/index.html', 'paros/index.html']:
+                    prefix = posixpath.relpath('shared', str(relative.parent))
+                    bridge = f'<link rel="stylesheet" href="{prefix}/ui/legacy.css"><script type="module" src="{prefix}/runtime/legacy-navigation.mjs"></script>'
+                    data = data.replace(b'</head>', bridge.encode() + b'</head>')
             target.write_bytes(data)
     # A natív játékalap zárt statikus függőséghalmaza. Nincs API, token vagy személyes adat.
-    assets = {'index.html', 'bootstrap.js', 'app.mjs', 'offline.mjs'}
+    assets = {'manifest.webmanifest','tarsas/icons/icon-192.png','tarsas/icons/icon-512.png','tarsas/icons/icon-maskable-512.png','index.html', 'bootstrap.js', 'app.mjs', 'offline.mjs'}
     assets.update(str(f.relative_to(stage)) for f in (stage / 'shared').rglob('*') if f.is_file())
     assets.update(str(f.relative_to(stage)) for f in (stage / 'parliamo/fonts').glob('*') if f.is_file())
     catalog = json.loads((stage / 'shared/data/games.json').read_text())

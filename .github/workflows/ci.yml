@@ -35,6 +35,8 @@ jobs:
       - run: npm run test:browser
       - run: npm run test:performance
       - run: npm run test:native
+      - run: npm run test:catalog
+      - run: npm run audit:questions
       - run: npm run test:online
       - name: Kép, hang, rezgési hívás és időalapú pontozás
         env:

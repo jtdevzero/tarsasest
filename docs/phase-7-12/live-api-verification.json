@@ -1,0 +1,101 @@
+{
+  "checkedAt": "2026-12-02T12:09:08.786Z",
+  "origin": "https://tarsasest-kozos-kviz.turcsi.chatgpt.site",
+  "physicalDevices": false,
+  "rooms": [
+    {
+      "mode": "stage",
+      "responders": 2,
+      "duplicateProtected": true,
+      "nonHostDenied": true,
+      "reconnect": true,
+      "scores": [
+        962,
+        960
+      ]
+    },
+    {
+      "mode": "stage",
+      "responders": 5,
+      "duplicateProtected": true,
+      "nonHostDenied": true,
+      "reconnect": true,
+      "scores": [
+        967,
+        966,
+        965,
+        965,
+        961
+      ]
+    },
+    {
+      "mode": "stage",
+      "responders": 8,
+      "duplicateProtected": true,
+      "nonHostDenied": true,
+      "reconnect": true,
+      "scores": [
+        967,
+        965,
+        963,
+        963,
+        963,
+        963,
+        963,
+        963
+      ]
+    },
+    {
+      "mode": "phones",
+      "responders": 2,
+      "duplicateProtected": true,
+      "nonHostDenied": true,
+      "reconnect": true,
+      "scores": [
+        977,
+        977
+      ]
+    },
+    {
+      "mode": "phones",
+      "responders": 5,
+      "duplicateProtected": true,
+      "nonHostDenied": true,
+      "reconnect": true,
+      "scores": [
+        976,
+        976,
+        976,
+        975,
+        975
+      ]
+    },
+    {
+      "mode": "phones",
+      "responders": 8,
+      "duplicateProtected": true,
+      "nonHostDenied": true,
+      "reconnect": true,
+      "scores": [
+        976,
+        976,
+        974,
+        974,
+        973,
+        973,
+        973,
+        972
+      ]
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "storage": "ready",
+    "http": 200
+  },
+  "features": {
+    "displayHost": true,
+    "closeRoom": true
+  },
+  "result": "passed"
+}
