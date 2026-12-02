@@ -111,6 +111,6 @@
     "path": "tarsas/kozos-kviz/managed/bundle.mjs",
     "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
     "reason": "12. fázis: ugyanazon Site /club/ frontend-csomagja; könyvtárindex, SVG/font/manifest MIME, régi gyökér és API megőrzése.",
-    "after": "6bba938f7e5d36c45eafc49616cf2969e2a83ce62e048909f0c418c7dc66283b"
+    "after": "f6a74852dc9fd18dd4387f88882b86cec153590dd5b57f7fbdeb09ce020d1403"
   }
 ]

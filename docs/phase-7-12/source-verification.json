@@ -15,7 +15,7 @@
     "shared/core/theme.mjs": "e549c9bc7dcbbe0a85b46aece4bde0a8152e5c0c7363c3a13f20699fcb77e9a3",
     "shared/runtime/ui.mjs": "12317bd38d25c44cfcba6cda35b1de91cba8f2dcbdb651da0ce4e52c44e9d28c",
     "tarsas/kozos-kviz/managed/stage.mjs": "5967a9e0c7bd34f778b778833c8dfbbc9157f9476fff9c3134ffcb92b07d9921",
-    "tarsas/kozos-kviz/managed/bundle.mjs": "6bba938f7e5d36c45eafc49616cf2969e2a83ce62e048909f0c418c7dc66283b"
+    "tarsas/kozos-kviz/managed/bundle.mjs": "f6a74852dc9fd18dd4387f88882b86cec153590dd5b57f7fbdeb09ce020d1403"
   },
   "localVerification": {
     "corePassed": 39,
