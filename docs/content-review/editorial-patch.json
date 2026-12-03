@@ -1,0 +1,5285 @@
+{
+  "bankSha256": "e58ce95527ebf327e368d6460f63ca24c549ac4b03ac39d8eec6cc3474e04b26",
+  "upstreamLedgerSha256": "b3786ab2d58495f7af21c83e2fad73bd2dda356e59baf2f7f903ec5fae2ed71a",
+  "counts": {
+    "editorialOnly": 194,
+    "sourceCheckedAfterRewrite": 8
+  },
+  "records": [
+    {
+      "id": "q-77bb53fd547a1c5cac71",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „A Simpson család”",
+        "answers": [
+          "Homer Simpson",
+          "Bátor, a gyáva kutya",
+          "Aladár",
+          "Vuk"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „A Simpson család”?",
+        "answers": [
+          "Homer Simpson",
+          "Bátor, a gyáva kutya",
+          "Aladár",
+          "Vuk"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-864ebae79e1efe9454fd",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Homer Simpson”",
+        "answers": [
+          "Bátor, a gyáva kutya",
+          "A Simpson család",
+          "Rick és Morty",
+          "South Park"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Homer Simpson”?",
+        "answers": [
+          "Bátor, a gyáva kutya",
+          "A Simpson család",
+          "Rick és Morty",
+          "South Park"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-8b584a6a11d40dd64885",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Family Guy”",
+        "answers": [
+          "Dexter (kis tudós)",
+          "Peter Griffin",
+          "SpongyaBob",
+          "Samurai Jack"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Family Guy”?",
+        "answers": [
+          "Dexter (kis tudós)",
+          "Peter Griffin",
+          "SpongyaBob",
+          "Samurai Jack"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e2727a65a6f91e999132",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Peter Griffin”",
+        "answers": [
+          "Hupikék törpikék",
+          "Ludas Matyi",
+          "Family Guy",
+          "Rick és Morty"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Peter Griffin”?",
+        "answers": [
+          "Hupikék törpikék",
+          "Ludas Matyi",
+          "Family Guy",
+          "Rick és Morty"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e1c5cfd4ba1efda05841",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „South Park”",
+        "answers": [
+          "Eric Cartman",
+          "Aladár",
+          "Dóra",
+          "Garfield"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „South Park”?",
+        "answers": [
+          "Eric Cartman",
+          "Aladár",
+          "Dóra",
+          "Garfield"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-ac19eb55d5940718891a",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Eric Cartman”",
+        "answers": [
+          "South Park",
+          "Family Guy",
+          "Samurai Jack",
+          "Pom Pom meséi"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Eric Cartman”?",
+        "answers": [
+          "South Park",
+          "Family Guy",
+          "Samurai Jack",
+          "Pom Pom meséi"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-a2605483d1f36b12d50c",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Futurama”",
+        "answers": [
+          "Süsü",
+          "Dóra",
+          "Bender",
+          "Fred Flintstone"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Futurama”?",
+        "answers": [
+          "Süsü",
+          "Dóra",
+          "Bender",
+          "Fred Flintstone"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-98c5698ab99e80e299a2",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Bender”",
+        "answers": [
+          "Futurama",
+          "Scooby-Doo, merre vagy?",
+          "Süsü, a sárkány",
+          "Vuk"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Bender”?",
+        "answers": [
+          "Futurama",
+          "Scooby-Doo, merre vagy?",
+          "Süsü, a sárkány",
+          "Vuk"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d35129db2fa9f80993ff",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Rick és Morty”",
+        "answers": [
+          "Samurai Jack",
+          "Rick Sanchez",
+          "Aladár",
+          "Dóra"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Rick és Morty”?",
+        "answers": [
+          "Samurai Jack",
+          "Rick Sanchez",
+          "Aladár",
+          "Dóra"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-83d848b8c99f58c5dacf",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Rick Sanchez”",
+        "answers": [
+          "A Simpson család",
+          "Ludas Matyi",
+          "Rick és Morty",
+          "Bátor, a gyáva kutya"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik animációs sorozat állandó főszereplője Rick Sanchez?",
+        "answers": [
+          "A Simpson család",
+          "Ludas Matyi",
+          "Rick és Morty",
+          "Bátor, a gyáva kutya"
+        ],
+        "correct": 2
+      },
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://www.youtube.com/watch?v=7ecYoSvGO60",
+      "sourceScope": "Az Adult Swim hivatalos anyaga a Simpson család-vendégszereplést keretbe helyezi; Rick saját sorozata a Rick és Morty."
+    },
+    {
+      "id": "q-558b8a1e7bee9e593630",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „SpongyaBob Kockanadrág”",
+        "answers": [
+          "Garfield",
+          "Süsü",
+          "Ed, Edd és Eddy",
+          "SpongyaBob"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „SpongyaBob Kockanadrág”?",
+        "answers": [
+          "Garfield",
+          "Süsü",
+          "Ed, Edd és Eddy",
+          "SpongyaBob"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e072778837327df72e74",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „SpongyaBob”",
+        "answers": [
+          "South Park",
+          "SpongyaBob Kockanadrág",
+          "Dexter laboratóriuma",
+          "Frakk, a macskák réme"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „SpongyaBob”?",
+        "answers": [
+          "South Park",
+          "SpongyaBob Kockanadrág",
+          "Dexter laboratóriuma",
+          "Frakk, a macskák réme"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-6edb7a617ace2953c558",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Dóra, a felfedező”",
+        "answers": [
+          "Gombóc Artúr",
+          "Dexter (kis tudós)",
+          "Pumukli",
+          "Dóra"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Dóra, a felfedező”?",
+        "answers": [
+          "Gombóc Artúr",
+          "Dexter (kis tudós)",
+          "Pumukli",
+          "Dóra"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-576f9f60037dbfec63ec",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Dóra”",
+        "answers": [
+          "Hupikék törpikék",
+          "Bátor, a gyáva kutya",
+          "Pumukli kalandjai",
+          "Dóra, a felfedező"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Dóra”?",
+        "answers": [
+          "Hupikék törpikék",
+          "Bátor, a gyáva kutya",
+          "Pumukli kalandjai",
+          "Dóra, a felfedező"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-6604c53e7c31b1791809",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Scooby-Doo, merre vagy?”",
+        "answers": [
+          "Scooby-Doo",
+          "Hókuszpók",
+          "Johnny Bravo",
+          "Pumukli"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Scooby-Doo, merre vagy?”?",
+        "answers": [
+          "Scooby-Doo",
+          "Hókuszpók",
+          "Johnny Bravo",
+          "Pumukli"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-35b5bdc76261051050e6",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Scooby-Doo”",
+        "answers": [
+          "Mekk Elek, az ezermester",
+          "Scooby-Doo, merre vagy?",
+          "Pumukli kalandjai",
+          "Futurama"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Scooby-Doo”?",
+        "answers": [
+          "Mekk Elek, az ezermester",
+          "Scooby-Doo, merre vagy?",
+          "Pumukli kalandjai",
+          "Futurama"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-327d74eee7ac4b76d772",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Frédi és Béni”",
+        "answers": [
+          "Bender",
+          "Rick Sanchez",
+          "Fred Flintstone",
+          "Samurai Jack"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Frédi és Béni”?",
+        "answers": [
+          "Bender",
+          "Rick Sanchez",
+          "Fred Flintstone",
+          "Samurai Jack"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-f88bf0c21ee1c09793b5",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Fred Flintstone”",
+        "answers": [
+          "South Park",
+          "SpongyaBob Kockanadrág",
+          "Frédi és Béni",
+          "Family Guy"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Fred Flintstone”?",
+        "answers": [
+          "South Park",
+          "SpongyaBob Kockanadrág",
+          "Frédi és Béni",
+          "Family Guy"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-ea78798eeb9ef174a4d3",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „A Jetson család”",
+        "answers": [
+          "Vuk",
+          "Dóra",
+          "George Jetson",
+          "Garfield"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „A Jetson család”?",
+        "answers": [
+          "Vuk",
+          "Dóra",
+          "George Jetson",
+          "Garfield"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-dc7fc8d12dedbd289899",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „George Jetson”",
+        "answers": [
+          "A Simpson család",
+          "Frédi és Béni",
+          "Ludas Matyi",
+          "A Jetson család"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „George Jetson”?",
+        "answers": [
+          "A Simpson család",
+          "Frédi és Béni",
+          "Ludas Matyi",
+          "A Jetson család"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-4f9b0d0362f78db29d00",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Johnny Bravo”",
+        "answers": [
+          "Vuk",
+          "Pumukli",
+          "Johnny Bravo",
+          "Bátor, a gyáva kutya"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Johnny Bravo”?",
+        "answers": [
+          "Vuk",
+          "Pumukli",
+          "Johnny Bravo",
+          "Bátor, a gyáva kutya"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-57f402a4119b53d6bc28",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Johnny Bravo”",
+        "answers": [
+          "Ludas Matyi",
+          "Frakk, a macskák réme",
+          "Futurama",
+          "Johnny Bravo"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Johnny Bravo”?",
+        "answers": [
+          "Ludas Matyi",
+          "Frakk, a macskák réme",
+          "Futurama",
+          "Johnny Bravo"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-03e1c96d02b761cbc717",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Dexter laboratóriuma”",
+        "answers": [
+          "Frakk",
+          "Vuk",
+          "Dexter (kis tudós)",
+          "Pumukli"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Dexter laboratóriuma”?",
+        "answers": [
+          "Frakk",
+          "Vuk",
+          "Dexter (kis tudós)",
+          "Pumukli"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-b18209e5073247ae0be5",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Dexter (kis tudós)”",
+        "answers": [
+          "Dexter laboratóriuma",
+          "SpongyaBob Kockanadrág",
+          "Vuk",
+          "Scooby-Doo, merre vagy?"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Dexter (kis tudós)”?",
+        "answers": [
+          "Dexter laboratóriuma",
+          "SpongyaBob Kockanadrág",
+          "Vuk",
+          "Scooby-Doo, merre vagy?"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-423937b93fdbdea3fa5f",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Bátor, a gyáva kutya”",
+        "answers": [
+          "Pumukli",
+          "Fred Flintstone",
+          "Bátor, a gyáva kutya",
+          "Johnny Bravo"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Bátor, a gyáva kutya”?",
+        "answers": [
+          "Pumukli",
+          "Fred Flintstone",
+          "Bátor, a gyáva kutya",
+          "Johnny Bravo"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-ad0144c7eaedb70fabf1",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Bátor, a gyáva kutya”",
+        "answers": [
+          "Bátor, a gyáva kutya",
+          "Vuk",
+          "A Jetson család",
+          "Dexter laboratóriuma"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Bátor, a gyáva kutya”?",
+        "answers": [
+          "Bátor, a gyáva kutya",
+          "Vuk",
+          "A Jetson család",
+          "Dexter laboratóriuma"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-108dd394bd1a5024ac87",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Ed, Edd és Eddy”",
+        "answers": [
+          "Aladár",
+          "Bátor, a gyáva kutya",
+          "Pumukli",
+          "Ed, Edd és Eddy"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Ed, Edd és Eddy”?",
+        "answers": [
+          "Aladár",
+          "Bátor, a gyáva kutya",
+          "Pumukli",
+          "Ed, Edd és Eddy"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-6881e402d6144ce70906",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Ed, Edd és Eddy”",
+        "answers": [
+          "Hupikék törpikék",
+          "Süsü, a sárkány",
+          "South Park",
+          "Ed, Edd és Eddy"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Ed, Edd és Eddy”?",
+        "answers": [
+          "Hupikék törpikék",
+          "Süsü, a sárkány",
+          "South Park",
+          "Ed, Edd és Eddy"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-4451288c749a4183b160",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Samurai Jack”",
+        "answers": [
+          "Samurai Jack",
+          "Ed, Edd és Eddy",
+          "Peter Griffin",
+          "Rick Sanchez"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Samurai Jack”?",
+        "answers": [
+          "Samurai Jack",
+          "Ed, Edd és Eddy",
+          "Peter Griffin",
+          "Rick Sanchez"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-606fdc21433be1e322ef",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Samurai Jack”",
+        "answers": [
+          "Samurai Jack",
+          "Mézga család",
+          "Futurama",
+          "SpongyaBob Kockanadrág"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Samurai Jack”?",
+        "answers": [
+          "Samurai Jack",
+          "Mézga család",
+          "Futurama",
+          "SpongyaBob Kockanadrág"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-a90cb141532a5818a88e",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Pom Pom meséi”",
+        "answers": [
+          "Ed, Edd és Eddy",
+          "Mekk Elek",
+          "Gombóc Artúr",
+          "Garfield"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Pom Pom meséi”?",
+        "answers": [
+          "Ed, Edd és Eddy",
+          "Mekk Elek",
+          "Gombóc Artúr",
+          "Garfield"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-987526a16647685f1975",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Gombóc Artúr”",
+        "answers": [
+          "Futurama",
+          "Pom Pom meséi",
+          "Bátor, a gyáva kutya",
+          "Ludas Matyi"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Gombóc Artúr”?",
+        "answers": [
+          "Futurama",
+          "Pom Pom meséi",
+          "Bátor, a gyáva kutya",
+          "Ludas Matyi"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-13db53bd332e6eee904c",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Mekk Elek, az ezermester”",
+        "answers": [
+          "Mekk Elek",
+          "Süsü",
+          "Scooby-Doo",
+          "Eric Cartman"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Mekk Elek, az ezermester”?",
+        "answers": [
+          "Mekk Elek",
+          "Süsü",
+          "Scooby-Doo",
+          "Eric Cartman"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-87faca286d62fbb57897",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Mekk Elek”",
+        "answers": [
+          "Frédi és Béni",
+          "Johnny Bravo",
+          "Dexter laboratóriuma",
+          "Mekk Elek, az ezermester"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Mekk Elek”?",
+        "answers": [
+          "Frédi és Béni",
+          "Johnny Bravo",
+          "Dexter laboratóriuma",
+          "Mekk Elek, az ezermester"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-40aa09a2b9e72e977dc2",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Süsü, a sárkány”",
+        "answers": [
+          "Johnny Bravo",
+          "Bátor, a gyáva kutya",
+          "Bender",
+          "Süsü"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Süsü, a sárkány”?",
+        "answers": [
+          "Johnny Bravo",
+          "Bátor, a gyáva kutya",
+          "Bender",
+          "Süsü"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-fcbebb4e129d9d924280",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Süsü”",
+        "answers": [
+          "Garfield és barátai",
+          "SpongyaBob Kockanadrág",
+          "A Simpson család",
+          "Süsü, a sárkány"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Süsü”?",
+        "answers": [
+          "Garfield és barátai",
+          "SpongyaBob Kockanadrág",
+          "A Simpson család",
+          "Süsü, a sárkány"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d4712140886394b3f07c",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Frakk, a macskák réme”",
+        "answers": [
+          "Frakk",
+          "Fred Flintstone",
+          "Peter Griffin",
+          "Gombóc Artúr"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Frakk, a macskák réme”?",
+        "answers": [
+          "Frakk",
+          "Fred Flintstone",
+          "Peter Griffin",
+          "Gombóc Artúr"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-2d0a2f4b104fbf1e59aa",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Frakk”",
+        "answers": [
+          "Dóra, a felfedező",
+          "Frakk, a macskák réme",
+          "Vuk",
+          "Bátor, a gyáva kutya"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Frakk”?",
+        "answers": [
+          "Dóra, a felfedező",
+          "Frakk, a macskák réme",
+          "Vuk",
+          "Bátor, a gyáva kutya"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-fa350e7b88ad07e193ca",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Mézga család”",
+        "answers": [
+          "Fred Flintstone",
+          "Aladár",
+          "SpongyaBob",
+          "Gombóc Artúr"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Mézga család”?",
+        "answers": [
+          "Fred Flintstone",
+          "Aladár",
+          "SpongyaBob",
+          "Gombóc Artúr"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-c0be73676fc716a8862d",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Aladár”",
+        "answers": [
+          "Johnny Bravo",
+          "Süsü, a sárkány",
+          "Mézga család",
+          "A Jetson család"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Aladár”?",
+        "answers": [
+          "Johnny Bravo",
+          "Süsü, a sárkány",
+          "Mézga család",
+          "A Jetson család"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-abbc45b3a9294150187c",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Vuk”",
+        "answers": [
+          "Fred Flintstone",
+          "Bender",
+          "Samurai Jack",
+          "Vuk"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Vuk”?",
+        "answers": [
+          "Fred Flintstone",
+          "Bender",
+          "Samurai Jack",
+          "Vuk"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-78470ecc8058b1933863",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Vuk”",
+        "answers": [
+          "Pom Pom meséi",
+          "Vuk",
+          "Samurai Jack",
+          "Johnny Bravo"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Vuk”?",
+        "answers": [
+          "Pom Pom meséi",
+          "Vuk",
+          "Samurai Jack",
+          "Johnny Bravo"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-493351f54b4ce69fa197",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Ludas Matyi”",
+        "answers": [
+          "Garfield",
+          "SpongyaBob",
+          "Bender",
+          "Ludas Matyi"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Ludas Matyi”?",
+        "answers": [
+          "Garfield",
+          "SpongyaBob",
+          "Bender",
+          "Ludas Matyi"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-b98c69dfdbfa1c63dedd",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Ludas Matyi”",
+        "answers": [
+          "Pom Pom meséi",
+          "Ed, Edd és Eddy",
+          "Ludas Matyi",
+          "Pumukli kalandjai"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Ludas Matyi”?",
+        "answers": [
+          "Pom Pom meséi",
+          "Ed, Edd és Eddy",
+          "Ludas Matyi",
+          "Pumukli kalandjai"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-b9f9f53aec5cbf33e3d5",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Hupikék törpikék”",
+        "answers": [
+          "Hókuszpók",
+          "Bátor, a gyáva kutya",
+          "Peter Griffin",
+          "Süsü"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Hupikék törpikék”?",
+        "answers": [
+          "Hókuszpók",
+          "Bátor, a gyáva kutya",
+          "Peter Griffin",
+          "Süsü"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d45786751293fcb5aefb",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Hókuszpók”",
+        "answers": [
+          "Vuk",
+          "Pumukli kalandjai",
+          "Hupikék törpikék",
+          "Samurai Jack"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Hókuszpók”?",
+        "answers": [
+          "Vuk",
+          "Pumukli kalandjai",
+          "Hupikék törpikék",
+          "Samurai Jack"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-cb457f1be63e8fc16656",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Garfield és barátai”",
+        "answers": [
+          "Garfield",
+          "Dexter (kis tudós)",
+          "Johnny Bravo",
+          "Süsü"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Garfield és barátai”?",
+        "answers": [
+          "Garfield",
+          "Dexter (kis tudós)",
+          "Johnny Bravo",
+          "Süsü"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-4981f67c34ce2f987dba",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Garfield”",
+        "answers": [
+          "Johnny Bravo",
+          "Garfield és barátai",
+          "A Simpson család",
+          "Mézga család"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Garfield”?",
+        "answers": [
+          "Johnny Bravo",
+          "Garfield és barátai",
+          "A Simpson család",
+          "Mézga család"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-5de1941dd56aae203fa4",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik műsorban vagy filmben szerepel ez a figura? „Pumukli kalandjai”",
+        "answers": [
+          "Ludas Matyi",
+          "Ed, Edd és Eddy",
+          "Pumukli",
+          "Samurai Jack"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő látható ebben a rajzfilmben vagy sorozatban: „Pumukli kalandjai”?",
+        "answers": [
+          "Ludas Matyi",
+          "Ed, Edd és Eddy",
+          "Pumukli",
+          "Samurai Jack"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-2d13c6431ca8aaa62279",
+      "category": "pop-5",
+      "before": {
+        "text": "Melyik szereplő kötődik ehhez a műsorhoz vagy filmhez? „Pumukli”",
+        "answers": [
+          "Pumukli kalandjai",
+          "Dóra, a felfedező",
+          "Dexter laboratóriuma",
+          "Ludas Matyi"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Pumukli”?",
+        "answers": [
+          "Pumukli kalandjai",
+          "Dóra, a felfedező",
+          "Dexter laboratóriuma",
+          "Ludas Matyi"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-0c396ece5e36cb795eec",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Super Mario Bros.”",
+        "answers": [
+          "Scorpion",
+          "Nathan Drake",
+          "Mario",
+          "Sonic"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Super Mario Bros.”?",
+        "answers": [
+          "Scorpion",
+          "Nathan Drake",
+          "Mario",
+          "Sonic"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-1c92403dba28586e31a0",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Mario”",
+        "answers": [
+          "God of War",
+          "The Last of Us",
+          "Hitman",
+          "Super Mario Bros."
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Mario”?",
+        "answers": [
+          "God of War",
+          "The Last of Us",
+          "Hitman",
+          "Super Mario Bros."
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e213666181b694fc3674",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „The Legend of Zelda”",
+        "answers": [
+          "Agent 47",
+          "Ellie",
+          "Link",
+          "Mario"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „The Legend of Zelda”?",
+        "answers": [
+          "Agent 47",
+          "Ellie",
+          "Link",
+          "Mario"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-eb318c8ed9fe856d0de2",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Link”",
+        "answers": [
+          "The Last of Us",
+          "The Legend of Zelda",
+          "Half-Life 2",
+          "Assassin’s Creed II"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Link”?",
+        "answers": [
+          "The Last of Us",
+          "The Legend of Zelda",
+          "Half-Life 2",
+          "Assassin’s Creed II"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-4b34d3ee2faddade9068",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Sonic the Hedgehog”",
+        "answers": [
+          "Chun-Li",
+          "Steve",
+          "Sonic",
+          "Arthur Morgan"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Sonic the Hedgehog”?",
+        "answers": [
+          "Chun-Li",
+          "Steve",
+          "Sonic",
+          "Arthur Morgan"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-1a99f0bd84e281ec5a11",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Sonic”",
+        "answers": [
+          "Super Mario Bros.",
+          "Sonic the Hedgehog",
+          "Half-Life",
+          "The Legend of Zelda"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Sonic”?",
+        "answers": [
+          "Super Mario Bros.",
+          "Sonic the Hedgehog",
+          "Half-Life",
+          "The Legend of Zelda"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-f079c1cac7eba4f78e87",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Kirby’s Dream Land”",
+        "answers": [
+          "Kirby",
+          "Sonic",
+          "CJ (Carl Johnson)",
+          "Alyx Vance"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Kirby’s Dream Land”?",
+        "answers": [
+          "Kirby",
+          "Sonic",
+          "CJ (Carl Johnson)",
+          "Alyx Vance"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d0015f85f986a0f3eeaf",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Kirby”",
+        "answers": [
+          "Grand Theft Auto IV",
+          "Kirby’s Dream Land",
+          "Pac-Man",
+          "Halo"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Kirby”?",
+        "answers": [
+          "Grand Theft Auto IV",
+          "Kirby’s Dream Land",
+          "Pac-Man",
+          "Halo"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-ca4cb6c3a0b409001657",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Pokémon Yellow”",
+        "answers": [
+          "Steve",
+          "Vault Boy",
+          "Pikachu",
+          "Geralt"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Pokémon Yellow”?",
+        "answers": [
+          "Steve",
+          "Vault Boy",
+          "Pikachu",
+          "Geralt"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-24982f1234f2ced70460",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Pikachu”",
+        "answers": [
+          "Half-Life 2",
+          "Pokémon Yellow",
+          "GTA: San Andreas",
+          "Fallout"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Pikachu”?",
+        "answers": [
+          "Half-Life 2",
+          "Pokémon Yellow",
+          "GTA: San Andreas",
+          "Fallout"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-eaa32bf1a76fe0642b9a",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Tomb Raider”",
+        "answers": [
+          "Chun-Li",
+          "Kratos",
+          "Lara Croft",
+          "CJ (Carl Johnson)"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Tomb Raider”?",
+        "answers": [
+          "Chun-Li",
+          "Kratos",
+          "Lara Croft",
+          "CJ (Carl Johnson)"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-052cabb604fb7bc728e7",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Lara Croft”",
+        "answers": [
+          "Hitman",
+          "Tomb Raider",
+          "The Last of Us",
+          "Mortal Kombat"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Lara Croft”?",
+        "answers": [
+          "Hitman",
+          "Tomb Raider",
+          "The Last of Us",
+          "Mortal Kombat"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-5689dc906e0b22659bd7",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „God of War”",
+        "answers": [
+          "Steve",
+          "Kratos",
+          "Gordon Freeman",
+          "Alyx Vance"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „God of War”?",
+        "answers": [
+          "Steve",
+          "Kratos",
+          "Gordon Freeman",
+          "Alyx Vance"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d40075b1da1d0e358e89",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Kratos”",
+        "answers": [
+          "GTA: San Andreas",
+          "God of War",
+          "Halo",
+          "Hitman"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Kratos”?",
+        "answers": [
+          "GTA: San Andreas",
+          "God of War",
+          "Halo",
+          "Hitman"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-3129f5797f20dc5917a9",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Uncharted”",
+        "answers": [
+          "Lara Croft",
+          "Ellie",
+          "Nathan Drake",
+          "Alyx Vance"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Uncharted”?",
+        "answers": [
+          "Lara Croft",
+          "Ellie",
+          "Nathan Drake",
+          "Alyx Vance"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-188a486e7a3fb215ce10",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Nathan Drake”",
+        "answers": [
+          "The Legend of Zelda",
+          "Half-Life 2",
+          "Uncharted",
+          "Assassin’s Creed II"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Nathan Drake”?",
+        "answers": [
+          "The Legend of Zelda",
+          "Half-Life 2",
+          "Uncharted",
+          "Assassin’s Creed II"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-b7b2a310136a4716325f",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „The Last of Us”",
+        "answers": [
+          "Ellie",
+          "Alyx Vance",
+          "Master Chief",
+          "Agent 47"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „The Last of Us”?",
+        "answers": [
+          "Ellie",
+          "Alyx Vance",
+          "Master Chief",
+          "Agent 47"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-648a90ca6d6c5d8285ad",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Ellie”",
+        "answers": [
+          "Hitman",
+          "The Legend of Zelda",
+          "The Last of Us",
+          "GTA: San Andreas"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Ellie”?",
+        "answers": [
+          "Hitman",
+          "The Legend of Zelda",
+          "The Last of Us",
+          "GTA: San Andreas"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-3aa3c2c0063322dc5447",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Halo”",
+        "answers": [
+          "Mario",
+          "Doom Slayer",
+          "Lara Croft",
+          "Master Chief"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Halo”?",
+        "answers": [
+          "Mario",
+          "Doom Slayer",
+          "Lara Croft",
+          "Master Chief"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-179dc34c086636987494",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Master Chief”",
+        "answers": [
+          "Pac-Man",
+          "Minecraft",
+          "Mortal Kombat",
+          "Halo"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Master Chief”?",
+        "answers": [
+          "Pac-Man",
+          "Minecraft",
+          "Mortal Kombat",
+          "Halo"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-ab40de8531fcb9eeddfc",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „DOOM”",
+        "answers": [
+          "Steve",
+          "Doom Slayer",
+          "Pikachu",
+          "Pac-Man"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „DOOM”?",
+        "answers": [
+          "Steve",
+          "Doom Slayer",
+          "Pikachu",
+          "Pac-Man"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-0cd35725e42f10eb828d",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Doom Slayer”",
+        "answers": [
+          "DOOM",
+          "Kirby’s Dream Land",
+          "The Last of Us",
+          "Minecraft Dungeons"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Doom Slayer”?",
+        "answers": [
+          "DOOM",
+          "Kirby’s Dream Land",
+          "The Last of Us",
+          "Minecraft Dungeons"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-bcc0883196f1e11c92e6",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „The Witcher 3”",
+        "answers": [
+          "Nathan Drake",
+          "Agent 47",
+          "Geralt",
+          "Arthur Morgan"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „The Witcher 3”?",
+        "answers": [
+          "Nathan Drake",
+          "Agent 47",
+          "Geralt",
+          "Arthur Morgan"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-c8fb2e49bec3659e8357",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Geralt”",
+        "answers": [
+          "Half-Life 2",
+          "The Last of Us",
+          "The Witcher 3",
+          "DOOM"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Geralt”?",
+        "answers": [
+          "Half-Life 2",
+          "The Last of Us",
+          "The Witcher 3",
+          "DOOM"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-4128afd5862dd34bc67e",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Red Dead Redemption 2”",
+        "answers": [
+          "Vault Boy",
+          "Arthur Morgan",
+          "Pac-Man",
+          "Link"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Red Dead Redemption 2”?",
+        "answers": [
+          "Vault Boy",
+          "Arthur Morgan",
+          "Pac-Man",
+          "Link"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-1b74eb54b3857ce9d5c2",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Arthur Morgan”",
+        "answers": [
+          "Uncharted",
+          "GTA: San Andreas",
+          "The Witcher 3",
+          "Red Dead Redemption 2"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Arthur Morgan”?",
+        "answers": [
+          "Uncharted",
+          "GTA: San Andreas",
+          "The Witcher 3",
+          "Red Dead Redemption 2"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-85d61cb002b5b4bbef2e",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Grand Theft Auto IV”",
+        "answers": [
+          "CJ (Carl Johnson)",
+          "Niko Bellic",
+          "Mario",
+          "Sonic"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Grand Theft Auto IV”?",
+        "answers": [
+          "CJ (Carl Johnson)",
+          "Niko Bellic",
+          "Mario",
+          "Sonic"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-74968c83af072d856315",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Niko Bellic”",
+        "answers": [
+          "Grand Theft Auto IV",
+          "Halo",
+          "Mortal Kombat",
+          "The Last of Us"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Niko Bellic”?",
+        "answers": [
+          "Grand Theft Auto IV",
+          "Halo",
+          "Mortal Kombat",
+          "The Last of Us"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-a330371f0d495c039468",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „GTA: San Andreas”",
+        "answers": [
+          "Link",
+          "Geralt",
+          "CJ (Carl Johnson)",
+          "Sonic"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „GTA: San Andreas”?",
+        "answers": [
+          "Link",
+          "Geralt",
+          "CJ (Carl Johnson)",
+          "Sonic"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-7627b8c1d9b3ab383ff7",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „CJ (Carl Johnson)”",
+        "answers": [
+          "Tomb Raider",
+          "DOOM",
+          "GTA: San Andreas",
+          "Kirby’s Dream Land"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „CJ (Carl Johnson)”?",
+        "answers": [
+          "Tomb Raider",
+          "DOOM",
+          "GTA: San Andreas",
+          "Kirby’s Dream Land"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-1c9f66e918a3e993f6d0",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Minecraft”",
+        "answers": [
+          "Steve",
+          "Nathan Drake",
+          "Creeper",
+          "Scorpion"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik név tartozik a Minecraft egyik választható alapkinézetéhez?",
+        "answers": [
+          "Steve",
+          "Nathan Drake",
+          "Creeper",
+          "Scorpion"
+        ],
+        "correct": 0
+      },
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://www.minecraft.net/en-us/article/what-is-minecraft-skin",
+      "sources": [
+        "https://www.minecraft.net/en-us/article/what-is-minecraft-skin",
+        "https://www.minecraft.net/en-us/article/parents--guide-minecraft"
+      ],
+      "sourceScope": "Mojang lists Steve as a selectable default skin; Creeper is a hostile mob. Both appear in Minecraft, so an appearance-based stem permits both."
+    },
+    {
+      "id": "q-39fb179bac76bec9eebe",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Steve”",
+        "answers": [
+          "Sonic the Hedgehog",
+          "God of War",
+          "Minecraft",
+          "Uncharted"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Steve”?",
+        "answers": [
+          "Sonic the Hedgehog",
+          "God of War",
+          "Minecraft",
+          "Uncharted"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-933f034064c5f32ab0b8",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Minecraft Dungeons”",
+        "answers": [
+          "Doom Slayer",
+          "Creeper",
+          "Pac-Man",
+          "Gordon Freeman"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Minecraft Dungeons”?",
+        "answers": [
+          "Doom Slayer",
+          "Creeper",
+          "Pac-Man",
+          "Gordon Freeman"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-96c09092b3e11b6c249e",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Creeper”",
+        "answers": [
+          "Half-Life",
+          "Pac-Man",
+          "Minecraft Dungeons",
+          "God of War"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Creeper”?",
+        "answers": [
+          "Half-Life",
+          "Pac-Man",
+          "Minecraft Dungeons",
+          "God of War"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-ea2a0ba063ce14e9180b",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Fallout”",
+        "answers": [
+          "Link",
+          "Lara Croft",
+          "Vault Boy",
+          "Doom Slayer"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Fallout”?",
+        "answers": [
+          "Link",
+          "Lara Croft",
+          "Vault Boy",
+          "Doom Slayer"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d61afc23fa8124e5bf2e",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Vault Boy”",
+        "answers": [
+          "Hitman",
+          "Fallout",
+          "Super Mario Bros.",
+          "Uncharted"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Vault Boy”?",
+        "answers": [
+          "Hitman",
+          "Fallout",
+          "Super Mario Bros.",
+          "Uncharted"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-a85a462286166b3a194f",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Half-Life”",
+        "answers": [
+          "Agent 47",
+          "Gordon Freeman",
+          "Chun-Li",
+          "Sonic"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Half-Life”?",
+        "answers": [
+          "Agent 47",
+          "Gordon Freeman",
+          "Chun-Li",
+          "Sonic"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-687631ed8d1fbfc77955",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Gordon Freeman”",
+        "answers": [
+          "Half-Life 2",
+          "Half-Life",
+          "Pac-Man",
+          "DOOM"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban mutatkozott be Gordon Freeman?",
+        "answers": [
+          "Half-Life 2",
+          "Half-Life",
+          "Pac-Man",
+          "DOOM"
+        ],
+        "correct": 1
+      },
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://www.half-life.com/en/home",
+      "sources": [
+        "https://www.half-life.com/en/home",
+        "https://www.half-life.com/en/halflife",
+        "https://www.half-life.com/en/halflife2"
+      ],
+      "sourceScope": "Valve identifies Gordon as the playable physicist in its 1998 debut game and also features him in the sequel; only the original constitutes his debut."
+    },
+    {
+      "id": "q-38a85bf600e91c792b89",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Half-Life 2”",
+        "answers": [
+          "Vault Boy",
+          "Alyx Vance",
+          "Steve",
+          "Agent 47"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Half-Life 2”?",
+        "answers": [
+          "Vault Boy",
+          "Alyx Vance",
+          "Steve",
+          "Agent 47"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-da2441de941dd5857ff9",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Alyx Vance”",
+        "answers": [
+          "Minecraft",
+          "Half-Life 2",
+          "Pokémon Yellow",
+          "Kirby’s Dream Land"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Alyx Vance”?",
+        "answers": [
+          "Minecraft",
+          "Half-Life 2",
+          "Pokémon Yellow",
+          "Kirby’s Dream Land"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d930f58291edb83b7f1f",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Hitman”",
+        "answers": [
+          "Agent 47",
+          "Vault Boy",
+          "Geralt",
+          "Steve"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Hitman”?",
+        "answers": [
+          "Agent 47",
+          "Vault Boy",
+          "Geralt",
+          "Steve"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d65c7c4fee4f4124a2ee",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Agent 47”",
+        "answers": [
+          "Pokémon Yellow",
+          "Hitman",
+          "Half-Life 2",
+          "Super Mario Bros."
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Agent 47”?",
+        "answers": [
+          "Pokémon Yellow",
+          "Hitman",
+          "Half-Life 2",
+          "Super Mario Bros."
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-789ee6798649e8a85800",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Assassin’s Creed II”",
+        "answers": [
+          "Link",
+          "Ezio Auditore",
+          "Niko Bellic",
+          "Geralt"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Assassin’s Creed II”?",
+        "answers": [
+          "Link",
+          "Ezio Auditore",
+          "Niko Bellic",
+          "Geralt"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d1abb375aa2eb5fc30a3",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Ezio Auditore”",
+        "answers": [
+          "The Last of Us",
+          "Sonic the Hedgehog",
+          "Assassin’s Creed II",
+          "Fallout"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Ezio Auditore”?",
+        "answers": [
+          "The Last of Us",
+          "Sonic the Hedgehog",
+          "Assassin’s Creed II",
+          "Fallout"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e96287d83d92188c89f3",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Street Fighter II”",
+        "answers": [
+          "Kratos",
+          "Doom Slayer",
+          "Chun-Li",
+          "Ezio Auditore"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Street Fighter II”?",
+        "answers": [
+          "Kratos",
+          "Doom Slayer",
+          "Chun-Li",
+          "Ezio Auditore"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-3674b587780f15011dc2",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Chun-Li”",
+        "answers": [
+          "Pac-Man",
+          "Tomb Raider",
+          "Super Mario Bros.",
+          "Street Fighter II"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Chun-Li”?",
+        "answers": [
+          "Pac-Man",
+          "Tomb Raider",
+          "Super Mario Bros.",
+          "Street Fighter II"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-9524ad0f412431cf8423",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Mortal Kombat”",
+        "answers": [
+          "Kirby",
+          "Mario",
+          "Scorpion",
+          "Arthur Morgan"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Mortal Kombat”?",
+        "answers": [
+          "Kirby",
+          "Mario",
+          "Scorpion",
+          "Arthur Morgan"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-414fc8a1ae15a3068a16",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Scorpion”",
+        "answers": [
+          "Hitman",
+          "Mortal Kombat",
+          "Pokémon Yellow",
+          "Minecraft"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Scorpion”?",
+        "answers": [
+          "Hitman",
+          "Mortal Kombat",
+          "Pokémon Yellow",
+          "Minecraft"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-eadf9a7d0cfc4a1a0232",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik videojátékhoz köthető ez a karakter? „Pac-Man”",
+        "answers": [
+          "Vault Boy",
+          "Alyx Vance",
+          "Lara Croft",
+          "Pac-Man"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Pac-Man”?",
+        "answers": [
+          "Vault Boy",
+          "Alyx Vance",
+          "Lara Croft",
+          "Pac-Man"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e4b9693946da8f98f119",
+      "category": "pop-6",
+      "before": {
+        "text": "Melyik karakter kötődik ehhez a videojátékhoz? „Pac-Man”",
+        "answers": [
+          "Pac-Man",
+          "Sonic the Hedgehog",
+          "Assassin’s Creed II",
+          "The Witcher 3"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Pac-Man”?",
+        "answers": [
+          "Pac-Man",
+          "Sonic the Hedgehog",
+          "Assassin’s Creed II",
+          "The Witcher 3"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-69b0bf5d2bd566bd873c",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „ValóVilág 1”",
+        "answers": [
+          "D. Tóth Kriszta",
+          "Majka",
+          "Vágó István",
+          "Groovehouse"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „ValóVilág 1”?",
+        "answers": [
+          "D. Tóth Kriszta",
+          "Majka",
+          "Vágó István",
+          "Groovehouse"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-1ccf811dc079bce7a94b",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Majka”",
+        "answers": [
+          "Hajnal",
+          "Heti Hetes",
+          "ValóVilág 1",
+          "Ripacsok"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik valóságshow első évadában vált ismertté Majka?",
+        "answers": [
+          "Hajnal",
+          "Heti Hetes",
+          "ValóVilág 1",
+          "Ripacsok"
+        ],
+        "correct": 2
+      },
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://rtl.hu/valovilag/2016/08/26/valovilag-tortenelem-a-kezdetek",
+      "sourceScope": "Az RTL műsortörténete az első évad szereplőjeként azonosítja."
+    },
+    {
+      "id": "q-849f8b61e7c56ff4648c",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Győzike Show”",
+        "answers": [
+          "Győzike",
+          "Fábry Sándor",
+          "Kiszel Tünde",
+          "Ördög Nóra"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Győzike Show”?",
+        "answers": [
+          "Győzike",
+          "Fábry Sándor",
+          "Kiszel Tünde",
+          "Ördög Nóra"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-23cc612de6113a010004",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Győzike”",
+        "answers": [
+          "Hofélia",
+          "Győzike Show",
+          "Balázs Show",
+          "DTK: Elviszlek magammal"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Győzike”?",
+        "answers": [
+          "Hofélia",
+          "Győzike Show",
+          "Balázs Show",
+          "DTK: Elviszlek magammal"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-b4e818d6a942db87b4bc",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Naptárfotózások”",
+        "answers": [
+          "Dumaszínház",
+          "Animal Cannibals",
+          "Kiszel Tünde",
+          "V-Tech"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Naptárfotózások”?",
+        "answers": [
+          "Dumaszínház",
+          "Animal Cannibals",
+          "Kiszel Tünde",
+          "V-Tech"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-55971c18bb2086588cde",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Kiszel Tünde”",
+        "answers": [
+          "ValóVilág 1",
+          "Heti Hetes",
+          "Naptárfotózások",
+          "ValóVilág műsorvezetés"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Kiszel Tünde”?",
+        "answers": [
+          "ValóVilág 1",
+          "Heti Hetes",
+          "Naptárfotózások",
+          "ValóVilág műsorvezetés"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-34c75d71dd29907245d3",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Frizbi”",
+        "answers": [
+          "Friderikusz Sándor",
+          "Groovehouse",
+          "Sebestyén Balázs",
+          "Hajdú Péter"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Frizbi”?",
+        "answers": [
+          "Friderikusz Sándor",
+          "Groovehouse",
+          "Sebestyén Balázs",
+          "Hajdú Péter"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-7b6c2ffc65e18a485d78",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Hajdú Péter”",
+        "answers": [
+          "Frizbi",
+          "Mónika Show",
+          "Naptárfotózások",
+          "Vele minden jó"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Hajdú Péter”?",
+        "answers": [
+          "Frizbi",
+          "Mónika Show",
+          "Naptárfotózások",
+          "Vele minden jó"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-98af31d9621b1bc6e170",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Esti Showder”",
+        "answers": [
+          "Kozmix",
+          "Fábry Sándor",
+          "Groovehouse",
+          "Stohl András"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Esti Showder”?",
+        "answers": [
+          "Kozmix",
+          "Fábry Sándor",
+          "Groovehouse",
+          "Stohl András"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-98e642113254070607a5",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Fábry Sándor”",
+        "answers": [
+          "Legyen Ön is milliomos!",
+          "Hofélia",
+          "Esti Showder",
+          "Balázs Show"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Fábry Sándor”?",
+        "answers": [
+          "Legyen Ön is milliomos!",
+          "Hofélia",
+          "Esti Showder",
+          "Balázs Show"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-bf08b9bad8390df9f09e",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Balázs Show”",
+        "answers": [
+          "Kozmix",
+          "Győzike",
+          "Sebestyén Balázs",
+          "Tilla"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Balázs Show”?",
+        "answers": [
+          "Kozmix",
+          "Győzike",
+          "Sebestyén Balázs",
+          "Tilla"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-c0488407cceac5867893",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Sebestyén Balázs”",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Bödőcs: Mulat a Manézs",
+          "Hofélia",
+          "Balázs Show"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik saját keresztnevét viselő műsort vezette Sebestyén Balázs?",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Bödőcs: Mulat a Manézs",
+          "Hofélia",
+          "Balázs Show"
+        ],
+        "correct": 3
+      },
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://rtl.hu/sztarok/sebestyen-balazs",
+      "sourceScope": "A műsorvezető RTL-életrajza a Balázs Show-t és a ValóVilágot is felsorolja."
+    },
+    {
+      "id": "q-30368f362451e100d5d4",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Mónika Show”",
+        "answers": [
+          "Vágó István",
+          "Kiszel Tünde",
+          "Bödőcs Tibor",
+          "Mónika"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Mónika Show”?",
+        "answers": [
+          "Vágó István",
+          "Kiszel Tünde",
+          "Bödőcs Tibor",
+          "Mónika"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-46a83fc134d55940cf92",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Mónika”",
+        "answers": [
+          "Vele minden jó",
+          "Áll az alku",
+          "Mónika Show",
+          "Naptárfotózások"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Mónika”?",
+        "answers": [
+          "Vele minden jó",
+          "Áll az alku",
+          "Mónika Show",
+          "Naptárfotózások"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-ba35c8744adcc75b09be",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „DTK: Elviszlek magammal”",
+        "answers": [
+          "Győzike",
+          "Irigy Hónaljmirigy",
+          "D. Tóth Kriszta",
+          "Sebestyén Balázs"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „DTK: Elviszlek magammal”?",
+        "answers": [
+          "Győzike",
+          "Irigy Hónaljmirigy",
+          "D. Tóth Kriszta",
+          "Sebestyén Balázs"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-0279138f790c25581523",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „D. Tóth Kriszta”",
+        "answers": [
+          "Nánásiék",
+          "Takarítónő",
+          "Szomorú szamuráj",
+          "DTK: Elviszlek magammal"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „D. Tóth Kriszta”?",
+        "answers": [
+          "Nánásiék",
+          "Takarítónő",
+          "Szomorú szamuráj",
+          "DTK: Elviszlek magammal"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-495835b5e28a2cca531b",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Áll az alku”",
+        "answers": [
+          "Majka",
+          "Animal Cannibals",
+          "Kiszel Tünde",
+          "Gundel Takács Gábor"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Áll az alku”?",
+        "answers": [
+          "Majka",
+          "Animal Cannibals",
+          "Kiszel Tünde",
+          "Gundel Takács Gábor"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-7efe6844d33ea13ce8e0",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Gundel Takács Gábor”",
+        "answers": [
+          "Heti Hetes",
+          "Áll az alku",
+          "Mónika Show",
+          "Ripacsok"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Gundel Takács Gábor”?",
+        "answers": [
+          "Heti Hetes",
+          "Áll az alku",
+          "Mónika Show",
+          "Ripacsok"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-7622f6e24af06716e601",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Legyen Ön is milliomos!”",
+        "answers": [
+          "Vágó István",
+          "Groovehouse",
+          "Majka",
+          "Győzike"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Legyen Ön is milliomos!”?",
+        "answers": [
+          "Vágó István",
+          "Groovehouse",
+          "Majka",
+          "Győzike"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-a62b9cc8e70bf9ce588d",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Vágó István”",
+        "answers": [
+          "Szomorú szamuráj",
+          "Legyen Ön is milliomos!",
+          "Ripacsok",
+          "Vele minden jó"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Vágó István”?",
+        "answers": [
+          "Szomorú szamuráj",
+          "Legyen Ön is milliomos!",
+          "Ripacsok",
+          "Vele minden jó"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-177b072a5737d10c8613",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „ValóVilág műsorvezetés”",
+        "answers": [
+          "Groovehouse",
+          "Kozmix",
+          "Irigy Hónaljmirigy",
+          "Stohl András"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „ValóVilág műsorvezetés”?",
+        "answers": [
+          "Groovehouse",
+          "Kozmix",
+          "Irigy Hónaljmirigy",
+          "Stohl András"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-8fe42fe066d957ff7873",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Stohl András”",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Takarítónő",
+          "Áll az alku",
+          "Hajnal"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Stohl András”?",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Takarítónő",
+          "Áll az alku",
+          "Hajnal"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-be0d9cfc961bc18840ac",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Nánásiék”",
+        "answers": [
+          "Gundel Takács Gábor",
+          "Ördög Nóra",
+          "Győzike",
+          "V-Tech"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Nánásiék”?",
+        "answers": [
+          "Gundel Takács Gábor",
+          "Ördög Nóra",
+          "Győzike",
+          "V-Tech"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-eaa25a8276f70c3ddb4e",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Ördög Nóra”",
+        "answers": [
+          "Szomorú szamuráj",
+          "Nánásiék",
+          "Naptárfotózások",
+          "Balázs Show"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Ördög Nóra”?",
+        "answers": [
+          "Szomorú szamuráj",
+          "Nánásiék",
+          "Naptárfotózások",
+          "Balázs Show"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-c0b7f84865ba8f5405d5",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Megasztár műsorvezetés”",
+        "answers": [
+          "Animal Cannibals",
+          "Győzike",
+          "D. Tóth Kriszta",
+          "Tilla"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Megasztár műsorvezetés”?",
+        "answers": [
+          "Animal Cannibals",
+          "Győzike",
+          "D. Tóth Kriszta",
+          "Tilla"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-8a50e3c7e23c6f4fd0bd",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Tilla”",
+        "answers": [
+          "Áll az alku",
+          "Zenés paródiák",
+          "Nánásiék",
+          "Megasztár műsorvezetés"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Tilla”?",
+        "answers": [
+          "Áll az alku",
+          "Zenés paródiák",
+          "Nánásiék",
+          "Megasztár műsorvezetés"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-203e869feece0436dd5f",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Friderikusz Show”",
+        "answers": [
+          "Bödőcs Tibor",
+          "Fábry Sándor",
+          "D. Tóth Kriszta",
+          "Friderikusz Sándor"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Friderikusz Show”?",
+        "answers": [
+          "Bödőcs Tibor",
+          "Fábry Sándor",
+          "D. Tóth Kriszta",
+          "Friderikusz Sándor"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d31ee253f63fdcee7877",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Friderikusz Sándor”",
+        "answers": [
+          "Zenés paródiák",
+          "Friderikusz Show",
+          "Legyen Ön is milliomos!",
+          "Naptárfotózások"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Friderikusz Sándor”?",
+        "answers": [
+          "Zenés paródiák",
+          "Friderikusz Show",
+          "Legyen Ön is milliomos!",
+          "Naptárfotózások"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-9156734f99c70089f0fc",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Heti Hetes”",
+        "answers": [
+          "Havas Henrik",
+          "Kozmix",
+          "D. Tóth Kriszta",
+          "Fábry Sándor"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Heti Hetes”?",
+        "answers": [
+          "Havas Henrik",
+          "Kozmix",
+          "D. Tóth Kriszta",
+          "Fábry Sándor"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-9c5a865b98d9accc18d6",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Havas Henrik”",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Áll az alku",
+          "Stand-up comedy fellépések",
+          "Heti Hetes"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Havas Henrik”?",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Áll az alku",
+          "Stand-up comedy fellépések",
+          "Heti Hetes"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-4ed2d7c484109f869e58",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Ripacsok”",
+        "answers": [
+          "Animal Cannibals",
+          "Kern András",
+          "Havas Henrik",
+          "V-Tech"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Ripacsok”?",
+        "answers": [
+          "Animal Cannibals",
+          "Kern András",
+          "Havas Henrik",
+          "V-Tech"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-35503c2d54b32940f7af",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Kern András”",
+        "answers": [
+          "Friderikusz Show",
+          "Heti Hetes",
+          "Esti Showder",
+          "Ripacsok"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Kern András”?",
+        "answers": [
+          "Friderikusz Show",
+          "Heti Hetes",
+          "Esti Showder",
+          "Ripacsok"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-24a1a3d8b8b21290389e",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Hofélia”",
+        "answers": [
+          "V-Tech",
+          "Hofi Géza",
+          "Irigy Hónaljmirigy",
+          "Kern András"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Hofélia”?",
+        "answers": [
+          "V-Tech",
+          "Hofi Géza",
+          "Irigy Hónaljmirigy",
+          "Kern András"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-cb59de056db4519307fc",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Hofi Géza”",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Hofélia",
+          "Holnapután",
+          "DTK: Elviszlek magammal"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Hofi Géza”?",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Hofélia",
+          "Holnapután",
+          "DTK: Elviszlek magammal"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-4a3acf7519d5e64372ac",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Bödőcs: Mulat a Manézs”",
+        "answers": [
+          "D. Tóth Kriszta",
+          "Havas Henrik",
+          "Bödőcs Tibor",
+          "Győzike"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Bödőcs: Mulat a Manézs”?",
+        "answers": [
+          "D. Tóth Kriszta",
+          "Havas Henrik",
+          "Bödőcs Tibor",
+          "Győzike"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d1c9ccca35174cb6ccc0",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Bödőcs Tibor”",
+        "answers": [
+          "Bödőcs: Mulat a Manézs",
+          "Nánásiék",
+          "Friderikusz Show",
+          "Holnapután"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Bödőcs Tibor”?",
+        "answers": [
+          "Bödőcs: Mulat a Manézs",
+          "Nánásiék",
+          "Friderikusz Show",
+          "Holnapután"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-cf197d0848abfb765fba",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Stand-up comedy fellépések”",
+        "answers": [
+          "Vágó István",
+          "Friderikusz Sándor",
+          "Bödőcs Tibor",
+          "Dumaszínház"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik fellépőhely és társulat neve köthető magyar stand-up estekhez?",
+        "answers": [
+          "Vágó István",
+          "Friderikusz Sándor",
+          "Bödőcs Tibor",
+          "Dumaszínház"
+        ],
+        "correct": 3
+      },
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://dumaszinhaz.hu/fellepok/bodocs-tibor/",
+      "sourceScope": "A szervezet fellépői adatlapja megkülönbözteti a Dumaszínházat és Bödőcs Tibor személyét."
+    },
+    {
+      "id": "q-676e3e3e1f420b33fbd5",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Dumaszínház”",
+        "answers": [
+          "Naptárfotózások",
+          "Hajnal",
+          "ValóVilág műsorvezetés",
+          "Stand-up comedy fellépések"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Dumaszínház”?",
+        "answers": [
+          "Naptárfotózások",
+          "Hajnal",
+          "ValóVilág műsorvezetés",
+          "Stand-up comedy fellépések"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-fd31dd3e6294220d048a",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Zenés paródiák”",
+        "answers": [
+          "Friderikusz Sándor",
+          "Tilla",
+          "D. Tóth Kriszta",
+          "Irigy Hónaljmirigy"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Zenés paródiák”?",
+        "answers": [
+          "Friderikusz Sándor",
+          "Tilla",
+          "D. Tóth Kriszta",
+          "Irigy Hónaljmirigy"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-6ed61b451f77ac843645",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Irigy Hónaljmirigy”",
+        "answers": [
+          "Zenés paródiák",
+          "Áll az alku",
+          "Megasztár műsorvezetés",
+          "Takarítónő"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Irigy Hónaljmirigy”?",
+        "answers": [
+          "Zenés paródiák",
+          "Áll az alku",
+          "Megasztár műsorvezetés",
+          "Takarítónő"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-53d7176d9071c808122e",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Takarítónő”",
+        "answers": [
+          "Hajdú Péter",
+          "Animal Cannibals",
+          "Dumaszínház",
+          "Gundel Takács Gábor"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Takarítónő”?",
+        "answers": [
+          "Hajdú Péter",
+          "Animal Cannibals",
+          "Dumaszínház",
+          "Gundel Takács Gábor"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-95e5ca592af17f05c23f",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Animal Cannibals”",
+        "answers": [
+          "Mónika Show",
+          "Stand-up comedy fellépések",
+          "Hofélia",
+          "Takarítónő"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Animal Cannibals”?",
+        "answers": [
+          "Mónika Show",
+          "Stand-up comedy fellépések",
+          "Hofélia",
+          "Takarítónő"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-98fc93ba3592d6ef89b7",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Szomorú szamuráj”",
+        "answers": [
+          "Bödőcs Tibor",
+          "Dumaszínház",
+          "Kozmix",
+          "Ámokfutók"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Szomorú szamuráj”?",
+        "answers": [
+          "Bödőcs Tibor",
+          "Dumaszínház",
+          "Kozmix",
+          "Ámokfutók"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-7f8870314b8b6b868626",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Ámokfutók”",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Balázs Show",
+          "Bödőcs: Mulat a Manézs",
+          "Szomorú szamuráj"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Ámokfutók”?",
+        "answers": [
+          "ValóVilág műsorvezetés",
+          "Balázs Show",
+          "Bödőcs: Mulat a Manézs",
+          "Szomorú szamuráj"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-fb36ab9f1dc99aab72ae",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Holnapután”",
+        "answers": [
+          "Bödőcs Tibor",
+          "Kern András",
+          "Mónika",
+          "Kozmix"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Holnapután”?",
+        "answers": [
+          "Bödőcs Tibor",
+          "Kern András",
+          "Mónika",
+          "Kozmix"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e07e1aa14ae51044feb2",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Kozmix”",
+        "answers": [
+          "Esti Showder",
+          "Friderikusz Show",
+          "Frizbi",
+          "Holnapután"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Kozmix”?",
+        "answers": [
+          "Esti Showder",
+          "Friderikusz Show",
+          "Frizbi",
+          "Holnapután"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-617603b8ffd5b2d4c612",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Vele minden jó”",
+        "answers": [
+          "Kozmix",
+          "Vágó István",
+          "V-Tech",
+          "Bödőcs Tibor"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Vele minden jó”?",
+        "answers": [
+          "Kozmix",
+          "Vágó István",
+          "V-Tech",
+          "Bödőcs Tibor"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-db4fc5564c41f51e6cb0",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „V-Tech”",
+        "answers": [
+          "Vele minden jó",
+          "Takarítónő",
+          "DTK: Elviszlek magammal",
+          "Hajnal"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „V-Tech”?",
+        "answers": [
+          "Vele minden jó",
+          "Takarítónő",
+          "DTK: Elviszlek magammal",
+          "Hajnal"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-16d50eb560959d2e0d15",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik magyar műsorhoz vagy produkcióhoz kötődik ez a név? „Hajnal”",
+        "answers": [
+          "Friderikusz Sándor",
+          "Ámokfutók",
+          "Dumaszínház",
+          "Groovehouse"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Hajnal”?",
+        "answers": [
+          "Friderikusz Sándor",
+          "Ámokfutók",
+          "Dumaszínház",
+          "Groovehouse"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-f59150c09d3cf24dc948",
+      "category": "pop-8",
+      "before": {
+        "text": "Melyik név kötődik ehhez a produkcióhoz? „Groovehouse”",
+        "answers": [
+          "Esti Showder",
+          "DTK: Elviszlek magammal",
+          "Hajnal",
+          "Naptárfotózások"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Groovehouse”?",
+        "answers": [
+          "Esti Showder",
+          "DTK: Elviszlek magammal",
+          "Hajnal",
+          "Naptárfotózások"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-fed56abb9c7fcd1fd3e4",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Mr. Bean”",
+        "answers": [
+          "John Oliver",
+          "Rowan Atkinson",
+          "Jamie Oliver",
+          "Sacha Baron Cohen"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Mr. Bean”?",
+        "answers": [
+          "John Oliver",
+          "Rowan Atkinson",
+          "Jamie Oliver",
+          "Sacha Baron Cohen"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-43060ea4c678d8848162",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Rowan Atkinson”",
+        "answers": [
+          "Man vs. Wild",
+          "The Late Show",
+          "My Next Guest Needs No Introduction",
+          "Mr. Bean"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Rowan Atkinson”?",
+        "answers": [
+          "Man vs. Wild",
+          "The Late Show",
+          "My Next Guest Needs No Introduction",
+          "Mr. Bean"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-0b4a3b58d3340d1152aa",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Borat”",
+        "answers": [
+          "Jimmy Fallon",
+          "Sacha Baron Cohen",
+          "Oprah Winfrey",
+          "Ken Jeong"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Borat”?",
+        "answers": [
+          "Jimmy Fallon",
+          "Sacha Baron Cohen",
+          "Oprah Winfrey",
+          "Ken Jeong"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-9838a29ca2eef561da4d",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Sacha Baron Cohen”",
+        "answers": [
+          "Between Two Ferns",
+          "Borat",
+          "My Next Guest Needs No Introduction",
+          "The Tonight Show"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Sacha Baron Cohen”?",
+        "answers": [
+          "Between Two Ferns",
+          "Borat",
+          "My Next Guest Needs No Introduction",
+          "The Tonight Show"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-8f95dc3ccea9236bf7a7",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „David Brent”",
+        "answers": [
+          "Ricky Gervais",
+          "Trevor Noah",
+          "Jeremy Clarkson",
+          "Rowan Atkinson"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „David Brent”?",
+        "answers": [
+          "Ricky Gervais",
+          "Trevor Noah",
+          "Jeremy Clarkson",
+          "Rowan Atkinson"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-0367fa987b72916e8314",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Ricky Gervais”",
+        "answers": [
+          "The Naked Chef",
+          "David Brent",
+          "Planet Earth",
+          "The Tonight Show"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Ricky Gervais”?",
+        "answers": [
+          "The Naked Chef",
+          "David Brent",
+          "Planet Earth",
+          "The Tonight Show"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-fe15397dcc9784ccaf3a",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Jackass”",
+        "answers": [
+          "Bear Grylls",
+          "Conan O’Brien",
+          "David Letterman",
+          "Steve-O"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Jackass”?",
+        "answers": [
+          "Bear Grylls",
+          "Conan O’Brien",
+          "David Letterman",
+          "Steve-O"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-1658164d115d4cfe2282",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Steve-O”",
+        "answers": [
+          "Carpool Karaoke",
+          "The Masked Singer (USA)",
+          "Jackass Presents: Bad Grandpa",
+          "Jackass"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Steve-O”?",
+        "answers": [
+          "Carpool Karaoke",
+          "The Masked Singer (USA)",
+          "Jackass Presents: Bad Grandpa",
+          "Jackass"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-2c1f8bee6618ee4b5aba",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Jackass Presents: Bad Grandpa”",
+        "answers": [
+          "David Attenborough",
+          "Steve-O",
+          "Conan O’Brien",
+          "Johnny Knoxville"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Jackass Presents: Bad Grandpa”?",
+        "answers": [
+          "David Attenborough",
+          "Steve-O",
+          "Conan O’Brien",
+          "Johnny Knoxville"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e2db84174cae6235084a",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Johnny Knoxville”",
+        "answers": [
+          "The Grand Tour",
+          "RuPaul’s Drag Race",
+          "My Next Guest Needs No Introduction",
+          "Jackass Presents: Bad Grandpa"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Johnny Knoxville”?",
+        "answers": [
+          "The Grand Tour",
+          "RuPaul’s Drag Race",
+          "My Next Guest Needs No Introduction",
+          "Jackass Presents: Bad Grandpa"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-93689010515d45000119",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Between Two Ferns”",
+        "answers": [
+          "John Oliver",
+          "Steve-O",
+          "Zach Galifianakis",
+          "David Attenborough"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Between Two Ferns”?",
+        "answers": [
+          "John Oliver",
+          "Steve-O",
+          "Zach Galifianakis",
+          "David Attenborough"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-f90d42617f79d27a4928",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Zach Galifianakis”",
+        "answers": [
+          "The Daily Show (2015–2022)",
+          "Carpool Karaoke",
+          "Between Two Ferns",
+          "Hell’s Kitchen"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Zach Galifianakis”?",
+        "answers": [
+          "The Daily Show (2015–2022)",
+          "Carpool Karaoke",
+          "Between Two Ferns",
+          "Hell’s Kitchen"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-15d8b00b09d91359c413",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The Tonight Show”",
+        "answers": [
+          "Ricky Gervais",
+          "Johnny Knoxville",
+          "Jimmy Fallon",
+          "Rowan Atkinson"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Tonight Show”?",
+        "answers": [
+          "Ricky Gervais",
+          "Johnny Knoxville",
+          "Jimmy Fallon",
+          "Rowan Atkinson"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e33c741b388170d2a0a8",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Jimmy Fallon”",
+        "answers": [
+          "My Next Guest Needs No Introduction",
+          "Planet Earth",
+          "The Daily Show (2015–2022)",
+          "The Tonight Show"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Jimmy Fallon”?",
+        "answers": [
+          "My Next Guest Needs No Introduction",
+          "Planet Earth",
+          "The Daily Show (2015–2022)",
+          "The Tonight Show"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d16c4dd5c603087d3b59",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Jimmy Kimmel Live!”",
+        "answers": [
+          "Jimmy Kimmel",
+          "Trevor Noah",
+          "Jeremy Clarkson",
+          "Gordon Ramsay"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Jimmy Kimmel Live!”?",
+        "answers": [
+          "Jimmy Kimmel",
+          "Trevor Noah",
+          "Jeremy Clarkson",
+          "Gordon Ramsay"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-b5f88322883695cc6ee8",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Jimmy Kimmel”",
+        "answers": [
+          "Between Two Ferns",
+          "Jimmy Kimmel Live!",
+          "The Daily Show (2015–2022)",
+          "Planet Earth"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Jimmy Kimmel”?",
+        "answers": [
+          "Between Two Ferns",
+          "Jimmy Kimmel Live!",
+          "The Daily Show (2015–2022)",
+          "Planet Earth"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e9e81ae30b136a6362b7",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Conan”",
+        "answers": [
+          "Gordon Ramsay",
+          "James Corden",
+          "Ricky Gervais",
+          "Conan O’Brien"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Conan”?",
+        "answers": [
+          "Gordon Ramsay",
+          "James Corden",
+          "Ricky Gervais",
+          "Conan O’Brien"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-9b263e254cb0cc464923",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Conan O’Brien”",
+        "answers": [
+          "Conan",
+          "Between Two Ferns",
+          "The Masked Singer (USA)",
+          "The Naked Chef"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Conan O’Brien”?",
+        "answers": [
+          "Conan",
+          "Between Two Ferns",
+          "The Masked Singer (USA)",
+          "The Naked Chef"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-9924417580cc13f2cf83",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The Daily Show (2015–2022)”",
+        "answers": [
+          "Trevor Noah",
+          "Oprah Winfrey",
+          "Johnny Knoxville",
+          "Jimmy Fallon"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Daily Show (2015–2022)”?",
+        "answers": [
+          "Trevor Noah",
+          "Oprah Winfrey",
+          "Johnny Knoxville",
+          "Jimmy Fallon"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-0939720dcf719b7dcafc",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Trevor Noah”",
+        "answers": [
+          "The Daily Show (2015–2022)",
+          "The Masked Singer (USA)",
+          "Last Week Tonight",
+          "The Naked Chef"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Trevor Noah”?",
+        "answers": [
+          "The Daily Show (2015–2022)",
+          "The Masked Singer (USA)",
+          "Last Week Tonight",
+          "The Naked Chef"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-4ab4b901e5d259d05f17",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Last Week Tonight”",
+        "answers": [
+          "David Letterman",
+          "John Oliver",
+          "James Corden",
+          "Jimmy Fallon"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Last Week Tonight”?",
+        "answers": [
+          "David Letterman",
+          "John Oliver",
+          "James Corden",
+          "Jimmy Fallon"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-56e55af1c18eb623f2bd",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „John Oliver”",
+        "answers": [
+          "RuPaul’s Drag Race",
+          "Jackass Presents: Bad Grandpa",
+          "Last Week Tonight",
+          "My Next Guest Needs No Introduction"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „John Oliver”?",
+        "answers": [
+          "RuPaul’s Drag Race",
+          "Jackass Presents: Bad Grandpa",
+          "Last Week Tonight",
+          "My Next Guest Needs No Introduction"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-5212d5b1c563f50367a7",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The Late Show”",
+        "answers": [
+          "Conan O’Brien",
+          "Ken Jeong",
+          "RuPaul",
+          "Stephen Colbert"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Late Show”?",
+        "answers": [
+          "Conan O’Brien",
+          "Ken Jeong",
+          "RuPaul",
+          "Stephen Colbert"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-536d646357cc7407fa97",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Stephen Colbert”",
+        "answers": [
+          "Jackass Presents: Bad Grandpa",
+          "The Late Show",
+          "RuPaul’s Drag Race",
+          "The Oprah Winfrey Show"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Stephen Colbert”?",
+        "answers": [
+          "Jackass Presents: Bad Grandpa",
+          "The Late Show",
+          "RuPaul’s Drag Race",
+          "The Oprah Winfrey Show"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-bcb1f1b98add870c13eb",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The Graham Norton Show”",
+        "answers": [
+          "Ellen DeGeneres",
+          "Bear Grylls",
+          "Graham Norton",
+          "Stephen Colbert"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Graham Norton Show”?",
+        "answers": [
+          "Ellen DeGeneres",
+          "Bear Grylls",
+          "Graham Norton",
+          "Stephen Colbert"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-1879837efc02037b1c5a",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Graham Norton”",
+        "answers": [
+          "The Graham Norton Show",
+          "My Next Guest Needs No Introduction",
+          "Jackass Presents: Bad Grandpa",
+          "The Naked Chef"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Graham Norton”?",
+        "answers": [
+          "The Graham Norton Show",
+          "My Next Guest Needs No Introduction",
+          "Jackass Presents: Bad Grandpa",
+          "The Naked Chef"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-bb064fc7d476bd4cc114",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The Oprah Winfrey Show”",
+        "answers": [
+          "Bear Grylls",
+          "Simon Cowell",
+          "Zach Galifianakis",
+          "Oprah Winfrey"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Oprah Winfrey Show”?",
+        "answers": [
+          "Bear Grylls",
+          "Simon Cowell",
+          "Zach Galifianakis",
+          "Oprah Winfrey"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-38007746e3830924bf77",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Oprah Winfrey”",
+        "answers": [
+          "The Late Show",
+          "The Tonight Show",
+          "The Oprah Winfrey Show",
+          "Mr. Bean"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Oprah Winfrey”?",
+        "answers": [
+          "The Late Show",
+          "The Tonight Show",
+          "The Oprah Winfrey Show",
+          "Mr. Bean"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-31cdcd8e325d004189fa",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The Ellen DeGeneres Show”",
+        "answers": [
+          "Johnny Knoxville",
+          "Trevor Noah",
+          "James Corden",
+          "Ellen DeGeneres"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Ellen DeGeneres Show”?",
+        "answers": [
+          "Johnny Knoxville",
+          "Trevor Noah",
+          "James Corden",
+          "Ellen DeGeneres"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-9e56b4200f5011e551e4",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Ellen DeGeneres”",
+        "answers": [
+          "The Ellen DeGeneres Show",
+          "Between Two Ferns",
+          "The Grand Tour",
+          "Jackass Presents: Bad Grandpa"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Ellen DeGeneres”?",
+        "answers": [
+          "The Ellen DeGeneres Show",
+          "Between Two Ferns",
+          "The Grand Tour",
+          "Jackass Presents: Bad Grandpa"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-0d3fa9a11c2f941277fc",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Hell’s Kitchen”",
+        "answers": [
+          "Gordon Ramsay",
+          "Oprah Winfrey",
+          "Stephen Colbert",
+          "Bear Grylls"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Hell’s Kitchen”?",
+        "answers": [
+          "Gordon Ramsay",
+          "Oprah Winfrey",
+          "Stephen Colbert",
+          "Bear Grylls"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-771ac5f49054fa7d5a26",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Gordon Ramsay”",
+        "answers": [
+          "My Next Guest Needs No Introduction",
+          "Planet Earth",
+          "Hell’s Kitchen",
+          "Jackass Presents: Bad Grandpa"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Gordon Ramsay”?",
+        "answers": [
+          "My Next Guest Needs No Introduction",
+          "Planet Earth",
+          "Hell’s Kitchen",
+          "Jackass Presents: Bad Grandpa"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-7cbf5d35d54bd0666795",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The Naked Chef”",
+        "answers": [
+          "David Letterman",
+          "Jamie Oliver",
+          "James Corden",
+          "Ellen DeGeneres"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Naked Chef”?",
+        "answers": [
+          "David Letterman",
+          "Jamie Oliver",
+          "James Corden",
+          "Ellen DeGeneres"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-cad4329e6178ababb357",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Jamie Oliver”",
+        "answers": [
+          "Last Week Tonight",
+          "The Graham Norton Show",
+          "The Naked Chef",
+          "The X Factor"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Jamie Oliver”?",
+        "answers": [
+          "Last Week Tonight",
+          "The Graham Norton Show",
+          "The Naked Chef",
+          "The X Factor"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e19f5c4bc375fafcf53f",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Man vs. Wild”",
+        "answers": [
+          "Bear Grylls",
+          "RuPaul",
+          "Conan O’Brien",
+          "Jimmy Kimmel"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Man vs. Wild”?",
+        "answers": [
+          "Bear Grylls",
+          "RuPaul",
+          "Conan O’Brien",
+          "Jimmy Kimmel"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-7e780861120bf157dd7e",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Bear Grylls”",
+        "answers": [
+          "Man vs. Wild",
+          "The Tonight Show",
+          "The Graham Norton Show",
+          "The Grand Tour"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Bear Grylls”?",
+        "answers": [
+          "Man vs. Wild",
+          "The Tonight Show",
+          "The Graham Norton Show",
+          "The Grand Tour"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-4c80f28359878e34040c",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Planet Earth”",
+        "answers": [
+          "Graham Norton",
+          "Rowan Atkinson",
+          "Zach Galifianakis",
+          "David Attenborough"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Planet Earth”?",
+        "answers": [
+          "Graham Norton",
+          "Rowan Atkinson",
+          "Zach Galifianakis",
+          "David Attenborough"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-9c10d6ca8154316bc2b2",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „David Attenborough”",
+        "answers": [
+          "Planet Earth",
+          "Borat",
+          "Man vs. Wild",
+          "The Tonight Show"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „David Attenborough”?",
+        "answers": [
+          "Planet Earth",
+          "Borat",
+          "Man vs. Wild",
+          "The Tonight Show"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-ec412b3914a225bf0aa1",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The Grand Tour”",
+        "answers": [
+          "Sacha Baron Cohen",
+          "Oprah Winfrey",
+          "David Letterman",
+          "Jeremy Clarkson"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Grand Tour”?",
+        "answers": [
+          "Sacha Baron Cohen",
+          "Oprah Winfrey",
+          "David Letterman",
+          "Jeremy Clarkson"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-fbf7fb6509c8d4846943",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Jeremy Clarkson”",
+        "answers": [
+          "Planet Earth",
+          "The Masked Singer (USA)",
+          "The Grand Tour",
+          "The Tonight Show"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Jeremy Clarkson”?",
+        "answers": [
+          "Planet Earth",
+          "The Masked Singer (USA)",
+          "The Grand Tour",
+          "The Tonight Show"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-305e08e83c70c6d46e60",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „Carpool Karaoke”",
+        "answers": [
+          "Jamie Oliver",
+          "John Oliver",
+          "James Corden",
+          "Rowan Atkinson"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Carpool Karaoke”?",
+        "answers": [
+          "Jamie Oliver",
+          "John Oliver",
+          "James Corden",
+          "Rowan Atkinson"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-269257a82153072c23f5",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „James Corden”",
+        "answers": [
+          "My Next Guest Needs No Introduction",
+          "David Brent",
+          "Conan",
+          "Carpool Karaoke"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „James Corden”?",
+        "answers": [
+          "My Next Guest Needs No Introduction",
+          "David Brent",
+          "Conan",
+          "Carpool Karaoke"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-3821778b4f4f378d57bf",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „My Next Guest Needs No Introduction”",
+        "answers": [
+          "Graham Norton",
+          "David Letterman",
+          "RuPaul",
+          "Gordon Ramsay"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „My Next Guest Needs No Introduction”?",
+        "answers": [
+          "Graham Norton",
+          "David Letterman",
+          "RuPaul",
+          "Gordon Ramsay"
+        ],
+        "correct": 1
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-d2f0846b73632d56cd26",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „David Letterman”",
+        "answers": [
+          "My Next Guest Needs No Introduction",
+          "The Daily Show (2015–2022)",
+          "Jimmy Kimmel Live!",
+          "The Ellen DeGeneres Show"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „David Letterman”?",
+        "answers": [
+          "My Next Guest Needs No Introduction",
+          "The Daily Show (2015–2022)",
+          "Jimmy Kimmel Live!",
+          "The Ellen DeGeneres Show"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-b660017e4d07da61b785",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The Masked Singer (USA)”",
+        "answers": [
+          "Ken Jeong",
+          "Jimmy Fallon",
+          "Ellen DeGeneres",
+          "Rowan Atkinson"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Masked Singer (USA)”?",
+        "answers": [
+          "Ken Jeong",
+          "Jimmy Fallon",
+          "Ellen DeGeneres",
+          "Rowan Atkinson"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-3e4f7c7b714d9da50a97",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Ken Jeong”",
+        "answers": [
+          "Borat",
+          "Jackass",
+          "My Next Guest Needs No Introduction",
+          "The Masked Singer (USA)"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Ken Jeong”?",
+        "answers": [
+          "Borat",
+          "Jackass",
+          "My Next Guest Needs No Introduction",
+          "The Masked Singer (USA)"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-19d8a23b9e6e48dbbd4b",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „RuPaul’s Drag Race”",
+        "answers": [
+          "RuPaul",
+          "Jeremy Clarkson",
+          "Jamie Oliver",
+          "Bear Grylls"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „RuPaul’s Drag Race”?",
+        "answers": [
+          "RuPaul",
+          "Jeremy Clarkson",
+          "Jamie Oliver",
+          "Bear Grylls"
+        ],
+        "correct": 0
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-2018eda9363493a404a7",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „RuPaul”",
+        "answers": [
+          "Planet Earth",
+          "My Next Guest Needs No Introduction",
+          "The Tonight Show",
+          "RuPaul’s Drag Race"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „RuPaul”?",
+        "answers": [
+          "Planet Earth",
+          "My Next Guest Needs No Introduction",
+          "The Tonight Show",
+          "RuPaul’s Drag Race"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-1bd64e15ce7db9f1c61d",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy karakterhez köthető ez az alkotó? „The X Factor”",
+        "answers": [
+          "Stephen Colbert",
+          "Oprah Winfrey",
+          "Simon Cowell",
+          "Johnny Knoxville"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The X Factor”?",
+        "answers": [
+          "Stephen Colbert",
+          "Oprah Winfrey",
+          "Simon Cowell",
+          "Johnny Knoxville"
+        ],
+        "correct": 2
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-1639b992ea6a9ff3df02",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik alkotóhoz kötődik ez a produkció vagy karakter? „Simon Cowell”",
+        "answers": [
+          "The Late Show",
+          "The Grand Tour",
+          "Conan",
+          "The X Factor"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Simon Cowell”?",
+        "answers": [
+          "The Late Show",
+          "The Grand Tour",
+          "Conan",
+          "The X Factor"
+        ],
+        "correct": 3
+      },
+      "scope": "editorial-subject-direction",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+    },
+    {
+      "id": "q-e5749cb07e67a8025930",
+      "category": "retro-pop",
+      "before": {
+        "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Macskafogó”? (1. retrókör)",
+        "answers": [
+          "Grabowski",
+          "Aladár",
+          "Ursula",
+          "Safranek"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Ki a visszavonult egérügynök a Macskafogó című rajzfilmben (1. retrókör)?",
+        "answers": [
+          "Grabowski",
+          "Aladár",
+          "Ursula",
+          "Safranek"
+        ],
+        "correct": 0
+      },
+      "scope": "source-checked-disambiguation",
+      "source": "https://nfi.hu/alapfilmek-1/alapfilmek-filmek/animacio/macskafogo-1.html",
+      "sourceScope": "Az NFI a film főszereplőjét, Grabowskit visszavonult 007-es egérügynökként azonosítja; a régi megfogalmazás Safraneket is engedi."
+    },
+    {
+      "id": "q-5c67931da2ccab669d54",
+      "category": "retro-pop",
+      "before": {
+        "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Mézga család”? (4. retrókör)",
+        "answers": [
+          "Karak",
+          "Paula",
+          "Frakk",
+          "Aladár"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Ki Aladár anyja a Mézga család című rajzfilmsorozatban (4. retrókör)?",
+        "answers": [
+          "Karak",
+          "Paula",
+          "Frakk",
+          "Aladár"
+        ],
+        "correct": 1
+      },
+      "scope": "source-checked-disambiguation",
+      "source": "https://nemzetiarchivum.hu/photobank/item/FOTO-bGdldVIrNGV3VFgzUWMxdE81anVRdzRKYTA2RlE2eU1tbFpWZm93a2ZDbnZQaXlLZU5LWGV5OVlHN1EvMUxmbg?original_id=MTI-FOTO-RDhxbXpyWmxPUUtTeElhbzJyaDVBZz09",
+      "sourceScope": "Az archív gyártási fotó leírása Mézga Gézáné Rezovits Paulát Aladár és Kriszta anyjaként azonosítja; a régi megfogalmazás Aladárt is engedi."
+    }
+  ]
+}

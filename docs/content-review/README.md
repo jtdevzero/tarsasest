@@ -12,3 +12,9 @@ A kiadási javításokhoz hét további, forrással dokumentált tudáskérdés 
 - A valódi iPhone Safari / Android Chrome / TV és kisegítő technológiás elfogadási próba nincs kiváltva az automatizált tesztekkel.
 
 A kiadás egyetlen adatbázis- vagy hozzáférési migrációt sem igényel. A régi Társasest másik repója és a különálló Páros Est forrása ehhez a célzott tartalmi átvételhez nem változott.
+
+## Következő auditcsomag
+
+A külön nyilvántartott 60 ismétlődő párból a későbbi példányokat új feladványra cseréltük: 35 beugratós/logikai és 25 nyelvi/figyelmi tételre. Az első példány, a stabil azonosító, a helyes válasz pozíciója és minden besorolás változatlan. A [rekordonkénti napló](duplicate-replacements.json) tartalmazza a korábbi és új szöveget, a változatlanul hagyott pártag azonosítóját és a megoldás indoklását. Ez megszünteti a felderített 60 előtagos ismétléspárt, nem igazolja, hogy a teljes bankban nincs más szemantikai átfedés. Az új, helyben indokolt 60 válasz után 2815 korábbi tudáskérdés marad bizonyítékra váró státuszban.
+
+A [popkulturális átnézés](editorial-patch.json) 194 tételnél a felcserélt szereplő–műsor, játék–karakter vagy alkotó–mű irányt tisztázza, a meglévő opciók és válaszkulcsok megőrzésével; ez a 194 nem számít tényellenőrzöttnek. Nyolc további, forrással ellenőrzött kérdésben a feladat szövegét pontosítottuk, hogy csak egy opció lehessen helyes (Macskafogó, Mézga család, Minecraft és Half-Life). Ezekkel az igazoltan nyitott tételek száma 2807, a teljes bank további ellenőrzése folytatódik.
