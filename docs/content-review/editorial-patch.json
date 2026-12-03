@@ -2,8 +2,8 @@
   "bankSha256": "e58ce95527ebf327e368d6460f63ca24c549ac4b03ac39d8eec6cc3474e04b26",
   "upstreamLedgerSha256": "b3786ab2d58495f7af21c83e2fad73bd2dda356e59baf2f7f903ec5fae2ed71a",
   "counts": {
-    "editorialOnly": 200,
-    "sourceCheckedAfterRewrite": 2
+    "editorialOnly": 198,
+    "sourceCheckedAfterRewrite": 4
   },
   "records": [
     {
@@ -2100,7 +2100,7 @@
         "correct": 0
       },
       "after": {
-        "text": "Melyik szereplő jelenik meg ebben a videojátékban: „Minecraft”?",
+        "text": "Melyik név tartozik a Minecraft egyik választható alapkinézetéhez?",
         "answers": [
           "Steve",
           "Nathan Drake",
@@ -2109,8 +2109,14 @@
         ],
         "correct": 0
       },
-      "scope": "editorial-subject-direction",
-      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://www.minecraft.net/en-us/article/what-is-minecraft-skin",
+      "sources": [
+        "https://www.minecraft.net/en-us/article/what-is-minecraft-skin",
+        "https://www.minecraft.net/en-us/article/parents--guide-minecraft"
+      ],
+      "sourceScope": "Mojang lists Steve as a selectable default skin; Creeper is a hostile mob. Both appear in Minecraft, so an appearance-based stem permits both."
     },
     {
       "id": "q-39fb179bac76bec9eebe",
@@ -2282,7 +2288,7 @@
         "correct": 1
       },
       "after": {
-        "text": "Melyik videojátékban jelenik meg ez a szereplő: „Gordon Freeman”?",
+        "text": "Melyik videojátékban mutatkozott be Gordon Freeman?",
         "answers": [
           "Half-Life 2",
           "Half-Life",
@@ -2291,8 +2297,15 @@
         ],
         "correct": 1
       },
-      "scope": "editorial-subject-direction",
-      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://www.half-life.com/en/home",
+      "sources": [
+        "https://www.half-life.com/en/home",
+        "https://www.half-life.com/en/halflife",
+        "https://www.half-life.com/en/halflife2"
+      ],
+      "sourceScope": "Valve identifies Gordon as the playable physicist in its 1998 debut game and also features him in the sequel; only the original constitutes his debut."
     },
     {
       "id": "q-38a85bf600e91c792b89",

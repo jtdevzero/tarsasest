@@ -116,7 +116,7 @@
   {
     "path": "tarsas/kozos-kviz/bank/questions.mjs",
     "before": "f821cbee1f5b1de2927ab554d1eb13aef769524f1983e30cea6709219d8fb2d5",
-    "after": "133e27b7e69236c6c7ad8c806ed9c7a177cd38893f17ab62424211a61c68d712",
+    "after": "3ccc05a8b6e19273b31a520697c2200ccc917b027d30b90ce4fca94469fb78cd",
     "reason": "A #127-es audit 612 javítása és hét forrásolt pontosítás; stabil ID, sorrend és válaszindex. Következő tartalmi átvétel és v76 offline verzió."
   },
   {
