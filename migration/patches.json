@@ -56,8 +56,8 @@
   {
     "path": "tarsas/sw.js",
     "before": "51377758135da2b3f8ba577fee8196ef2caac97835168dbdddcd67e52e194105",
-    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai.",
-    "after": "be4460ed7dd5bb717f60fd1ed7475e67fa5a0aff363d6c77adc46ca2acf7fccc"
+    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai. v75: a javított kvízbank offline frissítése. A portál belépő erőforrásainak verziója szintén v75.",
+    "after": "2edd7412aa2ecfea1e7e5161deb5fefb1823e36ef4b750c43c4ce3c2e1a9e390"
   },
   {
     "path": "tarsas/theme.css",
@@ -92,8 +92,8 @@
   {
     "path": "tarsas/index.html",
     "before": "dd9b61cce33faa535dc754eee9b27b25b8b6a7413a03785d6b6d8b07dfd39a0e",
-    "reason": "7–12. fázis: v74 portálbelépők és egyező offline cache-verzió.",
-    "after": "54df4bdc7fa38631a25ee2c266249a37c79997a4351ec037e2614fd0cd98ff88"
+    "reason": "7–12. fázis: v74 portálbelépők és egyező offline cache-verzió. v75: a portál belépő erőforrásai egyeznek az offline cache verziójával.",
+    "after": "d89825306bf79b101bfdfe814e1de0ce645d47a30453f1fa97706f4b96fb2901"
   },
   {
     "path": "tarsas/theme.js",
@@ -112,5 +112,41 @@
     "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
     "reason": "12. fázis: ugyanazon Site /club/ frontend-csomagja; könyvtárindex, SVG/font/manifest MIME, régi gyökér és API megőrzése.",
     "after": "f6a74852dc9fd18dd4387f88882b86cec153590dd5b57f7fbdeb09ce020d1403"
+  },
+  {
+    "path": "tarsas/kozos-kviz/bank/questions.mjs",
+    "before": "f821cbee1f5b1de2927ab554d1eb13aef769524f1983e30cea6709219d8fb2d5",
+    "after": "e58ce95527ebf327e368d6460f63ca24c549ac4b03ac39d8eec6cc3474e04b26",
+    "reason": "A #127-es audit 612 javítása és hét forrásolt pontosítás; stabil ID, sorrend és válaszindex."
+  },
+  {
+    "path": "tarsas/kozos-kviz/bank/provenance.json",
+    "before": "c1d69bafbfa861c98dcaced74db7005a2dd3bc926361521e4615ed54d2d1a7c3",
+    "after": "d4d0b4a27d1e18c33f633520fa8d9891908f5f7840261365cda7f7c46153ea22",
+    "reason": "A tartalmi forrás és ellenőrzési korlát dokumentálása."
+  },
+  {
+    "path": "tarsas/kozos-kviz/questions.js",
+    "before": "a2cdd169642f67d95cea79f615666d1de538638778e91400a10ed0d9589ddb9e",
+    "after": "db83dd20581c98fb934efb328a3d4142c763c9074f308c7c2c7cee7b3c91212f",
+    "reason": "Egyiptom és IFAB: két régi kvízkérdés egyértelműsítése."
+  },
+  {
+    "path": "tarsas/kozos-kviz/question-copy.test.mjs",
+    "before": "a5b0d6129ec52a6dd60479486ca3c5b25f027530b4069766cedd8051de9951f4",
+    "after": "7082148439866fa011c6cd1f0cee950113aaec453f76f6585a431edc59b7f580",
+    "reason": "RC2: 4186 különböző normalizált szöveg elvárása. A korábbi körítés regressziója rögzített fixture-t, a mentéspróba változatlan élő ID-t használ."
+  },
+  {
+    "path": "tarsas/kozos-kviz/bank-browser.cjs",
+    "before": "d813e6ff367a4f8acde2e3d4fd8d9fa99357b1dfe24d76e6e9454ca77d76d13f",
+    "after": "70b5273c8c0a36f30781910f39de03e7bca73bba0ee0f2c00c76a3db5fbebc4e",
+    "reason": "RC2: frissített megjelenített bankszám ellenőrzése."
+  },
+  {
+    "path": "tarsas/kozos-kviz/managed.test.mjs",
+    "before": "92f88c230e6d65a6641a0ec85e98a5fe8067c782d73c031484e776dcdb18da17",
+    "after": "bd56dd884094358742fe61d29d1e896776ad3303781c70b4ded1abc22bb731aa",
+    "reason": "RC2: frissített katalógusbankszám ellenőrzése."
   }
 ]
