@@ -1,0 +1,1877 @@
+{
+  "report": {
+    "records": 5000,
+    "modified": 60,
+    "firstOccurrencesPreserved": true,
+    "categories": {
+      "agycsavaro-beugratos": 35,
+      "agycsavaro-vicces": 25
+    },
+    "allDistinctAnswerOptions": true,
+    "noStemNormalizedCollisionsAgainstIntegratedBase": true,
+    "nonContentFieldsAndRowOrderPreserved": true,
+    "verificationScope": "Exact pair isolation, content-field guards, deterministic answer proof or word inspection authored for each replacement. Not a full unrelated-bank semantic audit."
+  },
+  "corrections": [
+    {
+      "id": "q-ce41c401aea09adb5407",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #1: Egy versenyen megelőzöd a második helyezettet. Hányadik vagy?",
+        "answers": [
+          "Első",
+          "Második",
+          "Negyedik",
+          "Harmadik"
+        ]
+      },
+      "after": {
+        "text": "Három egyforma dobozban összesen 24 üveggolyó van. Hány golyó van egy dobozban?",
+        "answers": [
+          "6",
+          "8",
+          "9",
+          "12"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-b29e601656338eb3ff61",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "24 ÷ 3",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-1aaddf6191b0bbf54bcb",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #2: Hány hónapban van legalább 28 nap?",
+        "answers": [
+          "Csak februárban",
+          "Mind a tizenkettőben",
+          "Kettőben",
+          "Tizenegyben"
+        ]
+      },
+      "after": {
+        "text": "A társasjáték 17:40-kor kezdődik, és 55 percig tart. Mikor ér véget?",
+        "answers": [
+          "18:25",
+          "18:35",
+          "18:45",
+          "19:05"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-c83676feefb93c9fef9e",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "17:40 + 55 perc",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-e5611a8b84e9c73dc9a4",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #3: Mit gyújtasz meg először, ha egyetlen gyufád van a sötét szobában?",
+        "answers": [
+          "A kandallót",
+          "A gyufát",
+          "A lámpát",
+          "A gyertyát"
+        ]
+      },
+      "after": {
+        "text": "Egy fiókban piros és kék zoknik vannak. Sötétben legalább hány zoknit kell kihúzni, hogy biztosan legyen köztük két azonos színű?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-2321307f8e4201e68170",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Két szín közül három húzásnál egy ismétlődik.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-fbeb8f51380abcf43e77",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #4: Hol temetik el egy határon lezuhant gép túlélőit?",
+        "answers": [
+          "A másik országban",
+          "A határon",
+          "Sehol",
+          "Az egyik országban"
+        ]
+      },
+      "after": {
+        "text": "Anna magasabb Bencénél, Bence pedig Csillánál. Ki a legalacsonyabb?",
+        "answers": [
+          "Anna",
+          "Bence",
+          "Csilla",
+          "Nem állapítható meg"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-57ef2978f114d7c39a26",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Anna > Bence > Csilla.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-dbc69c046cd1100cf86f",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #5: Két apa és két fiú három halat fog, fejenként egyet. Hányan horgásztak?",
+        "answers": [
+          "Hárman",
+          "Öten",
+          "Ketten",
+          "Négyen"
+        ]
+      },
+      "after": {
+        "text": "Négy barát mindegyike pontosan egyszer kezet fog a másik hárommal. Hány kézfogás történik?",
+        "answers": [
+          "6",
+          "4",
+          "8",
+          "12"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-ccebdb10481302775341",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "4 × 3 ÷ 2; minden pár egyszer számít.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-f64e8676be59523a8a1f",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #6: Melyik nehezebb: egy kilogramm toll vagy egy kilogramm vas?",
+        "answers": [
+          "Nem összehasonlítható",
+          "A toll",
+          "Egyforma nehéz",
+          "A vas"
+        ]
+      },
+      "after": {
+        "text": "Egy 16 szeletes pizzából elvisznek 6 szeletet, majd a maradék felét megeszik. Hány szelet marad ott?",
+        "answers": [
+          "4",
+          "6",
+          "5",
+          "8"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-ca54a93cfd24abe99dec",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "(16 − 6) ÷ 2",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-9a754a11490a1d0adc56",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #7: Hány születésnapja van egy átlagos embernek?",
+        "answers": [
+          "Annyi, ahány éves",
+          "Egy",
+          "Tizenkettő",
+          "Minden évben kettő"
+        ]
+      },
+      "after": {
+        "text": "A lift a második emeletről indul, felmegy négy emeletet, majd lemegy hármat. Melyik emeleten áll meg?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-cacd138cadd847c4ff2c",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "2 + 4 − 3",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-312e10a0fa63cdb59b22",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #8: Melyik kérdésre nem felelhetsz őszintén igennel, miközben ébren vagy?",
+        "answers": [
+          "Ülsz?",
+          "Éhes vagy?",
+          "Alszol?",
+          "Nevetsz?"
+        ]
+      },
+      "after": {
+        "text": "Egy kulcs pontosan egyet nyit négy különböző lakat közül. Legfeljebb hányszor kell kipróbálnod, hogy akkor is azonosítsd a megfelelő lakatot, ha azt már nem próbálod ki?",
+        "answers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-86bef6919a25f22cd6cd",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Három sikertelen próba kizárja az első három lakatot.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-c1e407ead1b964993710",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #9: Mi lesz egyre nedvesebb, miközben szárít?",
+        "answers": [
+          "A hajszárító",
+          "A törölköző",
+          "A radiátor",
+          "A napsugár"
+        ]
+      },
+      "after": {
+        "text": "Három könyv egymás mellett áll. A zöld a kék bal oldalán van, a piros pedig a kék jobb oldalán. Milyen színű könyv van középen?",
+        "answers": [
+          "Zöld",
+          "Kék",
+          "Piros",
+          "Nem állapítható meg"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-321c48a095dc8dd912c3",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A sorrend zöld–kék–piros.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-804e8587e0e85763091f",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #10: Mi az, amit ha kimondasz, megtöröd?",
+        "answers": [
+          "A titkosírás",
+          "A csend",
+          "A jeget",
+          "Az üveg"
+        ]
+      },
+      "after": {
+        "text": "Egy kocka minden lapját kékre fested, majd három, a lapokkal párhuzamos vágással nyolc egyforma kis kockára osztod. Hány kis kockán lesz három festett lap?",
+        "answers": [
+          "2",
+          "8",
+          "4",
+          "6"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-2cf799043ae0c450493e",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Mind a 8 kiskocka egy-egy eredeti saroknál van.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-c17c391639046fc896e8",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #11: Mi van mindig előtted, de nem láthatod?",
+        "answers": [
+          "A cipőd",
+          "A jövő",
+          "A hátad",
+          "Az árnyékod"
+        ]
+      },
+      "after": {
+        "text": "Zsófi 2 deciliter szörpöt önt 8 deciliter vízhez. A kész ital térfogatának hány százaléka szörp?",
+        "answers": [
+          "10",
+          "20",
+          "25",
+          "40"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-191bb825b954470c33ba",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "2 ÷ (2 + 8) × 100 = 20%.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-7278105d69e7abe9462e",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #12: Melyik szót írjuk mindig hibásan, ha azt kérdezzük, melyik szó van hibásan írva a szótárban?",
+        "answers": [
+          "Mindig",
+          "Betű",
+          "Hibásan",
+          "Szótár"
+        ]
+      },
+      "after": {
+        "text": "Két egyforma gyertya külön-külön 30 perc alatt ég el. Mennyi idő alatt égnek el, ha egyszerre gyújtod meg mindkettőt?",
+        "answers": [
+          "15 perc",
+          "45 perc",
+          "30 perc",
+          "60 perc"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-867cc7831b457b685501",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Függetlenül és egyidejűleg 30 percig égnek.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-386bc6f7e79d7c8ef09d",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #13: Mi az, amiből minél többet veszel el, annál nagyobb lesz?",
+        "answers": [
+          "Egy pohár víz",
+          "Egy gödör",
+          "Egy pénztárca",
+          "Egy torta"
+        ]
+      },
+      "after": {
+        "text": "Egy desszerthez kétféle fagyi és háromféle öntet közül választasz egyet-egyet. Hányféle párosítás lehetséges?",
+        "answers": [
+          "4",
+          "6",
+          "5",
+          "8"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-8639decec009a7595de6",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "2 × 3",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-bdd34bcbf505e19593c2",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #14: Hány másodperc van egy percben, ha az órán a másodpercmutató teljes kört tesz?",
+        "answers": [
+          "30",
+          "24",
+          "60",
+          "100"
+        ]
+      },
+      "after": {
+        "text": "A sorban közvetlenül Dóri előtt áll Ede, Dóri mögött pedig pontosan két ember áll. Hányan állnak Ede mögött?",
+        "answers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-581d1ff51b188cc6f3c8",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Dóri és a mögötte álló két ember.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-2e84ab83d1b654fdffb2",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #15: Ha éjfélkor esik az eső, biztosan süt-e a nap pontosan 72 óra múlva ugyanott?",
+        "answers": [
+          "Csak nyáron",
+          "Nem",
+          "Igen",
+          "Csak télen"
+        ]
+      },
+      "after": {
+        "text": "Öt hely van egymás mellett egy polcon. A kék doboz a bal szélen áll. Hányféle helyre teheted a zöld dobozt, ha egy helyre csak egy doboz fér?",
+        "answers": [
+          "2",
+          "4",
+          "3",
+          "5"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-de8cee5c71e2ddde3829",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A zöld a négy szabad hely bármelyikére kerülhet.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-04c3c01cadfdabef188e",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #16: Melyik kézben jobb tartani az evőkanalat, ha valójában evéshez használod?",
+        "answers": [
+          "Mindig a jobb kézben",
+          "Egyikben sem kötelező",
+          "Két kézben egyszerre",
+          "Mindig a bal kézben"
+        ]
+      },
+      "after": {
+        "text": "Négy kétoldalas kártyát egyszer megfordítasz, majd csak az első kettőt fordítod meg még egyszer. Hány kártya mutatja az eredeti oldalát?",
+        "answers": [
+          "0",
+          "2",
+          "1",
+          "4"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-5e4f0694965625bb93d8",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Pontosan két kártya fordult meg páros számszor.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-65d900da21c0709c1506",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #17: Mi az, aminek van nyaka, de nincs feje?",
+        "answers": [
+          "Egy macska",
+          "Egy szobor",
+          "Egy palack",
+          "Egy teknős"
+        ]
+      },
+      "after": {
+        "text": "Egy 48 lapos paklit négy kupacba osztasz. Három kupacba 11-11 lap kerül. Hány lap van a negyedik kupacban?",
+        "answers": [
+          "11",
+          "12",
+          "15",
+          "16"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-c6bc70736b27eaaa625c",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "48 − 33",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-63b1f79984080a8255be",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #18: Mi az, aminek vannak fogai, mégsem harap?",
+        "answers": [
+          "A farkas",
+          "A cápa",
+          "A fésű",
+          "A krokodil"
+        ]
+      },
+      "after": {
+        "text": "Ma péntek van. A mai napot nem számítva milyen nap lesz kilenc nap múlva?",
+        "answers": [
+          "Szombat",
+          "Hétfő",
+          "Vasárnap",
+          "Kedd"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-2770f071ccb3c5d85dd2",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Kilenc nap = egy hét és két nap.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-9f9075087d22bbdc1d69",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #19: Mi az, aminek vannak billentyűi, de nem nyit ajtót?",
+        "answers": [
+          "A kilincs",
+          "A lakat",
+          "A kulcscsomó",
+          "A zongora"
+        ]
+      },
+      "after": {
+        "text": "Egy 3 × 3-as négyzetrácsban minden kis négyzet közös élekkel kapcsolódik a szomszédaihoz. Hány különböző 2 × 2-es négyzet jelölhető ki a rácsvonalak mentén?",
+        "answers": [
+          "2",
+          "6",
+          "9",
+          "4"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-5003365cdd869f5e02fe",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Két lehetséges bal felső sor és két oszlop: 2 × 2.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-08bbaa4c56c11703e037",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #20: Mi az, aminek szeme van, de nem lát?",
+        "answers": [
+          "A macska",
+          "A szemüveg",
+          "A bagoly",
+          "A tű"
+        ]
+      },
+      "after": {
+        "text": "Mira 5 percenként kap egy pontot; az első pontot 5 perc elteltével kapja. Hány pontot gyűjt pontosan 22 perc alatt?",
+        "answers": [
+          "3",
+          "5",
+          "6",
+          "4"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-919148c7d09c9f05cba6",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Az 5., 10., 15. és 20. percben kap pontot.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-640f0cbfd46f5c9a6061",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #21: Mi az, ami tele van lyukakkal, mégis megtartja a vizet?",
+        "answers": [
+          "A szita",
+          "A gereblye",
+          "A háló",
+          "A szivacs"
+        ]
+      },
+      "after": {
+        "text": "Két lámpa egyszerre villan. Az egyik 4, a másik 6 másodpercenként villan újra. Hány másodperc múlva villannak ismét egyszerre?",
+        "answers": [
+          "8",
+          "10",
+          "24",
+          "12"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-040ccb1398ec1e7ff25d",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "4 és 6 legkisebb közös többszöröse 12.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-7656d939b15be692628d",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #22: Mi az, amit meg lehet fogni, de eldobni nem, a hagyományos szóvicc szerint?",
+        "answers": [
+          "A labdát",
+          "A megfázást",
+          "A kulcsot",
+          "A követ"
+        ]
+      },
+      "after": {
+        "text": "Egy fiú nővére 12 éves. Négy évvel ezelőtt a fiú 5 éves volt. Hány évvel idősebb a nővére?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "7"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-fe4c50df389d232a6457",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A fiú most 9, a különbség 3 év.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-b1a783f5e18ab4ffc6d6",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #23: Mit lehet eltörni anélkül, hogy hozzáérnél?",
+        "answers": [
+          "Egy ceruzát",
+          "Egy poharat",
+          "Egy ígéretet",
+          "Egy tányért"
+        ]
+      },
+      "after": {
+        "text": "A pulton egyforma csészék állnak. Hármat elteszel, majd ötöt visszaraksz máshonnan. Kettővel több csésze van, mint az elején. Hány csésze volt kezdetben?",
+        "answers": [
+          "3",
+          "5",
+          "Nem állapítható meg",
+          "8"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-5e454af7a3ae8e4c6403",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A +2 változás nem határozza meg a kezdeti darabszámot.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-ace5c2f3caf6b360a931",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #24: Mi halad felfelé és lefelé, mégis egy helyben marad?",
+        "answers": [
+          "A lift",
+          "A vonat",
+          "A bicikli",
+          "A lépcső"
+        ]
+      },
+      "after": {
+        "text": "Öt különböző színű karszalagból két eltérőt választasz. A sorrend nem számít. Hányféle pár készülhet?",
+        "answers": [
+          "8",
+          "12",
+          "20",
+          "10"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-037e3870080f11bf6354",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "5 × 4 ÷ 2",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-55fc3cd1959ebc789d18",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #25: Mi az, ami sok várost bejárhat anélkül, hogy elmozdulna a boríték sarkából?",
+        "answers": [
+          "A postaautó",
+          "A bélyeg",
+          "A levélíró",
+          "A térkép"
+        ]
+      },
+      "after": {
+        "text": "Egy udvarban csak tyúkok vannak. Ha összesen 14 lábat számolsz, hány tyúk van ott?",
+        "answers": [
+          "5",
+          "7",
+          "6",
+          "8"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-ae517859cb0dcc7d325f",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Minden tyúkhoz két láb tartozik.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-17319cfddb543e11bacc",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #26: Mi az, amiből minél több van, annál kevesebbet látsz?",
+        "answers": [
+          "A fényből",
+          "A vízből",
+          "A sötétségből",
+          "A levegőből"
+        ]
+      },
+      "after": {
+        "text": "Két mérlegen ugyanazt a csomagot méred, és mindkettő 3 kilogrammot mutat. Mennyi a csomag tömege?",
+        "answers": [
+          "1,5 kilogramm",
+          "6 kilogramm",
+          "3 kilogramm",
+          "9 kilogramm"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-4e29c6fb901b0424cfc1",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Két mérés nem két csomag.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-351f62f10fe5e7692672",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #27: Ha három alma közül elveszel kettőt, hány almád van?",
+        "answers": [
+          "Egy",
+          "Kettő",
+          "Három",
+          "Nulla"
+        ]
+      },
+      "after": {
+        "text": "Felfelé olvasva egy létra fokai 1-től 9-ig számozottak. Hány fok van szigorúan az alulról negyedik és a felülről második között?",
+        "answers": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-416fc90f9d191c02c46d",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A két határ a 4. és 8. fok; közte az 5., 6., 7.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-1e5566f8f3935eeee45d",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #28: Egy elektromos vonat északra megy. Merre száll a füstje?",
+        "answers": [
+          "Keletre",
+          "Északra",
+          "Délre",
+          "Sehova"
+        ]
+      },
+      "after": {
+        "text": "Egy négyjegyű szám első jegye 6. Minden további jegye pontosan eggyel kisebb az előzőnél. Mi ez a szám?",
+        "answers": [
+          "6432",
+          "5678",
+          "6654",
+          "6543"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-58c8c5fe437084458ade",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "6 → 5 → 4 → 3.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-dafb077976f8cdeb8c2e",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #29: Melyik évszakban van 28 nap?",
+        "answers": [
+          "Csak ősszel",
+          "Csak tavasszal",
+          "Csak télen",
+          "Mindegyikben"
+        ]
+      },
+      "after": {
+        "text": "Bori három érmét dob fel. Hány különböző fej–írás sorozat lehetséges, ha a három érme eredményét rögzített sorrendben írja le?",
+        "answers": [
+          "3",
+          "6",
+          "9",
+          "8"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-545dfdd8e34a4f8b740e",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Három független hely, helyenként két lehetőség: 2³.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-97d3c96c550c3637cac5",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #30: Ha egy kakas a tető gerincén áll, melyik irányba gurul a tojása?",
+        "answers": [
+          "Jobbra",
+          "Lefelé",
+          "Balra",
+          "Semerre"
+        ]
+      },
+      "after": {
+        "text": "Egy tízfős sorban Nóra elölről a negyedik. Hányan állnak mögötte?",
+        "answers": [
+          "4",
+          "5",
+          "7",
+          "6"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-ec33c306e532708a326c",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "10 − 4",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-c81d1cc1a9aebb55878e",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #31: Egy orvos három tablettát ad: félóránként egyet kell bevenni. Mennyi idő múlva fogynak el?",
+        "answers": [
+          "Egy óra",
+          "Fél óra",
+          "Másfél óra",
+          "Két óra"
+        ]
+      },
+      "after": {
+        "text": "Andris 900 forintért vesz két azonos árú füzetet. Később ugyanott még három ilyen füzetet vesz. Mennyi a második vásárlás ára?",
+        "answers": [
+          "1 350 Ft",
+          "900 Ft",
+          "1 200 Ft",
+          "1 500 Ft"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-bbf6b12caed2d538b539",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "900 ÷ 2 × 3 = 1350.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-dda3e6678ef823f7ec85",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #32: Ha két ember öt perc alatt öt pogácsát készít, kié lesz a hatodik?",
+        "answers": [
+          "Nem tudható",
+          "Az első emberé",
+          "A második emberé",
+          "A sütőé"
+        ]
+      },
+      "after": {
+        "text": "Nyolc perc múlva lesz délután fél három. Mit mutat most egy 24 órás kijelző?",
+        "answers": [
+          "14:22",
+          "14:08",
+          "14:38",
+          "15:22"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-968abfb986a6b902755e",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "14:30 − 8 perc.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-9ac7218c1cd9717c2742",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #33: Melyik szám következik a sorban: 1, 2, 4, 8, ...?",
+        "answers": [
+          "12",
+          "16",
+          "14",
+          "10"
+        ]
+      },
+      "after": {
+        "text": "A narancssárga labda nehezebb a fehérnél, a fehér pedig nehezebb a kéknél. Melyik a középső tömegű?",
+        "answers": [
+          "A narancssárga",
+          "A fehér",
+          "A kék",
+          "Nem állapítható meg"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-ebd19a377af13d04e810",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Narancssárga > fehér > kék, tömeg szerint.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-88cef18090445f54b2e3",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #34: Melyik nap következik holnapután után egy nappal, ha ma hétfő van?",
+        "answers": [
+          "Kedd",
+          "Szerda",
+          "Csütörtök",
+          "Péntek"
+        ]
+      },
+      "after": {
+        "text": "Egy társaságban nyolcan vannak. Pontosan hárman kérnek teát, a többiek mind kávét kérnek. Hány kávét kérnek?",
+        "answers": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-527390ad2b21e1c52aeb",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "8 − 3",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-6101dc6a377097f56d35",
+      "priority": "P1",
+      "before": {
+        "text": "Figyelem, beugrató #35: A naptárban melyik hónap után jön közvetlenül július?",
+        "answers": [
+          "Június",
+          "Szeptember",
+          "Május",
+          "Augusztus"
+        ]
+      },
+      "after": {
+        "text": "Egy téglalap két oldala 3 és 7 centiméter. Mennyi a kerülete?",
+        "answers": [
+          "20 cm",
+          "10 cm",
+          "21 cm",
+          "28 cm"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-3c174e3ad99a3bca1500",
+      "kind": "quiz",
+      "category": "agycsavaro-beugratos",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "2 × (3 + 7) = 20 cm.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-eb99c4bea8ba8b460a81",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #1: Miért nem tud a bicikli magától megállni a szóvicc szerint?",
+        "answers": [
+          "Mert piros",
+          "Mert kétkerekű",
+          "Mert elromlott a csengő",
+          "Mert nincs lába"
+        ]
+      },
+      "after": {
+        "text": "A „madár” szó hány betűjét kell megváltoztatni, hogy „madár” legyen belőle, ha a betűk sorrendje is marad?",
+        "answers": [
+          "1",
+          "0",
+          "2",
+          "5"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-2c515762f540a91755ae",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A két szó pontosan azonos.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-2bf7f189d0f6428ebd3f",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #2: Mit csinál egy matematikus a strandon a szóvicc szerint?",
+        "answers": [
+          "Számolja a hullámokat",
+          "Árulja a napszemüveget",
+          "Festi a homokot",
+          "Főzi a tengert"
+        ]
+      },
+      "after": {
+        "text": "Melyik szóban van kétszer az „a” betű, ha az „á”-t külön betűnek vesszük?",
+        "answers": [
+          "kalap",
+          "lámpa",
+          "táska",
+          "barát"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-5489cdb7bbfc402dde87",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "kalap: két a; a többiben csak egy a van.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-e6fd4fe78582b62a3f5e",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #3: Mi az: reggel négy lábon, délben kettőn, este három lábon jár?",
+        "answers": [
+          "Egy kutya",
+          "Egy szék",
+          "Az ember",
+          "Egy robot"
+        ]
+      },
+      "after": {
+        "text": "Melyik felsorolt szóból lesz „ár”, ha az első karaktert elhagyod?",
+        "answers": [
+          "áru",
+          "árak",
+          "vár",
+          "vára"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-02c99f34d940d4863db6",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "vár → ár.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-6fe37014f2d15d5bb5e3",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #4: Melyik állat hordja a házát a hátán?",
+        "answers": [
+          "Veréb",
+          "Macska",
+          "Kutya",
+          "Csiga"
+        ]
+      },
+      "after": {
+        "text": "Melyik betű kerül a ponthoz, hogy a „?ó” és a „?ajó” alakból is értelmes magyar szó legyen ugyanazzal a betűvel?",
+        "answers": [
+          "m",
+          "z",
+          "l",
+          "h"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-3271d40949e8ec699558",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "hó és hajó; a többi választás nem ad két köznyelvi szót.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-a5bb460146e3c5be0a35",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #5: Mi az, amit a kertben ültetnek, és nem jár iskolába?",
+        "answers": [
+          "A tanár",
+          "A palánta",
+          "A postás",
+          "A szomszéd"
+        ]
+      },
+      "after": {
+        "text": "Melyik szóban áll közvetlenül egymás mellett két „l”?",
+        "answers": [
+          "világ",
+          "villám",
+          "halacska",
+          "malom"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-df53dee8dd33dc9971db",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A villám szóban ll áll.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-c7db039e17b29aa1e309",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #6: Melyik tárgyból lehet könyvet nyitni, de ajtót nem?",
+        "answers": [
+          "Egy lakatból",
+          "Egy regényből",
+          "Egy kulcsból",
+          "Egy kilincsből"
+        ]
+      },
+      "after": {
+        "text": "Melyik számnév lesz a „hat” szóból, ha az első betűt „v”-re cseréled?",
+        "answers": [
+          "Hat",
+          "Egyik sem",
+          "Hét",
+          "Húsz"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-5beb9b76b36f78d4bb48",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A csere eredménye ‘vat’, ami nem magyar számnév.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-950f2dd93ae72300f5dc",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #7: Mi lesz a hóból, ha meleg szobába teszik?",
+        "answers": [
+          "Köd kizárólag",
+          "Homok",
+          "Víz",
+          "Por"
+        ]
+      },
+      "after": {
+        "text": "Melyik szín neve olvasható ki a „zöldség” szó elejéről?",
+        "answers": [
+          "Zöldes",
+          "Szürke",
+          "Zöld",
+          "Sárga"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-c35ff5ce44d6e0919c8d",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A ‘zöld’ az első négy karakter.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-0ed383411af0dc347742",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #8: Mitől lesz világosabb egy szoba, ha lekapcsolják a lámpát?",
+        "answers": [
+          "A napfénytől",
+          "A faliórától",
+          "A kilincstől",
+          "A szőnyegtől"
+        ]
+      },
+      "after": {
+        "text": "Melyik felsorolt szó marad változatlan, ha visszafelé olvasod?",
+        "answers": [
+          "görög",
+          "világ",
+          "kanál",
+          "asztal"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-f5d51d87be9efc3c6766",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "g-ö-r-ö-g tükörszó.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-10b008ec14eaff887e2e",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #9: Melyik a legrövidebb út két pont között síkban?",
+        "answers": [
+          "Egy cikcakk",
+          "Egy félkör",
+          "Egy spirál",
+          "Az egyenes szakasz"
+        ]
+      },
+      "after": {
+        "text": "Melyik írásjel található minden itt felsorolt válasz legvégén?",
+        "answers": [
+          "Pont!",
+          "Kettőspont!",
+          "Kérdőjel!",
+          "Felkiáltójel!"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-9af7cd74fc467f726f2d",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Mindegyik válasz végén ‘!’ van.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-f7c5633f4123f972fe6c",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #10: Mi az: van szája, de nem beszél, és folyik?",
+        "answers": [
+          "Párna",
+          "Macska",
+          "Folyó",
+          "Kabát"
+        ]
+      },
+      "after": {
+        "text": "Melyik felsorolt szó kezdődik és végződik ugyanazzal az „m” betűvel?",
+        "answers": [
+          "makk",
+          "elem",
+          "malom",
+          "marad"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-ec054ffd5ce4256f7268",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "malom első és utolsó betűje m.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-f1ad164d13ba4ddc602b",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #11: Mi az: van koronája, de nem király?",
+        "answers": [
+          "Fa",
+          "Esőkabát",
+          "Papucs",
+          "Kanál"
+        ]
+      },
+      "after": {
+        "text": "Melyik felsorolt alakban van pontosan két pont karakter?",
+        "answers": [
+          "a..b",
+          "a.b",
+          "a...b",
+          "ab"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-9dbb117bbad1e171dca6",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Az a..b alakban két ASCII-pont van.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-b7b776d09784ee8f5993",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #12: Mi az: jár, de nincsen lába?",
+        "answers": [
+          "Szék",
+          "Lámpa",
+          "Óra",
+          "Bögre"
+        ]
+      },
+      "after": {
+        "text": "Melyik szó utolsó két karaktere pontosan „óka”?",
+        "answers": [
+          "róka",
+          "móka",
+          "Egyiké sem",
+          "fóka"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-2dc33d61fadd94ce7ce0",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Három karakter nem lehet az utolsó két karakter.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-bbf2a4e8e339c28db933",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #13: Mi az: repül, mégsem madár, és papírból is lehet?",
+        "answers": [
+          "Hal",
+          "Csiga",
+          "Kavics",
+          "Repülő"
+        ]
+      },
+      "after": {
+        "text": "Melyik szó kezdődik és végződik magánhangzóval?",
+        "answers": [
+          "asztal",
+          "szék",
+          "kapu",
+          "alma"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-742d39529166da4fe2db",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "a…a; a többi csak az egyik szélén vagy egyik szélén sem magánhangzós.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-24571ab7ac9fa75320a5",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #14: Mi az: farka van, de nem állat; feldobod, és fej is lehet?",
+        "answers": [
+          "Ceruza",
+          "Pénzérme",
+          "Palack",
+          "Szék"
+        ]
+      },
+      "after": {
+        "text": "Melyik lehetőségben nem ugyanaz a szám szerepel számjeggyel és szóval?",
+        "answers": [
+          "2 – kettő",
+          "7 – hat",
+          "4 – négy",
+          "9 – kilenc"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-51b5eb247fd5f131366c",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "7 hét, nem hat.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-e48789b43b0f70797375",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #15: Mi az: nyelve van, de nem beszél?",
+        "answers": [
+          "Bagoly",
+          "Gólya",
+          "Cipő",
+          "Egér"
+        ]
+      },
+      "after": {
+        "text": "Melyik szóból kapod a „sál” szót, ha csak az utolsó két karaktert törlöd?",
+        "answers": [
+          "sátrak",
+          "ruhasál",
+          "sálak",
+          "sáladék"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-cab4eda696193de30f2f",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "sálak → sál.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-db88320a5df9457a8a9c",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #16: Mi az: levelei vannak, de nem fa?",
+        "answers": [
+          "Labda",
+          "Könyv",
+          "Macska",
+          "Folyó"
+        ]
+      },
+      "after": {
+        "text": "Melyik szó írható ki a „baracklekvár” elejéről az első hat karaktert változtatás nélkül elolvasva?",
+        "answers": [
+          "bara",
+          "barack",
+          "barac",
+          "baracklek"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-1a51bcc540e14c853186",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A b-a-r-a-c-k a szó első hat karaktere.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-df9930f214f6c352a893",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #17: Mi az: füle van, de nem hall?",
+        "answers": [
+          "Bögre",
+          "Kilincs",
+          "Asztal",
+          "Gyertya"
+        ]
+      },
+      "after": {
+        "text": "Melyik felsorolt alakban van közvetlenül egymás mellett egy rövid „o” és utána egy hosszú „ó”?",
+        "answers": [
+          "oó",
+          "óo",
+          "oo",
+          "óó"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-0a0465f0e1059a7796b3",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Az oó sorrend rövid, majd hosszú.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-ba5f0723c4e9672244fb",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #18: Mi az: lába van, de nem jár?",
+        "answers": [
+          "Légy",
+          "Kutya",
+          "Hangya",
+          "Asztal"
+        ]
+      },
+      "after": {
+        "text": "Melyik felsorolt szó középső karaktere „r”, ha pontosan öt karakterből áll?",
+        "answers": [
+          "kalap",
+          "kabát",
+          "kakas",
+          "korom"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-1c644b4872142c1916bc",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A korom harmadik karaktere r.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-17a15b242f9c3680f794",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #19: Mi az: feje és farka van, mégsem élőlény?",
+        "answers": [
+          "Érme",
+          "Papagáj",
+          "Kutyus",
+          "Zebra"
+        ]
+      },
+      "after": {
+        "text": "Melyik szó alkotható meg a „torta” szó karaktereinek egyszeri átrendezésével?",
+        "answers": [
+          "tarot",
+          "tarka",
+          "tornya",
+          "tavak"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-201e08b051cb7f47c25e",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Mindkettőben a, o, r és két t található.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-16e46a2a81632752dc64",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #20: Mi az: mindent megmutat, de semmit nem jegyez meg?",
+        "answers": [
+          "Füzet",
+          "Napló",
+          "Telefon",
+          "Tükör"
+        ]
+      },
+      "after": {
+        "text": "Melyik felsorolt alakban van három különböző számjegy?",
+        "answers": [
+          "111",
+          "2223",
+          "3434",
+          "1213"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-754ecba88d637c2293bf",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "1213: 1, 2 és 3.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-0e7bd98774c00d0006fb",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #21: Mit dobj el ahhoz, hogy a horgony felfogja a hajót?",
+        "answers": [
+          "A sapkát",
+          "A horgonyt",
+          "A térképet",
+          "A kabátot"
+        ]
+      },
+      "after": {
+        "text": "Melyik szóban pontosan a „kert” írott karakterei állnak az első négy helyen?",
+        "answers": [
+          "keret",
+          "kertész",
+          "kerék",
+          "kérted"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-a41934394d4babf79a31",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "‘kertész’ első négy karaktere k-e-r-t.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-ae13c94347f4b79b34e4",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #22: Mi az: a földön van, mégsem tudod megemelni?",
+        "answers": [
+          "Az árnyékod",
+          "Egy könyv",
+          "Egy kavics",
+          "Egy cipő"
+        ]
+      },
+      "after": {
+        "text": "Melyik felsorolt alakban váltakozik minden lépésnél a betű és a számjegy?",
+        "answers": [
+          "a1b2c3",
+          "ab12c3",
+          "1a2bc3",
+          "a12bc3"
+        ]
+      },
+      "correct": 0,
+      "originalPairId": "q-a65ba463e02a8666d44b",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Betű–számjegy–betű–számjegy–betű–számjegy.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-10cfb3fb08f4b96e229c",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #23: Mi az: ha túl sokat mondasz belőle, kevesebb marad?",
+        "answers": [
+          "Kavics",
+          "Homok",
+          "Torta",
+          "Titok"
+        ]
+      },
+      "after": {
+        "text": "Melyik szó állhat a „napsütés” végén úgy, hogy előtte pontosan a „nap” rész maradjon?",
+        "answers": [
+          "ütés",
+          "tés",
+          "és",
+          "sütés"
+        ]
+      },
+      "correct": 3,
+      "originalPairId": "q-5e0056296191bdc925c3",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "napsütés = nap + sütés.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-bf3f0790881968c469b1",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #24: Melyik ajtó nem nyílik kulccsal?",
+        "answers": [
+          "A zárt ajtó",
+          "A nyitott ajtó",
+          "A postaláda ajtaja",
+          "A páncélszekrény ajtaja"
+        ]
+      },
+      "after": {
+        "text": "Melyik név kezdőbetűje egyezik meg saját utolsó betűjével, ha a kis- és nagybetűt azonosnak vesszük?",
+        "answers": [
+          "Bori",
+          "Anna",
+          "Dóri",
+          "Marci"
+        ]
+      },
+      "correct": 1,
+      "originalPairId": "q-0de8e7ac4e250358bc51",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "Anna első és utolsó betűje a.",
+      "batch": "prefixed-puzzle-deduplication"
+    },
+    {
+      "id": "q-c6e19d061e57933c004c",
+      "priority": "P1",
+      "before": {
+        "text": "Találós kérdés, második esély #25: Melyik órának nincs mutatója?",
+        "answers": [
+          "Analóg faliórának",
+          "Kakukkos órának",
+          "Digitális órának",
+          "Zsebórának"
+        ]
+      },
+      "after": {
+        "text": "Melyik a legkisebb szám, amelyben a 3 és az 5 számjegy pontosan egyszer szerepel, és más számjegy nincs?",
+        "answers": [
+          "53",
+          "34",
+          "35",
+          "305"
+        ]
+      },
+      "correct": 2,
+      "originalPairId": "q-2655d9eb948b576a75fe",
+      "kind": "quiz",
+      "category": "agycsavaro-vicces",
+      "difficulty": 2,
+      "audience": "family",
+      "evidenceType": "reasoned-answer",
+      "reason": "A két lehetséges szám 35 és 53; a kisebb 35.",
+      "batch": "prefixed-puzzle-deduplication"
+    }
+  ]
+}

@@ -10,6 +10,8 @@
     "commit": "abf1655749a9075f94fb349f478089fb9343ad67",
     "originalCorrections": 612,
     "additionalFacts": 7,
-    "legacyCorrections": 2
+    "legacyCorrections": 2,
+    "deduplicatedLaterCopies": 60,
+    "editorialCorrections": 202
   }
 }
