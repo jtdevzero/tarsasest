@@ -12,6 +12,12 @@
     "additionalFacts": 7,
     "legacyCorrections": 2,
     "deduplicatedLaterCopies": 60,
-    "editorialCorrections": 202
+    "editorialCorrections": 202,
+    "answerEvidenceBatch01": {
+      "deterministic": 42,
+      "source": 50,
+      "changedStems": 12,
+      "remaining": 2715
+    }
   }
 }

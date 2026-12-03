@@ -18,3 +18,9 @@ A kiadás egyetlen adatbázis- vagy hozzáférési migrációt sem igényel. A r
 A külön nyilvántartott 60 ismétlődő párból a későbbi példányokat új feladványra cseréltük: 35 beugratós/logikai és 25 nyelvi/figyelmi tételre. Az első példány, a stabil azonosító, a helyes válasz pozíciója és minden besorolás változatlan. A [rekordonkénti napló](duplicate-replacements.json) tartalmazza a korábbi és új szöveget, a változatlanul hagyott pártag azonosítóját és a megoldás indoklását. Ez megszünteti a felderített 60 előtagos ismétléspárt, nem igazolja, hogy a teljes bankban nincs más szemantikai átfedés. Az új, helyben indokolt 60 válasz után 2815 korábbi tudáskérdés marad bizonyítékra váró státuszban.
 
 A [popkulturális átnézés](editorial-patch.json) 194 tételnél a felcserélt szereplő–műsor, játék–karakter vagy alkotó–mű irányt tisztázza, a meglévő opciók és válaszkulcsok megőrzésével; ez a 194 nem számít tényellenőrzöttnek. Nyolc további, forrással ellenőrzött kérdésben a feladat szövegét pontosítottuk, hogy csak egy opció lehessen helyes (Macskafogó, Mézga család, Minecraft és Half-Life). Ezekkel az igazoltan nyitott tételek száma 2807, a teljes bank további ellenőrzése folytatódik.
+
+## 01. válaszellenőrzési csomag
+
+A [tételes naplóban](answer-evidence-01.json) 92 korábban függő tudáskérdés kapott igazolást: 42 ellenőrizhető levezetést és 50 forrást. Az igazolás az aktuális kérdésszöveghez, a négy választási lehetőséghez és a válaszindexhez kötött. Tizenkét kérdésnél előbb egyértelműsítettük a megfogalmazást; a válaszlehetőségek, a helyes válaszok indexei, az azonosítók és a sorrend változatlanok. Négy jelzett, továbbra is nyitott kérdés nem része a 92-nek.
+
+A 4186 tudáskérdésből a mostani csomag után 2715 válasz igazolása van még nyitva. A 814 pontozás nélküli szavazás nem szerepel ebben a számításban.

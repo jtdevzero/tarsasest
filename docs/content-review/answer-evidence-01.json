@@ -1,0 +1,1757 @@
+{
+  "base": "3c178aef64be5b0ab7bae9dd16d20d42ce5cf8ec",
+  "upstreamLedgerSha256": "b3786ab2d58495f7af21c83e2fad73bd2dda356e59baf2f7f903ec5fae2ed71a",
+  "counts": {
+    "deterministic": 42,
+    "source": 50
+  },
+  "remainingBefore": 2807,
+  "remainingAfter": 2715,
+  "changes": [
+    {
+      "id": "q-78350ffaf3c1f8d543c5",
+      "before": "Hány szívkamrája van az emberi szívnek?",
+      "after": "Hány üregből áll az emberi szív, a pitvarokat és a kamrákat együtt számolva?"
+    },
+    {
+      "id": "q-685af897fc2b2b121615",
+      "before": "Hány bolygó van a Naprendszerben a Plútó elvesztése után?",
+      "after": "Hány bolygót ismer el a Naprendszerben a Nemzetközi Csillagászati Unió a 2006-os besorolás szerint?"
+    },
+    {
+      "id": "q-ad00c867724444d7cad7",
+      "before": "Hány kontinens van a Földön?",
+      "after": "Hány kontinenst különböztet meg a National Geographic térképezési rendszere?"
+    },
+    {
+      "id": "q-ee5a5031850f08e419e9",
+      "before": "Hány játékos alkot egy röplabdacsapatot egyszerre a pályán?",
+      "after": "Hány játékos van egyszerre egy csapatból a pályán a teremröplabda szabályai szerint?"
+    },
+    {
+      "id": "q-3b302742fcda54f845ef",
+      "before": "Hány játékos van egy kosárlabdacsapatból egyszerre a pályán?",
+      "after": "A hagyományos, nem 3×3-as kosárlabdában hány játékossal áll fel egy csapat a pályán a FIBA szabályai szerint?"
+    },
+    {
+      "id": "q-61d286569250d1d17012",
+      "before": "Furcsa, de igaz! Hány lyukú a szabványos teljes golfkör?",
+      "after": "Furcsa, de igaz! Legfeljebb hány lyukból állhat egy golfkör a szabály hivatalos meghatározása szerint?"
+    },
+    {
+      "id": "q-35503c2d54b32940f7af",
+      "before": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Kern András”?",
+      "after": "Melyik 1981-es Sándor Pál-filmben játszott Kern András Garas Dezső mellett?"
+    },
+    {
+      "id": "q-d8b67f877df07e02de2d",
+      "before": "Mikor volt a tatárjárás?",
+      "after": "Mely években zajlott az első tatárjárás a Magyar Királyságban?"
+    },
+    {
+      "id": "q-832bf0c68f0e2dd64171",
+      "before": "Mikor volt a forradalom és szabadságharc 1848-ban, március 15-én?",
+      "after": "Melyik év március 15-én tört ki Pesten a magyar forradalom?"
+    },
+    {
+      "id": "q-d0c32e71680bc7302c23",
+      "before": "Ki volt az 1956-os forradalom miniszterelnöke?",
+      "after": "Ki lett Magyarország miniszterelnöke 1956. október 24-én, a forradalom idején?"
+    },
+    {
+      "id": "q-0c7b853842a5612657be",
+      "before": "Melyik városban írta Mikes Kelemen a Törökországi leveleket?",
+      "after": "Melyik városban kelt Mikes Kelemen Törökországi levelek című művének 111. levele?"
+    },
+    {
+      "id": "q-a7571a3c3385f6a1e251",
+      "before": "Melyik győzelem emlékére szól a déli harangszó?",
+      "after": "Melyik győzelemmel kapcsolja össze a magyar emlékezet a déli harangszót?"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "q-ae447fed5a36498a6387",
+      "kind": "deterministic",
+      "category": "Logika",
+      "text": "Hány oldala van egy szabályos hatszögnek?",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "answer": "6",
+      "reason": "Hexagon is defined by six sides; regularity does not change side count.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-635235d38aa4cf16195d",
+      "kind": "deterministic",
+      "category": "Villámkérdés",
+      "text": "Hány perc egy negyedóra?",
+      "choices": [
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "correctIndex": 1,
+      "answer": "15",
+      "reason": "An hour is 60 minutes; 60 / 4.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-3cb83e95685a8cfa53ff",
+      "kind": "deterministic",
+      "category": "Logika",
+      "text": "Mennyi egy derékszög fokban?",
+      "choices": [
+        "90",
+        "45",
+        "60",
+        "180"
+      ],
+      "correctIndex": 0,
+      "answer": "90",
+      "reason": "A right angle is one fourth of a complete 360° turn.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-b04bd97d805b94af64d2",
+      "kind": "deterministic",
+      "category": "Logika",
+      "text": "Hány csúcsa van egy kockának?",
+      "choices": [
+        "6",
+        "12",
+        "4",
+        "8"
+      ],
+      "correctIndex": 3,
+      "answer": "8",
+      "reason": "A cube has two independent coordinate choices on each of three axes.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-0b739c03336da7f0ab7b",
+      "kind": "deterministic",
+      "category": "Logika",
+      "text": "Mennyi a 2 harmadik hatványa?",
+      "choices": [
+        "9",
+        "12",
+        "8",
+        "6"
+      ],
+      "correctIndex": 2,
+      "answer": "8",
+      "reason": "Multiply 2 by itself three times.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-d5d5d1b00068f87dc868",
+      "kind": "deterministic",
+      "category": "Logika",
+      "text": "Hány perc a háromnegyed óra?",
+      "choices": [
+        "75",
+        "45",
+        "30",
+        "50"
+      ],
+      "correctIndex": 1,
+      "answer": "45",
+      "reason": "An hour is 60 minutes; 60 × 3 / 4.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-6027676846c5693ea270",
+      "kind": "deterministic",
+      "category": "Logika",
+      "text": "Melyik szám prímszám?",
+      "choices": [
+        "13",
+        "12",
+        "15",
+        "21"
+      ],
+      "correctIndex": 0,
+      "answer": "13",
+      "reason": "13 is not divisible by 2 or 3; 12, 15, and 21 are composite (2×6, 3×5, 3×7).",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-bd3f286c99fe05e30818",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Melyik a legkisebb prímszám?",
+      "choices": [
+        "0",
+        "3",
+        "1",
+        "2"
+      ],
+      "correctIndex": 3,
+      "answer": "2",
+      "reason": "A prime is an integer greater than 1; 2 meets this and has no nontrivial positive divisor.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-9addd72ac459e9b7cc27",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány fok a derékszög?",
+      "choices": [
+        "45",
+        "60",
+        "90",
+        "180"
+      ],
+      "correctIndex": 2,
+      "answer": "90",
+      "reason": "A right angle is one quarter of a complete 360° turn.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-53e458873d044f98f63b",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi a pi közelítő értéke két tizedesjegyig?",
+      "choices": [
+        "3,14",
+        "3,41",
+        "2,71",
+        "1,62"
+      ],
+      "correctIndex": 0,
+      "answer": "3,14",
+      "reason": "π = 3.1415926535…; nearest two-place decimal is 3.14.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-fe8618f487841b5f5ef9",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi 12 négyzete?",
+      "choices": [
+        "144",
+        "136",
+        "148",
+        "124"
+      ],
+      "correctIndex": 0,
+      "answer": "144",
+      "reason": "12 × 12.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-94ff86d8c346a9709cc6",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi a 2 a 10-en?",
+      "choices": [
+        "1024",
+        "2048",
+        "100",
+        "512"
+      ],
+      "correctIndex": 0,
+      "answer": "1024",
+      "reason": "2 raised to the tenth power.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-b59f67cf2c1e431160fd",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány lapja van egy dodekaédernek?",
+      "choices": [
+        "12",
+        "6",
+        "8",
+        "20"
+      ],
+      "correctIndex": 0,
+      "answer": "12",
+      "reason": "Dodecahedron is defined as a twelve-faced polyhedron.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-797eb210791aa1cbdc45",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány napig tart egy szökőév?",
+      "choices": [
+        "367",
+        "364",
+        "366",
+        "365"
+      ],
+      "correctIndex": 2,
+      "answer": "366",
+      "reason": "Gregorian leap year has the usual 365 days plus February 29; independently sum month lengths for 2024.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-899f986f60b272389b94",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány perc van egy órában?",
+      "choices": [
+        "60",
+        "50",
+        "120",
+        "100"
+      ],
+      "correctIndex": 0,
+      "answer": "60",
+      "reason": "Definition of hour: 60 minutes.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-9fa2e43734a646bb4642",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Melyik szám a legkisebb pozitív egész szám, amely osztható 2-vel is és 3-mal is?",
+      "choices": [
+        "6",
+        "12",
+        "4",
+        "3"
+      ],
+      "correctIndex": 0,
+      "answer": "6",
+      "reason": "Least common multiple of coprime 2 and 3 is their product.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-9f64fd90207823e23f3c",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi a 15 és 25 legkisebb közös többszöröse?",
+      "choices": [
+        "75",
+        "50",
+        "40",
+        "100"
+      ],
+      "correctIndex": 0,
+      "answer": "75",
+      "reason": "LCM(15,25)=15×25/gcd(15,25)=375/5.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-3e7293a68c89f8c0f524",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi 7 szorozva 8?",
+      "choices": [
+        "54",
+        "56",
+        "63",
+        "48"
+      ],
+      "correctIndex": 1,
+      "answer": "56",
+      "reason": "Seven groups of eight.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-efdf60e4575f48638a0d",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi 144 négyzetgyöke?",
+      "choices": [
+        "13",
+        "14",
+        "12",
+        "11"
+      ],
+      "correctIndex": 2,
+      "answer": "12",
+      "reason": "12²=144 and √ denotes the nonnegative square root.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-457d0cac9d66257a537a",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány fok a teljes kör szöge?",
+      "choices": [
+        "90",
+        "180",
+        "360",
+        "400"
+      ],
+      "correctIndex": 2,
+      "answer": "360",
+      "reason": "Definition of a full turn in degrees.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-c4ba34a8918cc0404dc7",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány oldala van egy háromszögnek?",
+      "choices": [
+        "Öt",
+        "Hat",
+        "Három",
+        "Négy"
+      ],
+      "correctIndex": 2,
+      "answer": "Három",
+      "reason": "A triangle is defined by three sides.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-0fb603700d557450e1f4",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány oldala van egy négyzetnek?",
+      "choices": [
+        "Hat",
+        "Négy",
+        "Öt",
+        "Három"
+      ],
+      "correctIndex": 1,
+      "answer": "Négy",
+      "reason": "A square is a quadrilateral, hence four sides.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-8d2746066a96d32a08d2",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány oldala van egy nyolcszögnek?",
+      "choices": [
+        "Hat",
+        "Tíz",
+        "Kilenc",
+        "Nyolc"
+      ],
+      "correctIndex": 3,
+      "answer": "Nyolc",
+      "reason": "An octagon is defined by eight sides.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-67fd2016cef3b2eaf1db",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány oldala van egy tizenkét szögnek?",
+      "choices": [
+        "Tizennégy",
+        "Tizenhat",
+        "Tíz",
+        "Tizenkettő"
+      ],
+      "correctIndex": 3,
+      "answer": "Tizenkettő",
+      "reason": "A twelve-sided polygon has twelve sides by definition.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-bea4275da7ad0ed96d98",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Melyik szám a páratlan prímszám közül a legkisebb?",
+      "choices": [
+        "9",
+        "5",
+        "3",
+        "1"
+      ],
+      "correctIndex": 2,
+      "answer": "3",
+      "reason": "1 is not prime; 3 is the next odd positive integer and prime.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-8eb1f5493e2b3803e8a3",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi 7 négyzete?",
+      "choices": [
+        "14",
+        "42",
+        "56",
+        "49"
+      ],
+      "correctIndex": 3,
+      "answer": "49",
+      "reason": "7 × 7.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-7ccdc91ab36680e641ca",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi 9 · 9?",
+      "choices": [
+        "90",
+        "72",
+        "81",
+        "99"
+      ],
+      "correctIndex": 2,
+      "answer": "81",
+      "reason": "9 × 9.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-53daaaa2f5d1726a6232",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi 11 · 11?",
+      "choices": [
+        "111",
+        "101",
+        "121",
+        "131"
+      ],
+      "correctIndex": 2,
+      "answer": "121",
+      "reason": "11 × 11.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-54e0c788b189200ed919",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi 100 kétszerese?",
+      "choices": [
+        "150",
+        "250",
+        "200",
+        "400"
+      ],
+      "correctIndex": 2,
+      "answer": "200",
+      "reason": "Double 100.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-ceafeef820747a1af6c6",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Mennyi 1000 fele?",
+      "choices": [
+        "500",
+        "100",
+        "400",
+        "250"
+      ],
+      "correctIndex": 0,
+      "answer": "500",
+      "reason": "Divide 1000 by 2.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-a28cc88d9c96b2ac2a9c",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány év van egy évszázadban?",
+      "choices": [
+        "Ötven",
+        "Ezer",
+        "Száz",
+        "Tíz"
+      ],
+      "correctIndex": 2,
+      "answer": "Száz",
+      "reason": "Century is a period of a hundred years by definition.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-ad52d1b31fe1cf120ee9",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány év van egy évezredben?",
+      "choices": [
+        "Tízezer",
+        "Tíz",
+        "Ezer",
+        "Száz"
+      ],
+      "correctIndex": 2,
+      "answer": "Ezer",
+      "reason": "Millennium is a period of a thousand years by definition.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-f3864301c86095d2a23a",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány napos egy hét?",
+      "choices": [
+        "Hat",
+        "Hét",
+        "Öt",
+        "Kilenc"
+      ],
+      "correctIndex": 1,
+      "answer": "Hét",
+      "reason": "Definition of the standard calendar week.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-2848d104a42b3d47831b",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány másodperc van egy percben?",
+      "choices": [
+        "30",
+        "100",
+        "120",
+        "60"
+      ],
+      "correctIndex": 3,
+      "answer": "60",
+      "reason": "Minute is defined as 60 seconds.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-a67e542539aff24d8996",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány centiméter van egy méterben?",
+      "choices": [
+        "10",
+        "50",
+        "1000",
+        "100"
+      ],
+      "correctIndex": 3,
+      "answer": "100",
+      "reason": "Centi- means one hundredth.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-f81869c536c12e9d4ab2",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány gramm van egy kilogrammban?",
+      "choices": [
+        "10",
+        "10000",
+        "1000",
+        "100"
+      ],
+      "correctIndex": 2,
+      "answer": "1000",
+      "reason": "Kilo- means one thousand.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-80240608b588f7efe54f",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Hány liter van egy köbméterben?",
+      "choices": [
+        "1000",
+        "100",
+        "10",
+        "10000"
+      ],
+      "correctIndex": 0,
+      "answer": "1000",
+      "reason": "A litre is a cubic decimetre; each dimension brings a factor of ten.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-66dd57951d826bba5f26",
+      "kind": "deterministic",
+      "category": "erettsegi-informatika",
+      "text": "Mennyi az 1010 kettes számrendszerbeli szám tízes számrendszerben?",
+      "choices": [
+        "12",
+        "10",
+        "5",
+        "8"
+      ],
+      "correctIndex": 1,
+      "answer": "10",
+      "reason": "1×2³+0×2²+1×2¹+0×2⁰.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-c2ee525095215e01372b",
+      "kind": "deterministic",
+      "category": "furcsa-tenyek",
+      "text": "Furcsa, de igaz! Hány fokos egy derékszög?",
+      "choices": [
+        "90",
+        "180",
+        "60",
+        "45"
+      ],
+      "correctIndex": 0,
+      "answer": "90",
+      "reason": "A right angle is one quarter of a complete 360° turn.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-5ca14705dbb3417f3f55",
+      "kind": "deterministic",
+      "category": "furcsa-tenyek",
+      "text": "Furcsa, de igaz! Mennyi a 2 tizedik hatványa?",
+      "choices": [
+        "1024",
+        "2048",
+        "1000",
+        "512"
+      ],
+      "correctIndex": 0,
+      "answer": "1024",
+      "reason": "2 raised to the tenth power.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-f7e5a79438a2c2fea203",
+      "kind": "deterministic",
+      "category": "furcsa-tenyek",
+      "text": "Furcsa, de igaz! Melyik az egyetlen páros prímszám?",
+      "choices": [
+        "4",
+        "6",
+        "2",
+        "8"
+      ],
+      "correctIndex": 2,
+      "answer": "2",
+      "reason": "Every even integer greater than 2 has proper divisor 2, and 2 is prime.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-86c8f2679146b7c97d62",
+      "kind": "deterministic",
+      "category": "altalanos",
+      "text": "Melyik szám a Fibonacci-sorozat tizedik eleme, ha az első két elem 1 és 1?",
+      "choices": [
+        "34",
+        "55",
+        "89",
+        "21"
+      ],
+      "correctIndex": 1,
+      "answer": "55",
+      "reason": "Start 1,1 and sum adjacent predecessors through the tenth position.",
+      "sources": [],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-78350ffaf3c1f8d543c5",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Hány üregből áll az emberi szív, a pitvarokat és a kamrákat együtt számolva?",
+      "choices": [
+        "Kettő",
+        "Négy",
+        "Három",
+        "Öt"
+      ],
+      "correctIndex": 1,
+      "answer": "Négy",
+      "reason": "The NIH NHLBI identifies four chambers, with two atria and two ventricles. The old Hungarian term kamra means ventricle rather than chamber generally; key remains valid only after clarifying the stem.",
+      "sources": [
+        "https://www.nhlbi.nih.gov/health/heart/anatomy"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-685af897fc2b2b121615",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Hány bolygót ismer el a Naprendszerben a Nemzetközi Csillagászati Unió a 2006-os besorolás szerint?",
+      "choices": [
+        "Hét",
+        "Kilenc",
+        "Nyolc",
+        "Tíz"
+      ],
+      "correctIndex": 2,
+      "answer": "Nyolc",
+      "reason": "2006 IAU decision enumerates eight planets, and categorizes Pluto separately as a dwarf planet.",
+      "sources": [
+        "https://www.iau.org/IAU/Iau/News/PR2006/iau-2006-general-assembly-resolution-votes.aspx"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-ad00c867724444d7cad7",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Hány kontinenst különböztet meg a National Geographic térképezési rendszere?",
+      "choices": [
+        "Öt",
+        "Hat",
+        "Hét",
+        "Nyolc"
+      ],
+      "correctIndex": 2,
+      "answer": "Hét",
+      "reason": "The policy explicitly recognizes seven continents; the new wording specifies the model rather than implying universal agreement.",
+      "sources": [
+        "https://www.nationalgeographic.org/national-geographic-map-policy"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-ee5a5031850f08e419e9",
+      "kind": "source",
+      "category": "Sport",
+      "text": "Hány játékos van egyszerre egy csapatból a pályán a teremröplabda szabályai szerint?",
+      "choices": [
+        "6",
+        "5",
+        "7",
+        "9"
+      ],
+      "correctIndex": 0,
+      "answer": "6",
+      "reason": "FIVB Volleyball Rules 2025–2028 §7.3.1 requires six per team in play; indoor qualifier excludes beach.",
+      "sources": [
+        "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN.pdf#page=26"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-3b302742fcda54f845ef",
+      "kind": "source",
+      "category": "Sport",
+      "text": "A hagyományos, nem 3×3-as kosárlabdában hány játékossal áll fel egy csapat a pályán a FIBA szabályai szerint?",
+      "choices": [
+        "7",
+        "11",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "answer": "5",
+      "reason": "FIBA 2026 Official Basketball Rules Art. 1.1 identifies five from each team in standard basketball.",
+      "sources": [
+        "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-rule-changes-v1-1-en.pdf#page=5"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-ab540012f0b5d0aa43e9",
+      "kind": "source",
+      "category": "furcsa-tenyek",
+      "text": "Furcsa, de igaz! Hány bábuja van egy játékosnak a sakk kezdőállásában?",
+      "choices": [
+        "12",
+        "16",
+        "8",
+        "20"
+      ],
+      "correctIndex": 1,
+      "answer": "16",
+      "reason": "FIDE Laws of Chess §2.2 specifies sixteen pieces at the start for each player.",
+      "sources": [
+        "https://handbook.fide.com/chapter/e012023"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-61d286569250d1d17012",
+      "kind": "source",
+      "category": "furcsa-tenyek",
+      "text": "Furcsa, de igaz! Legfeljebb hány lyukból állhat egy golfkör a szabály hivatalos meghatározása szerint?",
+      "choices": [
+        "12",
+        "24",
+        "18",
+        "9"
+      ],
+      "correctIndex": 2,
+      "answer": "18",
+      "reason": "USGA Rule 5.1 states eighteen or fewer holes; the question now unambiguously asks for the maximum.",
+      "sources": [
+        "https://www.usga.org/content/usga/home-page/custom-search-pages/rules/2019-golf-rules-and-interpretations/fr-rule-5.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-1684b708b414b0013a5b",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Nagyjából mennyi idő alatt ér a napfény a Földre?",
+      "choices": [
+        "8 óra",
+        "8 perc",
+        "8 másodperc",
+        "1 nap"
+      ],
+      "correctIndex": 1,
+      "answer": "8 perc",
+      "reason": "NASA says sunlight takes approximately eight minutes to reach Earth.",
+      "sources": [
+        "https://science.nasa.gov/earth/facts/"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-54ac8a7a6fa90f41c6c5",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mennyi a fény sebessége vákuumban?",
+      "choices": [
+        "Kb. 30 000 km/s",
+        "Kb. 3 000 000 km/s",
+        "Kb. 300 000 km/s",
+        "Kb. 3000 km/s"
+      ],
+      "correctIndex": 2,
+      "answer": "Kb. 300 000 km/s",
+      "reason": "BIPM states exact light speed in vacuum as 299,792,458 m/s; this rounds to approximately 300,000 km/s.",
+      "sources": [
+        "https://www.bipm.org/en/measurement-units/"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-35503c2d54b32940f7af",
+      "kind": "source",
+      "category": "pop-8",
+      "text": "Melyik 1981-es Sándor Pál-filmben játszott Kern András Garas Dezső mellett?",
+      "choices": [
+        "Friderikusz Show",
+        "Heti Hetes",
+        "Esti Showder",
+        "Ripacsok"
+      ],
+      "correctIndex": 3,
+      "answer": "Ripacsok",
+      "reason": "NFI names Ripacsok and its duo; RTL confirms Kern also appeared in Heti Hetes, a displayed distractor.",
+      "sources": [
+        "https://nfi.hu/articles/show/a-legenyanya-atyja-80-eves-lenne-garas-dezso?accessibility=true",
+        "https://rtl.hu/bulvar/2025/06/22/ot-ikonikus-heti-hetes-szereplo-regen"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-9cefad3124a1e4a17356",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki írta a Csongor és Tündét?",
+      "choices": [
+        "Csokonai Vitéz Mihály",
+        "Madách Imre",
+        "Vörösmarty Mihály",
+        "Arany János"
+      ],
+      "correctIndex": 2,
+      "answer": "Vörösmarty Mihály",
+      "reason": "Az OSZK által digitalizált kiadás címlapja megnevezi a szerzőt.",
+      "sources": [
+        "https://mek.oszk.hu/08700/08791/08791.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-201270d3b9d5a89a8788",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki írta a Lúdas Matyit?",
+      "choices": [
+        "Csokonai Vitéz Mihály",
+        "Berzsenyi Dániel",
+        "Fazekas Mihály",
+        "Kisfaludy Károly"
+      ],
+      "correctIndex": 2,
+      "answer": "Fazekas Mihály",
+      "reason": "Az elbeszélő költemény címlapján név szerint szerepel a szerző.",
+      "sources": [
+        "https://mek.oszk.hu/00600/00648/00648.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-994e71705cb7bb0628f3",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki írta az Ember tragédiáját?",
+      "choices": [
+        "Katona József",
+        "Madách Imre",
+        "Csiky Gergely",
+        "Vörösmarty Mihály"
+      ],
+      "correctIndex": 1,
+      "answer": "Madách Imre",
+      "reason": "Az OSZK katalógusa Madáchot tünteti fel a mű szerzőjeként.",
+      "sources": [
+        "https://mek.oszk.hu/00800/00875/"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-3876174e57567583bc07",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Melyik magyar költő írta a Szózatot?",
+      "choices": [
+        "Vörösmarty Mihály",
+        "Kölcsey Ferenc",
+        "Petőfi Sándor",
+        "Arany János"
+      ],
+      "correctIndex": 0,
+      "answer": "Vörösmarty Mihály",
+      "reason": "A digitalizált könyv szerzőmegjelöléssel közli a Szózat szövegét.",
+      "sources": [
+        "https://www.mek.oszk.hu/23100/23154/23154.pdf#page=131"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-d8b67f877df07e02de2d",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Mely években zajlott az első tatárjárás a Magyar Királyságban?",
+      "choices": [
+        "1456",
+        "1241–1242",
+        "1192–1195",
+        "1301–1310"
+      ],
+      "correctIndex": 1,
+      "answer": "1241–1242",
+      "reason": "Az MNL a magyarországi tatárjárás történeti dokumentumait 1241–1242-re datálja. A sorszám kizárja a későbbi betörésre való utalást.",
+      "sources": [
+        "https://mnl.gov.hu/bal_menusor/hasznalat/kiadvanyok/kiadvanyok/magyar_tortenelmi_archivum.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-d2566d86b4d2e12babe7",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Mikor kezdődött a Rákóczi-szabadságharc?",
+      "choices": [
+        "1703",
+        "1848",
+        "1718",
+        "1686"
+      ],
+      "correctIndex": 0,
+      "answer": "1703",
+      "reason": "Az MNL 1703 májusára teszi a szabadságküzdelmet megindító zászlóbontást.",
+      "sources": [
+        "https://mnl.gov.hu/mnl/bazml/hirek/a_rakoczi_szabadsagharc_kezdetei_zemplen_varmegyeben_i?theme=mnlvakbarat"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-832bf0c68f0e2dd64171",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik év március 15-én tört ki Pesten a magyar forradalom?",
+      "choices": [
+        "1848",
+        "1849",
+        "1867",
+        "1956"
+      ],
+      "correctIndex": 0,
+      "answer": "1848",
+      "reason": "A munka az 1848. március 15-i pesti eseményekről szól. A javítás kiveszi a választ a kérdésből és pontosan kijelöli az eseményt.",
+      "sources": [
+        "https://mek.oszk.hu/09500/09585/09585.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-1602a9c6a0e8a85daf0f",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik évben írták alá a trianoni békeszerződést?",
+      "choices": [
+        "1918",
+        "1921",
+        "1920",
+        "1945"
+      ],
+      "correctIndex": 2,
+      "answer": "1920",
+      "reason": "Az MNL az aláírás időpontjaként 1920. június 4-ét adja meg.",
+      "sources": [
+        "https://mnl.gov.hu/mnl/ol/hirek/trianoni_hatarokmanyok_az_mnl_orszagos_leveltaraban"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-35f5ae5a4b64f62c72db",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik napon írták alá a trianoni békeszerződést?",
+      "choices": [
+        "1920. június 4.",
+        "1919. március 21.",
+        "1920. augusztus 20.",
+        "1918. november 11."
+      ],
+      "correctIndex": 0,
+      "answer": "1920. június 4.",
+      "reason": "Az MNL az aláírás időpontjaként 1920. június 4-ét adja meg.",
+      "sources": [
+        "https://mnl.gov.hu/mnl/ol/hirek/trianoni_hatarokmanyok_az_mnl_orszagos_leveltaraban"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-5d4320051b18b2156cbe",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik évben tört ki az első világháború?",
+      "choices": [
+        "1918",
+        "1914",
+        "1905",
+        "1939"
+      ],
+      "correctIndex": 1,
+      "answer": "1914",
+      "reason": "Az első világháború kitörését dokumentáló levéltári tétel éve 1914.",
+      "sources": [
+        "https://mnl.gov.hu/bal_menusor/hasznalat/kiadvanyok/kiadvanyok/magyar_tortenelmi_archivum.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-d0c32e71680bc7302c23",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Ki lett Magyarország miniszterelnöke 1956. október 24-én, a forradalom idején?",
+      "choices": [
+        "Rákosi Mátyás",
+        "Grősz József",
+        "Kádár János",
+        "Nagy Imre"
+      ],
+      "correctIndex": 3,
+      "answer": "Nagy Imre",
+      "reason": "A minisztertanácsi jegyzőkönyvek szerint Hegedüs Andrást Nagy Imre váltotta október 24-én; a korábbi kérdés elfedi a váltást.",
+      "sources": [
+        "https://aol.mnl.gov.hu/adatbazis/minisztertanacsi-jegyzokonyvek-1944-1965"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-aef4962d067660e3160c",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik évben volt a mohácsi csata?",
+      "choices": [
+        "1526",
+        "1456",
+        "1552",
+        "1541"
+      ],
+      "correctIndex": 0,
+      "answer": "1526",
+      "reason": "A levéltári forráskiadvány Mohács tételét 1526-ra datálja.",
+      "sources": [
+        "https://mnl.gov.hu/bal_menusor/hasznalat/kiadvanyok/kiadvanyok/magyar_tortenelmi_archivum.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-f21fc8f4477a316b8cf9",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik csatában szenvedett vereséget IV. Béla a tatároktól 1241-ben?",
+      "choices": [
+        "Muhi csata",
+        "Rozgonyi csata",
+        "Mohácsi csata",
+        "Augsburgi csata"
+      ],
+      "correctIndex": 0,
+      "answer": "Muhi csata",
+      "reason": "Az MNL kiadványa 1241-re, Muhi mellé helyezi IV. Béla seregének vereségét.",
+      "sources": [
+        "https://mnl.gov.hu/sites/default/files/zml/kiadvanyok/zalatortolv.pdf#page=25"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-240e5e1410aa2d7d10a8",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki írta a Szigeti veszedelem című eposzt?",
+      "choices": [
+        "Balassi Bálint",
+        "Zrínyi Miklós",
+        "Mikes Kelemen",
+        "Pázmány Péter"
+      ],
+      "correctIndex": 1,
+      "answer": "Zrínyi Miklós",
+      "reason": "A mű digitalizált szövege és a szerzői előszó a költő Zrínyi Miklóst igazolja.",
+      "sources": [
+        "https://www.mek.oszk.hu/01100/01136/01136.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-0c7b853842a5612657be",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Melyik városban kelt Mikes Kelemen Törökországi levelek című művének 111. levele?",
+      "choices": [
+        "Isztambul",
+        "Rodostó",
+        "Bécs",
+        "Drinápoly"
+      ],
+      "correctIndex": 1,
+      "answer": "Rodostó",
+      "reason": "A 111. levél élén Rodostó áll. A teljes sorozat nem keltezhető egyetlen helyre: az első levél gallipoli (https://mek.oszk.hu/06100/06150/html/mikeskem0010001.html).",
+      "sources": [
+        "https://www.mek.oszk.hu/00800/00880/html/mikes6.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-4aa1e382f43e775433af",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Melyik évben írta Kölcsey Ferenc a Himnuszt?",
+      "choices": [
+        "1836",
+        "1844",
+        "1848",
+        "1823"
+      ],
+      "correctIndex": 3,
+      "answer": "1823",
+      "reason": "Az OSZK a kéziraton szereplő 1823. január 22-i befejezési dátumot közli.",
+      "sources": [
+        "https://oszk.hu/rendezvenyek/magyar-kultura-napja-2025"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-61e50f7c92345748bc04",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "A Himnusz megírásának napján ünnepeljük a magyar kultúra napját. Melyik nap ez?",
+      "choices": [
+        "Április 11.",
+        "Augusztus 20.",
+        "Január 22.",
+        "Március 15."
+      ],
+      "correctIndex": 2,
+      "answer": "Január 22.",
+      "reason": "Az OSZK január 22-ét nevezi meg, a Himnusz kéziratának keltezéséhez kötve.",
+      "sources": [
+        "https://oszk.hu/rendezvenyek/magyar-kultura-napja-2014"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-c26927e60b6225eb5753",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Mi a János vitéz főhősének eredeti neve?",
+      "choices": [
+        "Bolond Istók",
+        "Kukorica Jancsi",
+        "Nyilas Misi",
+        "Toldi Miklós"
+      ],
+      "correctIndex": 1,
+      "answer": "Kukorica Jancsi",
+      "reason": "A műben a hős Kukoricza Jancsiként nevezi meg magát; a válasz a mai helyesírást használja.",
+      "sources": [
+        "https://mek.oszk.hu/01000/01010/01010.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-2c13227efb9fb216675a",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Hogy hívják Kukorica Jancsi szerelmét?",
+      "choices": [
+        "Piroska",
+        "Erzsike",
+        "Iluska",
+        "Juliska"
+      ],
+      "correctIndex": 2,
+      "answer": "Iluska",
+      "reason": "Petőfi szövege név szerint Iluskát nevezi Jancsi kedvesének.",
+      "sources": [
+        "https://mek.oszk.hu/01000/01010/01010.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-20d9eb336dbe3764e6e9",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Melyik vár ostromáról szól az Egri csillagok?",
+      "choices": [
+        "Szigetvár",
+        "Eger",
+        "Kőszeg",
+        "Drégely"
+      ],
+      "correctIndex": 1,
+      "answer": "Eger",
+      "reason": "Az OSZK adatlapja és a regény tartalomjegyzéke az egri vár 1552-es ostromát azonosítja.",
+      "sources": [
+        "https://mek.oszk.hu/00600/00656/fulszoveg.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-58a0f9d5b3a93c3a87af",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki az Egri csillagok főhőse?",
+      "choices": [
+        "Bornemissza Gergely",
+        "Jumurdzsák",
+        "Zrínyi Miklós",
+        "Dobó István"
+      ],
+      "correctIndex": 0,
+      "answer": "Bornemissza Gergely",
+      "reason": "A regény ismertetője Bornemissza Gergely életútját jelöli meg vezérszálnak.",
+      "sources": [
+        "https://mek.oszk.hu/00600/00656/fulszoveg.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-436ccbed7bbfaeec68f0",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki írta a Légy jó mindhalálig című regényt?",
+      "choices": [
+        "Kosztolányi Dezső",
+        "Móricz Zsigmond",
+        "Molnár Ferenc",
+        "Gárdonyi Géza"
+      ],
+      "correctIndex": 1,
+      "answer": "Móricz Zsigmond",
+      "reason": "Az OSZK az ifjúsági regény szerzőjeként Móricz Zsigmondot adja meg.",
+      "sources": [
+        "https://mek.oszk.hu/00900/00991/"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-8f054a6c1751a7e135d7",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Hogy hívják a Légy jó mindhalálig főhősét?",
+      "choices": [
+        "Kukorica Jancsi",
+        "Nemecsek Ernő",
+        "Nyilas Misi",
+        "Tímár Mihály"
+      ],
+      "correctIndex": 2,
+      "answer": "Nyilas Misi",
+      "reason": "A regény fülszövege Nyilas Mihályt, a közismert becézés szerint Misit emeli ki. Móricz színpadi változatának szereplőlistája a Nyilas Misi nevet használja (https://mek.oszk.hu/14700/14706/14706.htm).",
+      "sources": [
+        "https://mek.oszk.hu/00900/00991/"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-bfb96fb4030e40d54245",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Hogy hívják A Pál utcai fiúk tragikus sorsú kis hősét?",
+      "choices": [
+        "Geréb Dezső",
+        "Boka János",
+        "Áts Feri",
+        "Nemecsek Ernő"
+      ],
+      "correctIndex": 3,
+      "answer": "Nemecsek Ernő",
+      "reason": "A regényben a gittegylet jegyzőkönyve teljes néven rögzíti a kis hőst.",
+      "sources": [
+        "https://mek.oszk.hu/00900/00960/00960.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-4a81d635141cce7c6b5d",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki volt a Pál utcai fiúk vezére?",
+      "choices": [
+        "Nemecsek Ernő",
+        "Geréb Dezső",
+        "Boka János",
+        "Áts Feri"
+      ],
+      "correctIndex": 2,
+      "answer": "Boka János",
+      "reason": "A regény IX. fejezetében a gittegylet jegyzőkönyve teljes néven nevezi meg a harcot vezető tábornokot.",
+      "sources": [
+        "https://mek.oszk.hu/00900/00960/00960.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-821f9aad2ac738bf0eb7",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki volt a vörösingesek vezére A Pál utcai fiúkban?",
+      "choices": [
+        "Pásztor",
+        "Áts Feri",
+        "Boka János",
+        "Geréb Dezső"
+      ],
+      "correctIndex": 1,
+      "answer": "Áts Feri",
+      "reason": "A regényszöveg közvetlenül a vörösingesek vezéreként azonosítja Áts Ferit.",
+      "sources": [
+        "https://mek.oszk.hu/00900/00960/00960.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-cb8a9c916f603b7591ac",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki írta az Így írtok ti című paródiakötetet?",
+      "choices": [
+        "Örkény István",
+        "Kosztolányi Dezső",
+        "Karinthy Frigyes",
+        "Rejtő Jenő"
+      ],
+      "correctIndex": 2,
+      "answer": "Karinthy Frigyes",
+      "reason": "Az OSZK címkés katalógusa Karinthy Frigyest nevezi meg szerzőként.",
+      "sources": [
+        "https://mek.oszk.hu/00700/00716/cimkes.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-8f73985a2999317eae90",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki írta a Tanár úr kérem című kötetet?",
+      "choices": [
+        "Molnár Ferenc",
+        "Kosztolányi Dezső",
+        "Karinthy Frigyes",
+        "Móra Ferenc"
+      ],
+      "correctIndex": 2,
+      "answer": "Karinthy Frigyes",
+      "reason": "A teljes mű digitális címlapja Karinthyt tünteti fel.",
+      "sources": [
+        "https://mek.oszk.hu/00700/00719/00719.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-02d94e36673be9f0f26d",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki írta az Édes Anna című regényt?",
+      "choices": [
+        "Kosztolányi Dezső",
+        "Móricz Zsigmond",
+        "Babits Mihály",
+        "Krúdy Gyula"
+      ],
+      "correctIndex": 0,
+      "answer": "Kosztolányi Dezső",
+      "reason": "A regényt Kosztolányi Dezső neve alatt katalogizálta az OSZK.",
+      "sources": [
+        "https://mek.oszk.hu/04700/04772/cedula.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-ccb6a58ead433d78ae1f",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Ki írta Az ajtó című regényt?",
+      "choices": [
+        "Németh László",
+        "Esterházy Péter",
+        "Kertész Imre",
+        "Szabó Magda"
+      ],
+      "correctIndex": 3,
+      "answer": "Szabó Magda",
+      "reason": "A Digitális Irodalmi Akadémia műrekordja a szerzőt és a címet együtt igazolja.",
+      "sources": [
+        "https://opac.dia.hu/record/-/record/Szabo_Magda-Az_ajto-szabo00002"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-15526d76723417ba22e2",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Melyik magyar író kapott irodalmi Nobel-díjat 2002-ben?",
+      "choices": [
+        "Kertész Imre",
+        "Esterházy Péter",
+        "Konrád György",
+        "Nádas Péter"
+      ],
+      "correctIndex": 0,
+      "answer": "Kertész Imre",
+      "reason": "A Nobel-díj hivatalos listája Kertész Imrét közli az irodalmi díj egyetlen 2002-es nyerteseként.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-literature/all/"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-f74e18fe3aafb3b245b2",
+      "kind": "source",
+      "category": "erettsegi-irodalom",
+      "text": "Melyik magyar író kapott irodalmi Nobel-díjat 2025-ben?",
+      "choices": [
+        "Nádas Péter",
+        "Esterházy Péter",
+        "Krasznahorkai László",
+        "Spiró György"
+      ],
+      "correctIndex": 2,
+      "answer": "Krasznahorkai László",
+      "reason": "A 2025-ös irodalmi díj Svéd Akadémia által közzétett életrajzi-irodalmi tájékoztatója a gyulai születésű Krasznahorkait mutatja be.",
+      "sources": [
+        "https://www.nobelprize.org/uploads/2025/10/biobibliography-literatureprize2025-1.pdf#page=1"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-cd7926cdd9cda8456487",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Hány pontból állt az 1848-as márciusi ifjak követelése?",
+      "choices": [
+        "12",
+        "10",
+        "15",
+        "21"
+      ],
+      "correctIndex": 0,
+      "answer": "12",
+      "reason": "Az 1848-as nyomdászattörténeti dokumentum a márciusi ifjak követeléseit Tizenkét pontként nevezi meg.",
+      "sources": [
+        "https://mek.oszk.hu/09500/09585/09585.htm"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-50596f0644bfe7552b36",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Ki volt az első felelős magyar kormány miniszterelnöke?",
+      "choices": [
+        "Kossuth Lajos",
+        "Deák Ferenc",
+        "Batthyány Lajos",
+        "Széchenyi István"
+      ],
+      "correctIndex": 2,
+      "answer": "Batthyány Lajos",
+      "reason": "Az MNL megnevezi Batthyány Lajost, akinek kinevezése révén alakult meg az első felelős magyar kormány.",
+      "sources": [
+        "https://mnl.gov.hu/mnl/ol/hirek/a_polgari_magyarorszag_szuleteserol_szolt_a_leveltari_delutanok"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-59e32ca5ec50cba4567c",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik évben jött létre az osztrák–magyar kiegyezés?",
+      "choices": [
+        "1896",
+        "1849",
+        "1867",
+        "1848"
+      ],
+      "correctIndex": 2,
+      "answer": "1867",
+      "reason": "A gyűjtemény az 1867-es kiegyezést dokumentálja.",
+      "sources": [
+        "https://mnl.gov.hu/bal_menusor/hasznalat/kiadvanyok/kiadvanyok/magyar_tortenelmi_archivum.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-0a4bed2ceac769448b65",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik évben ünnepelték a honfoglalás ezeréves évfordulóját?",
+      "choices": [
+        "1867",
+        "1900",
+        "1896",
+        "1886"
+      ],
+      "correctIndex": 2,
+      "answer": "1896",
+      "reason": "Az MNL a millenniumi ünnepségek történeti iratait 1896-ra datálja. Ez az ünnepség éve, nem történészi állítás a honfoglalás egyetlen pontos dátumáról.",
+      "sources": [
+        "https://mnl.gov.hu/bal_menusor/hasznalat/kiadvanyok/kiadvanyok/magyar_tortenelmi_archivum.html"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-90edcb861c0b185e6e12",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik évben lett Magyarország a NATO tagja?",
+      "choices": [
+        "2004",
+        "1994",
+        "2007",
+        "1999"
+      ],
+      "correctIndex": 3,
+      "answer": "1999",
+      "reason": "A NATO hivatalos bővítési kronológiája Magyarországot 1999. március 12-ével veszi fel.",
+      "sources": [
+        "https://nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-b486fc47f550edca5f10",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik évben csatlakozott Magyarország az Európai Unióhoz?",
+      "choices": [
+        "2010",
+        "2004",
+        "2007",
+        "1999"
+      ],
+      "correctIndex": 1,
+      "answer": "2004",
+      "reason": "Az EU hivatalos országoldala a tagság kezdeteként 2004. május 1-jét közli.",
+      "sources": [
+        "https://european-union.europa.eu/principles-countries-history/eu-countries/hungary_en"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-a7571a3c3385f6a1e251",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik győzelemmel kapcsolja össze a magyar emlékezet a déli harangszót?",
+      "choices": [
+        "Mohácsi csata",
+        "Isaszegi csata",
+        "Egri vár védelme",
+        "Nándorfehérvári diadal"
+      ],
+      "correctIndex": 3,
+      "answer": "Nándorfehérvári diadal",
+      "reason": "A hagyomány a két eseményt összekapcsolja, de a pápai elrendelés az ütközet előtt történt.",
+      "sources": [
+        "https://nemzetiarchivum.hu/stories/deli-harangszo"
+      ],
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "id": "q-d76b8a9426a0af273ccf",
+      "kind": "source",
+      "category": "erettsegi-tortenelem",
+      "text": "Melyik évben volt a nándorfehérvári diadal?",
+      "choices": [
+        "1456",
+        "1526",
+        "1552",
+        "1241"
+      ],
+      "correctIndex": 0,
+      "answer": "1456",
+      "reason": "Az MNL az ütközet hírét közlő levél keletkezését, Nándorfehérvár, 1456 júliusára teszi.",
+      "sources": [
+        "https://mnl.gov.hu/mnl/ol/hunyadi_janos"
+      ],
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "unresolvedFlags": [
+    {
+      "id": "q-140b2d37e174808c11ed",
+      "problem": "A ‘legismertebb’ minősítés mérőszám nélküli, ne igazoljuk változatlanul. Pontosabb kérdésben a regény cselekményére vagy első megjelenésére lehet kérdezni."
+    },
+    {
+      "id": "q-cb7b1365bf9ce6ced21c",
+      "problem": "Babits csak az egyik magyar fordító; a kérdést a Babits-féle kiadásra vagy korszakra kell szűkíteni. Változatlanul ne jelöljük ellenőrzöttnek."
+    },
+    {
+      "id": "q-7a32a151ff9367b7d88e",
+      "problem": "A 895-ös évszám hagyományos becslés egy többéves folyamatra, a 895–896 megfogalmazást több kronológia használja; külön forrásos pontosítást igényel."
+    },
+    {
+      "id": "q-5c965a720c78dcc8359f",
+      "problem": "A koronázás pontos dátuma vitatott, 1000 karácsonya vagy 1001. január 1. a közismert alternatívák; a korszakos közhelyet megnevezett forrás vagy új kérdés rögzítse."
+    }
+  ]
+}
