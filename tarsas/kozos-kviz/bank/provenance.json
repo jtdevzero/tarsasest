@@ -4,5 +4,12 @@
   "records": 5000,
   "quiz": 4186,
   "poll": 814,
-  "review": "Az eredeti forrás szerkezeti ellenőrzésével átvéve; teljes tényellenőrzés nem történt. A forrás adult jelölése konzervatívan megmaradt."
+  "review": "A forrás szerkezetét, stabil azonosítóit és válaszindexeit megőrző tartalmi átvétel. A külső tényellenőrzés még nem teljes.",
+  "contentAudit": {
+    "source": "https://github.com/jtdevzero/onismeret/pull/127",
+    "commit": "abf1655749a9075f94fb349f478089fb9343ad67",
+    "originalCorrections": 612,
+    "additionalFacts": 7,
+    "legacyCorrections": 2
+  }
 }

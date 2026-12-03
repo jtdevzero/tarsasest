@@ -1,0 +1,77 @@
+{
+  "upstream": "https://github.com/jtdevzero/onismeret/pull/127",
+  "revision": "abf1655749a9075f94fb349f478089fb9343ad67",
+  "upstreamLedgerSha256": "3b68d81754b513856019e9814bd0d520bf360f3e38178a07d9fc5202d2f0a977",
+  "original": {
+    "poll": 294,
+    "quiz": 318
+  },
+  "priorities": {
+    "P1": 547,
+    "P2": 55,
+    "P0": 10
+  },
+  "additional": [
+    {
+      "id": "q-8df2a03e9cc0a556ee49",
+      "before": "Hány játékos van egy focicsapatban a pályán?",
+      "after": "Legfeljebb hány játékosa lehet egy nagypályás labdarúgócsapatnak egyszerre a pályán?",
+      "answer": "11",
+      "source": "https://www.theifab.com/laws/latest/the-players/"
+    },
+    {
+      "id": "q-8ec0a13b5303fc42b600",
+      "before": "Melyik a Föld legmélyebb pontja a tengerszint alatt?",
+      "after": "Melyik árokban található a Challenger-mélység, a világtenger legmélyebb ismert pontja?",
+      "answer": "Mariana-árok",
+      "source": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    {
+      "id": "q-5999ca9a2ea95cbfe845",
+      "before": "Ki alapította a Magyar Tudományos Akadémiát 1825-ben birtokai egyéves jövedelmével?",
+      "after": "Ki ajánlotta fel birtokai egyévi jövedelmét 1825-ben egy magyar tudós társaság létrehozására?",
+      "answer": "Széchenyi István",
+      "source": "https://mta.hu/hatteranyagok/az-mta-szekhaza-105350"
+    },
+    {
+      "id": "q-6f3044d394342324d518",
+      "before": "Melyik a legnagyobb bolygóhoz hasonló gázóriás a Naprendszerben, amelyen hatalmas gyűrűk vannak?",
+      "after": "Melyik bolygóé a Naprendszer legnagyobb tömegű gyűrűrendszere?",
+      "answer": "Szaturnusz",
+      "source": "https://science.nasa.gov/resource/ring-king/"
+    },
+    {
+      "id": "q-7e140ced27409960f994",
+      "before": "Melyik madár a legkisebb a világon?",
+      "after": "Melyik madárfaj a világ legkisebb ma élő madara?",
+      "answer": "Méhkolibri (Mellisuga helenae)",
+      "source": "https://nationalzoo.si.edu/migratory-birds/hummingbirds"
+    },
+    {
+      "id": "q-d81a4720c325d85bc33b",
+      "before": "Melyik a legnagyobb ragadozó hal az édesvízben?",
+      "after": "Melyik halfaj közel 300 kilogrammos példányát fogták ki és engedték vissza 2022 júniusában a Mekong kambodzsai szakaszán?",
+      "answer": "Óriás édesvízi rája (Urogymnus polylepis)",
+      "source": "https://www.unr.edu/nevada-today/news/2022/big-freshwater-fish"
+    },
+    {
+      "id": "q-d8cd79e2b0eaaee4a8a3",
+      "before": "Ki találta fel a golyóstollat?",
+      "after": "Ki fejlesztette ki a modern golyóstollat?",
+      "answer": "Bíró László József",
+      "source": "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/ballpoint-pen"
+    }
+  ],
+  "legacy": [
+    {
+      "before": "Melyik kontinensen található Egyiptom?",
+      "after": "Melyik kontinenshez tartozik Egyiptom területének nagyobb része?",
+      "source": "https://sis.gov.eg/en/egyptians-abroad-portal/our-egyptian-identity/about-egypt/"
+    },
+    {
+      "before": "Hány játékos van egy focicsapatban a pályán?",
+      "after": "Legfeljebb hány játékosa lehet egy nagypályás labdarúgócsapatnak egyszerre a pályán?",
+      "source": "https://www.theifab.com/laws/latest/the-players/"
+    }
+  ]
+}
