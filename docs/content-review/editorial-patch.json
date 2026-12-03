@@ -2,8 +2,8 @@
   "bankSha256": "e58ce95527ebf327e368d6460f63ca24c549ac4b03ac39d8eec6cc3474e04b26",
   "upstreamLedgerSha256": "b3786ab2d58495f7af21c83e2fad73bd2dda356e59baf2f7f903ec5fae2ed71a",
   "counts": {
-    "editorialOnly": 198,
-    "sourceCheckedAfterRewrite": 4
+    "editorialOnly": 194,
+    "sourceCheckedAfterRewrite": 8
   },
   "records": [
     {
@@ -254,7 +254,7 @@
         "correct": 2
       },
       "after": {
-        "text": "Melyik rajzfilmben vagy sorozatban látható ez a szereplő: „Rick Sanchez”?",
+        "text": "Melyik animációs sorozat állandó főszereplője Rick Sanchez?",
         "answers": [
           "A Simpson család",
           "Ludas Matyi",
@@ -263,8 +263,10 @@
         ],
         "correct": 2
       },
-      "scope": "editorial-subject-direction",
-      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://www.youtube.com/watch?v=7ecYoSvGO60",
+      "sourceScope": "Az Adult Swim hivatalos anyaga a Simpson család-vendégszereplést keretbe helyezi; Rick saját sorozata a Rick és Morty."
     },
     {
       "id": "q-558b8a1e7bee9e593630",
@@ -2659,7 +2661,7 @@
         "correct": 2
       },
       "after": {
-        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Majka”?",
+        "text": "Melyik valóságshow első évadában vált ismertté Majka?",
         "answers": [
           "Hajnal",
           "Heti Hetes",
@@ -2668,8 +2670,10 @@
         ],
         "correct": 2
       },
-      "scope": "editorial-subject-direction",
-      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://rtl.hu/valovilag/2016/08/26/valovilag-tortenelem-a-kezdetek",
+      "sourceScope": "Az RTL műsortörténete az első évad szereplőjeként azonosítja."
     },
     {
       "id": "q-849f8b61e7c56ff4648c",
@@ -2919,7 +2923,7 @@
         "correct": 3
       },
       "after": {
-        "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Sebestyén Balázs”?",
+        "text": "Melyik saját keresztnevét viselő műsort vezette Sebestyén Balázs?",
         "answers": [
           "ValóVilág műsorvezetés",
           "Bödőcs: Mulat a Manézs",
@@ -2928,8 +2932,10 @@
         ],
         "correct": 3
       },
-      "scope": "editorial-subject-direction",
-      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://rtl.hu/sztarok/sebestyen-balazs",
+      "sourceScope": "A műsorvezető RTL-életrajza a Balázs Show-t és a ValóVilágot is felsorolja."
     },
     {
       "id": "q-30368f362451e100d5d4",
@@ -3569,7 +3575,7 @@
         "correct": 3
       },
       "after": {
-        "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Stand-up comedy fellépések”?",
+        "text": "Melyik fellépőhely és társulat neve köthető magyar stand-up estekhez?",
         "answers": [
           "Vágó István",
           "Friderikusz Sándor",
@@ -3578,8 +3584,10 @@
         ],
         "correct": 3
       },
-      "scope": "editorial-subject-direction",
-      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status."
+      "scope": "source-checked-disambiguation",
+      "reason": "The prompt had the reciprocal answer direction; preserve subject, options, keyed index and fact-check status.",
+      "source": "https://dumaszinhaz.hu/fellepok/bodocs-tibor/",
+      "sourceScope": "A szervezet fellépői adatlapja megkülönbözteti a Dumaszínházat és Bödőcs Tibor személyét."
     },
     {
       "id": "q-676e3e3e1f420b33fbd5",

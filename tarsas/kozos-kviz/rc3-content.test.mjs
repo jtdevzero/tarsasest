@@ -21,7 +21,7 @@ test('60 korábbi ismétlés helyén külön feladvány, stabil azonosítóval �
 test('202 popkulturális kérdés egyértelmű irányú, változatlan opcióval és kulccsal',()=>{
  const batch=JSON.parse(readFileSync(new URL('../../docs/content-review/editorial-patch.json',import.meta.url)));
  const byId=new Map(SOURCE_BANK.map(q=>[q.id,q]));
- assert.deepEqual(batch.counts,{editorialOnly:198,sourceCheckedAfterRewrite:4});
+ assert.deepEqual(batch.counts,{editorialOnly:194,sourceCheckedAfterRewrite:8});
  assert.equal(batch.records.length,new Set(batch.records.map(x=>x.id)).size);
  for(const entry of batch.records){
   const q=byId.get(entry.id);
