@@ -1,0 +1,301 @@
+{
+  "base": "03f4149cdb0609483f8f998dc23c2725b8a92f1e",
+  "baseBankGitBlob": "58b58c362df3adca34d391282f482b31c003938b",
+  "upstreamLedgerSha256": "b3786ab2d58495f7af21c83e2fad73bd2dda356e59baf2f7f903ec5fae2ed71a",
+  "counts": {
+    "deterministic": 0,
+    "source": 12
+  },
+  "remainingBefore": 2694,
+  "remainingAfter": 2682,
+  "changes": [
+    {
+      "id": "q-1d200d37a0cf8716d491",
+      "before": "Mi a neve a Nap körüli bolygók pályájának alakjának?",
+      "after": "Kepler első törvénye szerint milyen alakú pályán keringenek a bolygók a Nap körül?"
+    },
+    {
+      "id": "q-adc4511f11baf7c1333e",
+      "before": "Melyik bolygó a Föld szomszédja a Mars után?",
+      "after": "Melyik bolygó következik közvetlenül a Mars után, ha a Naptól kifelé haladunk?"
+    },
+    {
+      "id": "q-140b2d37e174808c11ed",
+      "before": "Mi Kertész Imre legismertebb regénye?",
+      "after": "Melyik Kertész Imre-regény jelent meg 1975-ben?"
+    },
+    {
+      "id": "q-cb7b1365bf9ce6ced21c",
+      "before": "Ki fordította le magyarra Dante Isteni színjátékát?",
+      "after": "Ki készítette Dante Isteni színjátékának 1913 és 1922 között kiadott magyar fordítását?"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "q-a5c966d7554016e4031a",
+      "text": "Melyik bolygó a legközelebbi a Naphoz?",
+      "choices": [
+        "Vénusz",
+        "Merkúr",
+        "Mars",
+        "Föld"
+      ],
+      "category": "Világűr",
+      "correctIndex": 1,
+      "answer": "Merkúr",
+      "reason": "A Naptól kifelé haladó sorrend a Merkúrral kezdődik.",
+      "sources": [
+        "https://science.nasa.gov/resource/solar-system-sizes/"
+      ],
+      "checkedOn": "2026-12-04",
+      "kind": "source"
+    },
+    {
+      "id": "q-9e81edf743a75c8ba661",
+      "text": "Melyik bolygót nevezik vörös bolygónak?",
+      "choices": [
+        "Szaturnusz",
+        "Mars",
+        "Jupiter",
+        "Vénusz"
+      ],
+      "category": "Tudomány",
+      "correctIndex": 1,
+      "answer": "Mars",
+      "reason": "A marsfelszín oxidált vastartalmú ásványai adják a becenevet indokló vörös árnyalatot.",
+      "sources": [
+        "https://science.nasa.gov/mars/facts/"
+      ],
+      "checkedOn": "2026-12-04",
+      "kind": "source"
+    },
+    {
+      "id": "q-b9564c482fd17f0622ef",
+      "text": "Melyik a Naprendszer legnagyobb bolygója?",
+      "choices": [
+        "Jupiter",
+        "Szaturnusz",
+        "Uránusz",
+        "Neptunusz"
+      ],
+      "category": "altalanos",
+      "correctIndex": 0,
+      "answer": "Jupiter",
+      "reason": "A Jupiter a legnagyobb bolygó.",
+      "sources": [
+        "https://science.nasa.gov/jupiter/jupiter-facts/"
+      ],
+      "checkedOn": "2026-12-04",
+      "kind": "source"
+    },
+    {
+      "id": "q-f071b80ceb05ca710f05",
+      "text": "Melyik bolygón lehet a legerősebb szél a Naprendszerben?",
+      "choices": [
+        "Neptunusz",
+        "Jupiter",
+        "Szaturnusz",
+        "Uránusz"
+      ],
+      "category": "altalanos",
+      "correctIndex": 0,
+      "answer": "Neptunusz",
+      "reason": "A NASA összefoglalója a Neptunuszt nevezi a legszelesebb bolygónak, megfigyelt szélsebessége 2000 km/h fölötti.",
+      "sources": [
+        "https://science.nasa.gov/neptune/neptune-facts/"
+      ],
+      "checkedOn": "2026-12-04",
+      "kind": "source"
+    },
+    {
+      "id": "q-1d200d37a0cf8716d491",
+      "text": "Kepler első törvénye szerint milyen alakú pályán keringenek a bolygók a Nap körül?",
+      "choices": [
+        "Kör",
+        "Parabola",
+        "Ellipszis",
+        "Háromszög"
+      ],
+      "category": "altalanos",
+      "correctIndex": 2,
+      "answer": "Ellipszis",
+      "reason": "Kepler első törvénye szerint a bolygópálya ellipszis, a Nap az egyik fókuszban áll.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+      ],
+      "checkedOn": "2026-12-04",
+      "kind": "source"
+    },
+    {
+      "id": "q-f05f1d1ebe969d63eb30",
+      "text": "Melyik bolygó a Naprendszer legforróbb bolygója?",
+      "choices": [
+        "Jupiter",
+        "Vénusz",
+        "Mars",
+        "Merkúr"
+      ],
+      "category": "altalanos",
+      "correctIndex": 1,
+      "answer": "Vénusz",
+      "reason": "A sűrű légkör erős üvegházhatása miatt a Vénusz felszíne a bolygók közül a legforróbb.",
+      "sources": [
+        "https://science.nasa.gov/venus/venus-facts/"
+      ],
+      "checkedOn": "2026-12-04",
+      "kind": "source"
+    },
+    {
+      "id": "q-e07b35d6dbe97fea06db",
+      "text": "Melyik bolygó sűrűsége kisebb, mint a vízé?",
+      "choices": [
+        "Mars",
+        "Neptunusz",
+        "Szaturnusz",
+        "Jupiter"
+      ],
+      "category": "altalanos",
+      "correctIndex": 2,
+      "answer": "Szaturnusz",
+      "reason": "A Szaturnusz az egyetlen bolygó, amelynek átlagos sűrűsége a vízénél kisebb.",
+      "sources": [
+        "https://science.nasa.gov/mission/voyager/planetary-voyage/"
+      ],
+      "checkedOn": "2026-12-04",
+      "kind": "source"
+    },
+    {
+      "id": "q-d6c20d2bf6558ba27905",
+      "text": "Furcsa, de igaz! Melyik bolygón tart tovább egy tengely körüli fordulat, mint egy Nap körüli keringés?",
+      "choices": [
+        "Jupiter",
+        "Mars",
+        "Vénusz",
+        "Föld"
+      ],
+      "category": "furcsa-tenyek",
+      "correctIndex": 2,
+      "answer": "Vénusz",
+      "reason": "A tengelyforgási periódus kb. 243 földi nap, a keringési periódus kb. 225.",
+      "sources": [
+        "https://science.nasa.gov/venus/venus-facts/"
+      ],
+      "checkedOn": "2026-12-04",
+      "kind": "source"
+    },
+    {
+      "id": "q-bcc9ed0a9ec69e38254d",
+      "text": "Furcsa, de igaz! Melyik bolygó forog szinte az oldalára dőlve?",
+      "choices": [
+        "Vénusz",
+        "Jupiter",
+        "Uránusz",
+        "Mars"
+      ],
+      "category": "furcsa-tenyek",
+      "correctIndex": 2,
+      "answer": "Uránusz",
+      "reason": "A forgástengely szélsőséges dőlése miatt az Uránusz szinte az oldalán forog.",
+      "sources": [
+        "https://science.nasa.gov/uranus/"
+      ],
+      "checkedOn": "2026-12-04",
+      "kind": "source"
+    },
+    {
+      "id": "q-adc4511f11baf7c1333e",
+      "text": "Melyik bolygó következik közvetlenül a Mars után, ha a Naptól kifelé haladunk?",
+      "kind": "source",
+      "choices": [
+        "Vénusz",
+        "Jupiter",
+        "Merkúr",
+        "Szaturnusz"
+      ],
+      "category": "altalanos",
+      "correctIndex": 1,
+      "answer": "Jupiter",
+      "reason": "A NASA sorrendjében a Mars után a Jupiter következik.",
+      "sources": [
+        "https://science.nasa.gov/resource/solar-system-sizes/"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-140b2d37e174808c11ed",
+      "text": "Melyik Kertész Imre-regény jelent meg 1975-ben?",
+      "kind": "source",
+      "choices": [
+        "Emlékiratok könyve",
+        "A látogató",
+        "Harmonia caelestis",
+        "Sorstalanság"
+      ],
+      "category": "erettsegi-irodalom",
+      "correctIndex": 3,
+      "answer": "Sorstalanság",
+      "reason": "A Kertész Intézet bibliográfiájában a Sorstalanság első kiadása 1975-ös.",
+      "sources": [
+        "https://www.kerteszintezet.hu/sorstalansag-1"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-cb7b1365bf9ce6ced21c",
+      "text": "Ki készítette Dante Isteni színjátékának 1913 és 1922 között kiadott magyar fordítását?",
+      "kind": "source",
+      "choices": [
+        "Kosztolányi Dezső",
+        "Arany János",
+        "Babits Mihály",
+        "Weöres Sándor"
+      ],
+      "category": "erettsegi-irodalom",
+      "correctIndex": 2,
+      "answer": "Babits Mihály",
+      "reason": "Az OSZK Babits Mihály fordításának első kiadási éveként 1913-at, 1920-at és 1922-t közli.",
+      "sources": [
+        "https://oszk.hu/kiallitasok/kep-es-gondolat"
+      ],
+      "checkedOn": "2026-12-04"
+    }
+  ],
+  "notCounted": {
+    "semanticDuplicatePairs": [
+      [
+        "q-a5c966d7554016e4031a",
+        "q-854e1edc49322db3c68c"
+      ],
+      [
+        "q-b9564c482fd17f0622ef",
+        "q-84d0faa580148970391b"
+      ],
+      [
+        "q-e07b35d6dbe97fea06db",
+        "q-6f65e604cf09780f48bf"
+      ]
+    ],
+    "candidates": [
+      {
+        "id": "q-b4d8a2ab1d9de9d244bc",
+        "text": "Melyik bolygó nevezik a Vörös bolygónak?",
+        "issue": "Melyik bolygó nevezik nyelvtani hiba, javítsd a ragozást; ezután a NASA Mars Facts igazolja a kulcsot."
+      },
+      {
+        "id": "q-9cd9d47dcae51e339085",
+        "text": "Melyik bolygón hosszabb egy nap, mint egy év?",
+        "issue": "Nap kétértelmű: tengelyforgás vagy szoláris nap; javítsd explicit tengelyforgásra. A szemantikai átfedést vizsgáld a q-d6c… tétellel."
+      },
+      {
+        "id": "q-d497fd76c92efba66737",
+        "text": "Melyik bolygón van a legtöbb hold?",
+        "issue": "Időfüggő holdszám; rögzíts dátumot a forráshoz, vagy kérd másképp."
+      },
+      {
+        "id": "q-1956f632643e5e481a1e",
+        "text": "Melyik bolygó körül vannak jól látható gyűrűk?",
+        "issue": "A jól látható viszonylagos; különítsd el a kiterjedt és jellegzetes gyűrűrendszert azoktól a bolygóktól, amelyeknek szintén van gyűrűjük."
+      }
+    ]
+  }
+}

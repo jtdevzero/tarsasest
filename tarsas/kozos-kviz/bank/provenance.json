@@ -18,6 +18,18 @@
       "source": 50,
       "changedStems": 12,
       "remaining": 2715
+    },
+    "answerEvidenceBatch02": {
+      "deterministic": 0,
+      "source": 21,
+      "changedStems": 0,
+      "remaining": 2694
+    },
+    "answerEvidenceBatch03": {
+      "deterministic": 0,
+      "source": 12,
+      "changedStems": 4,
+      "remaining": 2682
     }
   }
 }

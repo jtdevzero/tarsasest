@@ -28,3 +28,7 @@ A 4186 tudáskérdésből a mostani csomag után 2715 válasz igazolása van mé
 ## 02. válaszellenőrzési csomag
 
 A [tételes napló](answer-evidence-02.json) 21 fizika tudáskérdés jelenlegi szövegét, négy opcióját és válaszkulcsát igazolja. A kérdésbank ebben a csomagban változatlan. Három fizika- és két irodalomkérdés további ellenőrzést vagy pontosítást igényel; ezek nem szerepelnek a 21-ben. A csomaggal 2694 tudáskérdés marad nyitva.
+
+## 03. válaszellenőrzési csomag
+
+A [tételes napló](answer-evidence-03.json) 10 csillagászati és két irodalmi választ igazol. Négy kérdés megfogalmazását pontosítottuk; a válaszlehetőségek, a válaszkulcsok és az ID-k változatlanok. A három szemantikai ismétléspár későbbi példányát nem számoltuk lezártnak. A csomag után 2682 tudáskérdés marad nyitva.
