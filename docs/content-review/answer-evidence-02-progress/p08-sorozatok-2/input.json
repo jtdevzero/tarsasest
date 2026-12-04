@@ -1,0 +1,1627 @@
+[
+{
+"id": "q-510dbf8c8cb3a80bac57",
+"category": "sorozatok",
+"text": "Miről szól a The Walking Dead?",
+"choices": [
+"Idegen invázióról",
+"Vírusos járványról a kórházban",
+"Vámpírokról",
+"Zombiapokalipszisről"
+],
+"correctIndex": 3,
+"keyedAnswer": "Zombiapokalipszisről"
+},
+{
+"id": "q-e98c6b72d44841805984",
+"category": "sorozatok",
+"text": "Ki alakította Rick Grimest a The Walking Deadben?",
+"choices": [
+"Norman Reedus",
+"Andrew Lincoln",
+"Steven Yeun",
+"Jeffrey Dean Morgan"
+],
+"correctIndex": 1,
+"keyedAnswer": "Andrew Lincoln"
+},
+{
+"id": "q-880c5e861c0e6d07608a",
+"category": "sorozatok",
+"text": "Ki a Vikingek című sorozat legendás főhőse?",
+"choices": [
+"Harald Szépséges",
+"Odin",
+"Ragnar Lothbrok",
+"Erik, a Vörös"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ragnar Lothbrok"
+},
+{
+"id": "q-2f358d7a0d050411545d",
+"category": "sorozatok",
+"text": "Melyik 1986-os katasztrófát dolgozza fel az HBO 2019-es minisorozata?",
+"choices": [
+"Fukusima",
+"Csernobil",
+"Three Mile Island",
+"Bhopal"
+],
+"correctIndex": 1,
+"keyedAnswer": "Csernobil"
+},
+{
+"id": "q-962ea490181b24b9195f",
+"category": "sorozatok",
+"text": "Melyik család médiabirodalmáról szól az Utódlás (Succession)?",
+"choices": [
+"Roy család",
+"Soprano család",
+"Byrde család",
+"Crawley család"
+],
+"correctIndex": 0,
+"keyedAnswer": "Roy család"
+},
+{
+"id": "q-30a3caa1bee12f72b23d",
+"category": "sorozatok",
+"text": "Melyik városban játszódik a Drót (The Wire)?",
+"choices": [
+"Detroit",
+"Chicago",
+"Baltimore",
+"New Orleans"
+],
+"correctIndex": 2,
+"keyedAnswer": "Baltimore"
+},
+{
+"id": "q-c5ba8775d792209d5f7b",
+"category": "sorozatok",
+"text": "Ki a Black Mirror alkotója?",
+"choices": [
+"Vince Gilligan",
+"Ricky Gervais",
+"Charlie Brooker",
+"Steven Moffat"
+],
+"correctIndex": 2,
+"keyedAnswer": "Charlie Brooker"
+},
+{
+"id": "q-1d6bc8907da2a87dce16",
+"category": "sorozatok",
+"text": "Miről szól a Westworld?",
+"choices": [
+"Börtönről",
+"Űrállomásról",
+"Középkori királyságról",
+"Androidokkal benépesített vadnyugati vidámparkról"
+],
+"correctIndex": 3,
+"keyedAnswer": "Androidokkal benépesített vadnyugati vidámparkról"
+},
+{
+"id": "q-02c84fdcf94819d149e8",
+"category": "sorozatok",
+"text": "Ki volt a Breaking Bad alkotója?",
+"choices": [
+"Aaron Sorkin",
+"David Chase",
+"Vince Gilligan",
+"Matthew Weiner"
+],
+"correctIndex": 2,
+"keyedAnswer": "Vince Gilligan"
+},
+{
+"id": "q-a0ed3d2831927426e713",
+"category": "sorozatok",
+"text": "Ki alkotta a Maffiózókat (The Sopranos)?",
+"choices": [
+"Vince Gilligan",
+"David Chase",
+"David Simon",
+"Matthew Weiner"
+],
+"correctIndex": 1,
+"keyedAnswer": "David Chase"
+},
+{
+"id": "q-900a377c009bfd80dc5f",
+"category": "sorozatok",
+"text": "Ki alakította Tony Sopranót?",
+"choices": [
+"Al Pacino",
+"James Gandolfini",
+"Joe Pesci",
+"Robert De Niro"
+],
+"correctIndex": 1,
+"keyedAnswer": "James Gandolfini"
+},
+{
+"id": "q-04f3ca1515bf8c2eaef3",
+"category": "sorozatok",
+"text": "Hány évadot élt meg az Agymenők (The Big Bang Theory)?",
+"choices": [
+"8",
+"12",
+"10",
+"14"
+],
+"correctIndex": 1,
+"keyedAnswer": "12"
+},
+{
+"id": "q-247bcbd582d33e8414cb",
+"category": "sorozatok",
+"text": "Melyik városban élnek az Agymenők szereplői?",
+"choices": [
+"Seattle",
+"Boston",
+"Pasadena",
+"San Francisco"
+],
+"correctIndex": 2,
+"keyedAnswer": "Pasadena"
+},
+{
+"id": "q-a50b5e8f5df1ab4e0ff3",
+"category": "sorozatok",
+"text": "Ki a szőke szomszéd lány az Agymenőkben?",
+"choices": [
+"Penny",
+"Leslie",
+"Amy",
+"Bernadette"
+],
+"correctIndex": 0,
+"keyedAnswer": "Penny"
+},
+{
+"id": "q-0b727b4d8d17c44d32b5",
+"category": "sorozatok",
+"text": "Ki alakította Leonard Hofstadtert az Agymenőkben?",
+"choices": [
+"Simon Helberg",
+"Jim Parsons",
+"Kunal Nayyar",
+"Johnny Galecki"
+],
+"correctIndex": 3,
+"keyedAnswer": "Johnny Galecki"
+},
+{
+"id": "q-01954a1635e9ceab8304",
+"category": "sorozatok",
+"text": "Melyik sorozat az Agymenők előzménysorozata?",
+"choices": [
+"Az ifjú Sheldon",
+"Penny világa",
+"Leonard naplója",
+"Pasadena"
+],
+"correctIndex": 0,
+"keyedAnswer": "Az ifjú Sheldon"
+},
+{
+"id": "q-a3d392b8460bdc680695",
+"category": "sorozatok",
+"text": "Melyik vígjátéksorozat dokumentumfilmes stílusban mutat be egy kiterjedt amerikai családot, a Pritchetteket és a Dunphykat?",
+"choices": [
+"Modern család",
+"Két pasi meg egy kicsi",
+"Az iroda",
+"Született feleségek"
+],
+"correctIndex": 0,
+"keyedAnswer": "Modern család"
+},
+{
+"id": "q-67cb0654077576a82218",
+"category": "sorozatok",
+"text": "Ki alakította Jake Peraltát a Brooklyn 99-ben?",
+"choices": [
+"Steve Carell",
+"Jim Carrey",
+"Adam Sandler",
+"Andy Samberg"
+],
+"correctIndex": 3,
+"keyedAnswer": "Andy Samberg"
+},
+{
+"id": "q-65c59477cb693e4ac04b",
+"category": "sorozatok",
+"text": "Melyik kitalált városban játszódik a Városfejlesztési osztály (Parks and Recreation)?",
+"choices": [
+"Pawnee",
+"Scranton",
+"Hawkins",
+"Springfield"
+],
+"correctIndex": 0,
+"keyedAnswer": "Pawnee"
+},
+{
+"id": "q-7f8fe842762b35fc2af5",
+"category": "sorozatok",
+"text": "Ki alakította Leslie Knope-ot?",
+"choices": [
+"Ellen Pompeo",
+"Amy Poehler",
+"Jenna Fischer",
+"Tina Fey"
+],
+"correctIndex": 1,
+"keyedAnswer": "Amy Poehler"
+},
+{
+"id": "q-946e370d521c26e5a9d3",
+"category": "sorozatok",
+"text": "Ki alakította Dwight Schrute-ot az amerikai Az irodában?",
+"choices": [
+"Steve Carell",
+"Ed Helms",
+"Rainn Wilson",
+"John Krasinski"
+],
+"correctIndex": 2,
+"keyedAnswer": "Rainn Wilson"
+},
+{
+"id": "q-6d1b7c825e9a65542222",
+"category": "sorozatok",
+"text": "Ki alakította Jim Halpertet az amerikai Az irodában?",
+"choices": [
+"B. J. Novak",
+"John Krasinski",
+"Steve Carell",
+"Rainn Wilson"
+],
+"correctIndex": 1,
+"keyedAnswer": "John Krasinski"
+},
+{
+"id": "q-74c898797d9451ddf8c0",
+"category": "sorozatok",
+"text": "Ki volt az eredeti brit Az iroda főnöke, David Brent megformálója?",
+"choices": [
+"Stephen Merchant",
+"Steve Carell",
+"Martin Freeman",
+"Ricky Gervais"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ricky Gervais"
+},
+{
+"id": "q-56abc27b13f469634431",
+"category": "sorozatok",
+"text": "Melyik évben mutatták be a Stranger Things első évadát?",
+"choices": [
+"2019",
+"2016",
+"2018",
+"2013"
+],
+"correctIndex": 1,
+"keyedAnswer": "2016"
+},
+{
+"id": "q-5ddf817fbf421323235f",
+"category": "sorozatok",
+"text": "Ki alakította Elevent a Stranger Thingsben?",
+"choices": [
+"Jenna Ortega",
+"Sadie Sink",
+"Millie Bobby Brown",
+"Natalia Dyer"
+],
+"correctIndex": 2,
+"keyedAnswer": "Millie Bobby Brown"
+},
+{
+"id": "q-dbc98d9f37433fedcafa",
+"category": "sorozatok",
+"text": "Melyik ételt szereti különösen Eleven a Stranger Thingsben?",
+"choices": [
+"Fánk",
+"Palacsinta",
+"Pizza",
+"Eggo gofri"
+],
+"correctIndex": 3,
+"keyedAnswer": "Eggo gofri"
+},
+{
+"id": "q-353c6a4b1befee4a2ab9",
+"category": "sorozatok",
+"text": "Kik alkották meg a Stranger Thingst?",
+"choices": [
+"Coen testvérek",
+"Wachowski testvérek",
+"Duffer testvérek",
+"Russo testvérek"
+],
+"correctIndex": 2,
+"keyedAnswer": "Duffer testvérek"
+},
+{
+"id": "q-7e00a6afeb46c7b018a0",
+"category": "sorozatok",
+"text": "Mi a neve a Stranger Things első évadában felbukkanó szörnynek?",
+"choices": [
+"Kraken",
+"Demogorgon",
+"Predator",
+"Xenomorph"
+],
+"correctIndex": 1,
+"keyedAnswer": "Demogorgon"
+},
+{
+"id": "q-9c0040416216d2733ae4",
+"category": "sorozatok",
+"text": "Hány játékos indul a Nyerd meg az életed (Squid Game) első évadának játékain?",
+"choices": [
+"456",
+"1000",
+"300",
+"100"
+],
+"correctIndex": 0,
+"keyedAnswer": "456"
+},
+{
+"id": "q-7fb08e70f4d7b0ab8b26",
+"category": "sorozatok",
+"text": "Melyik gyerekjáték az első próba a Nyerd meg az életed első évadában?",
+"choices": [
+"Kötélhúzás",
+"Piros lámpa, zöld lámpa",
+"Üveghíd",
+"Golyózás"
+],
+"correctIndex": 1,
+"keyedAnswer": "Piros lámpa, zöld lámpa"
+},
+{
+"id": "q-93e3c563600b442840a5",
+"category": "sorozatok",
+"text": "Melyik híres kitalált család lánya Wednesday?",
+"choices": [
+"Simpson család",
+"Griffin család",
+"Munster család",
+"Addams család"
+],
+"correctIndex": 3,
+"keyedAnswer": "Addams család"
+},
+{
+"id": "q-040f36bb03c87478627c",
+"category": "sorozatok",
+"text": "Ki rendezte a Wednesday sorozat első epizódjait?",
+"choices": [
+"Guillermo del Toro",
+"Sam Raimi",
+"Tim Burton",
+"Wes Anderson"
+],
+"correctIndex": 2,
+"keyedAnswer": "Tim Burton"
+},
+{
+"id": "q-98c0d798bf24d7718d66",
+"category": "sorozatok",
+"text": "Melyik iskolába jár Wednesday a sorozatban?",
+"choices": [
+"Riverdale High",
+"Roxfort",
+"Nevermore Akadémia",
+"Hawkins Középiskola"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nevermore Akadémia"
+},
+{
+"id": "q-366f2c63321677b7e590",
+"category": "sorozatok",
+"text": "Ki alakítja a címszereplőt az Emily Párizsban című sorozatban?",
+"choices": [
+"Anne Hathaway",
+"Zendaya",
+"Emma Stone",
+"Lily Collins"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lily Collins"
+},
+{
+"id": "q-88d34ee7a82c5cd1e6b9",
+"category": "sorozatok",
+"text": "Mi Ross Geller foglalkozása a Jóbarátokban?",
+"choices": [
+"Szakács",
+"Ügyvéd",
+"Orvos",
+"Paleontológus"
+],
+"correctIndex": 3,
+"keyedAnswer": "Paleontológus"
+},
+{
+"id": "q-aaae5f860cd8ab737b9a",
+"category": "sorozatok",
+"text": "Mi a neve Ross majmának a Jóbarátokban?",
+"choices": [
+"George",
+"Charlie",
+"Marcel",
+"Bubbles"
+],
+"correctIndex": 2,
+"keyedAnswer": "Marcel"
+},
+{
+"id": "q-1216803c979740fbc660",
+"category": "sorozatok",
+"text": "Melyik híres mondatot mondja Joey a nőknek a Jóbarátokban?",
+"choices": [
+"How you doin'?",
+"We were on a break!",
+"Could I be any more...",
+"Oh. My. God."
+],
+"correctIndex": 0,
+"keyedAnswer": "How you doin'?"
+},
+{
+"id": "q-4c825c64a1c70c46263a",
+"category": "sorozatok",
+"text": "Mi Phoebe legismertebb dalának címe a Jóbarátokban?",
+"choices": [
+"Kávéház",
+"Büdös macska",
+"Ross dala",
+"Kis cica"
+],
+"correctIndex": 1,
+"keyedAnswer": "Büdös macska"
+},
+{
+"id": "q-5349e2a89b88287022b3",
+"category": "sorozatok",
+"text": "Ki köt házasságot Monicával a Jóbarátokban?",
+"choices": [
+"Richard",
+"Chandler",
+"Joey",
+"Ross"
+],
+"correctIndex": 1,
+"keyedAnswer": "Chandler"
+},
+{
+"id": "q-3ddf1152e2bb2d564768",
+"category": "sorozatok",
+"text": "Melyik kitalált szappanoperában játszik Joey Drake Ramoray doktort?",
+"choices": [
+"Dinasztia",
+"Santa Barbara",
+"Days of Our Lives",
+"Dallas"
+],
+"correctIndex": 2,
+"keyedAnswer": "Days of Our Lives"
+},
+{
+"id": "q-d80c15d7d6cc2ffb0c85",
+"category": "sorozatok",
+"text": "Ki alkotta meg A Simpson családot?",
+"choices": [
+"Seth MacFarlane",
+"Trey Parker",
+"Mike Judge",
+"Matt Groening"
+],
+"correctIndex": 3,
+"keyedAnswer": "Matt Groening"
+},
+{
+"id": "q-41e52577b60ba133aee6",
+"category": "sorozatok",
+"text": "Hol dolgozik Homer Simpson?",
+"choices": [
+"Atomerőműben",
+"Gyárban",
+"Kocsmában",
+"Iskolában"
+],
+"correctIndex": 0,
+"keyedAnswer": "Atomerőműben"
+},
+{
+"id": "q-9543df481eb93ba4d94a",
+"category": "sorozatok",
+"text": "Ki az atomerőmű tulajdonosa A Simpson családban?",
+"choices": [
+"Ned Flanders",
+"Mr. Burns",
+"Moe",
+"Apu"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mr. Burns"
+},
+{
+"id": "q-3b6a9196f70630f952aa",
+"category": "sorozatok",
+"text": "Mi Homer Simpson kedvenc sörének márkája?",
+"choices": [
+"Moe's",
+"Budweiser",
+"Buzz",
+"Duff"
+],
+"correctIndex": 3,
+"keyedAnswer": "Duff"
+},
+{
+"id": "q-2579ea5b75a34522da69",
+"category": "sorozatok",
+"text": "Ki Homer Simpson mélyen vallásos szomszédja?",
+"choices": [
+"Ned Flanders",
+"Moe Szyslak",
+"Lenny",
+"Barney Gumble"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ned Flanders"
+},
+{
+"id": "q-c6b88e2c3f32cf0c9de3",
+"category": "sorozatok",
+"text": "Mit kiált Homer Simpson, ha valami balul sül el?",
+"choices": [
+"D'oh!",
+"Excellent!",
+"Eat my shorts!",
+"Ay caramba!"
+],
+"correctIndex": 0,
+"keyedAnswer": "D'oh!"
+},
+{
+"id": "q-ea8686feb6a24554eb18",
+"category": "sorozatok",
+"text": "Melyik rajzfilmsorozat szereplői Fry, Bender és Leela?",
+"choices": [
+"South Park",
+"Family Guy",
+"Rick és Morty",
+"Futurama"
+],
+"correctIndex": 3,
+"keyedAnswer": "Futurama"
+},
+{
+"id": "q-117712016ca09da58317",
+"category": "sorozatok",
+"text": "Ki alkotta meg a Family Guyt?",
+"choices": [
+"Trey Parker",
+"Matt Groening",
+"Seth MacFarlane",
+"Dan Harmon"
+],
+"correctIndex": 2,
+"keyedAnswer": "Seth MacFarlane"
+},
+{
+"id": "q-c6ae30b59950da146589",
+"category": "sorozatok",
+"text": "Hogy hívják a beszélő kutyát a Family Guyban?",
+"choices": [
+"Klaus",
+"Scooby",
+"Brian",
+"Stewie"
+],
+"correctIndex": 2,
+"keyedAnswer": "Brian"
+},
+{
+"id": "q-aa0645fd0307f8585ceb",
+"category": "sorozatok",
+"text": "Melyik South Park-szereplő hal meg szinte minden korai epizódban?",
+"choices": [
+"Cartman",
+"Kenny",
+"Stan",
+"Kyle"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kenny"
+},
+{
+"id": "q-c2578c085e4eedd7b393",
+"category": "sorozatok",
+"text": "Melyik amerikai államban játszódik a South Park?",
+"choices": [
+"Kansas",
+"Texas",
+"Utah",
+"Colorado"
+],
+"correctIndex": 3,
+"keyedAnswer": "Colorado"
+},
+{
+"id": "q-f79012d8d45aba58bc4d",
+"category": "sorozatok",
+"text": "Hol él SpongyaBob?",
+"choices": [
+"Korallvárosban",
+"Bikini-fenéken",
+"Kagylófalván",
+"Atlantiszon"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bikini-fenéken"
+},
+{
+"id": "q-2eb15574833eb30cb682",
+"category": "sorozatok",
+"text": "Milyen állat SpongyaBob legjobb barátja, Patrick?",
+"choices": [
+"Tengeri csillag",
+"Polip",
+"Csiga",
+"Rák"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tengeri csillag"
+},
+{
+"id": "q-6ab0bae8ec7979f87335",
+"category": "sorozatok",
+"text": "Hol dolgozik SpongyaBob?",
+"choices": [
+"Bikini Burger",
+"Rozsdás Rákolló",
+"Herkentyű Vödör",
+"Kagyló Kocsma"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rozsdás Rákolló"
+},
+{
+"id": "q-0f409ba466c5da554362",
+"category": "sorozatok",
+"text": "Milyen állat SpongyaBob háziállata, Gary?",
+"choices": [
+"Teknős",
+"Csiga",
+"Hal",
+"Kutya"
+],
+"correctIndex": 1,
+"keyedAnswer": "Csiga"
+},
+{
+"id": "q-b4eb6337de6e7ec6b813",
+"category": "sorozatok",
+"text": "Milyen állat Tom a Tom és Jerry rajzfilmekben?",
+"choices": [
+"Egér",
+"Róka",
+"Macska",
+"Kutya"
+],
+"correctIndex": 2,
+"keyedAnswer": "Macska"
+},
+{
+"id": "q-5811f69c15ba9659f680",
+"category": "sorozatok",
+"text": "Melyik rajzfilmsorozat címszereplője egy mindig menekülő madár, akit egy prérifarkas üldöz?",
+"choices": [
+"Woody Woodpecker",
+"Gyalogkakukk",
+"Duffy kacsa",
+"Tweety"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gyalogkakukk"
+},
+{
+"id": "q-74f6572b4852c0facc88",
+"category": "sorozatok",
+"text": "Hogy hívják a Rick és Morty idős tudósát?",
+"choices": [
+"Rick Deckard",
+"Rick Sanchez",
+"Rick Blaine",
+"Rick Grimes"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rick Sanchez"
+},
+{
+"id": "q-e5523eca1895eb759358",
+"category": "sorozatok",
+"text": "Hogy hívják Scooby-Doo gazdáját?",
+"choices": [
+"Diána",
+"Fred",
+"Vilma",
+"Bozont"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bozont"
+},
+{
+"id": "q-778f9385da2201fafa05",
+"category": "sorozatok",
+"text": "Ki a Hupikék törpikék vezetője?",
+"choices": [
+"Ügyifogyi",
+"Törpapa",
+"Törpilla",
+"Okoska"
+],
+"correctIndex": 1,
+"keyedAnswer": "Törpapa"
+},
+{
+"id": "q-424cdd90613818087bde",
+"category": "sorozatok",
+"text": "Melyik évben indult a Barátok közt az RTL Klubon?",
+"choices": [
+"1998",
+"2005",
+"1994",
+"2001"
+],
+"correctIndex": 0,
+"keyedAnswer": "1998"
+},
+{
+"id": "q-694efdcd364a8b0f4ea4",
+"category": "sorozatok",
+"text": "Melyik évben ért véget a Barátok közt?",
+"choices": [
+"2021",
+"2023",
+"2016",
+"2019"
+],
+"correctIndex": 0,
+"keyedAnswer": "2021"
+},
+{
+"id": "q-a2990bd583beb4115d9b",
+"category": "sorozatok",
+"text": "Melyik csatornán futott a Jóban Rosszban?",
+"choices": [
+"Viasat 3",
+"M1",
+"TV2",
+"RTL Klub"
+],
+"correctIndex": 2,
+"keyedAnswer": "TV2"
+},
+{
+"id": "q-fd0f163a313b4d94a42b",
+"category": "sorozatok",
+"text": "Melyik magyar vígjátéksorozat játszódik a kitalált Pajkaszeg faluban?",
+"choices": [
+"Família Kft.",
+"Kisváros",
+"Mi kis falunk",
+"Tanyasiak"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mi kis falunk"
+},
+{
+"id": "q-7390553567e281cbe944",
+"category": "sorozatok",
+"text": "Melyik magyar HBO-sorozat szól egy budapesti bűnözőcsaládról, a Miklósi családról?",
+"choices": [
+"Terápia",
+"Aranyélet",
+"Ébrédés",
+"Társas játék"
+],
+"correctIndex": 1,
+"keyedAnswer": "Aranyélet"
+},
+{
+"id": "q-d8c4685d8264b2983e63",
+"category": "sorozatok",
+"text": "Melyik magyar tévésorozat címszereplője egy karatézó rendőrlány?",
+"choices": [
+"Szomszédok",
+"Angyalbőrben",
+"Linda",
+"Kisváros"
+],
+"correctIndex": 2,
+"keyedAnswer": "Linda"
+},
+{
+"id": "q-d131b1b5b6b9d9c12b61",
+"category": "sorozatok",
+"text": "Melyik évben indult a Szomszédok?",
+"choices": [
+"1987",
+"1998",
+"1993",
+"1981"
+],
+"correctIndex": 0,
+"keyedAnswer": "1987"
+},
+{
+"id": "q-41320ee1ae5af7429fdf",
+"category": "sorozatok",
+"text": "Hol teljesít szolgálatot a Kisváros című sorozat rendőrcsapata?",
+"choices": [
+"Egy hegyi faluban",
+"Budapesten",
+"Egy határ menti kisvárosban",
+"Egy tengerparti városban"
+],
+"correctIndex": 2,
+"keyedAnswer": "Egy határ menti kisvárosban"
+},
+{
+"id": "q-254c8836b1b634bbb543",
+"category": "sorozatok",
+"text": "Hány feje van Süsü, a sárkánynak?",
+"choices": [
+"Három",
+"Egy",
+"Kettő",
+"Hét"
+],
+"correctIndex": 1,
+"keyedAnswer": "Egy"
+},
+{
+"id": "q-74b6f3c822bd1428f482",
+"category": "sorozatok",
+"text": "Ki írta a Süsü, a sárkány történetét?",
+"choices": [
+"Fekete István",
+"Bálint Ágnes",
+"Csukás István",
+"Lázár Ervin"
+],
+"correctIndex": 2,
+"keyedAnswer": "Csukás István"
+},
+{
+"id": "q-7c1877a042db227f10cc",
+"category": "sorozatok",
+"text": "Ki az a szereplő a Pom Pom meséiben, aki imádja a csokoládét?",
+"choices": [
+"Pom Pom",
+"Festéktüsszentő Hapci",
+"Picur",
+"Gombóc Artúr"
+],
+"correctIndex": 3,
+"keyedAnswer": "Gombóc Artúr"
+},
+{
+"id": "q-eba61d7f0920fb3bb079",
+"category": "sorozatok",
+"text": "Hogy hívják a Frakk, a macskák réme két macskáját?",
+"choices": [
+"Tom és Félix",
+"Lukrécia és Szerénke",
+"Cirmi és Mirci",
+"Garfield és Nermal"
+],
+"correctIndex": 1,
+"keyedAnswer": "Lukrécia és Szerénke"
+},
+{
+"id": "q-23a3e22ae6d43cee0cef",
+"category": "sorozatok",
+"text": "Hogy hívják Frakk gazdáit?",
+"choices": [
+"Laci bácsi és Ilonka néni",
+"Feri bácsi és Rozi néni",
+"Károly bácsi és Irma néni",
+"Pista bácsi és Juliska néni"
+],
+"correctIndex": 2,
+"keyedAnswer": "Károly bácsi és Irma néni"
+},
+{
+"id": "q-64c3a3d780bfa46b1993",
+"category": "sorozatok",
+"text": "Melyik magyar rajzfilmsorozat családjának tagja Aladár, aki az MZ/X jelű ismeretlennel rádiózik?",
+"choices": [
+"Mézga család",
+"Kockásfülű nyúl",
+"Gusztáv",
+"Dörmögőék"
+],
+"correctIndex": 0,
+"keyedAnswer": "Mézga család"
+},
+{
+"id": "q-4e8cd4f01eaabb9003c6",
+"category": "sorozatok",
+"text": "Hogy hívják a Mézga család kutyáját?",
+"choices": [
+"Morzsi",
+"Blöki",
+"Frakk",
+"Bodri"
+],
+"correctIndex": 1,
+"keyedAnswer": "Blöki"
+},
+{
+"id": "q-81b2e32df54a296802ac",
+"category": "sorozatok",
+"text": "Melyik magyar rajzfilmfigura egy átlagos, kisszerű kisember, akinek mindig balul sülnek el a dolgai?",
+"choices": [
+"Pumukli",
+"Gusztáv",
+"Mekk Elek",
+"Kukori"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gusztáv"
+},
+{
+"id": "q-e4e97b5d5bc8b5eb593a",
+"category": "sorozatok",
+"text": "Melyik magyar rajzfilmsorozat szereplői Kukori és Kotkoda?",
+"choices": [
+"Kukori és Kotkoda",
+"Mézga család",
+"Frakk",
+"Süsü"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kukori és Kotkoda"
+},
+{
+"id": "q-e1d3be1db5ecf0488247",
+"category": "sorozatok",
+"text": "Melyik mesesorozat főszereplője egy ezermester kecske, aki mindent elront?",
+"choices": [
+"Gusztáv",
+"Mekk Elek",
+"Pumukli",
+"Kukori"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mekk Elek"
+},
+{
+"id": "q-b1723bc46d8c72ac1299",
+"category": "sorozatok",
+"text": "Ki a Vízipók-csodapók főszereplője?",
+"choices": [
+"Egy méhecske",
+"Egy hangya",
+"Egy szöcske",
+"Egy vízipók"
+],
+"correctIndex": 3,
+"keyedAnswer": "Egy vízipók"
+},
+{
+"id": "q-5416638652c9bed17236",
+"category": "sorozatok",
+"text": "Melyik sorozatban köt egyezséget egy kémiatanár és egykori tanítványa?",
+"choices": [
+"Dexter",
+"Ozark",
+"Weeds",
+"Breaking Bad"
+],
+"correctIndex": 3,
+"keyedAnswer": "Breaking Bad"
+},
+{
+"id": "q-24043606b5bb439e3ccb",
+"category": "sorozatok",
+"text": "Melyik streamingszolgáltató gyártotta a Stranger Things-t?",
+"choices": [
+"Amazon Prime Video",
+"HBO",
+"Disney+",
+"Netflix"
+],
+"correctIndex": 3,
+"keyedAnswer": "Netflix"
+},
+{
+"id": "q-15d0e56425512bb73703",
+"category": "sorozatok",
+"text": "Melyik csatorna gyártotta a Trónok harcát?",
+"choices": [
+"AMC",
+"Netflix",
+"Showtime",
+"HBO"
+],
+"correctIndex": 3,
+"keyedAnswer": "HBO"
+},
+{
+"id": "q-4b570c88515a0432e6a9",
+"category": "sorozatok",
+"text": "Melyik csatorna gyártotta a Breaking Badet?",
+"choices": [
+"AMC",
+"Netflix",
+"HBO",
+"FX"
+],
+"correctIndex": 0,
+"keyedAnswer": "AMC"
+},
+{
+"id": "q-b4693125b13c1feb0170",
+"category": "sorozatok",
+"text": "Melyik streamingszolgáltató sorozata A Mandalóri?",
+"choices": [
+"Apple TV+",
+"Disney+",
+"Netflix",
+"HBO Max"
+],
+"correctIndex": 1,
+"keyedAnswer": "Disney+"
+},
+{
+"id": "q-0cf341c97c899f459b8a",
+"category": "sorozatok",
+"text": "Melyik streamingszolgáltató sorozata a Ted Lasso?",
+"choices": [
+"Disney+",
+"Apple TV+",
+"Netflix",
+"Amazon Prime Video"
+],
+"correctIndex": 1,
+"keyedAnswer": "Apple TV+"
+},
+{
+"id": "q-d78bca8957992ef94ad3",
+"category": "sorozatok",
+"text": "Milyen sportág edzője Ted Lasso a sorozatban?",
+"choices": [
+"Labdarúgás",
+"Amerikai futball",
+"Baseball",
+"Kosárlabda"
+],
+"correctIndex": 0,
+"keyedAnswer": "Labdarúgás"
+},
+{
+"id": "q-bb9d5b7af32a310af77a",
+"category": "sorozatok",
+"text": "Melyik Amazon-sorozat szól elfajzott szuperhősökről?",
+"choices": [
+"Invincible",
+"Daredevil",
+"Umbrella Academy",
+"The Boys"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Boys"
+},
+{
+"id": "q-48b91577a6a3bd4c1ce4",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy chicagói étteremről és egy fiatal séfről?",
+"choices": [
+"Boiling Point",
+"The Bear",
+"Chef's Table",
+"Hell's Kitchen"
+],
+"correctIndex": 1,
+"keyedAnswer": "The Bear"
+},
+{
+"id": "q-d8599d55f0e35a4ff083",
+"category": "sorozatok",
+"text": "Ki alakította Carmyt a The Bear című sorozatban?",
+"choices": [
+"Jeremy Allen White",
+"Jason Sudeikis",
+"Ebon Moss-Bachrach",
+"Austin Butler"
+],
+"correctIndex": 0,
+"keyedAnswer": "Jeremy Allen White"
+},
+{
+"id": "q-d89f8dba91e7ad2176ce",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy luxusüdülőben vendégeskedő gazdagokról, minden évadban más helyszínen?",
+"choices": [
+"Utódlás",
+"Hotel Babylon",
+"A Fehér Lótusz",
+"Bridgerton"
+],
+"correctIndex": 2,
+"keyedAnswer": "A Fehér Lótusz"
+},
+{
+"id": "q-7df94642e21bf8c7565c",
+"category": "sorozatok",
+"text": "Melyik évben jelent meg a Nyerd meg az életed első évada?",
+"choices": [
+"2019",
+"2021",
+"2023",
+"2017"
+],
+"correctIndex": 1,
+"keyedAnswer": "2021"
+},
+{
+"id": "q-930fb39bd4c54af9a26d",
+"category": "sorozatok",
+"text": "Melyik ország sorozata a Nyerd meg az életed?",
+"choices": [
+"Kína",
+"Japán",
+"Dél-Korea",
+"Thaiföld"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dél-Korea"
+},
+{
+"id": "q-0c69dde78ef77cb5323a",
+"category": "sorozatok",
+"text": "Melyik évben ért véget a Breaking Bad?",
+"choices": [
+"2011",
+"2013",
+"2010",
+"2015"
+],
+"correctIndex": 1,
+"keyedAnswer": "2013"
+},
+{
+"id": "q-09ad5d52523b2606768a",
+"category": "sorozatok",
+"text": "Melyik évben indult a Jóbarátok?",
+"choices": [
+"1990",
+"1997",
+"2000",
+"1994"
+],
+"correctIndex": 3,
+"keyedAnswer": "1994"
+},
+{
+"id": "q-e8372a3142e1cb71d87f",
+"category": "sorozatok",
+"text": "Melyik Disney-sorozat szól egy tinédzserről, aki titokban popsztár?",
+"choices": [
+"Hannah Montana",
+"iCarly",
+"Lizzie McGuire",
+"Varázslók a Waverly helyből"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hannah Montana"
+},
+{
+"id": "q-e412f88610eb52ad1581",
+"category": "sorozatok",
+"text": "Ki alakította Hannah Montanát?",
+"choices": [
+"Hilary Duff",
+"Selena Gomez",
+"Demi Lovato",
+"Miley Cyrus"
+],
+"correctIndex": 3,
+"keyedAnswer": "Miley Cyrus"
+},
+{
+"id": "q-08774bd9359f6b0c285f",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy középiskolai énekkarról?",
+"choices": [
+"Glee",
+"Euphoria",
+"Gossip Girl",
+"Riverdale"
+],
+"correctIndex": 0,
+"keyedAnswer": "Glee"
+},
+{
+"id": "q-31c66ef1603ef7e78688",
+"category": "sorozatok",
+"text": "Melyik HBO-sorozatban játszik Zendaya egy függőséggel küzdő tinédzsert?",
+"choices": [
+"13 okom volt",
+"Glee",
+"Szexoktatás",
+"Eufória"
+],
+"correctIndex": 3,
+"keyedAnswer": "Eufória"
+},
+{
+"id": "q-7c4f7a13660eda4b5ff2",
+"category": "sorozatok",
+"text": "Melyik Netflix-sorozat játszódik egy brit középiskolában, ahol egy diák szexuális tanácsadást ad?",
+"choices": [
+"Heartstopper",
+"Skins",
+"Szexoktatás",
+"Eufória"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szexoktatás"
+},
+{
+"id": "q-185d2a19f27c893274be",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy amerikai elnökről, akit egy merénylet után emelnek a posztra?",
+"choices": [
+"Veep",
+"Kijelölt túlélő",
+"Az elnök emberei",
+"A kártyavár"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kijelölt túlélő"
+},
+{
+"id": "q-3065b85e60c1cee5260f",
+"category": "sorozatok",
+"text": "Ki alakította Frank Underwoodot A kártyavárban?",
+"choices": [
+"Kevin Spacey",
+"Kiefer Sutherland",
+"Kevin Costner",
+"Michael Douglas"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kevin Spacey"
+},
+{
+"id": "q-aa421f1a3daafe51cb3a",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy fehér házi stábról Aaron Sorkin forgatókönyvei alapján?",
+"choices": [
+"Veep",
+"Az elnök emberei",
+"A kártyavár",
+"Botrány"
+],
+"correctIndex": 1,
+"keyedAnswer": "Az elnök emberei"
+},
+{
+"id": "q-a7f5ba09dacbe022d5ce",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy sakkozó csodagyerek lányról az 1950–60-as években?",
+"choices": [
+"Az elveszett lány",
+"Queen Charlotte",
+"Mad Men",
+"A vezércsel"
+],
+"correctIndex": 3,
+"keyedAnswer": "A vezércsel"
+},
+{
+"id": "q-5e539cfb48c56848eed5",
+"category": "sorozatok",
+"text": "Ki alakította Beth Harmont A vezércselben?",
+"choices": [
+"Emma Stone",
+"Florence Pugh",
+"Saoirse Ronan",
+"Anya Taylor-Joy"
+],
+"correctIndex": 3,
+"keyedAnswer": "Anya Taylor-Joy"
+},
+{
+"id": "q-0fe7b34e7f510fa258d1",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy fizetett gyilkosról, aki színészkedni kezd Los Angelesben?",
+"choices": [
+"Ozark",
+"Killing Eve",
+"Dexter",
+"Barry"
+],
+"correctIndex": 3,
+"keyedAnswer": "Barry"
+},
+{
+"id": "q-019a2ceddc04109016c2",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy MI5-ügynöknő és egy pszichopata bérgyilkosnő macska-egér játékáról?",
+"choices": [
+"A vezércsel",
+"Megszállottak viadala",
+"Fleabag",
+"Sherlock"
+],
+"correctIndex": 1,
+"keyedAnswer": "Megszállottak viadala"
+},
+{
+"id": "q-5d0e3835b6723683ab7a",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy fiatal londoni nőről, aki gyakran a kamerához beszél?",
+"choices": [
+"Emily Párizsban",
+"Killing Eve",
+"Fleabag",
+"Girls"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fleabag"
+},
+{
+"id": "q-23fd7eb3895069563563",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy pandémia utáni túlélőkről gombafertőzés miatt?",
+"choices": [
+"The Last of Us",
+"The Strain",
+"The Walking Dead",
+"Station Eleven"
+],
+"correctIndex": 0,
+"keyedAnswer": "The Last of Us"
+},
+{
+"id": "q-414d207db735a9a06c5a",
+"category": "sorozatok",
+"text": "Hány évadot élt meg a Stranger Things?",
+"choices": [
+"Négy",
+"Hat",
+"Öt",
+"Három"
+],
+"correctIndex": 2,
+"keyedAnswer": "Öt"
+},
+{
+"id": "q-94b6efdb8f9e74a09151",
+"category": "sorozatok",
+"text": "Melyik híres orvosi sorozatban dolgozik Dr. Doug Ross, akit George Clooney alakított?",
+"choices": [
+"Vészhelyzet",
+"Scrubs",
+"Dr. House",
+"Grace klinika"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vészhelyzet"
+},
+{
+"id": "q-a43803826f11b340b2b2",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel J. D., Turk és Dr. Cox egy kórházban?",
+"choices": [
+"Dr. House",
+"Grace klinika",
+"Dokik",
+"Vészhelyzet"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dokik"
+},
+{
+"id": "q-8f42328bcedbedda9c9d",
+"category": "sorozatok",
+"text": "Ki alakította Patrick Jane-t A mentalistában?",
+"choices": [
+"Tim Roth",
+"Nathan Fillion",
+"Simon Baker",
+"Hugh Laurie"
+],
+"correctIndex": 2,
+"keyedAnswer": "Simon Baker"
+},
+{
+"id": "q-40cdd84594f59568f80b",
+"category": "sorozatok",
+"text": "Melyik sorozat címszereplője egy kényszerbeteg magánnyomozó?",
+"choices": [
+"Columbo",
+"Castle",
+"Bones",
+"Monk – Flúgos nyomozó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Monk – Flúgos nyomozó"
+},
+{
+"id": "q-97f9abd8bbd7e8063d5e",
+"category": "sorozatok",
+"text": "Melyik nyomozó jellegzetessége a gyűrött ballonkabát és az „Még egy kérdés”?",
+"choices": [
+"Monk",
+"Columbo",
+"Kojak",
+"Poirot"
+],
+"correctIndex": 1,
+"keyedAnswer": "Columbo"
+},
+{
+"id": "q-69c2247a142da700e2c6",
+"category": "sorozatok",
+"text": "Melyik sorozatban dolgozik együtt egy krimiíró és egy New York-i nyomozónő?",
+"choices": [
+"A mentalista",
+"Bones",
+"Monk",
+"Castle"
+],
+"correctIndex": 3,
+"keyedAnswer": "Castle"
+},
+{
+"id": "q-db6f1009974257d96c89",
+"category": "sorozatok",
+"text": "Melyik sorozatban oldja meg az ügyeket egy törvényszéki antropológus?",
+"choices": [
+"CSI",
+"NCIS",
+"Dr. Csont",
+"Castle"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dr. Csont"
+},
+{
+"id": "q-40a0f674fc253ab550a1",
+"category": "sorozatok",
+"text": "Melyik helyszínelős sorozat játszódik Las Vegasban?",
+"choices": [
+"CSI: A helyszínelők",
+"Bones",
+"Castle",
+"NCIS"
+],
+"correctIndex": 0,
+"keyedAnswer": "CSI: A helyszínelők"
+},
+{
+"id": "q-8c82d7aa31ab690c99e1",
+"category": "sorozatok",
+"text": "Melyik sorozat szól a haditengerészet bűnügyi nyomozóiról?",
+"choices": [
+"JAG",
+"CSI",
+"Bones",
+"NCIS"
+],
+"correctIndex": 3,
+"keyedAnswer": "NCIS"
+},
+{
+"id": "q-3eab0ab50667eb247a52",
+"category": "sorozatok",
+"text": "Melyik animesorozat főhőse egy gumiember kalóz, Monkey D. Luffy?",
+"choices": [
+"One Piece",
+"Bleach",
+"Naruto",
+"Dragon Ball"
+],
+"correctIndex": 0,
+"keyedAnswer": "One Piece"
+},
+{
+"id": "q-594ddc5dd32a46551bea",
+"category": "sorozatok",
+"text": "Melyik animesorozat főhőse egy nindzsa, akiben egy kilencfarkú róka szelleme lakozik?",
+"choices": [
+"Bleach",
+"Death Note",
+"One Piece",
+"Naruto"
+],
+"correctIndex": 3,
+"keyedAnswer": "Naruto"
+},
+{
+"id": "q-3444caa668093c005caa",
+"category": "sorozatok",
+"text": "Melyik animében képes ölni egy jegyzetfüzet, ha beleírják valaki nevét?",
+"choices": [
+"Attack on Titan",
+"Death Note",
+"Naruto",
+"Bleach"
+],
+"correctIndex": 1,
+"keyedAnswer": "Death Note"
+},
+{
+"id": "q-19da1ee7950693e924ac",
+"category": "sorozatok",
+"text": "Melyik animében harcolnak az emberek hatalmas óriások ellen falak mögött?",
+"choices": [
+"Fullmetal Alchemist",
+"One Piece",
+"Naruto",
+"Attack on Titan"
+],
+"correctIndex": 3,
+"keyedAnswer": "Attack on Titan"
+},
+{
+"id": "q-eec732dd28a1d977bf40",
+"category": "sorozatok",
+"text": "Melyik animesorozat főhőse Son Goku?",
+"choices": [
+"Dragon Ball",
+"Naruto",
+"Pokémon",
+"One Piece"
+],
+"correctIndex": 0,
+"keyedAnswer": "Dragon Ball"
+},
+{
+"id": "q-a788e98f9d542a33644d",
+"category": "sorozatok",
+"text": "Ki Ash legismertebb Pokémonja?",
+"choices": [
+"Squirtle",
+"Pikachu",
+"Bulbasaur",
+"Charmander"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pikachu"
+},
+{
+"id": "q-59d32e7f745c74264487",
+"category": "sorozatok",
+"text": "Melyik animesorozat szól öt varázslatos harcos lányról, élükön Bunny-val?",
+"choices": [
+"Pokémon",
+"Dragon Ball",
+"Naruto",
+"Sailor Moon"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sailor Moon"
+}
+]

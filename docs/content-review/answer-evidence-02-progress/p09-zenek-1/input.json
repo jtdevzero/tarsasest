@@ -1,0 +1,1250 @@
+[
+{
+"id": "q-dfcab2dee5b4c8fab6c8",
+"category": "zenek",
+"text": "Melyik zenekar tagjai John Lennon, Paul McCartney, George Harrison és Ringo Starr?",
+"choices": [
+"The Rolling Stones",
+"The Beatles",
+"ABBA",
+"Queen"
+],
+"correctIndex": 1,
+"keyedAnswer": "The Beatles"
+},
+{
+"id": "q-7f4e4ee58437f718450f",
+"category": "zenek",
+"text": "Melyik városból származnak a Beatles tagjai?",
+"choices": [
+"Birmingham",
+"Liverpool",
+"Manchester",
+"London"
+],
+"correctIndex": 1,
+"keyedAnswer": "Liverpool"
+},
+{
+"id": "q-bc12fb65579adfbf5d77",
+"category": "zenek",
+"text": "Melyik Beatles-album borítóján látható a Abbey Road zebrája?",
+"choices": [
+"Revolver",
+"Sgt. Pepper",
+"Help",
+"Abbey Road"
+],
+"correctIndex": 3,
+"keyedAnswer": "Abbey Road"
+},
+{
+"id": "q-2266ee7e1c1e726565b0",
+"category": "zenek",
+"text": "Melyik évben jelent meg a Sgt. Pepper's Lonely Hearts Club Band?",
+"choices": [
+"1967",
+"1963",
+"1970",
+"1975"
+],
+"correctIndex": 0,
+"keyedAnswer": "1967"
+},
+{
+"id": "q-cfd2aaebca2c64472a15",
+"category": "zenek",
+"text": "Melyik városban született Freddie Mercury?",
+"choices": [
+"Zanzibár",
+"Bombay",
+"Kenya",
+"London"
+],
+"correctIndex": 0,
+"keyedAnswer": "Zanzibár"
+},
+{
+"id": "q-c34ba35d79507fd38273",
+"category": "zenek",
+"text": "Melyik évben nyert az ABBA a Eurovíziós Dalfesztiválon a Waterloo dallal?",
+"choices": [
+"1980",
+"1974",
+"1969",
+"1979"
+],
+"correctIndex": 1,
+"keyedAnswer": "1974"
+},
+{
+"id": "q-b4063a8f4502f13ddbfc",
+"category": "zenek",
+"text": "Melyik zenész kapta a \"Pop királynője\" melléknevet?",
+"choices": [
+"Madonna",
+"Lady Gaga",
+"Britney Spears",
+"Kylie Minogue"
+],
+"correctIndex": 0,
+"keyedAnswer": "Madonna"
+},
+{
+"id": "q-2661f5aaec00afb236a1",
+"category": "zenek",
+"text": "Melyik zenész kapta a \"Pop királya\" melléknevet?",
+"choices": [
+"Elvis Presley",
+"Michael Jackson",
+"Justin Timberlake",
+"Prince"
+],
+"correctIndex": 1,
+"keyedAnswer": "Michael Jackson"
+},
+{
+"id": "q-b341f341d3dd5ee74f91",
+"category": "zenek",
+"text": "Melyik évben jelent meg a Thriller album?",
+"choices": [
+"1975",
+"1982",
+"1990",
+"1987"
+],
+"correctIndex": 1,
+"keyedAnswer": "1982"
+},
+{
+"id": "q-4a7c336f2235caae8e4e",
+"category": "zenek",
+"text": "Melyik a \"Rock and Roll királya\" melléknévvel illetett előadó?",
+"choices": [
+"Elvis Presley",
+"Jerry Lee Lewis",
+"Chuck Berry",
+"Little Richard"
+],
+"correctIndex": 0,
+"keyedAnswer": "Elvis Presley"
+},
+{
+"id": "q-291142b3c8b2916c50a2",
+"category": "zenek",
+"text": "Hol található Elvis Presley híres birtoka, a Graceland?",
+"choices": [
+"Los Angeles",
+"Nashville",
+"New Orleans",
+"Memphis"
+],
+"correctIndex": 3,
+"keyedAnswer": "Memphis"
+},
+{
+"id": "q-1ff6ec99ffdf816f8a94",
+"category": "zenek",
+"text": "Melyik reggae-zenész dala a \"No Woman, No Cry\"?",
+"choices": [
+"Peter Tosh",
+"Burning Spear",
+"Bob Marley",
+"Jimmy Cliff"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bob Marley"
+},
+{
+"id": "q-0c0d1717d24467286a74",
+"category": "zenek",
+"text": "Melyik országból származik a reggae?",
+"choices": [
+"Kuba",
+"Jamaica",
+"Trinidad",
+"Barbados"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jamaica"
+},
+{
+"id": "q-8a0244657efffcefba7f",
+"category": "zenek",
+"text": "Melyik Nirvana-album jelent meg 1991-ben?",
+"choices": [
+"In Utero",
+"Nevermind",
+"Bleach",
+"Unplugged"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nevermind"
+},
+{
+"id": "q-eeacc8805ab7db013a6f",
+"category": "zenek",
+"text": "Ki volt a Nirvana frontembere?",
+"choices": [
+"Kurt Cobain",
+"Dave Grohl",
+"Eddie Vedder",
+"Krist Novoselic"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kurt Cobain"
+},
+{
+"id": "q-12ea6475e246b60a0d8f",
+"category": "zenek",
+"text": "Melyik Pink Floyd-album jelent meg 1973-ban?",
+"choices": [
+"Wish You Were Here",
+"Animals",
+"The Dark Side of the Moon",
+"The Wall"
+],
+"correctIndex": 2,
+"keyedAnswer": "The Dark Side of the Moon"
+},
+{
+"id": "q-7a79aa32f8bd89b52b15",
+"category": "zenek",
+"text": "Ki volt a Rolling Stones énekese?",
+"choices": [
+"Charlie Watts",
+"Ronnie Wood",
+"Keith Richards",
+"Mick Jagger"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mick Jagger"
+},
+{
+"id": "q-7ec7579277a5d2464ab8",
+"category": "zenek",
+"text": "Melyik magyar zeneszerző született Raidingban, ma Ausztriában, 1811-ben?",
+"choices": [
+"Erkel Ferenc",
+"Kodály Zoltán",
+"Liszt Ferenc",
+"Bartók Béla"
+],
+"correctIndex": 2,
+"keyedAnswer": "Liszt Ferenc"
+},
+{
+"id": "q-4290b0262743745c5185",
+"category": "zenek",
+"text": "Melyik híres magyar zeneszerző gyűjtött népzenét a Kárpát-medencében?",
+"choices": [
+"Erkel Ferenc",
+"Bartók Béla",
+"Liszt Ferenc",
+"Dohnányi Ernő"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bartók Béla"
+},
+{
+"id": "q-8b8de6dd03c1e6025396",
+"category": "zenek",
+"text": "Melyik Beethoven-szimfónia zárótétele az Örömóda?",
+"choices": [
+"Kilencedik szimfónia",
+"Hetedik szimfónia",
+"Ötödik szimfónia",
+"Harmadik szimfónia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kilencedik szimfónia"
+},
+{
+"id": "q-c3bcd0a47acdb4723472",
+"category": "zenek",
+"text": "Melyik Mozart-mű a Kis éji zene?",
+"choices": [
+"Eine kleine Nachtmusik",
+"Don Giovanni",
+"Requiem",
+"Varázsfuvola"
+],
+"correctIndex": 0,
+"keyedAnswer": "Eine kleine Nachtmusik"
+},
+{
+"id": "q-2058cb9f36bae3c70d06",
+"category": "zenek",
+"text": "Melyik lengyel zeneszerző volt híres zongoraműveiről?",
+"choices": [
+"Witold Lutosławski",
+"Ignacy Paderewski",
+"Karol Szymanowski",
+"Frédéric Chopin"
+],
+"correctIndex": 3,
+"keyedAnswer": "Frédéric Chopin"
+},
+{
+"id": "q-e0ae34997d48ff06445c",
+"category": "zenek",
+"text": "Melyik albumot adta ki Adele 2015-ben?",
+"choices": [
+"19",
+"30",
+"21",
+"25"
+],
+"correctIndex": 3,
+"keyedAnswer": "25"
+},
+{
+"id": "q-52791f752c0f3fc9d328",
+"category": "zenek",
+"text": "Melyik Adele-dal jelent meg 2015-ben?",
+"choices": [
+"Hello",
+"Rolling in the Deep",
+"Someone Like You",
+"Easy on Me"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hello"
+},
+{
+"id": "q-85a02947d8b3553a4823",
+"category": "zenek",
+"text": "Melyik évben jelent meg a Coldplay Yellow című dala?",
+"choices": [
+"2005",
+"2000",
+"2010",
+"1995"
+],
+"correctIndex": 1,
+"keyedAnswer": "2000"
+},
+{
+"id": "q-a824d28103735ff1dfb4",
+"category": "zenek",
+"text": "Melyik Lady Gaga-dal jelent meg 2009-ben?",
+"choices": [
+"Bad Romance",
+"Shallow",
+"Born This Way",
+"Poker Face"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bad Romance"
+},
+{
+"id": "q-5975838673bce3646e9f",
+"category": "zenek",
+"text": "Melyik együttesben kezdte pályafutását Beyoncé?",
+"choices": [
+"Spice Girls",
+"Fifth Harmony",
+"Destiny's Child",
+"TLC"
+],
+"correctIndex": 2,
+"keyedAnswer": "Destiny's Child"
+},
+{
+"id": "q-85580d59248009604210",
+"category": "zenek",
+"text": "Melyik sziget a Rihanna szülőhelye?",
+"choices": [
+"Barbados",
+"Jamaica",
+"Bahama-szigetek",
+"Trinidad és Tobago"
+],
+"correctIndex": 0,
+"keyedAnswer": "Barbados"
+},
+{
+"id": "q-71f54b6120ea1974a3b3",
+"category": "zenek",
+"text": "Melyik évben jelent meg a Daft Punk Get Lucky című dala?",
+"choices": [
+"2001",
+"2019",
+"2013",
+"2006"
+],
+"correctIndex": 2,
+"keyedAnswer": "2013"
+},
+{
+"id": "q-9da41f584f0bd3379cf3",
+"category": "zenek",
+"text": "Melyik városban nőtt fel Eminem?",
+"choices": [
+"Detroit",
+"Chicago",
+"Atlanta",
+"Los Angeles"
+],
+"correctIndex": 0,
+"keyedAnswer": "Detroit"
+},
+{
+"id": "q-991cd02d4c57e8def10e",
+"category": "zenek",
+"text": "Melyik évben kapott Nobel-díjat Bob Dylan?",
+"choices": [
+"1999",
+"2010",
+"2005",
+"2016"
+],
+"correctIndex": 3,
+"keyedAnswer": "2016"
+},
+{
+"id": "q-33bd041ca7f0f75540ef",
+"category": "zenek",
+"text": "Melyik Elton John-dal szól egy űrhajósról?",
+"choices": [
+"Tiny Dancer",
+"Candle in the Wind",
+"Rocket Man",
+"Your Song"
+],
+"correctIndex": 2,
+"keyedAnswer": "Rocket Man"
+},
+{
+"id": "q-8e34275ddfda72779516",
+"category": "zenek",
+"text": "Melyik az a Beatles-album, amelynek borítóján zebra átkel az úton?",
+"choices": [
+"Revolver",
+"Let It Be",
+"Help",
+"Abbey Road"
+],
+"correctIndex": 3,
+"keyedAnswer": "Abbey Road"
+},
+{
+"id": "q-4c64168e460fd1fa6221",
+"category": "zenek",
+"text": "Melyik év jelent meg az Abbey Road album?",
+"choices": [
+"1965",
+"1967",
+"1969",
+"1971"
+],
+"correctIndex": 2,
+"keyedAnswer": "1969"
+},
+{
+"id": "q-787d485ebb2a334e3580",
+"category": "zenek",
+"text": "Ki volt a Beatles dobosa?",
+"choices": [
+"Keith Moon",
+"Charlie Watts",
+"Ginger Baker",
+"Ringo Starr"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ringo Starr"
+},
+{
+"id": "q-3ea52e72ed3a64003dda",
+"category": "zenek",
+"text": "Ki volt a Beatles basszusgitárosa?",
+"choices": [
+"Ringo Starr",
+"Paul McCartney",
+"John Lennon",
+"George Harrison"
+],
+"correctIndex": 1,
+"keyedAnswer": "Paul McCartney"
+},
+{
+"id": "q-a4736c508a71f08d54fa",
+"category": "zenek",
+"text": "Melyik zenekar énekese Mick Jagger?",
+"choices": [
+"The Who",
+"Led Zeppelin",
+"The Doors",
+"The Rolling Stones"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Rolling Stones"
+},
+{
+"id": "q-ab5e7e4148b35e5d853b",
+"category": "zenek",
+"text": "Melyik zenekar énekese Roger Daltrey?",
+"choices": [
+"Pink Floyd",
+"The Doors",
+"The Rolling Stones",
+"The Who"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Who"
+},
+{
+"id": "q-4f05e44acc6e0e520bfe",
+"category": "zenek",
+"text": "Melyik zenekar énekese Jim Morrison?",
+"choices": [
+"The Who",
+"The Rolling Stones",
+"The Doors",
+"Led Zeppelin"
+],
+"correctIndex": 2,
+"keyedAnswer": "The Doors"
+},
+{
+"id": "q-da0e17edab4749e79d46",
+"category": "zenek",
+"text": "Melyik zenekar énekese Robert Plant?",
+"choices": [
+"Queen",
+"The Who",
+"The Doors",
+"Led Zeppelin"
+],
+"correctIndex": 3,
+"keyedAnswer": "Led Zeppelin"
+},
+{
+"id": "q-2e69c67d8995485cbd70",
+"category": "zenek",
+"text": "Melyik zenekar énekese Freddie Mercury?",
+"choices": [
+"The Doors",
+"Queen",
+"Led Zeppelin",
+"The Who"
+],
+"correctIndex": 1,
+"keyedAnswer": "Queen"
+},
+{
+"id": "q-cc0ebb7484461600e07b",
+"category": "zenek",
+"text": "Melyik zenekar énekese Bono?",
+"choices": [
+"U2",
+"Coldplay",
+"Radiohead",
+"Oasis"
+],
+"correctIndex": 0,
+"keyedAnswer": "U2"
+},
+{
+"id": "q-6eaaf3a3dcb2cf510208",
+"category": "zenek",
+"text": "Melyik zenekar énekese Chris Martin?",
+"choices": [
+"Oasis",
+"U2",
+"Coldplay",
+"Radiohead"
+],
+"correctIndex": 2,
+"keyedAnswer": "Coldplay"
+},
+{
+"id": "q-6983f7e5aa051bcceff1",
+"category": "zenek",
+"text": "Melyik zenekar énekese Thom Yorke?",
+"choices": [
+"U2",
+"Oasis",
+"Coldplay",
+"Radiohead"
+],
+"correctIndex": 3,
+"keyedAnswer": "Radiohead"
+},
+{
+"id": "q-a60cf19a90bde524b791",
+"category": "zenek",
+"text": "Melyik zenekar énekese Liam Gallagher?",
+"choices": [
+"Blur",
+"Radiohead",
+"Oasis",
+"U2"
+],
+"correctIndex": 2,
+"keyedAnswer": "Oasis"
+},
+{
+"id": "q-f990d543f1cfb858cfda",
+"category": "zenek",
+"text": "Melyik zenekar énekese Damon Albarn?",
+"choices": [
+"U2",
+"Oasis",
+"Blur",
+"Radiohead"
+],
+"correctIndex": 2,
+"keyedAnswer": "Blur"
+},
+{
+"id": "q-9c6451d42565bb17d737",
+"category": "zenek",
+"text": "Melyik zenekar énekese Kurt Cobain?",
+"choices": [
+"Nirvana",
+"Alice in Chains",
+"Pearl Jam",
+"Soundgarden"
+],
+"correctIndex": 0,
+"keyedAnswer": "Nirvana"
+},
+{
+"id": "q-bc8a5b713d7a24139c37",
+"category": "zenek",
+"text": "Melyik zenekar énekese Eddie Vedder?",
+"choices": [
+"Alice in Chains",
+"Nirvana",
+"Soundgarden",
+"Pearl Jam"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pearl Jam"
+},
+{
+"id": "q-cb71a11c041ee62c2784",
+"category": "zenek",
+"text": "Melyik zenész nevéhez fűződik a Thriller klip?",
+"choices": [
+"Madonna",
+"Whitney Houston",
+"Prince",
+"Michael Jackson"
+],
+"correctIndex": 3,
+"keyedAnswer": "Michael Jackson"
+},
+{
+"id": "q-90b939fae2ee9cb4b7c8",
+"category": "zenek",
+"text": "Melyik zenész nevéhez fűződik a Like a Virgin dal?",
+"choices": [
+"Madonna",
+"Cyndi Lauper",
+"Janet Jackson",
+"Whitney Houston"
+],
+"correctIndex": 0,
+"keyedAnswer": "Madonna"
+},
+{
+"id": "q-f70295bbe5986eb0e5c5",
+"category": "zenek",
+"text": "Melyik zenész nevéhez fűződik a Purple Rain?",
+"choices": [
+"Prince",
+"Madonna",
+"Bruce Springsteen",
+"Michael Jackson"
+],
+"correctIndex": 0,
+"keyedAnswer": "Prince"
+},
+{
+"id": "q-55e0bb51f7373901206f",
+"category": "zenek",
+"text": "Melyik zenész nevéhez fűződik a Born in the U.S.A.?",
+"choices": [
+"Bob Dylan",
+"Neil Young",
+"Bruce Springsteen",
+"Billy Joel"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bruce Springsteen"
+},
+{
+"id": "q-0892125dd4c1d8c71104",
+"category": "zenek",
+"text": "Melyik zenész nevéhez fűződik a Hotel California?",
+"choices": [
+"Steely Dan",
+"Bee Gees",
+"Eagles",
+"Fleetwood Mac"
+],
+"correctIndex": 2,
+"keyedAnswer": "Eagles"
+},
+{
+"id": "q-618bacd3fb08be9eb5a4",
+"category": "zenek",
+"text": "Melyik együttes a Dreams?",
+"choices": [
+"Bee Gees",
+"Eagles",
+"Steely Dan",
+"Fleetwood Mac"
+],
+"correctIndex": 3,
+"keyedAnswer": "Fleetwood Mac"
+},
+{
+"id": "q-439692a1ad94f6037fb8",
+"category": "zenek",
+"text": "Melyik együttes a Stayin' Alive?",
+"choices": [
+"Fleetwood Mac",
+"ABBA",
+"Eagles",
+"Bee Gees"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bee Gees"
+},
+{
+"id": "q-b378b3354af0ea907bc8",
+"category": "zenek",
+"text": "Melyik együttes a Dancing Queen?",
+"choices": [
+"ABBA",
+"Bee Gees",
+"Eagles",
+"Fleetwood Mac"
+],
+"correctIndex": 0,
+"keyedAnswer": "ABBA"
+},
+{
+"id": "q-82ae9702b0db8b619863",
+"category": "zenek",
+"text": "Melyik együttes Waterloo című dalát tette híressé 1974-ben?",
+"choices": [
+"Bee Gees",
+"Eagles",
+"Queen",
+"ABBA"
+],
+"correctIndex": 3,
+"keyedAnswer": "ABBA"
+},
+{
+"id": "q-55d03edf132e4c6047d3",
+"category": "zenek",
+"text": "Melyik zenész a Rocket Man?",
+"choices": [
+"Freddie Mercury",
+"Elton John",
+"David Bowie",
+"Rod Stewart"
+],
+"correctIndex": 1,
+"keyedAnswer": "Elton John"
+},
+{
+"id": "q-8f3105a28bbb05fc9889",
+"category": "zenek",
+"text": "Melyik zenész a Space Oddity?",
+"choices": [
+"David Bowie",
+"Rod Stewart",
+"Freddie Mercury",
+"Elton John"
+],
+"correctIndex": 0,
+"keyedAnswer": "David Bowie"
+},
+{
+"id": "q-9e3fa665fcaba37e0618",
+"category": "zenek",
+"text": "Melyik zenész a Like a Prayer?",
+"choices": [
+"Prince",
+"Michael Jackson",
+"Tina Turner",
+"Madonna"
+],
+"correctIndex": 3,
+"keyedAnswer": "Madonna"
+},
+{
+"id": "q-58bec0c26f49dbd4c485",
+"category": "zenek",
+"text": "Melyik zenész a Proud Mary?",
+"choices": [
+"Tina Turner",
+"Aretha Franklin",
+"Madonna",
+"Diana Ross"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tina Turner"
+},
+{
+"id": "q-9c6fc76ca9d53645f030",
+"category": "zenek",
+"text": "Melyik zenész a Respect?",
+"choices": [
+"Tina Turner",
+"Aretha Franklin",
+"Diana Ross",
+"Whitney Houston"
+],
+"correctIndex": 1,
+"keyedAnswer": "Aretha Franklin"
+},
+{
+"id": "q-df5bc5a3254d2e4aca0e",
+"category": "zenek",
+"text": "Melyik zenész a Greatest Love of All?",
+"choices": [
+"Mariah Carey",
+"Aretha Franklin",
+"Celine Dion",
+"Whitney Houston"
+],
+"correctIndex": 3,
+"keyedAnswer": "Whitney Houston"
+},
+{
+"id": "q-6994f1ab533a2dcac548",
+"category": "zenek",
+"text": "Melyik zenész a My Heart Will Go On?",
+"choices": [
+"Whitney Houston",
+"Mariah Carey",
+"Celine Dion",
+"Aretha Franklin"
+],
+"correctIndex": 2,
+"keyedAnswer": "Celine Dion"
+},
+{
+"id": "q-5187425a0dcf82e018e2",
+"category": "zenek",
+"text": "Melyik zenész a Hero?",
+"choices": [
+"Whitney Houston",
+"Mariah Carey",
+"Celine Dion",
+"Madonna"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mariah Carey"
+},
+{
+"id": "q-71dbc31847fe9986f95b",
+"category": "zenek",
+"text": "Melyik énekesnő a Hello című dal előadója?",
+"choices": [
+"Adele",
+"Rihanna",
+"Taylor Swift",
+"Beyoncé"
+],
+"correctIndex": 0,
+"keyedAnswer": "Adele"
+},
+{
+"id": "q-fcc9229dcd28719429c1",
+"category": "zenek",
+"text": "Melyik énekesnő a Shake It Off előadója?",
+"choices": [
+"Taylor Swift",
+"Beyoncé",
+"Katy Perry",
+"Lady Gaga"
+],
+"correctIndex": 0,
+"keyedAnswer": "Taylor Swift"
+},
+{
+"id": "q-39c0a4cdaeea43f1e88b",
+"category": "zenek",
+"text": "Melyik énekesnő a Firework előadója?",
+"choices": [
+"Katy Perry",
+"Rihanna",
+"Lady Gaga",
+"Taylor Swift"
+],
+"correctIndex": 0,
+"keyedAnswer": "Katy Perry"
+},
+{
+"id": "q-358aca56c01549b40e60",
+"category": "zenek",
+"text": "Melyik énekesnő a Bad Romance előadója?",
+"choices": [
+"Rihanna",
+"Madonna",
+"Lady Gaga",
+"Katy Perry"
+],
+"correctIndex": 2,
+"keyedAnswer": "Lady Gaga"
+},
+{
+"id": "q-1f84eb493dfd98cddb0f",
+"category": "zenek",
+"text": "Melyik énekesnő a Single Ladies előadója?",
+"choices": [
+"Alicia Keys",
+"Beyoncé",
+"Adele",
+"Rihanna"
+],
+"correctIndex": 1,
+"keyedAnswer": "Beyoncé"
+},
+{
+"id": "q-30f972fd15d59d29ba39",
+"category": "zenek",
+"text": "Melyik énekesnő az Umbrella előadója?",
+"choices": [
+"Lady Gaga",
+"Alicia Keys",
+"Rihanna",
+"Beyoncé"
+],
+"correctIndex": 2,
+"keyedAnswer": "Rihanna"
+},
+{
+"id": "q-da5abbaf236e3c0f1df3",
+"category": "zenek",
+"text": "Melyik énekesnő a Rolling in the Deep előadója?",
+"choices": [
+"Adele",
+"Beyoncé",
+"Rihanna",
+"Lana Del Rey"
+],
+"correctIndex": 0,
+"keyedAnswer": "Adele"
+},
+{
+"id": "q-9d05d4378294355092ba",
+"category": "zenek",
+"text": "Melyik énekes a Blinding Lights előadója?",
+"choices": [
+"Justin Bieber",
+"Drake",
+"The Weeknd",
+"Ed Sheeran"
+],
+"correctIndex": 2,
+"keyedAnswer": "The Weeknd"
+},
+{
+"id": "q-a2867a64a58b2c2c3a7b",
+"category": "zenek",
+"text": "Melyik énekes a Shape of You előadója?",
+"choices": [
+"Ed Sheeran",
+"Drake",
+"Sam Smith",
+"Justin Bieber"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ed Sheeran"
+},
+{
+"id": "q-09ff691b0f989cc56893",
+"category": "zenek",
+"text": "Melyik énekes a Lose Yourself előadója?",
+"choices": [
+"Jay-Z",
+"Eminem",
+"Drake",
+"Kanye West"
+],
+"correctIndex": 1,
+"keyedAnswer": "Eminem"
+},
+{
+"id": "q-f06bbbcfc299ab59b425",
+"category": "zenek",
+"text": "Melyik rapper a Stan, Slim Shady és az Lose Yourself előadója?",
+"choices": [
+"Jay-Z",
+"Drake",
+"Kanye West",
+"Eminem"
+],
+"correctIndex": 3,
+"keyedAnswer": "Eminem"
+},
+{
+"id": "q-e33cff76c7a4bee2e6c0",
+"category": "zenek",
+"text": "Melyik énekesnő a Malibu előadója?",
+"choices": [
+"Demi Lovato",
+"Selena Gomez",
+"Hilary Duff",
+"Miley Cyrus"
+],
+"correctIndex": 3,
+"keyedAnswer": "Miley Cyrus"
+},
+{
+"id": "q-1e48d329735376384dee",
+"category": "zenek",
+"text": "Melyik énekesnő a Wrecking Ball előadója?",
+"choices": [
+"Hilary Duff",
+"Demi Lovato",
+"Miley Cyrus",
+"Selena Gomez"
+],
+"correctIndex": 2,
+"keyedAnswer": "Miley Cyrus"
+},
+{
+"id": "q-adb22ddd67b975067d63",
+"category": "zenek",
+"text": "Melyik énekes a Thriller és a Billie Jean előadója?",
+"choices": [
+"Lionel Richie",
+"Michael Jackson",
+"Prince",
+"Stevie Wonder"
+],
+"correctIndex": 1,
+"keyedAnswer": "Michael Jackson"
+},
+{
+"id": "q-1fb7ff2d0df0082eed4d",
+"category": "zenek",
+"text": "Melyik a Michael Jackson legsikeresebb albuma?",
+"choices": [
+"Dangerous",
+"Thriller",
+"Bad",
+"Off the Wall"
+],
+"correctIndex": 1,
+"keyedAnswer": "Thriller"
+},
+{
+"id": "q-7be5b174aa19a211eb6a",
+"category": "zenek",
+"text": "Melyik zenész a The Dark Side of the Moon?",
+"choices": [
+"King Crimson",
+"Yes",
+"Genesis",
+"Pink Floyd"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pink Floyd"
+},
+{
+"id": "q-695471cc2454124f2bc3",
+"category": "zenek",
+"text": "Melyik zenekar a Hey Jude-ot énekelte?",
+"choices": [
+"Queen",
+"The Who",
+"The Beatles",
+"The Rolling Stones"
+],
+"correctIndex": 2,
+"keyedAnswer": "The Beatles"
+},
+{
+"id": "q-0cd7700a33c6fe2bc4f6",
+"category": "zenek",
+"text": "Melyik zenész adta ki a Johnny B. Goode-ot?",
+"choices": [
+"Little Richard",
+"Buddy Holly",
+"Jerry Lee Lewis",
+"Chuck Berry"
+],
+"correctIndex": 3,
+"keyedAnswer": "Chuck Berry"
+},
+{
+"id": "q-9b808fe707a3bb6df59c",
+"category": "zenek",
+"text": "Melyik zenész énekelte a Tutti Frutti-t?",
+"choices": [
+"Chuck Berry",
+"Buddy Holly",
+"Elvis Presley",
+"Little Richard"
+],
+"correctIndex": 3,
+"keyedAnswer": "Little Richard"
+},
+{
+"id": "q-e7c5fe253ba2201ba742",
+"category": "zenek",
+"text": "Melyik zenész a Peggy Sue?",
+"choices": [
+"Little Richard",
+"Jerry Lee Lewis",
+"Buddy Holly",
+"Chuck Berry"
+],
+"correctIndex": 2,
+"keyedAnswer": "Buddy Holly"
+},
+{
+"id": "q-add26a6d59c8bdc473fb",
+"category": "zenek",
+"text": "Melyik zenész a Yesterday?",
+"choices": [
+"The Rolling Stones",
+"The Beatles",
+"Elvis Presley",
+"Queen"
+],
+"correctIndex": 1,
+"keyedAnswer": "The Beatles"
+},
+{
+"id": "q-80d96153946406050973",
+"category": "zenek",
+"text": "Melyik zenekar a Smells Like Teen Spirit?",
+"choices": [
+"Pearl Jam",
+"Oasis",
+"Nirvana",
+"Soundgarden"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nirvana"
+},
+{
+"id": "q-990edb36bded65f4f67b",
+"category": "zenek",
+"text": "Melyik zenekar a Wonderwall?",
+"choices": [
+"Radiohead",
+"Blur",
+"U2",
+"Oasis"
+],
+"correctIndex": 3,
+"keyedAnswer": "Oasis"
+},
+{
+"id": "q-07e2f6c6efba8d854810",
+"category": "zenek",
+"text": "Melyik zenekar a Creep?",
+"choices": [
+"Blur",
+"Coldplay",
+"Radiohead",
+"Oasis"
+],
+"correctIndex": 2,
+"keyedAnswer": "Radiohead"
+},
+{
+"id": "q-7508f0a656d3dd2278b4",
+"category": "zenek",
+"text": "Melyik zenekar a Clocks?",
+"choices": [
+"Oasis",
+"Radiohead",
+"Blur",
+"Coldplay"
+],
+"correctIndex": 3,
+"keyedAnswer": "Coldplay"
+},
+{
+"id": "q-e33a54d4de5a148a7125",
+"category": "zenek",
+"text": "Melyik zenekar a Mr. Brightside?",
+"choices": [
+"Arctic Monkeys",
+"The Strokes",
+"Franz Ferdinand",
+"The Killers"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Killers"
+},
+{
+"id": "q-980d6a8d512e47f5f314",
+"category": "zenek",
+"text": "Melyik zenekar az Enter Sandman?",
+"choices": [
+"Slayer",
+"Metallica",
+"Megadeth",
+"Anthrax"
+],
+"correctIndex": 1,
+"keyedAnswer": "Metallica"
+},
+{
+"id": "q-349be96f26fc95fcbb7b",
+"category": "zenek",
+"text": "Melyik zenekar a Nothing Else Matters?",
+"choices": [
+"Metallica",
+"Megadeth",
+"Slayer",
+"Anthrax"
+],
+"correctIndex": 0,
+"keyedAnswer": "Metallica"
+},
+{
+"id": "q-7a0fe04c8005cbde5b4f",
+"category": "zenek",
+"text": "Melyik zenész a Layla?",
+"choices": [
+"Blind Faith",
+"Derek and the Dominos",
+"The Yardbirds",
+"Cream"
+],
+"correctIndex": 1,
+"keyedAnswer": "Derek and the Dominos"
+},
+{
+"id": "q-20db8bab99c746fef404",
+"category": "zenek",
+"text": "Melyik zenekar a Sweet Child O' Mine?",
+"choices": [
+"Guns N' Roses",
+"Mötley Crüe",
+"Aerosmith",
+"Bon Jovi"
+],
+"correctIndex": 0,
+"keyedAnswer": "Guns N' Roses"
+},
+{
+"id": "q-57963e309b8ea1f059d3",
+"category": "zenek",
+"text": "Melyik zenekar a Livin' on a Prayer?",
+"choices": [
+"Guns N' Roses",
+"Aerosmith",
+"Bon Jovi",
+"Def Leppard"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bon Jovi"
+}
+]

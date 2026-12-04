@@ -1,0 +1,1328 @@
+[
+{
+"id": "q-8f87c3467f183da7fbb1",
+"category": "altalanos",
+"text": "Melyik filmben szerepel Woody és Buzz Lightyear?",
+"choices": [
+"Vadon",
+"Hősök",
+"Toy Story",
+"Szörnyek Rt."
+],
+"correctIndex": 2,
+"keyedAnswer": "Toy Story"
+},
+{
+"id": "q-4bd8e82e014ec016c765",
+"category": "altalanos",
+"text": "Melyik film főszereplője Nemo?",
+"choices": [
+"Kiskacsa",
+"Mulan",
+"Nemo nyomában",
+"Hal Nemo"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hal Nemo"
+},
+{
+"id": "q-0bcf465ab8a3037f5b91",
+"category": "altalanos",
+"text": "Melyik filmben szerepel Jack Sparrow kapitány?",
+"choices": [
+"Karib-tengeri kalózok",
+"Kincses sziget",
+"Peter Pan",
+"Ragyogás"
+],
+"correctIndex": 0,
+"keyedAnswer": "Karib-tengeri kalózok"
+},
+{
+"id": "q-461ab974c8a43f225bc2",
+"category": "altalanos",
+"text": "Ki alakította Jack Sparrow kapitányt?",
+"choices": [
+"Johnny Depp",
+"Orlando Bloom",
+"Geoffrey Rush",
+"Keira Knightley"
+],
+"correctIndex": 0,
+"keyedAnswer": "Johnny Depp"
+},
+{
+"id": "q-2e67e98f3e9e93e0ebc2",
+"category": "altalanos",
+"text": "Melyik évben jelent meg az Avatar film?",
+"choices": [
+"2005",
+"2014",
+"2012",
+"2009"
+],
+"correctIndex": 3,
+"keyedAnswer": "2009"
+},
+{
+"id": "q-24e4eff934975dcc1e85",
+"category": "altalanos",
+"text": "Ki rendezte az Avatar című filmet?",
+"choices": [
+"Ridley Scott",
+"Peter Jackson",
+"James Cameron",
+"Christopher Nolan"
+],
+"correctIndex": 2,
+"keyedAnswer": "James Cameron"
+},
+{
+"id": "q-9d5e1933b80a554957da",
+"category": "altalanos",
+"text": "Ki rendezte az Eredetet?",
+"choices": [
+"David Fincher",
+"Christopher Nolan",
+"Denis Villeneuve",
+"Ridley Scott"
+],
+"correctIndex": 1,
+"keyedAnswer": "Christopher Nolan"
+},
+{
+"id": "q-11f4eec4a92a8b5f89a5",
+"category": "altalanos",
+"text": "Ki rendezte a Sötét lovagot?",
+"choices": [
+"Christopher Nolan",
+"Tim Burton",
+"Zack Snyder",
+"Joss Whedon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Christopher Nolan"
+},
+{
+"id": "q-e5d1e80ac14be91bfc42",
+"category": "altalanos",
+"text": "Ki rendezte a Gladiátort?",
+"choices": [
+"James Cameron",
+"Peter Jackson",
+"Ridley Scott",
+"Steven Spielberg"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ridley Scott"
+},
+{
+"id": "q-da2e8f894d63cab7a2f6",
+"category": "altalanos",
+"text": "Ki rendezte a Hetedik pecsétet?",
+"choices": [
+"Akira Kurosawa",
+"Federico Fellini",
+"Andrej Tarkovszkij",
+"Ingmar Bergman"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ingmar Bergman"
+},
+{
+"id": "q-710ea37ce42995af1565",
+"category": "altalanos",
+"text": "Ki rendezte a Hét szamuráj című filmet?",
+"choices": [
+"Kenji Mizoguchi",
+"Yasujirō Ozu",
+"Akira Kurosawa",
+"Hayao Miyazaki"
+],
+"correctIndex": 2,
+"keyedAnswer": "Akira Kurosawa"
+},
+{
+"id": "q-e8903d6c5bea4760b74e",
+"category": "altalanos",
+"text": "Ki rendezte a Tíz parancsolatot?",
+"choices": [
+"Billy Wilder",
+"Cecil B. DeMille",
+"John Ford",
+"Frank Capra"
+],
+"correctIndex": 1,
+"keyedAnswer": "Cecil B. DeMille"
+},
+{
+"id": "q-945ad9891604633f5b72",
+"category": "altalanos",
+"text": "Ki rendezte a Casablancát?",
+"choices": [
+"Michael Curtiz",
+"John Huston",
+"Frank Capra",
+"Howard Hawks"
+],
+"correctIndex": 0,
+"keyedAnswer": "Michael Curtiz"
+},
+{
+"id": "q-7ada1237bfcfe995a886",
+"category": "altalanos",
+"text": "Melyik évben nyert Oscar-díjat a Casablanca?",
+"choices": [
+"1950",
+"1944",
+"1939",
+"1960"
+],
+"correctIndex": 1,
+"keyedAnswer": "1944"
+},
+{
+"id": "q-b8699ae33b6d8fe63ebf",
+"category": "altalanos",
+"text": "Melyik Hitchcock-film főszereplője Ingrid Bergman?",
+"choices": [
+"Psycho",
+"Notórius",
+"Madarak",
+"Vertigo"
+],
+"correctIndex": 1,
+"keyedAnswer": "Notórius"
+},
+{
+"id": "q-9f2e9ffd64dcb30068f3",
+"category": "altalanos",
+"text": "Melyik film volt Alfred Hitchcock egyik legismertebb thrillere a zuhanyzós jelenettel?",
+"choices": [
+"Psycho",
+"Madarak",
+"Rebecca",
+"Vertigo"
+],
+"correctIndex": 0,
+"keyedAnswer": "Psycho"
+},
+{
+"id": "q-ca81269872752a5a89ec",
+"category": "altalanos",
+"text": "Melyik Hitchcock-film szerepelt a madarakról?",
+"choices": [
+"Vertigo",
+"Psycho",
+"Madarak",
+"Rebecca"
+],
+"correctIndex": 2,
+"keyedAnswer": "Madarak"
+},
+{
+"id": "q-0601662935d79cc77931",
+"category": "altalanos",
+"text": "Ki rendezte a Vertigót?",
+"choices": [
+"Alfred Hitchcock",
+"Billy Wilder",
+"Fritz Lang",
+"Orson Welles"
+],
+"correctIndex": 0,
+"keyedAnswer": "Alfred Hitchcock"
+},
+{
+"id": "q-e02c91328e058ec9e90a",
+"category": "altalanos",
+"text": "Ki rendezte a Polgár Kane-t?",
+"choices": [
+"Billy Wilder",
+"Orson Welles",
+"Fritz Lang",
+"Alfred Hitchcock"
+],
+"correctIndex": 1,
+"keyedAnswer": "Orson Welles"
+},
+{
+"id": "q-7783626e10b653dffeec",
+"category": "altalanos",
+"text": "Melyik évben jelent meg a Polgár Kane?",
+"choices": [
+"1941",
+"1950",
+"1945",
+"1936"
+],
+"correctIndex": 0,
+"keyedAnswer": "1941"
+},
+{
+"id": "q-d27106aad48d5cfae4f7",
+"category": "altalanos",
+"text": "Melyik film főszereplője Jack Torrance?",
+"choices": [
+"A sötétség lovagja",
+"Szörnyek Rt.",
+"Ragyogás",
+"Psycho"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ragyogás"
+},
+{
+"id": "q-d3c6ee9fe2c14fa9611a",
+"category": "altalanos",
+"text": "Ki volt a Ragyogásban Jack Torrance alakítója?",
+"choices": [
+"Robert De Niro",
+"Dustin Hoffman",
+"Al Pacino",
+"Jack Nicholson"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jack Nicholson"
+},
+{
+"id": "q-7c473a22268ba6803432",
+"category": "altalanos",
+"text": "Ki alakította a Keresztapa Vito Corleone szerepét?",
+"choices": [
+"Robert De Niro",
+"Al Pacino",
+"James Caan",
+"Marlon Brando"
+],
+"correctIndex": 3,
+"keyedAnswer": "Marlon Brando"
+},
+{
+"id": "q-eba2054a4aec4dc65405",
+"category": "altalanos",
+"text": "Ki alakította Michael Corleone szerepét?",
+"choices": [
+"James Caan",
+"Robert De Niro",
+"Al Pacino",
+"Marlon Brando"
+],
+"correctIndex": 2,
+"keyedAnswer": "Al Pacino"
+},
+{
+"id": "q-50988b37e0ee75979104",
+"category": "altalanos",
+"text": "Melyik évben jelent meg az első Keresztapa-film?",
+"choices": [
+"1965",
+"1985",
+"1979",
+"1972"
+],
+"correctIndex": 3,
+"keyedAnswer": "1972"
+},
+{
+"id": "q-b84859f16c71d5a20368",
+"category": "altalanos",
+"text": "Ki rendezte a Keresztapát?",
+"choices": [
+"Sergio Leone",
+"Brian De Palma",
+"Francis Ford Coppola",
+"Martin Scorsese"
+],
+"correctIndex": 2,
+"keyedAnswer": "Francis Ford Coppola"
+},
+{
+"id": "q-61078115c0da16e346e7",
+"category": "altalanos",
+"text": "Ki rendezte a Taxisofőrt?",
+"choices": [
+"Spike Lee",
+"Martin Scorsese",
+"Oliver Stone",
+"Francis Ford Coppola"
+],
+"correctIndex": 1,
+"keyedAnswer": "Martin Scorsese"
+},
+{
+"id": "q-142eeda999ab43d4a9d3",
+"category": "altalanos",
+"text": "Ki játszotta a Taxisofőr főszerepét?",
+"choices": [
+"Al Pacino",
+"Jack Nicholson",
+"Robert De Niro",
+"Dustin Hoffman"
+],
+"correctIndex": 2,
+"keyedAnswer": "Robert De Niro"
+},
+{
+"id": "q-074410d0e1bd5d80b732",
+"category": "altalanos",
+"text": "Melyik filmben szerepel Cruella de Vil?",
+"choices": [
+"Hófehérke",
+"Pinokkió",
+"101 kiskutya",
+"Dumbó"
+],
+"correctIndex": 2,
+"keyedAnswer": "101 kiskutya"
+},
+{
+"id": "q-7603f8fb40c90276ace9",
+"category": "altalanos",
+"text": "Melyik Disney-hercegnő története szól Kínában a férfinak öltözött hősnőről?",
+"choices": [
+"Pocahontas",
+"Jázmin",
+"Tiana",
+"Mulan"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mulan"
+},
+{
+"id": "q-c3ae64ae6de68348696b",
+"category": "altalanos",
+"text": "Melyik Disney-film szerepel a Kis hableány?",
+"choices": [
+"Mulan",
+"Hableány",
+"Kis hableány",
+"Pocahontas"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kis hableány"
+},
+{
+"id": "q-cbaadf90548127ef6ded",
+"category": "altalanos",
+"text": "Melyik Disney-film szerepel Pocahontas?",
+"choices": [
+"Aladdin",
+"Mulan",
+"Tarzan",
+"Pocahontas"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pocahontas"
+},
+{
+"id": "q-842e84085e94df087f66",
+"category": "altalanos",
+"text": "Melyik Disney-film főszereplője Aladdin?",
+"choices": [
+"Mulan",
+"Tarzan",
+"Pinokkió",
+"Aladdin"
+],
+"correctIndex": 3,
+"keyedAnswer": "Aladdin"
+},
+{
+"id": "q-910dfa6180007a3159d5",
+"category": "altalanos",
+"text": "Melyik Disney-film főszereplője Tarzan?",
+"choices": [
+"Aladdin",
+"Pinokkió",
+"Mulan",
+"Tarzan"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tarzan"
+},
+{
+"id": "q-0ebea4939526891485ae",
+"category": "altalanos",
+"text": "Melyik Disney-film szereplője Rapunzel?",
+"choices": [
+"Aranyhaj",
+"Hamupipőke",
+"Hófehérke",
+"Szépség"
+],
+"correctIndex": 0,
+"keyedAnswer": "Aranyhaj"
+},
+{
+"id": "q-686488285be8aa49ea44",
+"category": "altalanos",
+"text": "Melyik mesében szerepel a Csizmás Macska?",
+"choices": [
+"Andersen meséje",
+"Aesopus meséje",
+"Grimm-testvérek meséje",
+"Charles Perrault meséje"
+],
+"correctIndex": 3,
+"keyedAnswer": "Charles Perrault meséje"
+},
+{
+"id": "q-a757dcebffe7cb7b09be",
+"category": "altalanos",
+"text": "Melyik meséből származik a „Kicsi Piroska” történet?",
+"choices": [
+"Aesopus",
+"Grimm-testvérek",
+"Andersen",
+"Charles Perrault"
+],
+"correctIndex": 3,
+"keyedAnswer": "Charles Perrault"
+},
+{
+"id": "q-83dd9ae6d0fe99f8a7d8",
+"category": "altalanos",
+"text": "Melyik meseíró írta A kis gyufárusnőt?",
+"choices": [
+"Charles Perrault",
+"Hans Christian Andersen",
+"Grimm-testvérek",
+"Carlo Collodi"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hans Christian Andersen"
+},
+{
+"id": "q-58c3ead809b12746ee01",
+"category": "altalanos",
+"text": "Melyik meseíró írta A rút kiskacsát?",
+"choices": [
+"Carlo Collodi",
+"Grimm-testvérek",
+"Charles Perrault",
+"Hans Christian Andersen"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hans Christian Andersen"
+},
+{
+"id": "q-21047539f984f80ee2d5",
+"category": "altalanos",
+"text": "Melyik a Grimm-testvérek egyik ismert meséje?",
+"choices": [
+"Pinokkió",
+"Hófehérke",
+"Csizmás Macska",
+"Oroszlánkirály"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hófehérke"
+},
+{
+"id": "q-0c67a1bcabc3bc15e926",
+"category": "altalanos",
+"text": "Hány szíve van egy polipnak?",
+"choices": [
+"Három",
+"Kettő",
+"Egy",
+"Négy"
+],
+"correctIndex": 0,
+"keyedAnswer": "Három"
+},
+{
+"id": "q-3716072439b11bc1c03d",
+"category": "altalanos",
+"text": "Milyen színű a polip vére?",
+"choices": [
+"Zöld",
+"Vörös",
+"Sárga",
+"Kék"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kék"
+},
+{
+"id": "q-88a6111c02f13b019ced",
+"category": "altalanos",
+"text": "Alkalmas-e a méz fogyasztásra több ezer év után is, ha jól zárják?",
+"choices": [
+"Csak hűtve",
+"Csak egy évig",
+"Igen, a méz szinte romlatlan marad",
+"Nem, három év után megromlik"
+],
+"correctIndex": 2,
+"keyedAnswer": "Igen, a méz szinte romlatlan marad"
+},
+{
+"id": "q-71dedc00b7acd94a6603",
+"category": "altalanos",
+"text": "Melyik gyümölcs botanikai értelemben bogyó?",
+"choices": [
+"Banán",
+"Eper",
+"Szamóca",
+"Málna"
+],
+"correctIndex": 0,
+"keyedAnswer": "Banán"
+},
+{
+"id": "q-8a1a933b3808e90e18b8",
+"category": "altalanos",
+"text": "Melyik állat alszik úgy, hogy egyik szemével mindig őrködik?",
+"choices": [
+"Delfin",
+"Macska",
+"Elefánt",
+"Denevér"
+],
+"correctIndex": 0,
+"keyedAnswer": "Delfin"
+},
+{
+"id": "q-334ea454459805f10956",
+"category": "altalanos",
+"text": "Melyik állat ürülékéből kocka alakú lesz, mielőtt kiürül?",
+"choices": [
+"Vombat",
+"Kengurú",
+"Koala",
+"Oposszum"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vombat"
+},
+{
+"id": "q-2fbbe88db353c2fce01d",
+"category": "altalanos",
+"text": "Melyik állat élt előbb a Földön: a cápa vagy a fa?",
+"choices": [
+"A fa",
+"A fa, de csak százmillió évvel",
+"Egyszerre jelentek meg",
+"A cápa"
+],
+"correctIndex": 3,
+"keyedAnswer": "A cápa"
+},
+{
+"id": "q-a346ef2ae5e1b767d832",
+"category": "altalanos",
+"text": "Hány csontja van egy csecsemőnek születéskor körülbelül?",
+"choices": [
+"Kb. 270–300",
+"150",
+"400",
+"206"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kb. 270–300"
+},
+{
+"id": "q-78a24e97f379ec675524",
+"category": "altalanos",
+"text": "Melyik híres építmény magassága változhat a napsütés miatt néhány centiméterrel?",
+"choices": [
+"Eiffel-torony",
+"Big Ben",
+"Colosseum",
+"Pisai ferde torony"
+],
+"correctIndex": 0,
+"keyedAnswer": "Eiffel-torony"
+},
+{
+"id": "q-60fbc58fd90d1404baf4",
+"category": "altalanos",
+"text": "Régebbi-e az Oxfordi Egyetem az Azték Birodalomnál?",
+"choices": [
+"Igen, az egyetem régebbi",
+"Egyidősek",
+"Nem, a birodalom régebbi",
+"Nem tudni"
+],
+"correctIndex": 0,
+"keyedAnswer": "Igen, az egyetem régebbi"
+},
+{
+"id": "q-cf2a44999e34b3376c90",
+"category": "altalanos",
+"text": "Melyik évben találta fel Rubik Ernő a bűvös kockát?",
+"choices": [
+"1990",
+"1965",
+"1980",
+"1974"
+],
+"correctIndex": 3,
+"keyedAnswer": "1974"
+},
+{
+"id": "q-9deb243005b9c6e0a8d1",
+"category": "altalanos",
+"text": "Miből áll főként a Nap?",
+"choices": [
+"Oxigénből",
+"Vasból",
+"Szénből",
+"Hidrogénből és héliumból"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hidrogénből és héliumból"
+},
+{
+"id": "q-29b798a2a4c2411c9559",
+"category": "altalanos",
+"text": "Mi a neve a sejtek azon részének, amely a DNS-t tartalmazza?",
+"choices": [
+"Riboszóma",
+"Golgi-készülék",
+"Sejthártya",
+"Sejtmag"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sejtmag"
+},
+{
+"id": "q-e083aee06351026dad26",
+"category": "altalanos",
+"text": "Melyik madár tud visszafelé repülni?",
+"choices": [
+"Sas",
+"Papagáj",
+"Kolibri",
+"Galamb"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kolibri"
+},
+{
+"id": "q-eac13abff0429efed7ca",
+"category": "altalanos",
+"text": "Melyik a világ legnagyobb virágja, amelynek szaga állati tetemre emlékeztet?",
+"choices": [
+"Orchidea",
+"Rafflesia",
+"Liliom",
+"Tulipán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rafflesia"
+},
+{
+"id": "q-f6eaf6bf60716dc239d6",
+"category": "altalanos",
+"text": "Melyik évszázadban fedezték fel az elektron létezését?",
+"choices": [
+"19. század",
+"20. század",
+"18. század",
+"17. század"
+],
+"correctIndex": 0,
+"keyedAnswer": "19. század"
+},
+{
+"id": "q-02872014aa5258e1accb",
+"category": "altalanos",
+"text": "Mi a Föld legnagyobb élő szervezete, amely egy gombafaj?",
+"choices": [
+"Vörösfenyő",
+"Óriás-tengeri sün",
+"Kék bálna",
+"Mézgomba-telep Oregonban"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mézgomba-telep Oregonban"
+},
+{
+"id": "q-91464618406b2dc9208f",
+"category": "altalanos",
+"text": "Melyik tudós nevéhez fűződik a penicillin felfedezése?",
+"choices": [
+"Marie Curie",
+"Robert Koch",
+"Alexander Fleming",
+"Louis Pasteur"
+],
+"correctIndex": 2,
+"keyedAnswer": "Alexander Fleming"
+},
+{
+"id": "q-e29f32839e5ba9bd2133",
+"category": "altalanos",
+"text": "Melyik ország találta fel a papírt?",
+"choices": [
+"Kína",
+"India",
+"Görögország",
+"Egyiptom"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kína"
+},
+{
+"id": "q-1cb89552a9b5a174c79f",
+"category": "altalanos",
+"text": "Melyik évben nyerte el Bob Dylan az irodalmi Nobel-díjat?",
+"choices": [
+"2010",
+"1999",
+"2016",
+"2005"
+],
+"correctIndex": 2,
+"keyedAnswer": "2016"
+},
+{
+"id": "q-fac3435d8eb8b3291a41",
+"category": "altalanos",
+"text": "Melyik ország nevéhez fűződik a jóga eredete?",
+"choices": [
+"Japán",
+"Kína",
+"India",
+"Tibet"
+],
+"correctIndex": 2,
+"keyedAnswer": "India"
+},
+{
+"id": "q-72f7c1baf6f41c8e9ff0",
+"category": "altalanos",
+"text": "Mi a neve a japán művészetnek, amely a papírhajtogatás?",
+"choices": [
+"Sumi-e",
+"Origami",
+"Kintsugi",
+"Ikebana"
+],
+"correctIndex": 1,
+"keyedAnswer": "Origami"
+},
+{
+"id": "q-e4e353bd8946a7c4b30e",
+"category": "altalanos",
+"text": "Mi a neve a japán művészetnek, amely a törött kerámia aranyozott javítását jelenti?",
+"choices": [
+"Origami",
+"Bonsai",
+"Kintsugi",
+"Ikebana"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kintsugi"
+},
+{
+"id": "q-3075a22c194d8c9e5b5d",
+"category": "altalanos",
+"text": "Melyik ország nemzeti sportja a szumó?",
+"choices": [
+"Japán",
+"Korea",
+"Mongólia",
+"Kína"
+],
+"correctIndex": 0,
+"keyedAnswer": "Japán"
+},
+{
+"id": "q-2b50671c1d06fd50ec92",
+"category": "altalanos",
+"text": "Melyik évben rendezték az első FIFA-világbajnokságot?",
+"choices": [
+"1974",
+"1930",
+"1950",
+"1966"
+],
+"correctIndex": 1,
+"keyedAnswer": "1930"
+},
+{
+"id": "q-7eea5be802bf48cd1cff",
+"category": "altalanos",
+"text": "Hány lyukas egy hagyományos golfpálya?",
+"choices": [
+"12",
+"24",
+"18",
+"9"
+],
+"correctIndex": 2,
+"keyedAnswer": "18"
+},
+{
+"id": "q-e06b992793acbe219b6f",
+"category": "altalanos",
+"text": "Melyik a Föld legnagyobb óceánja?",
+"choices": [
+"Csendes-óceán",
+"Atlanti-óceán",
+"Jeges-tenger",
+"Indiai-óceán"
+],
+"correctIndex": 0,
+"keyedAnswer": "Csendes-óceán"
+},
+{
+"id": "q-e705482efbf44a4a3c25",
+"category": "altalanos",
+"text": "Melyik a Föld legkisebb óceánja?",
+"choices": [
+"Déli-óceán",
+"Atlanti-óceán",
+"Jeges-tenger",
+"Indiai-óceán"
+],
+"correctIndex": 2,
+"keyedAnswer": "Jeges-tenger"
+},
+{
+"id": "q-067dcd5bd70f22a1c70b",
+"category": "altalanos",
+"text": "Melyik európai folyó a leghosszabb?",
+"choices": [
+"Ural",
+"Volga",
+"Duna",
+"Rajna"
+],
+"correctIndex": 1,
+"keyedAnswer": "Volga"
+},
+{
+"id": "q-3998758562fe3d15aba0",
+"category": "altalanos",
+"text": "Melyik folyó a Duna legnagyobb magyarországi mellékfolyója hossz szerint?",
+"choices": [
+"Tisza",
+"Dráva",
+"Rába",
+"Sió"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tisza"
+},
+{
+"id": "q-26b8685831d58370ca84",
+"category": "altalanos",
+"text": "Melyik a legnagyobb afrikai tó?",
+"choices": [
+"Csád-tó",
+"Tanganyika-tó",
+"Malawi-tó",
+"Viktória-tó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Viktória-tó"
+},
+{
+"id": "q-6e4991546e905745c6cd",
+"category": "altalanos",
+"text": "Melyik a legnagyobb sziget Európában területét tekintve?",
+"choices": [
+"Szicília",
+"Szardínia",
+"Nagy-Britannia",
+"Izland"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nagy-Britannia"
+},
+{
+"id": "q-2ad581369029523d2940",
+"category": "altalanos",
+"text": "Melyik ország területe a legkisebb a világon?",
+"choices": [
+"Vatikán",
+"San Marino",
+"Liechtenstein",
+"Monaco"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vatikán"
+},
+{
+"id": "q-0a27764abc1d20f826d3",
+"category": "altalanos",
+"text": "Melyik két földrészt választja el a Gibraltár-szoros?",
+"choices": [
+"Európa és Afrika",
+"Ázsia és Afrika",
+"Európa és Ázsia",
+"Amerika és Európa"
+],
+"correctIndex": 0,
+"keyedAnswer": "Európa és Afrika"
+},
+{
+"id": "q-12e62b5e867eb87f29e4",
+"category": "altalanos",
+"text": "Melyik nagy folyó folyik át Kairón?",
+"choices": [
+"Niger",
+"Eufrátesz",
+"Nílus",
+"Tigris"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nílus"
+},
+{
+"id": "q-dbec0c83b7ef64b13508",
+"category": "altalanos",
+"text": "Melyik a Föld legnagyobb tengeri hal-faja?",
+"choices": [
+"Bálnacápa",
+"Fehér cápa",
+"Tigriscápa",
+"Kalapácsfejű cápa"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bálnacápa"
+},
+{
+"id": "q-e48e2da61bb1cf8cd77a",
+"category": "altalanos",
+"text": "Melyik ország a világ legnagyobb pálmaolaj-termelője?",
+"choices": [
+"Malajzia",
+"Kamerun",
+"Brazília",
+"Indonézia"
+],
+"correctIndex": 3,
+"keyedAnswer": "Indonézia"
+},
+{
+"id": "q-309e81bdde28f346cb2c",
+"category": "altalanos",
+"text": "Melyik a Föld legszárazabb sivataga?",
+"choices": [
+"Szahara",
+"Kalahári",
+"Gobi",
+"Atacama"
+],
+"correctIndex": 3,
+"keyedAnswer": "Atacama"
+},
+{
+"id": "q-c6a19a16fead864fca57",
+"category": "altalanos",
+"text": "Melyik hegység húzódik Európa déli részén, Olaszország gerincét alkotva?",
+"choices": [
+"Pireneusok",
+"Kárpátok",
+"Apennini-hegység",
+"Alpok"
+],
+"correctIndex": 2,
+"keyedAnswer": "Apennini-hegység"
+},
+{
+"id": "q-88da838a3640b502a1c6",
+"category": "altalanos",
+"text": "Melyik hegység Dél-Amerikában húzódik a Csendes-óceán partján?",
+"choices": [
+"Rocky-hegység",
+"Appalache",
+"Andok",
+"Atlasz"
+],
+"correctIndex": 2,
+"keyedAnswer": "Andok"
+},
+{
+"id": "q-c79e36b3792860f55f71",
+"category": "altalanos",
+"text": "Melyik hegységben van a Matterhorn?",
+"choices": [
+"Himalája",
+"Kárpátok",
+"Alpok",
+"Pireneusok"
+],
+"correctIndex": 2,
+"keyedAnswer": "Alpok"
+},
+{
+"id": "q-6ad97a6eae75e2b76d97",
+"category": "altalanos",
+"text": "Melyik a világ legnagyobb tava területét tekintve?",
+"choices": [
+"Bajkál-tó",
+"Viktória-tó",
+"Felső-tó",
+"Kaszpi-tenger"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kaszpi-tenger"
+},
+{
+"id": "q-4b984288939cff5a95eb",
+"category": "altalanos",
+"text": "Melyik ország a világ legnagyobb szigetországa?",
+"choices": [
+"Japán",
+"Indonézia",
+"Fülöp-szigetek",
+"Új-Zéland"
+],
+"correctIndex": 1,
+"keyedAnswer": "Indonézia"
+},
+{
+"id": "q-1db1757dd2072f6a676a",
+"category": "altalanos",
+"text": "Hány állama van az Egyesült Államoknak?",
+"choices": [
+"50",
+"48",
+"52",
+"45"
+],
+"correctIndex": 0,
+"keyedAnswer": "50"
+},
+{
+"id": "q-e52df07b478c10a4ac2c",
+"category": "altalanos",
+"text": "Melyik nyelv a leggyakoribb a Dél-Amerikai földrészen?",
+"choices": [
+"Portugál",
+"Spanyol",
+"Francia",
+"Angol"
+],
+"correctIndex": 1,
+"keyedAnswer": "Spanyol"
+},
+{
+"id": "q-0a3ac87ddf87100f6351",
+"category": "altalanos",
+"text": "Melyik nyelvet beszélik legtöbben Brazíliában?",
+"choices": [
+"Angol",
+"Spanyol",
+"Olasz",
+"Portugál"
+],
+"correctIndex": 3,
+"keyedAnswer": "Portugál"
+},
+{
+"id": "q-4882fcb68e7ccb045e4d",
+"category": "altalanos",
+"text": "Melyik a hivatalos nyelve Brazíliának?",
+"choices": [
+"Angol",
+"Olasz",
+"Spanyol",
+"Portugál"
+],
+"correctIndex": 3,
+"keyedAnswer": "Portugál"
+},
+{
+"id": "q-547fd7be7c5f572e9e28",
+"category": "altalanos",
+"text": "Melyik ország pénzneme a jen?",
+"choices": [
+"Dél-Korea",
+"Thaiföld",
+"Japán",
+"Kína"
+],
+"correctIndex": 2,
+"keyedAnswer": "Japán"
+},
+{
+"id": "q-48d46a85684f908fd29f",
+"category": "altalanos",
+"text": "Melyik ország pénzneme a rubel?",
+"choices": [
+"Oroszország",
+"Csehország",
+"Ukrajna",
+"Lengyelország"
+],
+"correctIndex": 0,
+"keyedAnswer": "Oroszország"
+},
+{
+"id": "q-112b96cc19c28454ca4c",
+"category": "altalanos",
+"text": "Melyik ország pénzneme a font?",
+"choices": [
+"Ausztrália",
+"Egyesült Királyság",
+"Írország",
+"Svájc"
+],
+"correctIndex": 1,
+"keyedAnswer": "Egyesült Királyság"
+},
+{
+"id": "q-0a140d42e99a5d3603a2",
+"category": "altalanos",
+"text": "Melyik ország pénzneme a svájci frank?",
+"choices": [
+"Svájc",
+"Franciaország",
+"Németország",
+"Ausztria"
+],
+"correctIndex": 0,
+"keyedAnswer": "Svájc"
+},
+{
+"id": "q-591f3e0625cfa949cae1",
+"category": "altalanos",
+"text": "Melyik ország pénzneme a zloty?",
+"choices": [
+"Szlovákia",
+"Csehország",
+"Románia",
+"Lengyelország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lengyelország"
+},
+{
+"id": "q-4398e3861236a1d5ca3b",
+"category": "altalanos",
+"text": "Melyik ország pénzneme a korona?",
+"choices": [
+"Bulgária",
+"Csehország",
+"Ausztria",
+"Lengyelország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Csehország"
+},
+{
+"id": "q-8614d493d69b66674d8b",
+"category": "altalanos",
+"text": "Melyik ország pénzneme a lej?",
+"choices": [
+"Bulgária",
+"Moldova",
+"Szerbia",
+"Románia"
+],
+"correctIndex": 3,
+"keyedAnswer": "Románia"
+},
+{
+"id": "q-272d38d74955a7a19558",
+"category": "altalanos",
+"text": "Melyik ország pénzneme az euró?",
+"choices": [
+"Svájc",
+"Egyesült Királyság",
+"Németország",
+"Norvégia"
+],
+"correctIndex": 2,
+"keyedAnswer": "Németország"
+},
+{
+"id": "q-52af7d9767d6c99d8e75",
+"category": "altalanos",
+"text": "Melyik ország zászlaja vörös-fehér-zöld vízszintes csíkokból áll?",
+"choices": [
+"Olaszország",
+"Mexikó",
+"Magyarország",
+"Bulgária"
+],
+"correctIndex": 2,
+"keyedAnswer": "Magyarország"
+},
+{
+"id": "q-dd19d2d6c58b11d5f059",
+"category": "altalanos",
+"text": "Melyik ország zászlaján van a kanadai juharlevél?",
+"choices": [
+"Új-Zéland",
+"Mexikó",
+"Ausztrália",
+"Kanada"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kanada"
+},
+{
+"id": "q-ab749a0008067a95c038",
+"category": "altalanos",
+"text": "Melyik ország zászlaján van a vörös kör fehér alapon?",
+"choices": [
+"Dél-Korea",
+"Bahrein",
+"Bangladesh",
+"Japán"
+],
+"correctIndex": 3,
+"keyedAnswer": "Japán"
+},
+{
+"id": "q-2aef16d4e0f15d801f81",
+"category": "altalanos",
+"text": "Melyik állat a legnagyobb a madarak közül a repülés nélkül?",
+"choices": [
+"Emu",
+"Strucc",
+"Kiwi",
+"Pingvin"
+],
+"correctIndex": 1,
+"keyedAnswer": "Strucc"
+},
+{
+"id": "q-de7ddea023aee83c51fb",
+"category": "altalanos",
+"text": "Melyik ragadozó állat a leggyorsabb szárazföldön?",
+"choices": [
+"Oroszlán",
+"Gepárd",
+"Puma",
+"Hiéna"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gepárd"
+},
+{
+"id": "q-b8a714ee8695a5874044",
+"category": "altalanos",
+"text": "Melyik állat ismert a \"három szívéről\"?",
+"choices": [
+"Méhek",
+"Békák",
+"Polip",
+"Csiga"
+],
+"correctIndex": 2,
+"keyedAnswer": "Polip"
+},
+{
+"id": "q-537e290fe44b97a6c8ca",
+"category": "altalanos",
+"text": "Hány lába van a rovaroknak?",
+"choices": [
+"Tíz",
+"Nyolc",
+"Hat",
+"Négy"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hat"
+}
+]

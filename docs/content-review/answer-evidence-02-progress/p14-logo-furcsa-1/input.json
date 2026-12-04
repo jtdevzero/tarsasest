@@ -1,0 +1,951 @@
+[
+{
+"id": "q-83afe88ee55a97062716",
+"category": "logo",
+"text": "Melyik márka logója az alma?",
+"choices": [
+"Microsoft",
+"Apple",
+"Samsung",
+"Nokia"
+],
+"correctIndex": 1,
+"keyedAnswer": "Apple"
+},
+{
+"id": "q-a8a2518c427853ada207",
+"category": "logo",
+"text": "Melyik márka logója a négy összekapcsolt karika?",
+"choices": [
+"Audi",
+"Volkswagen",
+"Peugeot",
+"Opel"
+],
+"correctIndex": 0,
+"keyedAnswer": "Audi"
+},
+{
+"id": "q-42c286bab5566f5e21db",
+"category": "logo",
+"text": "Melyik autómárka emblémája a kék-fehér propellerszerű kör?",
+"choices": [
+"Lancia",
+"Mercedes-Benz",
+"Fiat",
+"BMW"
+],
+"correctIndex": 3,
+"keyedAnswer": "BMW"
+},
+{
+"id": "q-49ec19bc06a9b2afa989",
+"category": "logo",
+"text": "Melyik sportautó márka emblémája a ugró ló?",
+"choices": [
+"Maserati",
+"Lamborghini",
+"Ferrari",
+"Porsche"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ferrari"
+},
+{
+"id": "q-337316c1be229a1b3279",
+"category": "logo",
+"text": "Melyik sportautó márka logójában szerepel a bika?",
+"choices": [
+"Lamborghini",
+"Bugatti",
+"Ferrari",
+"Aston Martin"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lamborghini"
+},
+{
+"id": "q-27c65760d689a293f1d0",
+"category": "logo",
+"text": "Melyik márka logója a kék ovális Ford-felirat?",
+"choices": [
+"Dodge",
+"Ford",
+"Chevrolet",
+"Jeep"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ford"
+},
+{
+"id": "q-4c9eed638a1af798b15f",
+"category": "logo",
+"text": "Melyik márka logójában szerepel az oroszlán?",
+"choices": [
+"Peugeot",
+"Renault",
+"Citroën",
+"Fiat"
+],
+"correctIndex": 0,
+"keyedAnswer": "Peugeot"
+},
+{
+"id": "q-bc1b5208c6f635f10d31",
+"category": "logo",
+"text": "Melyik sportruházati márka logója a pipára emlékeztető suhintás?",
+"choices": [
+"Reebok",
+"Adidas",
+"Puma",
+"Nike"
+],
+"correctIndex": 3,
+"keyedAnswer": "Nike"
+},
+{
+"id": "q-05cac504a2e3811b618d",
+"category": "logo",
+"text": "Melyik sportruházati márka logója a három csík?",
+"choices": [
+"Puma",
+"Under Armour",
+"Nike",
+"Adidas"
+],
+"correctIndex": 3,
+"keyedAnswer": "Adidas"
+},
+{
+"id": "q-2b8eb26ae9f09bcbc92d",
+"category": "logo",
+"text": "Melyik márka logója a kettős C-betűs elegáns szimbólum?",
+"choices": [
+"Prada",
+"Chanel",
+"Gucci",
+"Dior"
+],
+"correctIndex": 1,
+"keyedAnswer": "Chanel"
+},
+{
+"id": "q-c122cd372332895f93ff",
+"category": "logo",
+"text": "Melyik márka logója a sárga-piros kagyló?",
+"choices": [
+"Esso",
+"Total",
+"BP",
+"Shell"
+],
+"correctIndex": 3,
+"keyedAnswer": "Shell"
+},
+{
+"id": "q-b49c616d862a3e44f9b3",
+"category": "logo",
+"text": "Melyik üdítőital logóját jellemzi a piros-fehér hullámos felirat?",
+"choices": [
+"Coca-Cola",
+"Sprite",
+"Pepsi",
+"Fanta"
+],
+"correctIndex": 0,
+"keyedAnswer": "Coca-Cola"
+},
+{
+"id": "q-4e4a8ea016a81a15c7d5",
+"category": "logo",
+"text": "Melyik kávézóláncé a zöld sziréna?",
+"choices": [
+"Starbucks",
+"Dunkin'",
+"Tchibo",
+"Costa"
+],
+"correctIndex": 0,
+"keyedAnswer": "Starbucks"
+},
+{
+"id": "q-b6c984b75ceb34e2c155",
+"category": "logo",
+"text": "Melyik technológiai cég logója a színes négy szín G-betű?",
+"choices": [
+"Adobe",
+"Google",
+"Microsoft",
+"Yahoo"
+],
+"correctIndex": 1,
+"keyedAnswer": "Google"
+},
+{
+"id": "q-f5a1448ee1d6b9a93e00",
+"category": "logo",
+"text": "Melyik szoftvercég logója a négy színes ablak?",
+"choices": [
+"Microsoft",
+"Apple",
+"Linux",
+"Google"
+],
+"correctIndex": 0,
+"keyedAnswer": "Microsoft"
+},
+{
+"id": "q-af6bbe62b24dacd35d0f",
+"category": "logo",
+"text": "Melyik közösségi platform logója a kék alapon fehér f betű?",
+"choices": [
+"Twitter",
+"Facebook",
+"Pinterest",
+"LinkedIn"
+],
+"correctIndex": 1,
+"keyedAnswer": "Facebook"
+},
+{
+"id": "q-ed825290c4c5fe359217",
+"category": "logo",
+"text": "Melyik márka logója a sárga M-alakú ív?",
+"choices": [
+"Subway",
+"Burger King",
+"KFC",
+"McDonald's"
+],
+"correctIndex": 3,
+"keyedAnswer": "McDonald's"
+},
+{
+"id": "q-5819ecf4aec7e839e219",
+"category": "logo",
+"text": "Melyik márka logója a lila tehén?",
+"choices": [
+"Kinder",
+"Milka",
+"Ritter Sport",
+"Lindt"
+],
+"correctIndex": 1,
+"keyedAnswer": "Milka"
+},
+{
+"id": "q-caae4fa8d4d3604d06de",
+"category": "logo",
+"text": "Melyik ugrásban lévő állat a Jaguar autómárka logója?",
+"choices": [
+"Leopárd",
+"Puma",
+"Oroszlán",
+"Jaguar"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jaguar"
+},
+{
+"id": "q-e4552c0d70d0ab307554",
+"category": "logo",
+"text": "Melyik elektromos autógyártó logója a nagy T-betű?",
+"choices": [
+"Rivian",
+"Lucid",
+"Polestar",
+"Tesla"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tesla"
+},
+{
+"id": "q-84606ec36746e6f58c54",
+"category": "logo",
+"text": "Melyik márka logójában szerepel a zöld kerek alakú nyíl?",
+"choices": [
+"Skoda",
+"Fiat",
+"Opel",
+"Seat"
+],
+"correctIndex": 0,
+"keyedAnswer": "Skoda"
+},
+{
+"id": "q-9de76801887346448fff",
+"category": "logo",
+"text": "Melyik márka logója a háromágú csillag egy körben?",
+"choices": [
+"BMW",
+"Infiniti",
+"Chrysler",
+"Mercedes-Benz"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mercedes-Benz"
+},
+{
+"id": "q-acfe499cc3be416d8e43",
+"category": "logo",
+"text": "Melyik közösségi oldal logója volt sokáig egy kék madár?",
+"choices": [
+"Twitter",
+"LinkedIn",
+"Facebook",
+"Snapchat"
+],
+"correctIndex": 0,
+"keyedAnswer": "Twitter"
+},
+{
+"id": "q-e3e500d836332f115b64",
+"category": "logo",
+"text": "Melyik közösségi alkalmazás logója egy színátmenetes fényképezőgép-ikon?",
+"choices": [
+"Pinterest",
+"TikTok",
+"Flickr",
+"Instagram"
+],
+"correctIndex": 3,
+"keyedAnswer": "Instagram"
+},
+{
+"id": "q-b48467e6e43fc79761ad",
+"category": "logo",
+"text": "Melyik videómegosztó logója egy piros lejátszás gomb?",
+"choices": [
+"Netflix",
+"Vimeo",
+"YouTube",
+"Twitch"
+],
+"correctIndex": 2,
+"keyedAnswer": "YouTube"
+},
+{
+"id": "q-dda40d230afc117ee213",
+"category": "logo",
+"text": "Melyik zenei streamingszolgáltató logója egy zöld kör három ívvel?",
+"choices": [
+"Deezer",
+"Tidal",
+"Spotify",
+"Apple Music"
+],
+"correctIndex": 2,
+"keyedAnswer": "Spotify"
+},
+{
+"id": "q-09155e994f9be59f168c",
+"category": "logo",
+"text": "Melyik streamingszolgáltató logója egy piros N betű?",
+"choices": [
+"Nokia",
+"Netflix",
+"NBC",
+"Nickelodeon"
+],
+"correctIndex": 1,
+"keyedAnswer": "Netflix"
+},
+{
+"id": "q-13306a9b7effd65d39f3",
+"category": "logo",
+"text": "Melyik cég logójában fut egy nyíl az a betűtől a z betűig, mosolyra emlékeztetve?",
+"choices": [
+"eBay",
+"Allegro",
+"Alibaba",
+"Amazon"
+],
+"correctIndex": 3,
+"keyedAnswer": "Amazon"
+},
+{
+"id": "q-6980430f215199005fdc",
+"category": "logo",
+"text": "Melyik sportmárka logója egy ugró nagymacska?",
+"choices": [
+"Jaguar",
+"Lacoste",
+"Adidas",
+"Puma"
+],
+"correctIndex": 3,
+"keyedAnswer": "Puma"
+},
+{
+"id": "q-661e3077e3f527be7cfc",
+"category": "logo",
+"text": "Melyik ruhamárka logója egy zöld krokodil?",
+"choices": [
+"Lacoste",
+"Hugo Boss",
+"Puma",
+"Ralph Lauren"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lacoste"
+},
+{
+"id": "q-ee0ebb89184608638c6f",
+"category": "logo",
+"text": "Melyik divatmárka logója egy lovon ülő pólójátékos?",
+"choices": [
+"Hermès",
+"Ralph Lauren",
+"Lacoste",
+"Burberry"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ralph Lauren"
+},
+{
+"id": "q-fe3becaf75570840620e",
+"category": "logo",
+"text": "Melyik cipőmárka jellegzetes logója egy csillag egy körben?",
+"choices": [
+"Vans",
+"Reebok",
+"New Balance",
+"Converse"
+],
+"correctIndex": 3,
+"keyedAnswer": "Converse"
+},
+{
+"id": "q-d7e3c07f3bcc9c8bdb4b",
+"category": "logo",
+"text": "Melyik energiaital logóján néz szembe egymással két vörös bika?",
+"choices": [
+"Hell",
+"Monster",
+"Burn",
+"Red Bull"
+],
+"correctIndex": 3,
+"keyedAnswer": "Red Bull"
+},
+{
+"id": "q-c2621dab79040c565056",
+"category": "logo",
+"text": "Melyik energiaital logója egy zöld, karmolásszerű M?",
+"choices": [
+"Monster",
+"Burn",
+"Red Bull",
+"Rockstar"
+],
+"correctIndex": 0,
+"keyedAnswer": "Monster"
+},
+{
+"id": "q-656d35b4b2dfff71f4f8",
+"category": "logo",
+"text": "Melyik üdítő logója egy kék-piros-fehér kör?",
+"choices": [
+"Fanta",
+"Pepsi",
+"7Up",
+"Coca-Cola"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pepsi"
+},
+{
+"id": "q-b05f97243d1d6d861de4",
+"category": "logo",
+"text": "Melyik élelmiszeripari óriáscég logója egy madárfészek?",
+"choices": [
+"Unilever",
+"Nestlé",
+"Danone",
+"Kraft"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nestlé"
+},
+{
+"id": "q-e465539d8a9a3585f664",
+"category": "logo",
+"text": "Melyik gumiabroncs-gyártó kabalája a gumikból álló fehér figura, Bibendum?",
+"choices": [
+"Continental",
+"Pirelli",
+"Michelin",
+"Bridgestone"
+],
+"correctIndex": 2,
+"keyedAnswer": "Michelin"
+},
+{
+"id": "q-86d3819f4926c54fc471",
+"category": "logo",
+"text": "Melyik autómárka logója három piros rombusz?",
+"choices": [
+"Renault",
+"Mazda",
+"Subaru",
+"Mitsubishi"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mitsubishi"
+},
+{
+"id": "q-5c4f94da4d7696240657",
+"category": "logo",
+"text": "Melyik autómárka logója a Fiastyúk csillagkép hat csillaga?",
+"choices": [
+"Suzuki",
+"Subaru",
+"Mitsubishi",
+"Mazda"
+],
+"correctIndex": 1,
+"keyedAnswer": "Subaru"
+},
+{
+"id": "q-0acb4b47442f6cc4ace8",
+"category": "logo",
+"text": "Melyik autómárka logója egy kör ferde, felfelé mutató nyíllal?",
+"choices": [
+"Volvo",
+"Opel",
+"Saab",
+"Skoda"
+],
+"correctIndex": 0,
+"keyedAnswer": "Volvo"
+},
+{
+"id": "q-86be04c13d71eade762c",
+"category": "logo",
+"text": "Melyik autómárka logójában szerepel egy embert nyelő kígyó?",
+"choices": [
+"Alfa Romeo",
+"Lancia",
+"Fiat",
+"Maserati"
+],
+"correctIndex": 0,
+"keyedAnswer": "Alfa Romeo"
+},
+{
+"id": "q-a088612d051cabb29a04",
+"category": "logo",
+"text": "Melyik autómárka logója egy háromágú szigony?",
+"choices": [
+"Maserati",
+"Ferrari",
+"Lamborghini",
+"Alfa Romeo"
+],
+"correctIndex": 0,
+"keyedAnswer": "Maserati"
+},
+{
+"id": "q-15dffa07b5898e13c846",
+"category": "logo",
+"text": "Melyik autómárka logója egy aranyszínű csokornyakkendőre emlékeztető jel?",
+"choices": [
+"Ford",
+"Chevrolet",
+"Cadillac",
+"Buick"
+],
+"correctIndex": 1,
+"keyedAnswer": "Chevrolet"
+},
+{
+"id": "q-f5cf97fdbec5853f975a",
+"category": "logo",
+"text": "Melyik autómárka logója két egymás fölötti fordított V betű?",
+"choices": [
+"Peugeot",
+"Renault",
+"Citroën",
+"Opel"
+],
+"correctIndex": 2,
+"keyedAnswer": "Citroën"
+},
+{
+"id": "q-c9b4e149c17d91849f6d",
+"category": "logo",
+"text": "Melyik autómárka logója egy rombusz?",
+"choices": [
+"Citroën",
+"Peugeot",
+"Mitsubishi",
+"Renault"
+],
+"correctIndex": 3,
+"keyedAnswer": "Renault"
+},
+{
+"id": "q-0ffe7d3f052bb9be48f0",
+"category": "logo",
+"text": "Melyik autómárka logója egy villám egy körben?",
+"choices": [
+"Opel",
+"Seat",
+"Dacia",
+"Volkswagen"
+],
+"correctIndex": 0,
+"keyedAnswer": "Opel"
+},
+{
+"id": "q-0055d744d4f98e8bb17b",
+"category": "logo",
+"text": "Melyik autómárka logója egy V és egy W egymás alatt egy körben?",
+"choices": [
+"Opel",
+"Volkswagen",
+"Skoda",
+"Audi"
+],
+"correctIndex": 1,
+"keyedAnswer": "Volkswagen"
+},
+{
+"id": "q-9213a7169bae9c046473",
+"category": "logo",
+"text": "Melyik autómárka logója egy dőlt H betű ovális keretben?",
+"choices": [
+"Haval",
+"Honda",
+"Hyundai",
+"Hummer"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hyundai"
+},
+{
+"id": "q-1ff37b563fadf0f9453e",
+"category": "logo",
+"text": "Melyik autómárka logója egy egyenes H betű?",
+"choices": [
+"Holden",
+"Hummer",
+"Hyundai",
+"Honda"
+],
+"correctIndex": 3,
+"keyedAnswer": "Honda"
+},
+{
+"id": "q-9384a0b1ca64624adcde",
+"category": "logo",
+"text": "Melyik luxusautó-márka logója két egymásba fonódó R betű?",
+"choices": [
+"Bentley",
+"Renault",
+"Range Rover",
+"Rolls-Royce"
+],
+"correctIndex": 3,
+"keyedAnswer": "Rolls-Royce"
+},
+{
+"id": "q-c44eed830215330808a6",
+"category": "logo",
+"text": "Melyik luxusautó-márka logója egy szárnyas B betű?",
+"choices": [
+"Bentley",
+"Bugatti",
+"BMW",
+"Buick"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bentley"
+},
+{
+"id": "q-dc1fd0d69dc0f78f4d14",
+"category": "logo",
+"text": "Melyik autómárka logója egy L betű oválisban?",
+"choices": [
+"Lexus",
+"Lotus",
+"Land Rover",
+"Lancia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lexus"
+},
+{
+"id": "q-e7c49299a9b0fc081c06",
+"category": "logo",
+"text": "Melyik sportautó-márka logója egy ágaskodó ló a stuttgarti címerben?",
+"choices": [
+"Lamborghini",
+"Porsche",
+"Mustang",
+"Ferrari"
+],
+"correctIndex": 1,
+"keyedAnswer": "Porsche"
+},
+{
+"id": "q-64e667bfdb9f09ca8a0a",
+"category": "logo",
+"text": "Melyik amerikai autó logója egy vágtató ló, a modell nevén?",
+"choices": [
+"Ferrari",
+"Ford Mustang",
+"Porsche",
+"Dodge Charger"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ford Mustang"
+},
+{
+"id": "q-753a2ae78c6092d33e36",
+"category": "logo",
+"text": "Melyik technológiai cég logója kék vízszintes csíkokból álló betűk?",
+"choices": [
+"Dell",
+"IBM",
+"HP",
+"Intel"
+],
+"correctIndex": 1,
+"keyedAnswer": "IBM"
+},
+{
+"id": "q-7caedec0f96bcec0964b",
+"category": "logo",
+"text": "Melyik operációs rendszer kabalája egy zöld robot?",
+"choices": [
+"Linux",
+"iOS",
+"Android",
+"Windows"
+],
+"correctIndex": 2,
+"keyedAnswer": "Android"
+},
+{
+"id": "q-9bb748b96c1300f418ef",
+"category": "logo",
+"text": "Melyik operációs rendszer kabalája egy Tux nevű pingvin?",
+"choices": [
+"macOS",
+"Windows",
+"Linux",
+"Android"
+],
+"correctIndex": 2,
+"keyedAnswer": "Linux"
+},
+{
+"id": "q-0cee9ba19c0e6b3d1df2",
+"category": "logo",
+"text": "Melyik böngésző logója egy földgömb köré tekeredő narancssárga róka?",
+"choices": [
+"Opera",
+"Safari",
+"Firefox",
+"Chrome"
+],
+"correctIndex": 2,
+"keyedAnswer": "Firefox"
+},
+{
+"id": "q-5d55d4f74c6fb23fa605",
+"category": "logo",
+"text": "Melyik böngésző logója egy iránytű?",
+"choices": [
+"Edge",
+"Firefox",
+"Chrome",
+"Safari"
+],
+"correctIndex": 3,
+"keyedAnswer": "Safari"
+},
+{
+"id": "q-15073508719ad942f702",
+"category": "logo",
+"text": "Melyik üzenetküldő logója egy zöld szövegbuborék telefonkagylóval?",
+"choices": [
+"Viber",
+"Signal",
+"Messenger",
+"WhatsApp"
+],
+"correctIndex": 3,
+"keyedAnswer": "WhatsApp"
+},
+{
+"id": "q-7ed343cbd0585cdf6baf",
+"category": "logo",
+"text": "Melyik alkalmazás logója egy fehér szellem sárga alapon?",
+"choices": [
+"Snapchat",
+"Discord",
+"TikTok",
+"Telegram"
+],
+"correctIndex": 0,
+"keyedAnswer": "Snapchat"
+},
+{
+"id": "q-3221d8707540085fd88c",
+"category": "logo",
+"text": "Melyik alkalmazás logója egy hangjegy fekete alapon, kék és piros árnyékkal?",
+"choices": [
+"TikTok",
+"Spotify",
+"Shazam",
+"SoundCloud"
+],
+"correctIndex": 0,
+"keyedAnswer": "TikTok"
+},
+{
+"id": "q-30127f15048995e60d7f",
+"category": "logo",
+"text": "Melyik üzenetküldő logója egy papírrepülő?",
+"choices": [
+"Viber",
+"Signal",
+"Telegram",
+"WeChat"
+],
+"correctIndex": 2,
+"keyedAnswer": "Telegram"
+},
+{
+"id": "q-6171b34a3986139cd220",
+"category": "logo",
+"text": "Melyik platform logója egy kék négyzetben lévő „in”?",
+"choices": [
+"Instagram",
+"Indeed",
+"LinkedIn",
+"Pinterest"
+],
+"correctIndex": 2,
+"keyedAnswer": "LinkedIn"
+},
+{
+"id": "q-a82ce7f93d57fd012cc1",
+"category": "logo",
+"text": "Melyik online enciklopédia logója egy kirakós darabokból álló földgömb?",
+"choices": [
+"Quora",
+"Britannica",
+"Google",
+"Wikipédia"
+],
+"correctIndex": 3,
+"keyedAnswer": "Wikipédia"
+},
+{
+"id": "q-1e4b489cd1a20f4fab8a",
+"category": "logo",
+"text": "Melyik szálláskereső platform logója egy szív és egy hely-jelölő ötvözete?",
+"choices": [
+"Booking.com",
+"Airbnb",
+"Trivago",
+"Expedia"
+],
+"correctIndex": 1,
+"keyedAnswer": "Airbnb"
+},
+{
+"id": "q-00b15d9a7f394dbb6f68",
+"category": "logo",
+"text": "Melyik olajcég logója egy zöld-sárga napvirág?",
+"choices": [
+"OMV",
+"BP",
+"Shell",
+"MOL"
+],
+"correctIndex": 1,
+"keyedAnswer": "BP"
+},
+{
+"id": "q-90e1719ea48dedac6da5",
+"category": "logo",
+"text": "Melyik játékgyártó logója piros alapon fehér betűs felirat, és a műanyag építőkockáiról híres?",
+"choices": [
+"Mattel",
+"Playmobil",
+"LEGO",
+"Hasbro"
+],
+"correctIndex": 2,
+"keyedAnswer": "LEGO"
+},
+{
+"id": "q-fc856ef8f7710a1ad123",
+"category": "logo",
+"text": "Melyik animációs stúdió logójában ugrál egy asztali lámpa?",
+"choices": [
+"DreamWorks",
+"Pixar",
+"Disney",
+"Illumination"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pixar"
+},
+{
+"id": "q-52d91d1bbff9ec92eef1",
+"category": "logo",
+"text": "Melyik filmstúdió logójában horgászik egy fiú a holdon ülve?",
+"choices": [
+"Pixar",
+"Universal",
+"Paramount",
+"DreamWorks"
+],
+"correctIndex": 3,
+"keyedAnswer": "DreamWorks"
+},
+{
+"id": "q-e4a24b71dbcc45497002",
+"category": "logo",
+"text": "Melyik filmstúdió logója egy hegycsúcs, amelyet csillagok vesznek körül?",
+"choices": [
+"Universal",
+"Paramount",
+"Columbia",
+"Warner Bros."
+],
+"correctIndex": 1,
+"keyedAnswer": "Paramount"
+},
+{
+"id": "q-36eb6fb1488e5ec141d0",
+"category": "logo",
+"text": "Melyik filmstúdió logójában üvölt egy oroszlán?",
+"choices": [
+"Metro-Goldwyn-Mayer",
+"20th Century Fox",
+"Paramount",
+"Universal"
+],
+"correctIndex": 0,
+"keyedAnswer": "Metro-Goldwyn-Mayer"
+},
+{
+"id": "q-f671d2fd3c5e09d28be0",
+"category": "logo",
+"text": "Melyik filmstúdió logójában tart fáklyát egy nő?",
+"choices": [
+"Columbia Pictures",
+"MGM",
+"Universal",
+"Paramount"
+],
+"correctIndex": 0,
+"keyedAnswer": "Columbia Pictures"
+}
+]

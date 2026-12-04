@@ -1,0 +1,1484 @@
+[
+{
+"id": "q-a49b9159f62e0c66aff0",
+"category": "filmek",
+"text": "Melyik filmben szerepel Freddie Mercury?",
+"choices": [
+"Amadeus",
+"Bohemian Rhapsody",
+"Rocketman",
+"Elvis"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bohemian Rhapsody"
+},
+{
+"id": "q-2e6ea54fe2b9aae60efd",
+"category": "filmek",
+"text": "Ki alakította Freddie Mercuryt a Bohemian Rhapsodyban?",
+"choices": [
+"Austin Butler",
+"Sacha Baron Cohen",
+"Taron Egerton",
+"Rami Malek"
+],
+"correctIndex": 3,
+"keyedAnswer": "Rami Malek"
+},
+{
+"id": "q-80e25db9db61c4ffee9c",
+"category": "filmek",
+"text": "Melyik film Elton John életéről szól?",
+"choices": [
+"Bohemian Rhapsody",
+"Rocketman",
+"Walk the Line",
+"Elvis"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rocketman"
+},
+{
+"id": "q-5c74368ceac9caa545e8",
+"category": "filmek",
+"text": "Melyik film Elvis Presley életéről szól 2022-ben?",
+"choices": [
+"Elvis",
+"Bohemian Rhapsody",
+"Rocketman",
+"Walk the Line"
+],
+"correctIndex": 0,
+"keyedAnswer": "Elvis"
+},
+{
+"id": "q-182fe3f9f1a852cdc71a",
+"category": "filmek",
+"text": "Melyik film Johnny Cash életéről szólt?",
+"choices": [
+"Walk the Line",
+"Elvis",
+"Ray",
+"La Vie en Rose"
+],
+"correctIndex": 0,
+"keyedAnswer": "Walk the Line"
+},
+{
+"id": "q-76129bbd85f1cf76008e",
+"category": "filmek",
+"text": "Ki volt a Ray című film Ray Charles-át játszó színész?",
+"choices": [
+"Will Smith",
+"Chadwick Boseman",
+"Denzel Washington",
+"Jamie Foxx"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jamie Foxx"
+},
+{
+"id": "q-b9a75ca90cdfcbdce8e6",
+"category": "filmek",
+"text": "Melyik magyar film nyert Oscar-díjat 1982-ben a legjobb idegen nyelvű film kategóriában?",
+"choices": [
+"Kontroll",
+"Szerelmem, Elektra",
+"Mephisto",
+"Sátántangó"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mephisto"
+},
+{
+"id": "q-c0253d183a3d60399d1d",
+"category": "filmek",
+"text": "Ki rendezte a Mephisto című filmet?",
+"choices": [
+"Béla Tarr",
+"Nimród Antal",
+"István Szabó",
+"Miklós Jancsó"
+],
+"correctIndex": 2,
+"keyedAnswer": "István Szabó"
+},
+{
+"id": "q-bf11f820da536ac94653",
+"category": "filmek",
+"text": "Melyik magyar filmrendező készítette a Sátántangót?",
+"choices": [
+"Nimród Antal",
+"Béla Tarr",
+"István Szabó",
+"Miklós Jancsó"
+],
+"correctIndex": 1,
+"keyedAnswer": "Béla Tarr"
+},
+{
+"id": "q-eb54b6c5d39c461591d8",
+"category": "filmek",
+"text": "Melyik magyar film rendezője Nimród Antal volt?",
+"choices": [
+"Kontroll",
+"Sátántangó",
+"Mephisto",
+"Taxidermia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kontroll"
+},
+{
+"id": "q-37b2f0f754557679b2fd",
+"category": "filmek",
+"text": "Hány órás a Sátántangó film?",
+"choices": [
+"Két óra",
+"Körülbelül hét óra",
+"Tíz óra",
+"Három óra"
+],
+"correctIndex": 1,
+"keyedAnswer": "Körülbelül hét óra"
+},
+{
+"id": "q-158e7c0f7d2e1ad3ac79",
+"category": "filmek",
+"text": "Melyik film dalát Celine Dion énekelte és Oscar-díjat nyert?",
+"choices": [
+"Titanic",
+"Dirty Dancing",
+"Ghost",
+"Pretty Woman"
+],
+"correctIndex": 0,
+"keyedAnswer": "Titanic"
+},
+{
+"id": "q-c6c1f2384c13c497ec04",
+"category": "filmek",
+"text": "Melyik film mondja az „Nem, én vagyok az apád” mondatot?",
+"choices": [
+"Új remény",
+"Jedi visszatér",
+"A Sith bosszúja",
+"Birodalom visszavág"
+],
+"correctIndex": 3,
+"keyedAnswer": "Birodalom visszavág"
+},
+{
+"id": "q-87cf0aff0d16d8a8e7e5",
+"category": "filmek",
+"text": "Melyik film a Star Wars első része?",
+"choices": [
+"Birodalom visszavág",
+"Phantom Menace",
+"Csillagok háborúja",
+"Jedi visszatér"
+],
+"correctIndex": 2,
+"keyedAnswer": "Csillagok háborúja"
+},
+{
+"id": "q-e17c885d2a8afe169d7a",
+"category": "filmek",
+"text": "Melyik filmben látjuk a Szép Amerika kertjét, és Kevin Spacey játssza az egyik szerepet?",
+"choices": [
+"Forrest Gump",
+"Amerikai szépség",
+"Titanic",
+"Gladiátor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Amerikai szépség"
+},
+{
+"id": "q-c6a5ccce6f72fbe6ac9b",
+"category": "filmek",
+"text": "Ki volt Jack Dawson?",
+"choices": [
+"Star Wars szereplője",
+"Forrest Gump szereplője",
+"Gladiátor szereplője",
+"Titanic szereplője"
+],
+"correctIndex": 3,
+"keyedAnswer": "Titanic szereplője"
+},
+{
+"id": "q-de523fa3419d92f1c0f1",
+"category": "filmek",
+"text": "Melyik film ad otthont a „Carpe diem” mondásnak?",
+"choices": [
+"Ragyogás",
+"Titanic",
+"Gladiátor",
+"Holt költők társasága"
+],
+"correctIndex": 3,
+"keyedAnswer": "Holt költők társasága"
+},
+{
+"id": "q-955b7a8be54402bcf59d",
+"category": "filmek",
+"text": "Melyik film szerepelt Robin Williams a tanárt alakítva?",
+"choices": [
+"Holt költők társasága",
+"Hook",
+"Jumanji",
+"Jóbarátok"
+],
+"correctIndex": 0,
+"keyedAnswer": "Holt költők társasága"
+},
+{
+"id": "q-9ced2df2f5dcb213c1cc",
+"category": "filmek",
+"text": "Melyik film rendezője James Cameron?",
+"choices": [
+"Ragyogás",
+"Terminátor",
+"Gladiátor",
+"Forrest Gump"
+],
+"correctIndex": 1,
+"keyedAnswer": "Terminátor"
+},
+{
+"id": "q-22dbd5ce4ee569070ec3",
+"category": "filmek",
+"text": "Melyik film rendezője Ridley Scott?",
+"choices": [
+"Gladiátor",
+"Terminátor",
+"Forrest Gump",
+"Ragyogás"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gladiátor"
+},
+{
+"id": "q-a5f661983316309292fa",
+"category": "filmek",
+"text": "Melyik film rendezője Christopher Nolan?",
+"choices": [
+"Forrest Gump",
+"Ragyogás",
+"Titanic",
+"Eredet"
+],
+"correctIndex": 3,
+"keyedAnswer": "Eredet"
+},
+{
+"id": "q-9faa1a61d4349dca2c8a",
+"category": "filmek",
+"text": "Melyik film rendezője Francis Ford Coppola?",
+"choices": [
+"Titanic",
+"Ragyogás",
+"Forrest Gump",
+"Keresztapa"
+],
+"correctIndex": 3,
+"keyedAnswer": "Keresztapa"
+},
+{
+"id": "q-733aad12974274c62ab9",
+"category": "filmek",
+"text": "Melyik film rendezője Martin Scorsese?",
+"choices": [
+"Ragyogás",
+"Taxisofőr",
+"Titanic",
+"Forrest Gump"
+],
+"correctIndex": 1,
+"keyedAnswer": "Taxisofőr"
+},
+{
+"id": "q-355c3eed0fdce4734598",
+"category": "filmek",
+"text": "Melyik film rendezője Robert Zemeckis?",
+"choices": [
+"Ragyogás",
+"Vissza a jövőbe",
+"Gladiátor",
+"Titanic"
+],
+"correctIndex": 1,
+"keyedAnswer": "Vissza a jövőbe"
+},
+{
+"id": "q-906e20797166a93a54fb",
+"category": "filmek",
+"text": "Melyik film rendezője Tim Burton?",
+"choices": [
+"Edward Ollókezű",
+"Titanic",
+"Ragyogás",
+"Gladiátor"
+],
+"correctIndex": 0,
+"keyedAnswer": "Edward Ollókezű"
+},
+{
+"id": "q-f1f5000cbb033d33ebc5",
+"category": "filmek",
+"text": "Melyik film rendezője Ron Howard?",
+"choices": [
+"Gladiátor",
+"Titanic",
+"Egy csodálatos elme",
+"Ragyogás"
+],
+"correctIndex": 2,
+"keyedAnswer": "Egy csodálatos elme"
+},
+{
+"id": "q-858abae190002081003e",
+"category": "filmek",
+"text": "Melyik film rendezője Wes Anderson?",
+"choices": [
+"Gladiátor",
+"Ragyogás",
+"Grand Budapest Hotel",
+"Titanic"
+],
+"correctIndex": 2,
+"keyedAnswer": "Grand Budapest Hotel"
+},
+{
+"id": "q-f78369e823ed261a2c29",
+"category": "filmek",
+"text": "Melyik film rendezője Greta Gerwig?",
+"choices": [
+"Oppenheimer",
+"Dűne",
+"Barbie",
+"Joker"
+],
+"correctIndex": 2,
+"keyedAnswer": "Barbie"
+},
+{
+"id": "q-26f2d645304d64918427",
+"category": "filmek",
+"text": "Melyik film rendezője Denis Villeneuve?",
+"choices": [
+"Oppenheimer",
+"Joker",
+"Dűne",
+"Barbie"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dűne"
+},
+{
+"id": "q-08e22dc218dde85be0b0",
+"category": "filmek",
+"text": "Melyik film főszereplője Keanu Reeves és Laurence Fishburne?",
+"choices": [
+"Gladiátor",
+"Mátrix",
+"Titanic",
+"Terminátor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mátrix"
+},
+{
+"id": "q-10500bda7dd63830ec55",
+"category": "filmek",
+"text": "Melyik film nyitómondata: „Válaszd a piros vagy a kék pirulát”?",
+"choices": [
+"Gladiátor",
+"Ragyogás",
+"Titanic",
+"Mátrix"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mátrix"
+},
+{
+"id": "q-398ac0576f5806910954",
+"category": "filmek",
+"text": "Ki játszotta Joker szerepét a 2019-es filmben?",
+"choices": [
+"Jared Leto",
+"Joaquin Phoenix",
+"Heath Ledger",
+"Jack Nicholson"
+],
+"correctIndex": 1,
+"keyedAnswer": "Joaquin Phoenix"
+},
+{
+"id": "q-398fcc02661ce562d407",
+"category": "filmek",
+"text": "Ki játszotta a Jokert a Sötét lovagban?",
+"choices": [
+"Jack Nicholson",
+"Joaquin Phoenix",
+"Heath Ledger",
+"Jared Leto"
+],
+"correctIndex": 2,
+"keyedAnswer": "Heath Ledger"
+},
+{
+"id": "q-d3e0c7d3c8d1da02a4b1",
+"category": "filmek",
+"text": "Melyik film főszereplője Batman, akit Christian Bale játszik?",
+"choices": [
+"Sötét lovag",
+"Batman örökké",
+"Superman",
+"Hősök"
+],
+"correctIndex": 0,
+"keyedAnswer": "Sötét lovag"
+},
+{
+"id": "q-a63edc074df343d34ca7",
+"category": "filmek",
+"text": "Ki játszotta Batmant a Sötét lovagban?",
+"choices": [
+"Christian Bale",
+"Ben Affleck",
+"Michael Keaton",
+"George Clooney"
+],
+"correctIndex": 0,
+"keyedAnswer": "Christian Bale"
+},
+{
+"id": "q-7d1c160e65228e96af9c",
+"category": "filmek",
+"text": "Melyik filmben szerepel Superman, akit Henry Cavill alakít?",
+"choices": [
+"Thor",
+"Pókember",
+"Batman",
+"Acél ember"
+],
+"correctIndex": 3,
+"keyedAnswer": "Acél ember"
+},
+{
+"id": "q-7f355c915801e09c9c89",
+"category": "filmek",
+"text": "Ki alakította Vasembert a Marvel-filmekben?",
+"choices": [
+"Chris Evans",
+"Robert Downey Jr.",
+"Chris Hemsworth",
+"Mark Ruffalo"
+],
+"correctIndex": 1,
+"keyedAnswer": "Robert Downey Jr."
+},
+{
+"id": "q-3a98db184709db21d5ee",
+"category": "filmek",
+"text": "Ki alakította Thort a Marvel-filmekben?",
+"choices": [
+"Chris Evans",
+"Chris Hemsworth",
+"Idris Elba",
+"Tom Hiddleston"
+],
+"correctIndex": 1,
+"keyedAnswer": "Chris Hemsworth"
+},
+{
+"id": "q-94def57149a95bddc186",
+"category": "filmek",
+"text": "Ki alakította Amerika Kapitányt a Marvel-filmekben?",
+"choices": [
+"Chris Pratt",
+"Chris Evans",
+"Chris Pine",
+"Chris Hemsworth"
+],
+"correctIndex": 1,
+"keyedAnswer": "Chris Evans"
+},
+{
+"id": "q-4df2e845f2fa9a40cbb4",
+"category": "filmek",
+"text": "Melyik a Marvel-univerzum legismertebb csapata?",
+"choices": [
+"X-Men",
+"Bosszúállók",
+"Fantasztikus Négyes",
+"Justice League"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bosszúállók"
+},
+{
+"id": "q-32c47e0ce62683e69eca",
+"category": "filmek",
+"text": "Melyik filmben vannak a dimenziók közötti utazások a Doktor Strange-ben?",
+"choices": [
+"Thor",
+"Doctor Strange",
+"Hulk",
+"Pókember"
+],
+"correctIndex": 1,
+"keyedAnswer": "Doctor Strange"
+},
+{
+"id": "q-bae00682b7d69b25db86",
+"category": "filmek",
+"text": "Melyik film főszereplője Bruce Banner?",
+"choices": [
+"Thor",
+"Hulk",
+"Vasember",
+"Pókember"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hulk"
+},
+{
+"id": "q-8371e058c5b53a5fbe47",
+"category": "filmek",
+"text": "Melyik film szerepelt Keira Knightley és Johnny Depp?",
+"choices": [
+"Gladiátor",
+"Karib-tengeri kalózok",
+"Titanic",
+"Ragyogás"
+],
+"correctIndex": 1,
+"keyedAnswer": "Karib-tengeri kalózok"
+},
+{
+"id": "q-83cbc38d3ecd009795ba",
+"category": "filmek",
+"text": "Melyik film Shrek-féle figurája, Puss in Boots, egy?",
+"choices": [
+"Szamár",
+"Csizmás Macska",
+"Shrek",
+"Fiona"
+],
+"correctIndex": 1,
+"keyedAnswer": "Csizmás Macska"
+},
+{
+"id": "q-5cb6b6054ffe0bfd93f5",
+"category": "filmek",
+"text": "Melyik film szereplője Woody?",
+"choices": [
+"Toy Story",
+"Szörnyek Rt.",
+"Vadon",
+"Hősök"
+],
+"correctIndex": 0,
+"keyedAnswer": "Toy Story"
+},
+{
+"id": "q-243a0c21f48369ff5240",
+"category": "filmek",
+"text": "Melyik film szereplője Mike Wazowski?",
+"choices": [
+"Hősök",
+"Vadon",
+"Szörnyek Rt.",
+"Toy Story"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szörnyek Rt."
+},
+{
+"id": "q-b6d35117f7ae23c41cdd",
+"category": "filmek",
+"text": "Melyik film szereplője Sully és Boo?",
+"choices": [
+"Hősök",
+"Szörnyek Rt.",
+"Vadon",
+"Toy Story"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szörnyek Rt."
+},
+{
+"id": "q-686d7b1242d070017d8d",
+"category": "filmek",
+"text": "Melyik film szereplője Dory?",
+"choices": [
+"Toy Story",
+"Hősök",
+"Nemo nyomában",
+"Vadon"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nemo nyomában"
+},
+{
+"id": "q-d37b86c8133294c6e66f",
+"category": "filmek",
+"text": "Melyik film szereplője Lightning McQueen?",
+"choices": [
+"Vadon",
+"Toy Story",
+"Verdák",
+"Hősök"
+],
+"correctIndex": 2,
+"keyedAnswer": "Verdák"
+},
+{
+"id": "q-4b4eedddb927f28afe9b",
+"category": "filmek",
+"text": "Melyik film szereplője Remy?",
+"choices": [
+"Ratatouille",
+"Hősök",
+"Toy Story",
+"Vadon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ratatouille"
+},
+{
+"id": "q-293d975887dc2cbf1fc4",
+"category": "filmek",
+"text": "Melyik film szereplője Carl Fredricksen?",
+"choices": [
+"Fel!",
+"Toy Story",
+"Hősök",
+"Vadon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Fel!"
+},
+{
+"id": "q-c79c60d35f8d1471b01a",
+"category": "filmek",
+"text": "Melyik film szereplője Miguel?",
+"choices": [
+"Hősök",
+"Vadon",
+"Coco",
+"Toy Story"
+],
+"correctIndex": 2,
+"keyedAnswer": "Coco"
+},
+{
+"id": "q-b6818bb7f32c4fc93065",
+"category": "filmek",
+"text": "Melyik film szereplője Moana?",
+"choices": [
+"Jázmin",
+"Tiana",
+"Ariel",
+"Moana"
+],
+"correctIndex": 3,
+"keyedAnswer": "Moana"
+},
+{
+"id": "q-a88dbaf811a17af5b38c",
+"category": "filmek",
+"text": "Melyik film szereplője Elsa és Anna?",
+"choices": [
+"Hamupipőke",
+"Ariel",
+"Hófehérke",
+"Jégvarázs"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jégvarázs"
+},
+{
+"id": "q-6f49f5df718fd493d219",
+"category": "filmek",
+"text": "Melyik filmben van a „Hakuna Matata” dal?",
+"choices": [
+"Tarzan",
+"Dzsungel könyve",
+"Az oroszlánkirály",
+"Aladdin"
+],
+"correctIndex": 2,
+"keyedAnswer": "Az oroszlánkirály"
+},
+{
+"id": "q-ca64cdf7490214fdc0b9",
+"category": "filmek",
+"text": "Melyik film szereplője Baloo, a medve?",
+"choices": [
+"Tarzan",
+"Dzsungel könyve",
+"Bambi",
+"Oroszlánkirály"
+],
+"correctIndex": 1,
+"keyedAnswer": "Dzsungel könyve"
+},
+{
+"id": "q-bb4fbb91f9cc53d1dc55",
+"category": "filmek",
+"text": "Melyik film szereplője Jafar?",
+"choices": [
+"Dumbó",
+"Hercegnő és a béka",
+"Tarzan",
+"Aladdin"
+],
+"correctIndex": 3,
+"keyedAnswer": "Aladdin"
+},
+{
+"id": "q-044c4b0fddbdf56de148",
+"category": "filmek",
+"text": "Melyik Disney-film szereplője Ursula, a tengeri boszorkány?",
+"choices": [
+"Pocahontas",
+"Aladdin",
+"Hófehérke",
+"A kis hableány"
+],
+"correctIndex": 3,
+"keyedAnswer": "A kis hableány"
+},
+{
+"id": "q-6617a00478474cabd865",
+"category": "filmek",
+"text": "Melyik film szereplője a Mostohaanya, aki almát kínál?",
+"choices": [
+"Csipkerózsika",
+"Hófehérke",
+"Aranyhaj",
+"Hamupipőke"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hófehérke"
+},
+{
+"id": "q-6e63e93375ac26f9de72",
+"category": "filmek",
+"text": "Melyik film szereplője Maleficent?",
+"choices": [
+"Hamupipőke",
+"Csipkerózsika",
+"Aranyhaj",
+"Hófehérke"
+],
+"correctIndex": 1,
+"keyedAnswer": "Csipkerózsika"
+},
+{
+"id": "q-318158d23388ec0d03a2",
+"category": "filmek",
+"text": "Melyik mesében szerepel a tündérkeresztanya és a tök hintó?",
+"choices": [
+"Hamupipőke",
+"Pinokkió",
+"Hófehérke",
+"Csizmás Macska"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hamupipőke"
+},
+{
+"id": "q-dd8a53dddb026d8cc9fe",
+"category": "filmek",
+"text": "Melyik filmben van a „A világ hátrafelé” mondás?",
+"choices": [
+"Pinokkió",
+"Hamupipőke",
+"Csipkerózsika",
+"Alice Csodaországban"
+],
+"correctIndex": 3,
+"keyedAnswer": "Alice Csodaországban"
+},
+{
+"id": "q-f9a3557bb48fa5ff5c79",
+"category": "filmek",
+"text": "Melyik film Oscar-díjas dalát Adele énekelte a Skyfall számára?",
+"choices": [
+"Quantum of Solace",
+"Spectre",
+"Skyfall",
+"Casino Royale"
+],
+"correctIndex": 2,
+"keyedAnswer": "Skyfall"
+},
+{
+"id": "q-06417a639bf37bbfbdc7",
+"category": "filmek",
+"text": "Melyik James Bond-filmben játszott Daniel Craig először?",
+"choices": [
+"Skyfall",
+"Spectre",
+"Casino Royale",
+"Quantum of Solace"
+],
+"correctIndex": 2,
+"keyedAnswer": "Casino Royale"
+},
+{
+"id": "q-c6e7377fe7f5cfe6b56e",
+"category": "filmek",
+"text": "Ki játszotta James Bondot először?",
+"choices": [
+"Timothy Dalton",
+"Pierce Brosnan",
+"Sean Connery",
+"Roger Moore"
+],
+"correctIndex": 2,
+"keyedAnswer": "Sean Connery"
+},
+{
+"id": "q-85c134a29e8068e65193",
+"category": "filmek",
+"text": "Ki játszotta Bondot a Skyfall című filmben?",
+"choices": [
+"Daniel Craig",
+"Pierce Brosnan",
+"Timothy Dalton",
+"Roger Moore"
+],
+"correctIndex": 0,
+"keyedAnswer": "Daniel Craig"
+},
+{
+"id": "q-92177bb9e855f2a1c781",
+"category": "filmek",
+"text": "Melyik film főszereplője Ethan Hunt?",
+"choices": [
+"Mission: Impossible",
+"James Bond",
+"Top Gun",
+"Bourne"
+],
+"correctIndex": 0,
+"keyedAnswer": "Mission: Impossible"
+},
+{
+"id": "q-1acdbbb4cb93ccd7d9dd",
+"category": "filmek",
+"text": "Ki játssza Ethan Huntot a Mission: Impossible-filmekben?",
+"choices": [
+"Tom Cruise",
+"Brad Pitt",
+"Ben Affleck",
+"Matt Damon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tom Cruise"
+},
+{
+"id": "q-cd375ee9629804954935",
+"category": "filmek",
+"text": "Ki játssza Jason Bournt?",
+"choices": [
+"Brad Pitt",
+"Tom Cruise",
+"Ben Affleck",
+"Matt Damon"
+],
+"correctIndex": 3,
+"keyedAnswer": "Matt Damon"
+},
+{
+"id": "q-b1dbdf5310f78597219f",
+"category": "filmek",
+"text": "Melyik film főszereplője Liam Neeson, aki elrabolt lányt keres?",
+"choices": [
+"Gladiátor",
+"Forrest Gump",
+"Batman",
+"Taken"
+],
+"correctIndex": 3,
+"keyedAnswer": "Taken"
+},
+{
+"id": "q-c0f55871323ed7587e42",
+"category": "filmek",
+"text": "Ki volt a Die Hard főszereplője?",
+"choices": [
+"Steven Seagal",
+"Sylvester Stallone",
+"Bruce Willis",
+"Arnold Schwarzenegger"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bruce Willis"
+},
+{
+"id": "q-37e7185235be20af6b97",
+"category": "filmek",
+"text": "Ki volt Rambo alakítója?",
+"choices": [
+"Chuck Norris",
+"Arnold Schwarzenegger",
+"Sylvester Stallone",
+"Bruce Willis"
+],
+"correctIndex": 2,
+"keyedAnswer": "Sylvester Stallone"
+},
+{
+"id": "q-6c65d0328eaeaf36c24b",
+"category": "filmek",
+"text": "Melyik film főszereplője a kommandós Dutch?",
+"choices": [
+"Rambo",
+"Die Hard",
+"Predator",
+"Terminátor"
+],
+"correctIndex": 2,
+"keyedAnswer": "Predator"
+},
+{
+"id": "q-8e08efb5e3dea79b1200",
+"category": "filmek",
+"text": "Ki alakította Dutch szerepét a Predatorban?",
+"choices": [
+"Arnold Schwarzenegger",
+"Bruce Willis",
+"Sylvester Stallone",
+"Jean-Claude Van Damme"
+],
+"correctIndex": 0,
+"keyedAnswer": "Arnold Schwarzenegger"
+},
+{
+"id": "q-82b95626647a6f88a7c6",
+"category": "filmek",
+"text": "Melyik filmben szerepel a római Colosseum és Russell Crowe?",
+"choices": [
+"Troy",
+"Ben-Hur",
+"Spartacus",
+"Gladiátor"
+],
+"correctIndex": 3,
+"keyedAnswer": "Gladiátor"
+},
+{
+"id": "q-fd88148fe2d8d111d32b",
+"category": "filmek",
+"text": "Melyik film történetét Homérosz Iliásza ihlette?",
+"choices": [
+"Trója",
+"Gladiátor",
+"Spartacus",
+"Ben-Hur"
+],
+"correctIndex": 0,
+"keyedAnswer": "Trója"
+},
+{
+"id": "q-f8b7f0222a49c82b7db9",
+"category": "filmek",
+"text": "Melyik film főszereplője Spartacus?",
+"choices": [
+"Spartacus",
+"Ben-Hur",
+"Gladiátor",
+"Troy"
+],
+"correctIndex": 0,
+"keyedAnswer": "Spartacus"
+},
+{
+"id": "q-9924130bab2840995ee9",
+"category": "filmek",
+"text": "Ki volt Scarlett O'Hara színésznője az Elfújta a szélben?",
+"choices": [
+"Bette Davis",
+"Vivien Leigh",
+"Olivia de Havilland",
+"Joan Crawford"
+],
+"correctIndex": 1,
+"keyedAnswer": "Vivien Leigh"
+},
+{
+"id": "q-a2d32e8e1ce4e002637f",
+"category": "filmek",
+"text": "Melyik film ad otthont a „Frankly, my dear, I don't give a damn” mondatnak?",
+"choices": [
+"Ragyogás",
+"Casablanca",
+"Titanic",
+"Elfújta a szél"
+],
+"correctIndex": 3,
+"keyedAnswer": "Elfújta a szél"
+},
+{
+"id": "q-bc42de3725d454187a8a",
+"category": "filmek",
+"text": "Ki volt a Casablanca rendezője?",
+"choices": [
+"Ernst Lubitsch",
+"Frank Capra",
+"Michael Curtiz",
+"Billy Wilder"
+],
+"correctIndex": 2,
+"keyedAnswer": "Michael Curtiz"
+},
+{
+"id": "q-a809b6a22b1e756c2b8d",
+"category": "filmek",
+"text": "Melyik film főszereplője Rick Blaine?",
+"choices": [
+"Titanic",
+"Casablanca",
+"Forrest Gump",
+"Gladiátor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Casablanca"
+},
+{
+"id": "q-f9d3d1568d197ac1fcd3",
+"category": "filmek",
+"text": "Melyik film főszereplője Ilsa Lund?",
+"choices": [
+"Casablanca",
+"Psycho",
+"Vertigo",
+"Rebecca"
+],
+"correctIndex": 0,
+"keyedAnswer": "Casablanca"
+},
+{
+"id": "q-0cf4c408c064b8efd3da",
+"category": "filmek",
+"text": "Melyik évben nyert Oscar-díjat a Rocky?",
+"choices": [
+"1985",
+"1977",
+"1976",
+"1980"
+],
+"correctIndex": 1,
+"keyedAnswer": "1977"
+},
+{
+"id": "q-5535d1d20881f70d397a",
+"category": "filmek",
+"text": "Melyik film dalát a Rocky-filmhez írták, a Gonna Fly Now?",
+"choices": [
+"Titanic",
+"Rocky",
+"Ragyogás",
+"Gladiátor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rocky"
+},
+{
+"id": "q-bd9efbfb2879d7f4d24b",
+"category": "filmek",
+"text": "Melyik film dala a Eye of the Tiger?",
+"choices": [
+"Top Gun",
+"Rambo",
+"Terminátor",
+"Rocky III"
+],
+"correctIndex": 3,
+"keyedAnswer": "Rocky III"
+},
+{
+"id": "q-f7339b4047ec9621312a",
+"category": "filmek",
+"text": "Melyik film dalát énekli Kenny Loggins a Top Gunban?",
+"choices": [
+"Take My Breath Away",
+"Eye of the Tiger",
+"Let It Go",
+"Danger Zone"
+],
+"correctIndex": 3,
+"keyedAnswer": "Danger Zone"
+},
+{
+"id": "q-39f0be629c1de79f5ea9",
+"category": "filmek",
+"text": "Melyik film dala a Take My Breath Away?",
+"choices": [
+"Ghost",
+"Top Gun",
+"Dirty Dancing",
+"Rocky"
+],
+"correctIndex": 1,
+"keyedAnswer": "Top Gun"
+},
+{
+"id": "q-cc886f3dac106b2ead20",
+"category": "filmek",
+"text": "Melyik film dala a Time of My Life?",
+"choices": [
+"Top Gun",
+"Ghost",
+"Dirty Dancing",
+"Grease"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dirty Dancing"
+},
+{
+"id": "q-c58227973ab482f1767a",
+"category": "filmek",
+"text": "Melyik film dala a You're the One That I Want?",
+"choices": [
+"Ghost",
+"Top Gun",
+"Grease",
+"Dirty Dancing"
+],
+"correctIndex": 2,
+"keyedAnswer": "Grease"
+},
+{
+"id": "q-2d5759563efad8a5a267",
+"category": "filmek",
+"text": "Melyik film dala a Unchained Melody?",
+"choices": [
+"Grease",
+"Dirty Dancing",
+"Top Gun",
+"Ghost"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ghost"
+},
+{
+"id": "q-22256ba3f0073b47a575",
+"category": "filmek",
+"text": "Melyik film főszereplője Ted, a rongymaci?",
+"choices": [
+"Toy Story",
+"Hófehérke",
+"Ted",
+"Jumanji"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ted"
+},
+{
+"id": "q-9939f1a6e8789c5e5cc3",
+"category": "filmek",
+"text": "Melyik film főszereplője Alvin, a mókus?",
+"choices": [
+"Shrek",
+"Madagaszkár",
+"Alvin és a mókusok",
+"Ice Age"
+],
+"correctIndex": 2,
+"keyedAnswer": "Alvin és a mókusok"
+},
+{
+"id": "q-8669997731f1ddcef99f",
+"category": "filmek",
+"text": "Melyik film főszereplője Manni, a mamut?",
+"choices": [
+"Madagaszkár",
+"Ice Age",
+"Kung Fu Panda",
+"Shrek"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ice Age"
+},
+{
+"id": "q-921c9a74b54eeaa70659",
+"category": "filmek",
+"text": "Melyik film főszereplője Alex, az oroszlán?",
+"choices": [
+"Ice Age",
+"Madagaszkár",
+"Shrek",
+"Kung Fu Panda"
+],
+"correctIndex": 1,
+"keyedAnswer": "Madagaszkár"
+},
+{
+"id": "q-da9e9043ed94080c9751",
+"category": "filmek",
+"text": "Melyik film főszereplője Po, a panda?",
+"choices": [
+"Madagaszkár",
+"Ice Age",
+"Shrek",
+"Kung Fu Panda"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kung Fu Panda"
+},
+{
+"id": "q-60b6db255ea889daf9fe",
+"category": "filmek",
+"text": "Melyik film főszereplője Hiccup, a viking fiú?",
+"choices": [
+"Vikingek",
+"Shrek",
+"Hogyan neveljük a sárkányodat",
+"Kung Fu Panda"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hogyan neveljük a sárkányodat"
+},
+{
+"id": "q-1e616d2143b5d78ea3f4",
+"category": "filmek",
+"text": "Melyik három film nyert egyaránt 11 Oscar-díjat?",
+"choices": [
+"Ben-Hur, Casablanca, Titanic",
+"Titanic, Avatar, Gladiátor",
+"Keresztapa, Titanic, Forrest Gump",
+"Ben-Hur, Titanic, A király visszatér"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ben-Hur, Titanic, A király visszatér"
+},
+{
+"id": "q-1713c48c135b0b40b3aa",
+"category": "filmek",
+"text": "Melyik színésznő nyert négy színészi Oscar-díjat?",
+"choices": [
+"Bette Davis",
+"Meryl Streep",
+"Katharine Hepburn",
+"Ingrid Bergman"
+],
+"correctIndex": 2,
+"keyedAnswer": "Katharine Hepburn"
+},
+{
+"id": "q-29ddc8cb7ddf2aa89613",
+"category": "filmek",
+"text": "Melyik filmért kapta meg Leonardo DiCaprio első Oscar-díját?",
+"choices": [
+"A visszatérő",
+"A Wall Street farkasa",
+"Eredet",
+"Titanic"
+],
+"correctIndex": 0,
+"keyedAnswer": "A visszatérő"
+},
+{
+"id": "q-3163f7679414f8ba5689",
+"category": "filmek",
+"text": "Melyik magyar film nyert Oscar-díjat a legjobb idegen nyelvű film kategóriában 2016-ban?",
+"choices": [
+"Napszállta",
+"Testről és lélekről",
+"Kontroll",
+"Saul fia"
+],
+"correctIndex": 3,
+"keyedAnswer": "Saul fia"
+},
+{
+"id": "q-d1040bb9b17d52d7fcc2",
+"category": "filmek",
+"text": "Melyik magyar rövidfilm nyert Oscar-díjat 2017-ben?",
+"choices": [
+"Az ügyfél",
+"Mindenki",
+"Szamár",
+"Kincskereső"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mindenki"
+},
+{
+"id": "q-a9f4a588a313a0171da0",
+"category": "filmek",
+"text": "Ki rendezte a Testről és lélekről című filmet, amely Arany Medvét nyert Berlinben?",
+"choices": [
+"Nemes Jeles László",
+"Enyedi Ildikó",
+"Kocsis Ágnes",
+"Mészáros Márta"
+],
+"correctIndex": 1,
+"keyedAnswer": "Enyedi Ildikó"
+},
+{
+"id": "q-081ec409a25ba8aebc9c",
+"category": "filmek",
+"text": "Melyik filmfesztivál fődíja az Arany Pálma?",
+"choices": [
+"Berlin",
+"Cannes",
+"Karlovy Vary",
+"Velence"
+],
+"correctIndex": 1,
+"keyedAnswer": "Cannes"
+},
+{
+"id": "q-29c04e938d05e3fb2f49",
+"category": "filmek",
+"text": "Melyik filmfesztivál fődíja az Arany Medve?",
+"choices": [
+"Cannes",
+"Velence",
+"Sundance",
+"Berlin"
+],
+"correctIndex": 3,
+"keyedAnswer": "Berlin"
+},
+{
+"id": "q-7b774ed5d9d59042ff51",
+"category": "filmek",
+"text": "Melyik filmfesztivál fődíja az Arany Oroszlán?",
+"choices": [
+"Cannes",
+"Berlin",
+"Toronto",
+"Velence"
+],
+"correctIndex": 3,
+"keyedAnswer": "Velence"
+},
+{
+"id": "q-86e5e13452c68444e528",
+"category": "filmek",
+"text": "Melyik város indiai filmiparát nevezik Bollywoodnak?",
+"choices": [
+"Delhi",
+"Kolkata",
+"Mumbai",
+"Bangalore"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mumbai"
+},
+{
+"id": "q-e6cc5cae1f13af6b7c3b",
+"category": "filmek",
+"text": "Melyik ország filmiparát nevezik Nollywoodnak?",
+"choices": [
+"Ghána",
+"Nigéria",
+"Kenya",
+"Dél-Afrika"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nigéria"
+},
+{
+"id": "q-dde8d9a051af9d7fbe58",
+"category": "filmek",
+"text": "Melyik Spielberg-film szól egy földönkívüliről, aki haza akar telefonálni?",
+"choices": [
+"Csillagok háborúja",
+"Gremlinek",
+"E.T., a földönkívüli",
+"Harmadik típusú találkozások"
+],
+"correctIndex": 2,
+"keyedAnswer": "E.T., a földönkívüli"
+},
+{
+"id": "q-aa5920a038397f34ad18",
+"category": "filmek",
+"text": "Melyik 1984-es vígjátékban harcolnak kísértetek ellen New Yorkban?",
+"choices": [
+"Beetlejuice",
+"Ghost",
+"Szellemirtók",
+"Gremlinek"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szellemirtók"
+},
+{
+"id": "q-ed18becc3d9223dc484f",
+"category": "filmek",
+"text": "Melyik filmben kerülnek a játékosok egy életre kelő társasjátékba Robin Williams főszereplésével?",
+"choices": [
+"Hook",
+"Mrs. Doubtfire",
+"Flubber",
+"Jumanji"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jumanji"
+},
+{
+"id": "q-7a079c528d75b9c9e8db",
+"category": "filmek",
+"text": "Melyik filmben öltözik idős dadának Robin Williams?",
+"choices": [
+"Jumanji",
+"Mrs. Doubtfire – Apa csak egy van",
+"Aladdin",
+"Hook"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mrs. Doubtfire – Apa csak egy van"
+},
+{
+"id": "q-13d9cc49f4f055a776fe",
+"category": "filmek",
+"text": "Ki adta eredetileg a Dzsinn hangját a Disney 1992-es Aladdinjában?",
+"choices": [
+"Robin Williams",
+"Jim Carrey",
+"Will Smith",
+"Eddie Murphy"
+],
+"correctIndex": 0,
+"keyedAnswer": "Robin Williams"
+},
+{
+"id": "q-21691a96b0a766f9e96f",
+"category": "filmek",
+"text": "Melyik romantikus filmben játszik együtt Hugh Grant és Julia Roberts egy londoni könyvesbolt körül?",
+"choices": [
+"Sztárom a párom",
+"Négy esküvő és egy temetés",
+"Igazából szerelem",
+"Bridget Jones naplója"
+],
+"correctIndex": 0,
+"keyedAnswer": "Sztárom a párom"
+},
+{
+"id": "q-9ab0e02cdfd0fd09f782",
+"category": "filmek",
+"text": "Melyik film dalai ABBA-számok, és Meryl Streep játszik benne?",
+"choices": [
+"Chicago",
+"Mamma Mia!",
+"Hairspray",
+"Moulin Rouge!"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mamma Mia!"
+}
+]

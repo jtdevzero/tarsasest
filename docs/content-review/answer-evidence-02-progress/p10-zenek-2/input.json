@@ -1,0 +1,1250 @@
+[
+{
+"id": "q-b5c9e1f723a491e41c18",
+"category": "zenek",
+"text": "Melyik zenekar az I Don't Want to Miss a Thing?",
+"choices": [
+"Aerosmith",
+"Def Leppard",
+"Guns N' Roses",
+"Bon Jovi"
+],
+"correctIndex": 0,
+"keyedAnswer": "Aerosmith"
+},
+{
+"id": "q-5a8591c2c9a6009b681d",
+"category": "zenek",
+"text": "Melyik zenész a Macarena?",
+"choices": [
+"Los Del Río",
+"Shakira",
+"Gipsy Kings",
+"Ricky Martin"
+],
+"correctIndex": 0,
+"keyedAnswer": "Los Del Río"
+},
+{
+"id": "q-28b8ef0c173e8aebd720",
+"category": "zenek",
+"text": "Melyik zenész a Waka Waka?",
+"choices": [
+"Ricky Martin",
+"Jennifer Lopez",
+"Enrique Iglesias",
+"Shakira"
+],
+"correctIndex": 3,
+"keyedAnswer": "Shakira"
+},
+{
+"id": "q-a44859e4cff350bd78ba",
+"category": "zenek",
+"text": "Melyik zenész a Despacito?",
+"choices": [
+"Ricky Martin",
+"Shakira",
+"Luis Fonsi",
+"Enrique Iglesias"
+],
+"correctIndex": 2,
+"keyedAnswer": "Luis Fonsi"
+},
+{
+"id": "q-ee3f58e912b0e831a2d7",
+"category": "zenek",
+"text": "Melyik zenész a Gangnam Style?",
+"choices": [
+"G-Dragon",
+"PSY",
+"Big Bang",
+"BTS"
+],
+"correctIndex": 1,
+"keyedAnswer": "PSY"
+},
+{
+"id": "q-ca5ed49622c4aaf92d6c",
+"category": "zenek",
+"text": "Melyik koreai zenekar a Dynamite?",
+"choices": [
+"EXO",
+"Big Bang",
+"Blackpink",
+"BTS"
+],
+"correctIndex": 3,
+"keyedAnswer": "BTS"
+},
+{
+"id": "q-0e3c9fbf3c8c4ccfd2a5",
+"category": "zenek",
+"text": "Melyik évben jelent meg a Gangnam Style?",
+"choices": [
+"2012",
+"2008",
+"2015",
+"2017"
+],
+"correctIndex": 0,
+"keyedAnswer": "2012"
+},
+{
+"id": "q-ea95eeea2eb53ff47d19",
+"category": "zenek",
+"text": "Melyik zenész a Single Ladies (Put a Ring on It)?",
+"choices": [
+"Beyoncé",
+"Rihanna",
+"Janet Jackson",
+"Alicia Keys"
+],
+"correctIndex": 0,
+"keyedAnswer": "Beyoncé"
+},
+{
+"id": "q-02a37ffe06f35920c0fe",
+"category": "zenek",
+"text": "Melyik zenekar tagja Geri Halliwell volt?",
+"choices": [
+"TLC",
+"All Saints",
+"Destiny's Child",
+"Spice Girls"
+],
+"correctIndex": 3,
+"keyedAnswer": "Spice Girls"
+},
+{
+"id": "q-6b3a1d684a4ffbbab170",
+"category": "zenek",
+"text": "Melyik zenekar tagja Mel B és Victoria Beckham?",
+"choices": [
+"TLC",
+"All Saints",
+"Destiny's Child",
+"Spice Girls"
+],
+"correctIndex": 3,
+"keyedAnswer": "Spice Girls"
+},
+{
+"id": "q-81c74507c2ac79198b2f",
+"category": "zenek",
+"text": "Melyik a Spice Girls egyik legismertebb dala, a Wannabe, melyik évben jelent meg?",
+"choices": [
+"1996",
+"1990",
+"2000",
+"1985"
+],
+"correctIndex": 0,
+"keyedAnswer": "1996"
+},
+{
+"id": "q-307810de45bd10560d4f",
+"category": "zenek",
+"text": "Ki volt a Pink Floyd dalszerzője a The Wall albumon?",
+"choices": [
+"Nick Mason",
+"Syd Barrett",
+"Roger Waters",
+"David Gilmour"
+],
+"correctIndex": 2,
+"keyedAnswer": "Roger Waters"
+},
+{
+"id": "q-30445476e0cfbcda6ee0",
+"category": "zenek",
+"text": "Melyik zenész a Free Bird?",
+"choices": [
+"Creedence",
+"Lynyrd Skynyrd",
+"ZZ Top",
+"The Allman Brothers"
+],
+"correctIndex": 1,
+"keyedAnswer": "Lynyrd Skynyrd"
+},
+{
+"id": "q-f242e745bd707eca6407",
+"category": "zenek",
+"text": "Melyik zenekar a Bohemian Rhapsody?",
+"choices": [
+"The Beatles",
+"Queen",
+"The Who",
+"Led Zeppelin"
+],
+"correctIndex": 1,
+"keyedAnswer": "Queen"
+},
+{
+"id": "q-50f852f1c21c3511b642",
+"category": "zenek",
+"text": "Melyik zenész a Africa?",
+"choices": [
+"Toto",
+"Foreigner",
+"Journey",
+"Chicago"
+],
+"correctIndex": 0,
+"keyedAnswer": "Toto"
+},
+{
+"id": "q-9f7371ae718ea9e74d9b",
+"category": "zenek",
+"text": "Melyik zenekar a Don't Stop Believin'?",
+"choices": [
+"Toto",
+"Foreigner",
+"Journey",
+"Chicago"
+],
+"correctIndex": 2,
+"keyedAnswer": "Journey"
+},
+{
+"id": "q-50b7c0a7337e4bc65edb",
+"category": "zenek",
+"text": "Melyik magyar együttes dala a Gyöngyhajú lány?",
+"choices": [
+"Omega",
+"Illés",
+"Metró",
+"LGT"
+],
+"correctIndex": 0,
+"keyedAnswer": "Omega"
+},
+{
+"id": "q-62e0e89cbfc28632fa26",
+"category": "zenek",
+"text": "Melyik magyar együttes dala a 67-es út?",
+"choices": [
+"Republic",
+"Edda Művek",
+"Bikini",
+"Tankcsapda"
+],
+"correctIndex": 0,
+"keyedAnswer": "Republic"
+},
+{
+"id": "q-d5ce5567f25f3299d2c2",
+"category": "zenek",
+"text": "Ki volt a Republic együttes frontembere?",
+"choices": [
+"Bódi László (Cipő)",
+"Pataky Attila",
+"Lukács László",
+"Demjén Ferenc"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bódi László (Cipő)"
+},
+{
+"id": "q-310c035c991c22593b6f",
+"category": "zenek",
+"text": "Ki az Edda Művek énekese?",
+"choices": [
+"Pataky Attila",
+"Vikidál Gyula",
+"Kovács Ákos",
+"Bódi László"
+],
+"correctIndex": 0,
+"keyedAnswer": "Pataky Attila"
+},
+{
+"id": "q-26d4a86bd319ff7c95c4",
+"category": "zenek",
+"text": "Melyik debreceni rockzenekar frontembere Lukács László?",
+"choices": [
+"Pokolgép",
+"Tankcsapda",
+"Edda Művek",
+"Kispál és a Borz"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tankcsapda"
+},
+{
+"id": "q-a0631eae7796b095d663",
+"category": "zenek",
+"text": "Ki a Quimby énekese?",
+"choices": [
+"Kiss Tibor",
+"Kowalsky",
+"Lukács László",
+"Lovasi András"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kiss Tibor"
+},
+{
+"id": "q-8778bd58a563819c143e",
+"category": "zenek",
+"text": "Melyik zenekar frontembere volt Lovasi András?",
+"choices": [
+"Hooligans",
+"Tankcsapda",
+"Kispál és a Borz",
+"Quimby"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kispál és a Borz"
+},
+{
+"id": "q-b9d5b56d0945b6b65adf",
+"category": "zenek",
+"text": "Mit jelent az LGT együttesnév?",
+"choices": [
+"Legenda Gitár Team",
+"Live Great Tour",
+"Lassú Gitár Trió",
+"Locomotiv GT"
+],
+"correctIndex": 3,
+"keyedAnswer": "Locomotiv GT"
+},
+{
+"id": "q-de1780a1b9563fb6ecec",
+"category": "zenek",
+"text": "Melyik magyar zenekar tagja volt Presser Gábor?",
+"choices": [
+"LGT",
+"Bikini",
+"Illés",
+"Omega"
+],
+"correctIndex": 0,
+"keyedAnswer": "LGT"
+},
+{
+"id": "q-81fed0fd2a2d5b431775",
+"category": "zenek",
+"text": "Melyik együttes tagjai voltak Szörényi Levente és Bródy János?",
+"choices": [
+"LGT",
+"Omega",
+"Illés",
+"Neoton Família"
+],
+"correctIndex": 2,
+"keyedAnswer": "Illés"
+},
+{
+"id": "q-76483fa6cf0c42ff16c1",
+"category": "zenek",
+"text": "Melyik magyar rockopera szól István királyról?",
+"choices": [
+"Attila, Isten kardja",
+"István, a király",
+"Doktor Herz",
+"Képzelt riport"
+],
+"correctIndex": 1,
+"keyedAnswer": "István, a király"
+},
+{
+"id": "q-428978d4eb33b3c2ed6f",
+"category": "zenek",
+"text": "Kik írták az István, a király rockoperát?",
+"choices": [
+"Presser Gábor és Adamis Anna",
+"Kovács Ákos és Vikidál Gyula",
+"Demjén Ferenc és Koncz Zsuzsa",
+"Szörényi Levente és Bródy János"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szörényi Levente és Bródy János"
+},
+{
+"id": "q-453c90629b72cd858eef",
+"category": "zenek",
+"text": "Melyik magyar popegyüttes énekesnői voltak Csepregi Éva és Pál Éva?",
+"choices": [
+"Napoleon Boulevard",
+"Neoton Família",
+"Bikini",
+"Mini"
+],
+"correctIndex": 1,
+"keyedAnswer": "Neoton Família"
+},
+{
+"id": "q-e3dc31ba1f0312fba3c1",
+"category": "zenek",
+"text": "Melyik évben vett részt Magyarország először az Eurovíziós Dalfesztiválon?",
+"choices": [
+"1994",
+"1986",
+"1990",
+"2000"
+],
+"correctIndex": 0,
+"keyedAnswer": "1994"
+},
+{
+"id": "q-44f041e60039459ceed6",
+"category": "zenek",
+"text": "Ki képviselte Magyarországot az 1994-es Eurovízión, és ért el negyedik helyet?",
+"choices": [
+"Pápai Joci",
+"Rúzsa Magdi",
+"ByeAlex",
+"Bayer Friderika"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bayer Friderika"
+},
+{
+"id": "q-6145ab651bcc47d869e6",
+"category": "zenek",
+"text": "Melyik dallal szerepelt ByeAlex a 2013-as Eurovízión?",
+"choices": [
+"Unsubstantial Blues",
+"Kedvesem",
+"Origo",
+"Running"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kedvesem"
+},
+{
+"id": "q-d2246b78f56d5cd66bbe",
+"category": "zenek",
+"text": "Melyik dallal képviselte Pápai Joci Magyarországot 2017-ben?",
+"choices": [
+"Az én apám",
+"Running",
+"Origo",
+"Kedvesem"
+],
+"correctIndex": 2,
+"keyedAnswer": "Origo"
+},
+{
+"id": "q-0028b37f7a0c13d7db82",
+"category": "zenek",
+"text": "Melyik budapesti szigeten rendezik a Sziget Fesztivált?",
+"choices": [
+"Óbudai-sziget",
+"Margit-sziget",
+"Szentendrei-sziget",
+"Csepel-sziget"
+],
+"correctIndex": 0,
+"keyedAnswer": "Óbudai-sziget"
+},
+{
+"id": "q-2c0b4a3a08322e49c113",
+"category": "zenek",
+"text": "Melyik városban rendezik a VOLT Fesztivált?",
+"choices": [
+"Győr",
+"Debrecen",
+"Sopron",
+"Pécs"
+],
+"correctIndex": 2,
+"keyedAnswer": "Sopron"
+},
+{
+"id": "q-96c5ac3198c7e0d3dcb0",
+"category": "zenek",
+"text": "Melyik településen rendezik a Balaton Soundot?",
+"choices": [
+"Balatonfüred",
+"Siófok",
+"Zamárdi",
+"Keszthely"
+],
+"correctIndex": 2,
+"keyedAnswer": "Zamárdi"
+},
+{
+"id": "q-e8ac8524d8ae4a2b41b6",
+"category": "zenek",
+"text": "Ki zenésítette meg a magyar Himnuszt?",
+"choices": [
+"Erkel Ferenc",
+"Kodály Zoltán",
+"Liszt Ferenc",
+"Egressy Béni"
+],
+"correctIndex": 0,
+"keyedAnswer": "Erkel Ferenc"
+},
+{
+"id": "q-0d31d42750c9b7eca439",
+"category": "zenek",
+"text": "Ki zenésítette meg a Szózatot?",
+"choices": [
+"Bartók Béla",
+"Erkel Ferenc",
+"Liszt Ferenc",
+"Egressy Béni"
+],
+"correctIndex": 3,
+"keyedAnswer": "Egressy Béni"
+},
+{
+"id": "q-53896eb3bb964708d392",
+"category": "zenek",
+"text": "Melyik operát írta Erkel Ferenc?",
+"choices": [
+"Háry János",
+"Bánk bán",
+"Carmen",
+"A kékszakállú herceg vára"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bánk bán"
+},
+{
+"id": "q-4bbff24b218c57381b0a",
+"category": "zenek",
+"text": "Melyik operát írta Bartók Béla?",
+"choices": [
+"A kékszakállú herceg vára",
+"Hunyadi László",
+"Háry János",
+"Bánk bán"
+],
+"correctIndex": 0,
+"keyedAnswer": "A kékszakállú herceg vára"
+},
+{
+"id": "q-987083deec1dea59e1b0",
+"category": "zenek",
+"text": "Melyik daljátékot írta Kodály Zoltán?",
+"choices": [
+"Bánk bán",
+"A fából faragott királyfi",
+"Háry János",
+"Hunyadi László"
+],
+"correctIndex": 2,
+"keyedAnswer": "Háry János"
+},
+{
+"id": "q-4b59b4511b957512e106",
+"category": "zenek",
+"text": "Mi Liszt Ferenc egyik legismertebb zongoraműsorozata?",
+"choices": [
+"Bolero",
+"Négy évszak",
+"Magyar rapszódiák",
+"Diótörő"
+],
+"correctIndex": 2,
+"keyedAnswer": "Magyar rapszódiák"
+},
+{
+"id": "q-b7b73b3ae2f56a77b103",
+"category": "zenek",
+"text": "Melyik zeneszerző módszeréről híres a magyar zeneoktatás?",
+"choices": [
+"Bartók Béla",
+"Kodály Zoltán",
+"Liszt Ferenc",
+"Erkel Ferenc"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kodály Zoltán"
+},
+{
+"id": "q-3e8fd1bbfdc1e4e8f6d6",
+"category": "zenek",
+"text": "Ki komponálta A kék Duna keringőt?",
+"choices": [
+"Wolfgang Amadeus Mozart",
+"Franz Schubert",
+"Ifjabb Johann Strauss",
+"Johannes Brahms"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ifjabb Johann Strauss"
+},
+{
+"id": "q-6e941b9fc6a11d356985",
+"category": "zenek",
+"text": "Ki komponálta A négy évszakot?",
+"choices": [
+"Antonio Vivaldi",
+"Johann Sebastian Bach",
+"Joseph Haydn",
+"Georg Friedrich Händel"
+],
+"correctIndex": 0,
+"keyedAnswer": "Antonio Vivaldi"
+},
+{
+"id": "q-eb742d86b399bc876211",
+"category": "zenek",
+"text": "Ki komponálta a Messiás című oratóriumot?",
+"choices": [
+"Joseph Haydn",
+"Antonio Vivaldi",
+"Johann Sebastian Bach",
+"Georg Friedrich Händel"
+],
+"correctIndex": 3,
+"keyedAnswer": "Georg Friedrich Händel"
+},
+{
+"id": "q-b4e48cb6dcaf4949bf19",
+"category": "zenek",
+"text": "Ki komponálta a d-moll toccata és fúgát orgonára?",
+"choices": [
+"Vivaldi",
+"Mozart",
+"Händel",
+"Johann Sebastian Bach"
+],
+"correctIndex": 3,
+"keyedAnswer": "Johann Sebastian Bach"
+},
+{
+"id": "q-bffce0bc598b8c134923",
+"category": "zenek",
+"text": "Ki komponálta A hattyúk tavát?",
+"choices": [
+"Pjotr Iljics Csajkovszkij",
+"Szergej Prokofjev",
+"Igor Stravinsky",
+"Szergej Rahmanyinov"
+],
+"correctIndex": 0,
+"keyedAnswer": "Pjotr Iljics Csajkovszkij"
+},
+{
+"id": "q-576f1d660ea892fc1ed7",
+"category": "zenek",
+"text": "Melyik balett zenéje Csajkovszkij műve a karácsonyi témájú darabok közül?",
+"choices": [
+"A diótörő",
+"Tűzmadár",
+"Coppélia",
+"Giselle"
+],
+"correctIndex": 0,
+"keyedAnswer": "A diótörő"
+},
+{
+"id": "q-ccd91a77b8e0cca680ca",
+"category": "zenek",
+"text": "Ki komponálta a Bolerót?",
+"choices": [
+"Erik Satie",
+"Georges Bizet",
+"Maurice Ravel",
+"Claude Debussy"
+],
+"correctIndex": 2,
+"keyedAnswer": "Maurice Ravel"
+},
+{
+"id": "q-6ac67ebb0f06611adf17",
+"category": "zenek",
+"text": "Ki komponálta a Carmen című operát?",
+"choices": [
+"Giuseppe Verdi",
+"Giacomo Puccini",
+"Gioachino Rossini",
+"Georges Bizet"
+],
+"correctIndex": 3,
+"keyedAnswer": "Georges Bizet"
+},
+{
+"id": "q-3fa5b8c375b7c549e187",
+"category": "zenek",
+"text": "Ki komponálta az Aida és a Traviata című operákat?",
+"choices": [
+"Giacomo Puccini",
+"Giuseppe Verdi",
+"Richard Wagner",
+"Gioachino Rossini"
+],
+"correctIndex": 1,
+"keyedAnswer": "Giuseppe Verdi"
+},
+{
+"id": "q-00bf9f2412a7f633eb46",
+"category": "zenek",
+"text": "Ki komponálta a Pillangókisasszony és a Tosca című operákat?",
+"choices": [
+"Giuseppe Verdi",
+"Giacomo Puccini",
+"Gioachino Rossini",
+"Vincenzo Bellini"
+],
+"correctIndex": 1,
+"keyedAnswer": "Giacomo Puccini"
+},
+{
+"id": "q-810d5429749efc12c595",
+"category": "zenek",
+"text": "Ki komponálta A sevillai borbélyt?",
+"choices": [
+"Gioachino Rossini",
+"Mozart",
+"Puccini",
+"Giuseppe Verdi"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gioachino Rossini"
+},
+{
+"id": "q-0a12dbdc9e9abadc410a",
+"category": "zenek",
+"text": "Ki komponálta A Nibelung gyűrűje operaciklust?",
+"choices": [
+"Gustav Mahler",
+"Richard Wagner",
+"Richard Strauss",
+"Giuseppe Verdi"
+],
+"correctIndex": 1,
+"keyedAnswer": "Richard Wagner"
+},
+{
+"id": "q-d606eeb7214ffc5da177",
+"category": "zenek",
+"text": "Ki komponálta a Carmina Buranát?",
+"choices": [
+"Richard Wagner",
+"Anton Bruckner",
+"Gustav Mahler",
+"Carl Orff"
+],
+"correctIndex": 3,
+"keyedAnswer": "Carl Orff"
+},
+{
+"id": "q-da284fe78bb9ac254fa6",
+"category": "zenek",
+"text": "Ki komponálta A varázsfuvolát?",
+"choices": [
+"Franz Schubert",
+"Wolfgang Amadeus Mozart",
+"Joseph Haydn",
+"Ludwig van Beethoven"
+],
+"correctIndex": 1,
+"keyedAnswer": "Wolfgang Amadeus Mozart"
+},
+{
+"id": "q-dca3223088523dc2afab",
+"category": "zenek",
+"text": "Melyik Mozart-mű maradt befejezetlen halálakor?",
+"choices": [
+"Don Giovanni",
+"Requiem",
+"A varázsfuvola",
+"Kis éji zene"
+],
+"correctIndex": 1,
+"keyedAnswer": "Requiem"
+},
+{
+"id": "q-dd1e2d1ac6baa82f9b0f",
+"category": "zenek",
+"text": "Melyik híres zeneszerző vesztette el a hallását élete során?",
+"choices": [
+"Bach",
+"Chopin",
+"Mozart",
+"Ludwig van Beethoven"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ludwig van Beethoven"
+},
+{
+"id": "q-5ab4c37dfcc29d7e16c7",
+"category": "zenek",
+"text": "Kit neveznek a szimfónia atyjának?",
+"choices": [
+"Bach",
+"Beethoven",
+"Mozart",
+"Joseph Haydn"
+],
+"correctIndex": 3,
+"keyedAnswer": "Joseph Haydn"
+},
+{
+"id": "q-9dc7eb0df2d43c630272",
+"category": "zenek",
+"text": "Melyik magyar főúri család udvarában dolgozott évtizedekig Joseph Haydn?",
+"choices": [
+"Rákóczi",
+"Batthyány",
+"Széchenyi",
+"Esterházy"
+],
+"correctIndex": 3,
+"keyedAnswer": "Esterházy"
+},
+{
+"id": "q-fe2ae9b635f405da81a4",
+"category": "zenek",
+"text": "Melyik Beethoven-szimfónia kezdődik a híres „sors-motívummal”?",
+"choices": [
+"Hatodik",
+"Kilencedik",
+"Harmadik",
+"Ötödik"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ötödik"
+},
+{
+"id": "q-8ec3abaa6a9d774d9f53",
+"category": "zenek",
+"text": "Ki szerezte a Für Elise című zongoradarabot?",
+"choices": [
+"Chopin",
+"Ludwig van Beethoven",
+"Schubert",
+"Mozart"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ludwig van Beethoven"
+},
+{
+"id": "q-93dd0595410212ad515e",
+"category": "zenek",
+"text": "Hány húrja van egy hagyományos hárfának nagyjából?",
+"choices": [
+"47",
+"24",
+"88",
+"12"
+],
+"correctIndex": 0,
+"keyedAnswer": "47"
+},
+{
+"id": "q-43b6496541bbe1a88e99",
+"category": "zenek",
+"text": "Melyik Queen-tag a zenekar gitárosa?",
+"choices": [
+"Freddie Mercury",
+"Brian May",
+"Roger Taylor",
+"John Deacon"
+],
+"correctIndex": 1,
+"keyedAnswer": "Brian May"
+},
+{
+"id": "q-2a00939ceb9b739d50b6",
+"category": "zenek",
+"text": "Melyik évben hunyt el Freddie Mercury?",
+"choices": [
+"1985",
+"1999",
+"1991",
+"1995"
+],
+"correctIndex": 2,
+"keyedAnswer": "1991"
+},
+{
+"id": "q-0ff4d3be7c6efaa45fcc",
+"category": "zenek",
+"text": "Melyik Queen-dal szól a győztesekről, és sportesemények himnusza lett?",
+"choices": [
+"Radio Ga Ga",
+"Somebody to Love",
+"We Are the Champions",
+"Under Pressure"
+],
+"correctIndex": 2,
+"keyedAnswer": "We Are the Champions"
+},
+{
+"id": "q-1ecc8abd840480daf683",
+"category": "zenek",
+"text": "Melyik John Lennon szólódal egy békés világról szól?",
+"choices": [
+"Help!",
+"Yesterday",
+"Hey Jude",
+"Imagine"
+],
+"correctIndex": 3,
+"keyedAnswer": "Imagine"
+},
+{
+"id": "q-44e496c220dd0b0cc73c",
+"category": "zenek",
+"text": "Melyik városban gyilkolták meg John Lennont 1980-ban?",
+"choices": [
+"Los Angeles",
+"New York",
+"Liverpool",
+"London"
+],
+"correctIndex": 1,
+"keyedAnswer": "New York"
+},
+{
+"id": "q-0ed06c5695c7800188b4",
+"category": "zenek",
+"text": "Melyik évben hunyt el Elvis Presley?",
+"choices": [
+"1969",
+"1977",
+"1972",
+"1985"
+],
+"correctIndex": 1,
+"keyedAnswer": "1977"
+},
+{
+"id": "q-9dddada3c914b049a42c",
+"category": "zenek",
+"text": "Melyik évben hunyt el Michael Jackson?",
+"choices": [
+"2012",
+"2001",
+"2009",
+"2005"
+],
+"correctIndex": 2,
+"keyedAnswer": "2009"
+},
+{
+"id": "q-d013a5926f9b371e7cc6",
+"category": "zenek",
+"text": "Melyik táncmozdulat vált Michael Jackson védjegyévé?",
+"choices": [
+"Moonwalk",
+"Twist",
+"Macarena",
+"Breakdance"
+],
+"correctIndex": 0,
+"keyedAnswer": "Moonwalk"
+},
+{
+"id": "q-93e20e7a587d54e57a5a",
+"category": "zenek",
+"text": "Melyik film betétdala lett Whitney Houston I Will Always Love You című száma?",
+"choices": [
+"Szellem",
+"Titanic",
+"Dirty Dancing",
+"Testőr"
+],
+"correctIndex": 3,
+"keyedAnswer": "Testőr"
+},
+{
+"id": "q-89d1a91609db89c04dd1",
+"category": "zenek",
+"text": "Ki írta és énekelte eredetileg az I Will Always Love You című dalt?",
+"choices": [
+"Whitney Houston",
+"Dolly Parton",
+"Celine Dion",
+"Tina Turner"
+],
+"correctIndex": 1,
+"keyedAnswer": "Dolly Parton"
+},
+{
+"id": "q-69618a4a90a851adc75d",
+"category": "zenek",
+"text": "Melyik country-énekesnő dala a Jolene?",
+"choices": [
+"Taylor Swift",
+"Reba McEntire",
+"Shania Twain",
+"Dolly Parton"
+],
+"correctIndex": 3,
+"keyedAnswer": "Dolly Parton"
+},
+{
+"id": "q-3720ea11760c8a0434ac",
+"category": "zenek",
+"text": "Kit neveztek „A fekete ruhás férfinak”?",
+"choices": [
+"Bob Dylan",
+"Roy Orbison",
+"Elvis Presley",
+"Johnny Cash"
+],
+"correctIndex": 3,
+"keyedAnswer": "Johnny Cash"
+},
+{
+"id": "q-2c7d52be673425ac7cfd",
+"category": "zenek",
+"text": "Melyik ausztrál rockzenekar dala a Highway to Hell?",
+"choices": [
+"AC/DC",
+"Men at Work",
+"Midnight Oil",
+"INXS"
+],
+"correctIndex": 0,
+"keyedAnswer": "AC/DC"
+},
+{
+"id": "q-25db05c3e508a52b2ca6",
+"category": "zenek",
+"text": "Melyik AC/DC-gitáros lép fel iskolai egyenruhában?",
+"choices": [
+"Angus Young",
+"Brian Johnson",
+"Malcolm Young",
+"Bon Scott"
+],
+"correctIndex": 0,
+"keyedAnswer": "Angus Young"
+},
+{
+"id": "q-cee7af4477d7bfc9f71a",
+"category": "zenek",
+"text": "Melyik rockzenekar tagjai lépnek fel fehérre-feketére festett arccal?",
+"choices": [
+"Queen",
+"Kiss",
+"AC/DC",
+"Metallica"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kiss"
+},
+{
+"id": "q-edddf87169db325040b7",
+"category": "zenek",
+"text": "Mi az Iron Maiden zenekar csontvázszerű kabalafigurájának neve?",
+"choices": [
+"Vic Rattlehead",
+"Eddie",
+"Snaggletooth",
+"Skeleton Jack"
+],
+"correctIndex": 1,
+"keyedAnswer": "Eddie"
+},
+{
+"id": "q-6a8d5df213409677323b",
+"category": "zenek",
+"text": "Melyik zenekar logója a kinyújtott nyelv és ajkak?",
+"choices": [
+"Aerosmith",
+"Kiss",
+"The Who",
+"The Rolling Stones"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Rolling Stones"
+},
+{
+"id": "q-59c88695a81cda7fbfe8",
+"category": "zenek",
+"text": "Melyik albumborítón látható egy fénysugarat szivárvánnyá bontó prizma?",
+"choices": [
+"Thriller",
+"Nevermind",
+"Abbey Road",
+"The Dark Side of the Moon"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Dark Side of the Moon"
+},
+{
+"id": "q-ecef6cd81d7516738401",
+"category": "zenek",
+"text": "Mi látható a Nirvana Nevermind albumának borítóján?",
+"choices": [
+"Egy prizma",
+"Egy úszó csecsemő",
+"Egy zebra-átkelő",
+"Egy banán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Egy úszó csecsemő"
+},
+{
+"id": "q-9965756ebbaec91de59c",
+"category": "zenek",
+"text": "Melyik Pink Floyd-dal szól a tanárok és az iskola ellen?",
+"choices": [
+"Wish You Were Here",
+"Comfortably Numb",
+"Another Brick in the Wall",
+"Money"
+],
+"correctIndex": 2,
+"keyedAnswer": "Another Brick in the Wall"
+},
+{
+"id": "q-c29e07ba55b62fcc8625",
+"category": "zenek",
+"text": "Mi David Bowie híres színpadi alteregójának neve?",
+"choices": [
+"Sasha Fierce",
+"Ziggy Stardust",
+"Sgt. Pepper",
+"Slim Shady"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ziggy Stardust"
+},
+{
+"id": "q-cfa5ebf76c195da1fbe6",
+"category": "zenek",
+"text": "Kinek az emlékére írta át Elton John a Candle in the Wind dalát 1997-ben?",
+"choices": [
+"Diana hercegnő",
+"Teréz anya",
+"Marilyn Monroe",
+"Freddie Mercury"
+],
+"correctIndex": 0,
+"keyedAnswer": "Diana hercegnő"
+},
+{
+"id": "q-6521da8dfdbf60ce8653",
+"category": "zenek",
+"text": "Melyik sztár koncertturnéja volt az Eras Tour?",
+"choices": [
+"Beyoncé",
+"Adele",
+"Taylor Swift",
+"Lady Gaga"
+],
+"correctIndex": 2,
+"keyedAnswer": "Taylor Swift"
+},
+{
+"id": "q-48b1fe2da3783f32d24f",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Bad Guy?",
+"choices": [
+"Dua Lipa",
+"Lorde",
+"Billie Eilish",
+"Olivia Rodrigo"
+],
+"correctIndex": 2,
+"keyedAnswer": "Billie Eilish"
+},
+{
+"id": "q-ff3ec88193b312f50867",
+"category": "zenek",
+"text": "Ki Billie Eilish dalszerző-producer bátyja?",
+"choices": [
+"Max Martin",
+"Finneas",
+"Jack Antonoff",
+"Mark Ronson"
+],
+"correctIndex": 1,
+"keyedAnswer": "Finneas"
+},
+{
+"id": "q-beb1f6a9a63fa2cad22f",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Levitating?",
+"choices": [
+"Doja Cat",
+"Dua Lipa",
+"Billie Eilish",
+"Ariana Grande"
+],
+"correctIndex": 1,
+"keyedAnswer": "Dua Lipa"
+},
+{
+"id": "q-8a6fcdc1671515ed481d",
+"category": "zenek",
+"text": "Melyik fiúbandából indult Harry Styles?",
+"choices": [
+"Backstreet Boys",
+"Westlife",
+"Take That",
+"One Direction"
+],
+"correctIndex": 3,
+"keyedAnswer": "One Direction"
+},
+{
+"id": "q-610b97364e17799cb980",
+"category": "zenek",
+"text": "Melyik énekes első nagy slágere volt a Baby?",
+"choices": [
+"Shawn Mendes",
+"Justin Bieber",
+"Harry Styles",
+"Ed Sheeran"
+],
+"correctIndex": 1,
+"keyedAnswer": "Justin Bieber"
+},
+{
+"id": "q-53b71d2ee2745ea9dca1",
+"category": "zenek",
+"text": "Ki énekelte Mark Ronsonnal az Uptown Funk című dalt?",
+"choices": [
+"Bruno Mars",
+"Pharrell Williams",
+"The Weeknd",
+"Justin Timberlake"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bruno Mars"
+},
+{
+"id": "q-0a5237f395b1c1191d90",
+"category": "zenek",
+"text": "Melyik animációs film dala Pharrell Williams Happy című száma?",
+"choices": [
+"Gru 2",
+"Jégvarázs",
+"Trollok",
+"Toy Story 3"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gru 2"
+},
+{
+"id": "q-fa5fe2c5026c41d28079",
+"category": "zenek",
+"text": "Melyik svéd DJ dala a Wake Me Up?",
+"choices": [
+"Kygo",
+"Avicii",
+"Alesso",
+"Swedish House Mafia"
+],
+"correctIndex": 1,
+"keyedAnswer": "Avicii"
+},
+{
+"id": "q-4d810dfba891a4c6b21f",
+"category": "zenek",
+"text": "Melyik ország elektronikus zenei duója volt a Daft Punk?",
+"choices": [
+"Franciaország",
+"Svédország",
+"Egyesült Királyság",
+"Németország"
+],
+"correctIndex": 0,
+"keyedAnswer": "Franciaország"
+}
+]

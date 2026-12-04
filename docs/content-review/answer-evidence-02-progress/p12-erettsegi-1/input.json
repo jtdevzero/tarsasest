@@ -1,0 +1,1393 @@
+[
+{
+"id": "q-8d38023e897845b43aae",
+"category": "erettsegi-irodalom",
+"text": "Melyik korszakhoz tartozik Csokonai Vitéz Mihály?",
+"choices": [
+"Romantika",
+"Felvilágosodás",
+"Barokk",
+"Reformkor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Felvilágosodás"
+},
+{
+"id": "q-1c7ee3c7537216505294",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Bűn és bűnhődést?",
+"choices": [
+"Lev Tolsztoj",
+"Anton Csehov",
+"Fjodor Dosztojevszkij",
+"Ivan Turgenyev"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fjodor Dosztojevszkij"
+},
+{
+"id": "q-1016d113fe7a36c5679b",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Tüskevárat?",
+"choices": [
+"Illyés Gyula",
+"Tamási Áron",
+"Fekete István",
+"Szabó Lőrinc"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fekete István"
+},
+{
+"id": "q-f98b59431813987a6f0d",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben tört ki a második világháború?",
+"choices": [
+"1945",
+"1939",
+"1914",
+"1941"
+],
+"correctIndex": 1,
+"keyedAnswer": "1939"
+},
+{
+"id": "q-319aa720cdf98e2c601a",
+"category": "erettsegi-fizika",
+"text": "Mit ír le Newton második törvénye?",
+"choices": [
+"E = m·c²",
+"v = s·t",
+"F = m/a",
+"F = m·a"
+],
+"correctIndex": 3,
+"keyedAnswer": "F = m·a"
+},
+{
+"id": "q-cf2211c85331e8dc99d4",
+"category": "erettsegi-fizika",
+"text": "Mi az Ohm-törvény?",
+"choices": [
+"U = R·I",
+"P = U·I²",
+"I = Q·t",
+"U = R/I"
+],
+"correctIndex": 0,
+"keyedAnswer": "U = R·I"
+},
+{
+"id": "q-6edda21c0dc748dccb22",
+"category": "erettsegi-fizika",
+"text": "Mi a munka mértékegysége?",
+"choices": [
+"Watt",
+"Newton",
+"Pascal",
+"Joule"
+],
+"correctIndex": 3,
+"keyedAnswer": "Joule"
+},
+{
+"id": "q-cc53102af787b444683c",
+"category": "erettsegi-fizika",
+"text": "Ki fedezte fel az elektront?",
+"choices": [
+"Ernest Rutherford",
+"Marie Curie",
+"Niels Bohr",
+"J. J. Thomson"
+],
+"correctIndex": 3,
+"keyedAnswer": "J. J. Thomson"
+},
+{
+"id": "q-e738fbfea53faafe64e5",
+"category": "erettsegi-biologia",
+"text": "Melyik sejtszervecske végez fotoszintézist?",
+"choices": [
+"Riboszóma",
+"Kloroplasztisz",
+"Mitokondrium",
+"Lizoszóma"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kloroplasztisz"
+},
+{
+"id": "q-50a172e04976e8953ed6",
+"category": "erettsegi-biologia",
+"text": "Mit jelent a DNS rövidítés?",
+"choices": [
+"Dezoxiribonukleinsav",
+"Dezoxiribonukleáz",
+"Ribonukleinsav",
+"Diagnosztikai nukleinsav"
+],
+"correctIndex": 0,
+"keyedAnswer": "Dezoxiribonukleinsav"
+},
+{
+"id": "q-090354e204e817750015",
+"category": "erettsegi-biologia",
+"text": "Hány kromoszómapárja van az embernek?",
+"choices": [
+"21",
+"32",
+"46",
+"23"
+],
+"correctIndex": 3,
+"keyedAnswer": "23"
+},
+{
+"id": "q-a9eb2762dc2c17f0f29f",
+"category": "erettsegi-biologia",
+"text": "Melyik sejt termel antitesteket?",
+"choices": [
+"T-limfocita",
+"Vérlemez",
+"B-limfocita",
+"Vörösvérsejt"
+],
+"correctIndex": 2,
+"keyedAnswer": "B-limfocita"
+},
+{
+"id": "q-bfae56eceb15daa849be",
+"category": "erettsegi-foldrajz",
+"text": "Melyik hegység választja el Franciaországot és Spanyolországot?",
+"choices": [
+"Alpok",
+"Apenninek",
+"Pireneusok",
+"Kárpátok"
+],
+"correctIndex": 2,
+"keyedAnswer": "Pireneusok"
+},
+{
+"id": "q-5cd8a9a9f22c28f8e122",
+"category": "erettsegi-foldrajz",
+"text": "Mi a Kárpát-medence legnagyobb folyója?",
+"choices": [
+"Duna",
+"Tisza",
+"Maros",
+"Dráva"
+],
+"correctIndex": 0,
+"keyedAnswer": "Duna"
+},
+{
+"id": "q-8248832878003b965ea7",
+"category": "erettsegi-angol",
+"text": "Mit jelent magyarul a \"house\" szó?",
+"choices": [
+"Ház",
+"Könyv",
+"Ajtó",
+"Kutya"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ház"
+},
+{
+"id": "q-63abbfbd5bcafdb8fbb9",
+"category": "erettsegi-angol",
+"text": "Mi a \"go\" ige múlt ideje angolul?",
+"choices": [
+"Goed",
+"Went",
+"Gone",
+"Going"
+],
+"correctIndex": 1,
+"keyedAnswer": "Went"
+},
+{
+"id": "q-9ce46264368c284897a3",
+"category": "erettsegi-angol",
+"text": "Mit jelent magyarul a \"dog\" szó?",
+"choices": [
+"Ló",
+"Madár",
+"Kutya",
+"Macska"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kutya"
+},
+{
+"id": "q-0fe5d74796a8c6efc425",
+"category": "erettsegi-informatika",
+"text": "Mit jelent a CPU rövidítés?",
+"choices": [
+"Hálózati kártya",
+"Kiegészítő programegység",
+"Központi memória",
+"Központi feldolgozó egység"
+],
+"correctIndex": 3,
+"keyedAnswer": "Központi feldolgozó egység"
+},
+{
+"id": "q-02a08eee6fc6eec9bbc6",
+"category": "erettsegi-informatika",
+"text": "Mit jelent a RAM rövidítés?",
+"choices": [
+"Csak olvasható memória",
+"Központi feldolgozó egység",
+"Merevlemez",
+"Operatív memória"
+],
+"correctIndex": 3,
+"keyedAnswer": "Operatív memória"
+},
+{
+"id": "q-c49fadc51a49b37bbc6f",
+"category": "erettsegi-informatika",
+"text": "Melyik számrendszert használja alapvetően a számítógép?",
+"choices": [
+"Bináris",
+"Hexadecimális",
+"Tizedes",
+"Római"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bináris"
+},
+{
+"id": "q-2da5c3848cb12f53e56e",
+"category": "erettsegi-irodalom",
+"text": "Melyik korszak költője Balassi Bálint?",
+"choices": [
+"Reneszánsz",
+"Felvilágosodás",
+"Romantika",
+"Barokk"
+],
+"correctIndex": 0,
+"keyedAnswer": "Reneszánsz"
+},
+{
+"id": "q-2a9b81aace2c34ea4739",
+"category": "erettsegi-irodalom",
+"text": "Ki volt a magyar nyelvújítás vezéralakja?",
+"choices": [
+"Kazinczy Ferenc",
+"Berzsenyi Dániel",
+"Bessenyei György",
+"Kölcsey Ferenc"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kazinczy Ferenc"
+},
+{
+"id": "q-b3c211f456a00e1d2abf",
+"category": "erettsegi-irodalom",
+"text": "Ki írta A közelítő tél című verset?",
+"choices": [
+"Csokonai Vitéz Mihály",
+"Berzsenyi Dániel",
+"Vörösmarty Mihály",
+"Kölcsey Ferenc"
+],
+"correctIndex": 1,
+"keyedAnswer": "Berzsenyi Dániel"
+},
+{
+"id": "q-fa93612924b78293c49d",
+"category": "erettsegi-irodalom",
+"text": "A költészet napja melyik költő születésnapjához kötődik?",
+"choices": [
+"Ady Endre",
+"Arany János",
+"Petőfi Sándor",
+"József Attila"
+],
+"correctIndex": 3,
+"keyedAnswer": "József Attila"
+},
+{
+"id": "q-7e8fcfe722a4b2370d1c",
+"category": "erettsegi-irodalom",
+"text": "Ki volt Petőfi Sándor felesége?",
+"choices": [
+"Mednyánszky Berta",
+"Szendrey Júlia",
+"Lilla",
+"Csapó Etelka"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szendrey Júlia"
+},
+{
+"id": "q-e4b28171099afe3b5755",
+"category": "erettsegi-irodalom",
+"text": "Melyik csatában tűnt el Petőfi Sándor 1849-ben?",
+"choices": [
+"Temesvári csata",
+"Isaszegi csata",
+"Pákozdi csata",
+"Segesvári csata"
+],
+"correctIndex": 3,
+"keyedAnswer": "Segesvári csata"
+},
+{
+"id": "q-a8220a102d82eb134039",
+"category": "erettsegi-irodalom",
+"text": "Melyik pályázatra írta Arany János a Toldit?",
+"choices": [
+"A Pesti Hírlap pályázatára",
+"A Nemzeti Színház pályázatára",
+"Az MTA pályázatára",
+"A Kisfaludy Társaság pályázatára"
+],
+"correctIndex": 3,
+"keyedAnswer": "A Kisfaludy Társaság pályázatára"
+},
+{
+"id": "q-0e0522875f0bac49b1e4",
+"category": "erettsegi-irodalom",
+"text": "Melyik Arany-ballada szól az angol királyról és a meggyilkolt walesi énekesekről?",
+"choices": [
+"Tengeri-hántás",
+"Szondi két apródja",
+"Ágnes asszony",
+"A walesi bárdok"
+],
+"correctIndex": 3,
+"keyedAnswer": "A walesi bárdok"
+},
+{
+"id": "q-c499e8216799522dc974",
+"category": "erettsegi-irodalom",
+"text": "Melyik városban született Arany János?",
+"choices": [
+"Kiskőrös",
+"Debrecen",
+"Nagyszalonta",
+"Nagykőrös"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nagyszalonta"
+},
+{
+"id": "q-eecb31395079c44bc5cb",
+"category": "erettsegi-irodalom",
+"text": "Melyik városban született Petőfi Sándor?",
+"choices": [
+"Kiskőrös",
+"Nagyszalonta",
+"Kiskunfélegyháza",
+"Szabadszállás"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kiskőrös"
+},
+{
+"id": "q-ad0815015ef519e67bb4",
+"category": "erettsegi-irodalom",
+"text": "Ki Az arany ember főhőse?",
+"choices": [
+"Nyilas Misi",
+"Baradlay Richárd",
+"Tímár Mihály",
+"Bornemissza Gergely"
+],
+"correctIndex": 2,
+"keyedAnswer": "Tímár Mihály"
+},
+{
+"id": "q-5674a090eb90e7dac6e8",
+"category": "erettsegi-irodalom",
+"text": "Melyik család a főszereplője A kőszívű ember fiainak?",
+"choices": [
+"Tóth",
+"Baradlay",
+"Noszty",
+"Tímár"
+],
+"correctIndex": 1,
+"keyedAnswer": "Baradlay"
+},
+{
+"id": "q-2abeec0d5f447a07064f",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Szent Péter esernyőjét?",
+"choices": [
+"Mikszáth Kálmán",
+"Gárdonyi Géza",
+"Jókai Mór",
+"Móricz Zsigmond"
+],
+"correctIndex": 0,
+"keyedAnswer": "Mikszáth Kálmán"
+},
+{
+"id": "q-36b7a5a9475179fc4b90",
+"category": "erettsegi-irodalom",
+"text": "Ki írta A Noszty fiú esete Tóth Marival című regényt?",
+"choices": [
+"Móricz Zsigmond",
+"Krúdy Gyula",
+"Mikszáth Kálmán",
+"Jókai Mór"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mikszáth Kálmán"
+},
+{
+"id": "q-640b210a873d70175de6",
+"category": "erettsegi-irodalom",
+"text": "Melyik folyóirat indult 1908-ban és lett a modern magyar irodalom központja?",
+"choices": [
+"Életképek",
+"Holnap",
+"Nyugat",
+"Pesti Hírlap"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nyugat"
+},
+{
+"id": "q-3aab6e104ded81204e3a",
+"category": "erettsegi-irodalom",
+"text": "Melyik kötettel indult Ady Endre igazi költői pályája 1906-ban?",
+"choices": [
+"Versek",
+"Szeretném, ha szeretnének",
+"Vér és arany",
+"Új versek"
+],
+"correctIndex": 3,
+"keyedAnswer": "Új versek"
+},
+{
+"id": "q-65f602e37b36db2cbe68",
+"category": "erettsegi-irodalom",
+"text": "Melyik múzsáját nevezte Ady Endre Lédának?",
+"choices": [
+"Boncza Berta",
+"Szendrey Júlia",
+"Csinszka",
+"Diósyné Brüll Adél"
+],
+"correctIndex": 3,
+"keyedAnswer": "Diósyné Brüll Adél"
+},
+{
+"id": "q-e00df6417e72b8f0728f",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Jónás könyve című művet?",
+"choices": [
+"Juhász Gyula",
+"Kosztolányi Dezső",
+"Ady Endre",
+"Babits Mihály"
+],
+"correctIndex": 3,
+"keyedAnswer": "Babits Mihály"
+},
+{
+"id": "q-cb7b1365bf9ce6ced21c",
+"category": "erettsegi-irodalom",
+"text": "Ki fordította le magyarra Dante Isteni színjátékát?",
+"choices": [
+"Kosztolányi Dezső",
+"Arany János",
+"Babits Mihály",
+"Weöres Sándor"
+],
+"correctIndex": 2,
+"keyedAnswer": "Babits Mihály"
+},
+{
+"id": "q-919251830f98e39a2d17",
+"category": "erettsegi-irodalom",
+"text": "Hol halt meg József Attila 1937-ben?",
+"choices": [
+"Szegeden",
+"Budapesten",
+"Makón",
+"Balatonszárszón"
+],
+"correctIndex": 3,
+"keyedAnswer": "Balatonszárszón"
+},
+{
+"id": "q-67dfe9dd18a3428ffb4e",
+"category": "erettsegi-irodalom",
+"text": "Ki írta az Erőltetett menet és a Razglednicák című verseket?",
+"choices": [
+"Szabó Lőrinc",
+"Pilinszky János",
+"József Attila",
+"Radnóti Miklós"
+],
+"correctIndex": 3,
+"keyedAnswer": "Radnóti Miklós"
+},
+{
+"id": "q-0772a4f878fc88c77d52",
+"category": "erettsegi-irodalom",
+"text": "Ki írta az Egyperces novellákat?",
+"choices": [
+"Mándy Iván",
+"Karinthy Frigyes",
+"Esterházy Péter",
+"Örkény István"
+],
+"correctIndex": 3,
+"keyedAnswer": "Örkény István"
+},
+{
+"id": "q-a476e67888924a9693f3",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Tóték című kisregényt?",
+"choices": [
+"Móricz Zsigmond",
+"Örkény István",
+"Rejtő Jenő",
+"Mikszáth Kálmán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Örkény István"
+},
+{
+"id": "q-140b2d37e174808c11ed",
+"category": "erettsegi-irodalom",
+"text": "Mi Kertész Imre legismertebb regénye?",
+"choices": [
+"Emlékiratok könyve",
+"A látogató",
+"Harmonia caelestis",
+"Sorstalanság"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sorstalanság"
+},
+{
+"id": "q-a5852916505ab4a17778",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Piszkos Fred, a kapitány című regényt?",
+"choices": [
+"Örkény István",
+"Molnár Ferenc",
+"Karinthy Frigyes",
+"Rejtő Jenő"
+],
+"correctIndex": 3,
+"keyedAnswer": "Rejtő Jenő"
+},
+{
+"id": "q-21fa1c9ef5390becdf94",
+"category": "erettsegi-irodalom",
+"text": "Hány betűből áll a magyar ábécé?",
+"choices": [
+"44",
+"36",
+"48",
+"40"
+],
+"correctIndex": 0,
+"keyedAnswer": "44"
+},
+{
+"id": "q-a963ce515f497515ade9",
+"category": "erettsegi-irodalom",
+"text": "Hány sorból áll egy szonett?",
+"choices": [
+"10",
+"14",
+"12",
+"16"
+],
+"correctIndex": 1,
+"keyedAnswer": "14"
+},
+{
+"id": "q-994493da5d16dd5487fa",
+"category": "erettsegi-irodalom",
+"text": "Hány szótagból áll a hagyományos haiku?",
+"choices": [
+"12",
+"14",
+"21",
+"17"
+],
+"correctIndex": 3,
+"keyedAnswer": "17"
+},
+{
+"id": "q-bb5977455a01f4b9d826",
+"category": "erettsegi-irodalom",
+"text": "Mi a neve az eposz elején a múzsához intézett segélykérésnek?",
+"choices": [
+"Propozíció",
+"Enumeráció",
+"Invokáció",
+"Peroráció"
+],
+"correctIndex": 2,
+"keyedAnswer": "Invokáció"
+},
+{
+"id": "q-37aa39d8c76d649c24c2",
+"category": "erettsegi-irodalom",
+"text": "Mi a neve a mondat két fő részének?",
+"choices": [
+"Ige és főnév",
+"Tárgy és határozó",
+"Alany és állítmány",
+"Jelző és tárgy"
+],
+"correctIndex": 2,
+"keyedAnswer": "Alany és állítmány"
+},
+{
+"id": "q-53d6078fe612c1cfc6e4",
+"category": "erettsegi-irodalom",
+"text": "Milyen szófaj a „szép” szó?",
+"choices": [
+"Határozószó",
+"Ige",
+"Főnév",
+"Melléknév"
+],
+"correctIndex": 3,
+"keyedAnswer": "Melléknév"
+},
+{
+"id": "q-65443cc045c43e79b829",
+"category": "erettsegi-irodalom",
+"text": "Milyen szófaj a „fut” szó?",
+"choices": [
+"Névmás",
+"Melléknév",
+"Ige",
+"Főnév"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ige"
+},
+{
+"id": "q-a56b92ae88cf26f3e403",
+"category": "erettsegi-irodalom",
+"text": "Mi a neve annak a stíluseszköznek, amely két dolgot a „mint” szóval hasonlít össze?",
+"choices": [
+"Megszemélyesítés",
+"Alliteráció",
+"Hasonlat",
+"Metafora"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hasonlat"
+},
+{
+"id": "q-4c1a814188d7b94cd046",
+"category": "erettsegi-irodalom",
+"text": "Mi a neve a szókezdő hangok ismétlésének, például „Szép szőke szél”?",
+"choices": [
+"Metafora",
+"Anafora",
+"Rím",
+"Alliteráció"
+],
+"correctIndex": 3,
+"keyedAnswer": "Alliteráció"
+},
+{
+"id": "q-fe0e1e7bed5e8dbb61b1",
+"category": "erettsegi-irodalom",
+"text": "Mi a neve annak a stíluseszköznek, amikor élettelen dolog emberi tulajdonságot kap?",
+"choices": [
+"Megszemélyesítés",
+"Szinesztézia",
+"Hasonlat",
+"Metonímia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Megszemélyesítés"
+},
+{
+"id": "q-31ecf676e6752cc4fc65",
+"category": "erettsegi-irodalom",
+"text": "Ki írta az Antigoné című tragédiát?",
+"choices": [
+"Szophoklész",
+"Euripidész",
+"Aiszkhülosz",
+"Arisztophanész"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szophoklész"
+},
+{
+"id": "q-5ed783f573887d8b2126",
+"category": "erettsegi-irodalom",
+"text": "Milyen három részből áll Dante Isteni színjátéka?",
+"choices": [
+"Ifjúság, Felnőttkor, Öregség",
+"Ég, Föld, Pokol",
+"Múlt, Jelen, Jövő",
+"Pokol, Purgatórium, Paradicsom"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pokol, Purgatórium, Paradicsom"
+},
+{
+"id": "q-1ae775de9a31edbcfb44",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Dekameront?",
+"choices": [
+"Giovanni Boccaccio",
+"Dante Alighieri",
+"Niccolò Machiavelli",
+"Francesco Petrarca"
+],
+"correctIndex": 0,
+"keyedAnswer": "Giovanni Boccaccio"
+},
+{
+"id": "q-6a73c2c87dc9b34cab04",
+"category": "erettsegi-irodalom",
+"text": "Ki írta A fösvény és a Tartuffe című vígjátékokat?",
+"choices": [
+"Voltaire",
+"Racine",
+"Molière",
+"Corneille"
+],
+"correctIndex": 2,
+"keyedAnswer": "Molière"
+},
+{
+"id": "q-2bf8ca42a9e30c078d56",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Faustot?",
+"choices": [
+"Thomas Mann",
+"Heinrich Heine",
+"Friedrich Schiller",
+"Johann Wolfgang von Goethe"
+],
+"correctIndex": 3,
+"keyedAnswer": "Johann Wolfgang von Goethe"
+},
+{
+"id": "q-998422ddae6f0b0fa8c5",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Bovaryné című regényt?",
+"choices": [
+"Stendhal",
+"Gustave Flaubert",
+"Honoré de Balzac",
+"Émile Zola"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gustave Flaubert"
+},
+{
+"id": "q-fce55c57332433bb2f1d",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Vörös és fekete című regényt?",
+"choices": [
+"Flaubert",
+"Stendhal",
+"Victor Hugo",
+"Balzac"
+],
+"correctIndex": 1,
+"keyedAnswer": "Stendhal"
+},
+{
+"id": "q-3fdf92c3a12cd5c65b19",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Sirály és a Három nővér című drámákat?",
+"choices": [
+"Nyikolaj Gogol",
+"Lev Tolsztoj",
+"Maxim Gorkij",
+"Anton Csehov"
+],
+"correctIndex": 3,
+"keyedAnswer": "Anton Csehov"
+},
+{
+"id": "q-3f0619ebf7764a0e668d",
+"category": "erettsegi-irodalom",
+"text": "Mivé változik Gregor Samsa Kafka Az átváltozás című művében?",
+"choices": [
+"Kutyává",
+"Bogárrá",
+"Madárrá",
+"Kővé"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bogárrá"
+},
+{
+"id": "q-e13d607e3f03fe0dbbc4",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Közöny és A pestis című regényeket?",
+"choices": [
+"Marcel Proust",
+"André Gide",
+"Jean-Paul Sartre",
+"Albert Camus"
+],
+"correctIndex": 3,
+"keyedAnswer": "Albert Camus"
+},
+{
+"id": "q-270a26782c5d996e14a8",
+"category": "erettsegi-irodalom",
+"text": "Ki írta az Állatfarmot?",
+"choices": [
+"Aldous Huxley",
+"George Orwell",
+"William Golding",
+"H. G. Wells"
+],
+"correctIndex": 1,
+"keyedAnswer": "George Orwell"
+},
+{
+"id": "q-3744fd38a7e0c86e531a",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Száz év magány című regényt?",
+"choices": [
+"Mario Vargas Llosa",
+"Gabriel García Márquez",
+"Jorge Luis Borges",
+"Isabel Allende"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gabriel García Márquez"
+},
+{
+"id": "q-fe5090841e508d3e7805",
+"category": "erettsegi-irodalom",
+"text": "Melyik kitalált városban játszódik a Száz év magány?",
+"choices": [
+"Comala",
+"Macondo",
+"Santa Teresa",
+"Yoknapatawpha"
+],
+"correctIndex": 1,
+"keyedAnswer": "Macondo"
+},
+{
+"id": "q-2118cbe2726bb5d03060",
+"category": "erettsegi-irodalom",
+"text": "Ki írta a Zabhegyező című regényt?",
+"choices": [
+"Ernest Hemingway",
+"John Steinbeck",
+"J. D. Salinger",
+"Jack Kerouac"
+],
+"correctIndex": 2,
+"keyedAnswer": "J. D. Salinger"
+},
+{
+"id": "q-2f6723d161817be0eb5c",
+"category": "erettsegi-irodalom",
+"text": "Ki írta A varázshegy című regényt?",
+"choices": [
+"Robert Musil",
+"Franz Kafka",
+"Thomas Mann",
+"Hermann Hesse"
+],
+"correctIndex": 2,
+"keyedAnswer": "Thomas Mann"
+},
+{
+"id": "q-7a32a151ff9367b7d88e",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évre teszik hagyományosan a honfoglalást?",
+"choices": [
+"1241",
+"955",
+"895",
+"1000"
+],
+"correctIndex": 2,
+"keyedAnswer": "895"
+},
+{
+"id": "q-68e7ff1149b160e6eb1f",
+"category": "erettsegi-tortenelem",
+"text": "Ki vezette a honfoglaló magyarokat?",
+"choices": [
+"Géza",
+"Álmos",
+"Árpád",
+"István"
+],
+"correctIndex": 2,
+"keyedAnswer": "Árpád"
+},
+{
+"id": "q-3576d64e80b61a3b00bb",
+"category": "erettsegi-tortenelem",
+"text": "Melyik csatában vereség vetett véget a kalandozásoknak nyugaton 955-ben?",
+"choices": [
+"Mohácsi csata",
+"Augsburgi csata",
+"Muhi csata",
+"Pozsonyi csata"
+],
+"correctIndex": 1,
+"keyedAnswer": "Augsburgi csata"
+},
+{
+"id": "q-5c965a720c78dcc8359f",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben koronázták királlyá Szent Istvánt a hagyomány szerint?",
+"choices": [
+"1100",
+"1000",
+"895",
+"1038"
+],
+"correctIndex": 1,
+"keyedAnswer": "1000"
+},
+{
+"id": "q-23176ff1d718af07abfb",
+"category": "erettsegi-tortenelem",
+"text": "Melyik király adta ki az Aranybullát 1222-ben?",
+"choices": [
+"Könyves Kálmán",
+"Szent László",
+"IV. Béla",
+"II. András"
+],
+"correctIndex": 3,
+"keyedAnswer": "II. András"
+},
+{
+"id": "q-b8c607bf5e6a1d46c866",
+"category": "erettsegi-tortenelem",
+"text": "Kit neveznek második honalapítónak?",
+"choices": [
+"Károly Róbert",
+"Szent István",
+"Mátyás király",
+"IV. Béla"
+],
+"correctIndex": 3,
+"keyedAnswer": "IV. Béla"
+},
+{
+"id": "q-006f2f483f3b6e858ab1",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben halt ki az Árpád-ház férfiágon III. András halálával?",
+"choices": [
+"1342",
+"1387",
+"1241",
+"1301"
+],
+"correctIndex": 3,
+"keyedAnswer": "1301"
+},
+{
+"id": "q-2f6ebebb162113b3d4f6",
+"category": "erettsegi-tortenelem",
+"text": "Melyik király vezette be az aranyforintot?",
+"choices": [
+"Mátyás",
+"Károly Róbert",
+"Zsigmond",
+"Nagy Lajos"
+],
+"correctIndex": 1,
+"keyedAnswer": "Károly Róbert"
+},
+{
+"id": "q-5e6506ff9ebfb6d84b1c",
+"category": "erettsegi-tortenelem",
+"text": "Ki vezette a nándorfehérvári diadalt?",
+"choices": [
+"Hunyadi János",
+"Zrínyi Miklós",
+"Mátyás király",
+"Dobó István"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hunyadi János"
+},
+{
+"id": "q-7329017cb0db645d27f2",
+"category": "erettsegi-tortenelem",
+"text": "Mi volt Mátyás király zsoldoshadseregének neve?",
+"choices": [
+"Fekete sereg",
+"Vörös sereg",
+"Kuruc sereg",
+"Vasas sereg"
+],
+"correctIndex": 0,
+"keyedAnswer": "Fekete sereg"
+},
+{
+"id": "q-a85c168c1501012fee4c",
+"category": "erettsegi-tortenelem",
+"text": "Hogyan nevezik Mátyás király híres könyvtárának köteteit?",
+"choices": [
+"Krónikák",
+"Kódexek",
+"Legendák",
+"Corvinák"
+],
+"correctIndex": 3,
+"keyedAnswer": "Corvinák"
+},
+{
+"id": "q-b4aefc50711db0e502fd",
+"category": "erettsegi-tortenelem",
+"text": "Melyik király esett el a mohácsi csatában?",
+"choices": [
+"Mátyás",
+"I. Ulászló",
+"II. Lajos",
+"II. Ulászló"
+],
+"correctIndex": 2,
+"keyedAnswer": "II. Lajos"
+},
+{
+"id": "q-e521b9f254335266fda1",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben foglalták el a törökök Budát?",
+"choices": [
+"1686",
+"1552",
+"1526",
+"1541"
+],
+"correctIndex": 3,
+"keyedAnswer": "1541"
+},
+{
+"id": "q-bc7e36d24adea3ac640a",
+"category": "erettsegi-tortenelem",
+"text": "Ki védte Eger várát 1552-ben?",
+"choices": [
+"Jurisics Miklós",
+"Losonczy István",
+"Dobó István",
+"Zrínyi Miklós"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dobó István"
+},
+{
+"id": "q-70409fa3358fc6d792f8",
+"category": "erettsegi-tortenelem",
+"text": "Melyik vár védelmében esett el Zrínyi Miklós 1566-ban?",
+"choices": [
+"Drégely",
+"Szigetvár",
+"Eger",
+"Kőszeg"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szigetvár"
+},
+{
+"id": "q-5fde511d3e37dd164e1a",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben foglalták vissza Budát a töröktől?",
+"choices": [
+"1686",
+"1711",
+"1699",
+"1541"
+],
+"correctIndex": 0,
+"keyedAnswer": "1686"
+},
+{
+"id": "q-1be4755ebb6daf1e338c",
+"category": "erettsegi-tortenelem",
+"text": "Melyik békekötés zárta le a Rákóczi-szabadságharcot 1711-ben?",
+"choices": [
+"Linzi béke",
+"Szatmári béke",
+"Karlócai béke",
+"Vasvári béke"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szatmári béke"
+},
+{
+"id": "q-3d2c6e1226de7a57e0b5",
+"category": "erettsegi-tortenelem",
+"text": "Melyik uralkodó volt a „kalapos király”?",
+"choices": [
+"III. Károly",
+"I. Ferenc",
+"II. József",
+"Mária Terézia"
+],
+"correctIndex": 2,
+"keyedAnswer": "II. József"
+},
+{
+"id": "q-9fa241a7539ff5dca323",
+"category": "erettsegi-tortenelem",
+"text": "Melyik híd volt az első állandó híd Pest és Buda között?",
+"choices": [
+"Margit híd",
+"Lánchíd",
+"Erzsébet híd",
+"Szabadság híd"
+],
+"correctIndex": 1,
+"keyedAnswer": "Lánchíd"
+},
+{
+"id": "q-8133cd12d8b0cc6ef44d",
+"category": "erettsegi-tortenelem",
+"text": "Melyik lapot szerkesztette Kossuth Lajos 1841-től?",
+"choices": [
+"Életképek",
+"Pesti Hírlap",
+"Pester Lloyd",
+"Nyugat"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pesti Hírlap"
+},
+{
+"id": "q-85327877445e3662f588",
+"category": "erettsegi-tortenelem",
+"text": "Melyik napon végezték ki az aradi vértanúkat?",
+"choices": [
+"1867. június 8.",
+"1849. augusztus 13.",
+"1848. március 15.",
+"1849. október 6."
+],
+"correctIndex": 3,
+"keyedAnswer": "1849. október 6."
+},
+{
+"id": "q-2b12596b316765ebd001",
+"category": "erettsegi-tortenelem",
+"text": "Hol tette le a fegyvert a magyar honvédsereg 1849 augusztusában?",
+"choices": [
+"Komárom",
+"Világos",
+"Temesvár",
+"Arad"
+],
+"correctIndex": 1,
+"keyedAnswer": "Világos"
+},
+{
+"id": "q-5bcdf145673002ee634f",
+"category": "erettsegi-tortenelem",
+"text": "Kit neveztek a „haza bölcsének”?",
+"choices": [
+"Széchenyi István",
+"Kossuth Lajos",
+"Eötvös József",
+"Deák Ferenc"
+],
+"correctIndex": 3,
+"keyedAnswer": "Deák Ferenc"
+},
+{
+"id": "q-139c4de6dd67fc8fed9f",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben egyesült Buda, Pest és Óbuda Budapestté?",
+"choices": [
+"1873",
+"1848",
+"1896",
+"1867"
+],
+"correctIndex": 0,
+"keyedAnswer": "1873"
+},
+{
+"id": "q-9935861819d30893e9f6",
+"category": "erettsegi-tortenelem",
+"text": "Kinek a meggyilkolása robbantotta ki az első világháborút?",
+"choices": [
+"Ferenc Ferdinánd trónörökösnek",
+"Ferenc József császárnak",
+"II. Vilmos császárnak",
+"Erzsébet királynénak"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ferenc Ferdinánd trónörökösnek"
+},
+{
+"id": "q-491854b034293fc86f99",
+"category": "erettsegi-tortenelem",
+"text": "Melyik városban gyilkolták meg Ferenc Ferdinándot 1914-ben?",
+"choices": [
+"Belgrád",
+"Budapest",
+"Bécs",
+"Szarajevó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szarajevó"
+},
+{
+"id": "q-2cd0080f6a7737036aae",
+"category": "erettsegi-tortenelem",
+"text": "Ki volt Magyarország kormányzója 1920 és 1944 között?",
+"choices": [
+"Teleki Pál",
+"Bethlen István",
+"Horthy Miklós",
+"Gömbös Gyula"
+],
+"correctIndex": 2,
+"keyedAnswer": "Horthy Miklós"
+},
+{
+"id": "q-da60720662ba3a4fae17",
+"category": "erettsegi-tortenelem",
+"text": "Melyik napon tört ki az 1956-os forradalom?",
+"choices": [
+"Augusztus 20.",
+"Október 23.",
+"Március 15.",
+"November 4."
+],
+"correctIndex": 1,
+"keyedAnswer": "Október 23."
+},
+{
+"id": "q-70bd91ee7dd2134e7c48",
+"category": "erettsegi-tortenelem",
+"text": "Melyik napon indult a szovjet csapatok támadása 1956-ban, amely leverte a forradalmat?",
+"choices": [
+"Október 23.",
+"November 4.",
+"December 1.",
+"Október 30."
+],
+"correctIndex": 1,
+"keyedAnswer": "November 4."
+},
+{
+"id": "q-65ffb8906c805c141d54",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben kiáltották ki a Magyar Köztársaságot október 23-án?",
+"choices": [
+"1991",
+"1990",
+"1989",
+"1956"
+],
+"correctIndex": 2,
+"keyedAnswer": "1989"
+},
+{
+"id": "q-4ea9cbc6417055becdca",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben érte el Kolumbusz Kristóf Amerikát?",
+"choices": [
+"1492",
+"1517",
+"1522",
+"1453"
+],
+"correctIndex": 0,
+"keyedAnswer": "1492"
+},
+{
+"id": "q-20f0671d0776d7ea6554",
+"category": "erettsegi-tortenelem",
+"text": "Ki függesztette ki 95 tételét 1517-ben, elindítva a reformációt?",
+"choices": [
+"Kálvin János",
+"Husz János",
+"Zwingli Ulrich",
+"Luther Márton"
+],
+"correctIndex": 3,
+"keyedAnswer": "Luther Márton"
+},
+{
+"id": "q-0ddcbb92178ec7418a7d",
+"category": "erettsegi-tortenelem",
+"text": "Melyik eseménnyel kezdődött 1789. július 14-én a francia forradalom?",
+"choices": [
+"XVI. Lajos kivégzése",
+"A Labdaházi eskü",
+"A Bastille ostroma",
+"Napóleon hatalomra jutása"
+],
+"correctIndex": 2,
+"keyedAnswer": "A Bastille ostroma"
+},
+{
+"id": "q-edb1d4b615ce877dd6a3",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben fogadták el az amerikai Függetlenségi Nyilatkozatot?",
+"choices": [
+"1812",
+"1789",
+"1865",
+"1776"
+],
+"correctIndex": 3,
+"keyedAnswer": "1776"
+},
+{
+"id": "q-6348ca5fbf7b40b6b4cc",
+"category": "erettsegi-tortenelem",
+"text": "Melyik csatában szenvedett végső vereséget Napóleon 1815-ben?",
+"choices": [
+"Waterloo",
+"Austerlitz",
+"Borodino",
+"Lipcse"
+],
+"correctIndex": 0,
+"keyedAnswer": "Waterloo"
+},
+{
+"id": "q-acd376a0cdfdf80e97b9",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben tört ki az oroszországi bolsevik forradalom?",
+"choices": [
+"1917",
+"1921",
+"1905",
+"1914"
+],
+"correctIndex": 0,
+"keyedAnswer": "1917"
+},
+{
+"id": "q-40d6aadbcf21c29e617f",
+"category": "erettsegi-tortenelem",
+"text": "Melyik amerikai támaszpont elleni japán támadás vonta be az USA-t a II. világháborúba?",
+"choices": [
+"Guam",
+"Pearl Harbor",
+"Midway",
+"Iwo Jima"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pearl Harbor"
+}
+]
