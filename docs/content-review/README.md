@@ -24,3 +24,7 @@ A [popkulturális átnézés](editorial-patch.json) 194 tételnél a felcserélt
 A [tételes naplóban](answer-evidence-01.json) 92 korábban függő tudáskérdés kapott igazolást: 42 ellenőrizhető levezetést és 50 forrást. Az igazolás az aktuális kérdésszöveghez, a négy választási lehetőséghez és a válaszindexhez kötött. Tizenkét kérdésnél előbb egyértelműsítettük a megfogalmazást; a válaszlehetőségek, a helyes válaszok indexei, az azonosítók és a sorrend változatlanok. Négy jelzett, továbbra is nyitott kérdés nem része a 92-nek.
 
 A 4186 tudáskérdésből a mostani csomag után 2715 válasz igazolása van még nyitva. A 814 pontozás nélküli szavazás nem szerepel ebben a számításban.
+
+## 02. válaszellenőrzési csomag
+
+A [tételes napló](answer-evidence-02.json) 21 fizika tudáskérdés jelenlegi szövegét, négy opcióját és válaszkulcsát igazolja. A kérdésbank ebben a csomagban változatlan. Három fizika- és két irodalomkérdés további ellenőrzést vagy pontosítást igényel; ezek nem szerepelnek a 21-ben. A csomaggal 2694 tudáskérdés marad nyitva.
