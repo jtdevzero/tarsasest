@@ -66,3 +66,21 @@ Minden URL https legyen és olyan oldal, amit ténylegesen megnyitottál.
 - Ne állj meg félúton: a csomag összes tételére legyen sor (verified/corrected/open). Ha egy tételt nem tudsz
   igazolni, inkább `open`, mint gyenge bizonyíték.
 - A végén röviden jelentsd: hány verified / corrected / open, és a validátor kimenetét.
+
+## Kiegészítés (2026-12-04, folytatáshoz)
+- **Mit dolgozz fel:** azokat az ID-kat, amelyek nincsenek a results.jsonl-ben, ÉS azokat, amelyeknek a legutolsó sora `open`, de csak keret/limit/elérhetetlenség miatt (nem tartalmi kétértelműség miatt). A valódi tartalmi okkal nyitott tételekhez ne nyúlj.
+- **Keretkímélés:** a WebSearch-keret kimerülhet. URL-t közvetlenül is megnyithatsz WebFetch-csel, ha az nyilvánvaló (pl. https://en.wikipedia.org/wiki/<Cím>, https://www.britannica.com/...). Ha a WebFetch RATE_LIMIT/5 órás limitet jelez, ne írj `open` sort, egyszerűen állj meg és jelentsd az első feldolgozatlan ID-t.
+- **Magyar cím/név:** a hu.wikipedia gyakran nem érhető el. A magyar forgalmazási címet vagy szereplőnevet igazoló oldal (pl. NFI/filmarchiv, port.hu, mafab, műsorszolgáltató, sajtócikk, wikiwand hu-tükör) kell. Ha a kérdés helyessége a magyar névalakon múlik és ezt nem tudod igazolni, a státusz `open`, nem `verified`.
+- **Disztraktorok:** a `verified` feltétele, hogy a három rossz opció kizárása is a megnyitott oldalakon alapuljon (pl. a szereposztás/szerzőség/lista nem tartalmazza őket). Ha egy disztraktor kizárására nincs bizonyíték és az ésszerűen kétséges lehet, `open`.
+- Segédszkriptet csak a saját /tmp/<csomag>/ könyvtáradba írj.
+
+## Kiegészítés 2 (2026-12-04 este): Wikidata elsőként
+- A WebFetch-keret szűkös, ezért **elsőként a Wikidata-segédet használd** (shellből, keret nélkül, cache-elve):
+  - `python3 -I /home/claude/tarsasest/scripts/wd.py find "Titanic" "James Cameron"` → QID-k (pontos hu/en címke/alias) leírással
+  - `python3 -I /home/claude/tarsasest/scripts/wd.py claims Q44578 P57 P161` → állítások (rendező, szereposztás stb.)
+  - `python3 -I /home/claude/tarsasest/scripts/wd.py links Q1,Q2 Q3,Q4` → közvetlen kapcsolatok
+  - `python3 -I /home/claude/tarsasest/scripts/wd.py sparql "SELECT ..."` → bármilyen lekérdezés (pl. születési dátum P569, főváros P36, előadó P175, szerző P50, gyártó P176, díj P166, népesség P1082 időponttal)
+- Wikidata-bizonyíték rögzítése: `sources` = az érintett elemek URL-je (https://www.wikidata.org/wiki/Qxxx), `evidence[].supports` = az állítás pontosan (pl. „Titanic (Q44578) –director (P57)→ James Cameron (Q42574)”), a `reason`-ben írd: „Wikidata (lekérdezve 2026-12-04)”, és add hozzá: `"method":"wikidata-sparql"`. A disztraktorokat is ellenőrizd: a feloldott elemük ne szerepeljen az adott állításban (pl. nincs a P161 listában).
+- A Wikidata közösségi forrás (Wikipédia-szintű). Vitatott, időfüggő vagy „legnagyobb/első” típusú állításnál kell mellé független forrás (WebFetch), vagy `open`.
+- Magyar címkénél (hu label) jelezd, ha csak a Wikidata hu címkéje igazolja a magyar névalakot; ha a válasz kizárólag ezen múlik és a címke nem egyezik pontosan, `open`.
+- Ami Wikidatában nem található (találós, asszociációs, logóleírás, furcsa tény), arra WebFetch, takarékosan.
