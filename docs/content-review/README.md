@@ -24,3 +24,23 @@ A [popkulturális átnézés](editorial-patch.json) 194 tételnél a felcserélt
 A [tételes naplóban](answer-evidence-01.json) 92 korábban függő tudáskérdés kapott igazolást: 42 ellenőrizhető levezetést és 50 forrást. Az igazolás az aktuális kérdésszöveghez, a négy választási lehetőséghez és a válaszindexhez kötött. Tizenkét kérdésnél előbb egyértelműsítettük a megfogalmazást; a válaszlehetőségek, a helyes válaszok indexei, az azonosítók és a sorrend változatlanok. Négy jelzett, továbbra is nyitott kérdés nem része a 92-nek.
 
 A 4186 tudáskérdésből a mostani csomag után 2715 válasz igazolása van még nyitva. A 814 pontozás nélküli szavazás nem szerepel ebben a számításban.
+
+## 02. válaszellenőrzési csomag
+
+A [tételes napló](answer-evidence-02.json) a 01. csomag után nyitva maradt mind a 2715 tudáskérdést tartalmazza; a szavazások nincsenek benne. A kiinduló darabszámot a feltöltött upstream ledgerből (sha256 egyezik) számoltuk újra: 3012 függő tételből 297 korábban lezárt (130 visszaszámolt, 7 + 8 forrásolt, 60 kicserélt, 92 az 01-ből), és a ledger óta egyetlen már igazolt tétel szövege sem változott.
+
+| | darab |
+|---|---|
+| igazolt (verified) | 2549 |
+| javított (corrected) | 49 |
+| nyitott (open) | 117 |
+| – ebből levezetés (deterministic) | 70 |
+| – ebből forrás (source) | 2528 |
+
+Minden rekord az aktuális kérdésszöveghez, a négy opcióhoz és a kulcshoz kötött (`tarsas/kozos-kviz/answer-evidence-02.test.mjs`). A javítások 49 rekordot érintenek: többségük kétértelmű kérdés pontosítása változatlan kulccsal (pl. az Oscar-gála éve, a Star Wars „első” része), három esetben kulcs- vagy opciócsere (Nemo-film, zászló, Grimm-mese), öt esetben az „Edward Ollókezű” hibás cím javítása „Ollókezű Edward”-ra. Az ID-k, a sorrend és a kategóriák változatlanok; az offline gyorsítótár v78.
+
+**Forrásminőség, őszintén.** A bizonyítékok jelentős része Wikipédia-szintű forrás: angol Wikipédia (ügynöki WebFetch), a magyar Wikipédia helyi mentése (`scripts/wp.py`, dumps.wikimedia.org, letöltve 2026-12-04) és Wikidata-állítás (`scripts/wikidata_evidence.py`, `scripts/wd.py`). Ahol elérhető volt, hivatalos vagy elsődleges forrást használtunk (Britannica, Nobelprize.org, oscars.org, MEK, intézményi oldalak). A Wikidata- és huwiki-rekordok `method` mezője jelöli a módszert, és az eszközökkel újrafuttathatók. A zöld teszt a technikai épséget igazolja, nem a válaszok helyességét.
+
+**Nyitott tételek (117).** Okuk tételenként a napló `missing` mezőjében: valódi kétértelműség (pl. Fábry/Friderikusz a Legyen Ön is milliomos! műsorvezetői között, spanyol–portugál Dél-Amerikában, Merkúr–Vénusz nap/év), hibás feltevés, időfüggő rangsor évszámos forrás nélkül, vagy egyszerűen olyan állítás, amelyet a helyi mentés és a Wikidata nem tartalmaz (logóleírások, angol szójelentések, egyes „furcsa tények”). A teljes válaszellenőrzés tehát **nem** kész: 117 tudáskérdés maradt nyitva.
+
+A munkacsomagok (átfedésmentes ID-listák, tételenkénti eredmény, ügynöki útmutató, validátor) az [`answer-evidence-02-progress/`](answer-evidence-02-progress/) mappában vannak; a `scripts/merge-answer-evidence.py` ezekből állítja elő a naplót és vezeti át a javításokat.
