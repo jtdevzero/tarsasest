@@ -1,0 +1,466 @@
+{
+  "base": "2db9acf03dccbd12e314d549d63ffd21aa362024",
+  "bankGitBlob": "58b58c362df3adca34d391282f482b31c003938b",
+  "upstreamLedgerSha256": "b3786ab2d58495f7af21c83e2fad73bd2dda356e59baf2f7f903ec5fae2ed71a",
+  "counts": {
+    "deterministic": 0,
+    "source": 21
+  },
+  "remainingBefore": 2715,
+  "remainingAfter": 2694,
+  "changes": [],
+  "evidence": [
+    {
+      "id": "q-319aa720cdf98e2c601a",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mit ír le Newton második törvénye?",
+      "choices": [
+        "E = m·c²",
+        "v = s·t",
+        "F = m/a",
+        "F = m·a"
+      ],
+      "correctIndex": 3,
+      "answer": "F = m·a",
+      "reason": "Állandó tömeg esetén az eredő külső erő a tömeg és a gyorsulás szorzata.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/5-summary"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-cf2211c85331e8dc99d4",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mi az Ohm-törvény?",
+      "choices": [
+        "U = R·I",
+        "P = U·I²",
+        "I = Q·t",
+        "U = R/I"
+      ],
+      "correctIndex": 0,
+      "answer": "U = R·I",
+      "reason": "Ohmos elemnél a feszültség az ellenállás és az áram szorzata.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-6edda21c0dc748dccb22",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mi a munka mértékegysége?",
+      "choices": [
+        "Watt",
+        "Newton",
+        "Pascal",
+        "Joule"
+      ],
+      "correctIndex": 3,
+      "answer": "Joule",
+      "reason": "Az SI táblázat a munkát a joule (J) egységhez rendeli.",
+      "sources": [
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-cc53102af787b444683c",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Ki fedezte fel az elektront?",
+      "choices": [
+        "Ernest Rutherford",
+        "Marie Curie",
+        "Niels Bohr",
+        "J. J. Thomson"
+      ],
+      "correctIndex": 3,
+      "answer": "J. J. Thomson",
+      "reason": "A Cavendish Laboratory intézménytörténete J. J. Thomsonhoz köti az elektron 1897-es felfedezését.",
+      "sources": [
+        "https://www.phy.cam.ac.uk/about/our-history/"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-b2015b22e2fdc2746938",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Melyik törvény mondja ki, hogy a folyadékba merülő testre a kiszorított folyadék súlyával egyenlő felhajtóerő hat?",
+      "choices": [
+        "Newton III. törvénye",
+        "Hooke törvénye",
+        "Arkhimédész törvénye",
+        "Pascal törvénye"
+      ],
+      "correctIndex": 2,
+      "answer": "Arkhimédész törvénye",
+      "reason": "Arkhimédész elve a felhajtóerőt a kiszorított folyadék súlyával azonosítja.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-2228e4824f6a05f6d97a",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mit mond ki Newton I. törvénye?",
+      "choices": [
+        "Az erő és gyorsulás arányosságát",
+        "A hatás-ellenhatás törvényét",
+        "Az energia megmaradását",
+        "A tehetetlenség törvényét"
+      ],
+      "correctIndex": 3,
+      "answer": "A tehetetlenség törvényét",
+      "reason": "A fejezet Newton első törvényét a tehetetlenség törvényének nevezi.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/5-summary"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-ee7a38d22bf466b68823",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mit mond ki Newton III. törvénye?",
+      "choices": [
+        "Az energia nem vész el",
+        "F = m·a",
+        "Minden hatásnak van vele egyenlő nagyságú, ellentétes ellenhatása",
+        "A testek megtartják mozgásállapotukat"
+      ],
+      "correctIndex": 2,
+      "answer": "Minden hatásnak van vele egyenlő nagyságú, ellentétes ellenhatása",
+      "reason": "A harmadik törvény erőpárja azonos nagyságú, ellentétes irányú, és két különböző testre hat.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/5-summary"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-0e886b67b3866c49c0ad",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mekkora a hang terjedési sebessége levegőben szobahőmérsékleten megközelítőleg?",
+      "choices": [
+        "300 000 km/s",
+        "3400 m/s",
+        "34 m/s",
+        "340 m/s"
+      ],
+      "correctIndex": 3,
+      "answer": "340 m/s",
+      "reason": "20 °C-on 343 m/s, amelyhez a megadott négy érték közül a 340 m/s közelít.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-c5ed77c98a3e01b20a95",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Melyik híres képlet fejezi ki a tömeg és az energia egyenértékűségét?",
+      "choices": [
+        "F = m·a",
+        "p = m·v",
+        "U = R·I",
+        "E = m·c²"
+      ],
+      "correctIndex": 3,
+      "answer": "E = m·c²",
+      "reason": "Az egyenlet a nyugalmi tömeghez tartozó nyugalmi energiát adja.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-29c769a85b660753d1c5",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mi a frekvencia mértékegysége?",
+      "choices": [
+        "Watt",
+        "Coulomb",
+        "Tesla",
+        "Hertz"
+      ],
+      "correctIndex": 3,
+      "answer": "Hertz",
+      "reason": "A periodikus jelenségek frekvenciájának nevesített SI-egysége a hertz (Hz).",
+      "sources": [
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-97d9eafff75ea9297d88",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mi az elektromos töltés mértékegysége?",
+      "choices": [
+        "Amper",
+        "Farad",
+        "Volt",
+        "Coulomb"
+      ],
+      "correctIndex": 3,
+      "answer": "Coulomb",
+      "reason": "Az elektromos töltés SI-egysége a coulomb (C).",
+      "sources": [
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-dc0abf9f22673751850c",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Hány Celsius-fok az abszolút nulla fok?",
+      "choices": [
+        "−459,67 °C",
+        "−100 °C",
+        "0 °C",
+        "−273,15 °C"
+      ],
+      "correctIndex": 3,
+      "answer": "−273,15 °C",
+      "reason": "A Celsius-skála kezdőpontja 273,15 K; ezért 0 K = −273,15 °C.",
+      "sources": [
+        "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-df60bda0fca5c338326a",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mi a neve annak a jelenségnek, amikor a közeledő mentőautó szirénája magasabbnak hallatszik?",
+      "choices": [
+        "Interferencia",
+        "Doppler-effektus",
+        "Rezonancia",
+        "Diffrakció"
+      ],
+      "correctIndex": 1,
+      "answer": "Doppler-effektus",
+      "reason": "A közeledő hangforrás a megfigyelő számára magasabb frekvencián hallatszik.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-9896d172bc7339457e76",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Milyen töltésű az elektron?",
+      "choices": [
+        "Pozitív",
+        "Negatív",
+        "Változó",
+        "Semleges"
+      ],
+      "correctIndex": 1,
+      "answer": "Negatív",
+      "reason": "Az elektron elemi elektromos töltésének előjele negatív.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-872ddb7b81f4015a28e9",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mi a lendület képlete?",
+      "choices": [
+        "p = m·a",
+        "p = m/v",
+        "p = m·v",
+        "p = F·t²"
+      ],
+      "correctIndex": 2,
+      "answer": "p = m·v",
+      "reason": "Klasszikus mechanikában a lendület vektora a tömeg és a sebességvektor szorzata.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-e0679315043f303f4524",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mi a mozgási energia képlete?",
+      "choices": [
+        "m·g·h",
+        "m·v",
+        "½·m·v²",
+        "F·s²"
+      ],
+      "correctIndex": 2,
+      "answer": "½·m·v²",
+      "reason": "Nem relativisztikus mozgásban a mozgási energia a tömeg és a sebességnégyzet szorzatának fele.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/7-key-equations"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-b5fff79ffdbadd631653",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Milyen színekre bontja a prizma a fehér fényt?",
+      "choices": [
+        "Csak vörösre és kékre",
+        "Csak zöldre",
+        "A szivárvány színeire",
+        "Feketére és fehérre"
+      ],
+      "correctIndex": 2,
+      "answer": "A szivárvány színeire",
+      "reason": "A diszperzióval a fehér fény látható színképe szétválik.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-dbed947db9d59472bcee",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Melyik színnek a legnagyobb a hullámhossza a látható fényben?",
+      "choices": [
+        "Zöld",
+        "Ibolya",
+        "Vörös",
+        "Kék"
+      ],
+      "correctIndex": 2,
+      "answer": "Vörös",
+      "reason": "A látható spektrum ábráján a vörös esik a nagyobb hullámhosszú végre.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-a8f3dfa52b37a8e34ebb",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mit alakít át az elektromos motor?",
+      "choices": [
+        "Mechanikai energiát elektromossá",
+        "Fényt elektromossá",
+        "Elektromos energiát mechanikai energiává",
+        "Hőt fénnyé"
+      ],
+      "correctIndex": 2,
+      "answer": "Elektromos energiát mechanikai energiává",
+      "reason": "Az elektromos motor bemenete elektromos, hasznos kimenete mechanikai energia.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/13-6-electric-generators-and-back-emf"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-57f4207a33a4a422b445",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Mit alakít át a generátor?",
+      "choices": [
+        "Elektromos energiát hővé",
+        "Hangot fénnyé",
+        "Fényt hővé",
+        "Mechanikai energiát elektromos energiává"
+      ],
+      "correctIndex": 3,
+      "answer": "Mechanikai energiát elektromos energiává",
+      "reason": "A generátor mechanikai bemenetből elektromos energiát állít elő.",
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-2/pages/13-6-electric-generators-and-back-emf"
+      ],
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-12b5f5dbe71fd39526ad",
+      "kind": "source",
+      "category": "erettsegi-fizika",
+      "text": "Melyik halmazállapot-változás neve a szilárdból közvetlenül gázzá alakulás?",
+      "choices": [
+        "Lecsapódás",
+        "Párolgás",
+        "Olvadás",
+        "Szublimáció"
+      ],
+      "correctIndex": 3,
+      "answer": "Szublimáció",
+      "reason": "Szublimációkor a szilárd anyag a folyadékfázist kihagyva gázfázisba kerül.",
+      "sources": [
+        "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+      ],
+      "checkedOn": "2026-12-04"
+    }
+  ],
+  "notCounted": {
+    "proposedStems": [
+      {
+        "id": "q-140b2d37e174808c11ed",
+        "before": "Mi Kertész Imre legismertebb regénye?",
+        "after": "Melyik Kertész Imre-regény jelent meg 1975-ben?",
+        "correctIndex": 3,
+        "answer": "Sorstalanság",
+        "source": "https://www.kerteszintezet.hu/sorstalansag-1",
+        "reason": "A Nobel-díj oldalán közölt magyar életrajz név szerint és évszámmal igazolja az első megjelenést.",
+        "choices": [
+          "Emlékiratok könyve",
+          "A látogató",
+          "Harmonia caelestis",
+          "Sorstalanság"
+        ],
+        "checkedOn": "2026-12-04"
+      },
+      {
+        "id": "q-cb7b1365bf9ce6ced21c",
+        "before": "Ki fordította le magyarra Dante Isteni színjátékát?",
+        "after": "Ki készítette Dante Isteni színjátékának 1913 és 1922 között kiadott magyar fordítását?",
+        "correctIndex": 2,
+        "answer": "Babits Mihály",
+        "source": "https://oszk.hu/kiallitasok/kep-es-gondolat",
+        "reason": "Az OSZK Babits fordításának megjelenési éveiként 1913-at, 1920-at és 1922-t közli, és más fordításokat is megnevez.",
+        "choices": [
+          "Kosztolányi Dezső",
+          "Arany János",
+          "Babits Mihály",
+          "Weöres Sándor"
+        ],
+        "checkedOn": "2026-12-04"
+      }
+    ],
+    "physics": [
+      {
+        "id": "q-61512eccda0a1a6eb41d",
+        "text": "Mekkora a nehézségi gyorsulás a Föld felszínén megközelítőleg?",
+        "reason": "A felszíni érték helyfüggő; keress hivatalos referenciát a közelítéshez."
+      },
+      {
+        "id": "q-c13e21c0febd9cf8fdce",
+        "text": "Ki alkotta meg az atom „bolygómodelljét” az aranyfüst-kísérlet alapján?",
+        "reason": "A történeti modell megnevezése nem elég pontos; különítsd el Rutherford magmodelljét és Bohr pályamodelljét."
+      },
+      {
+        "id": "q-17aa059e5930978459c8",
+        "text": "Mi a teljesítmény képlete?",
+        "reason": "A W/t az átlagteljesítmény; pontosítsd a kérdésszöveget."
+      }
+    ]
+  }
+}
