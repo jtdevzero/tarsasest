@@ -1,0 +1,1830 @@
+{
+  "base": "e7cd45bc8751db7f3e6b13fbefa4168e66066d62",
+  "bankGitBlob": "d87a7c832678d361a1f717b0ee3f3d746ae10d41",
+  "counts": {
+    "deterministic": 0,
+    "source": 73
+  },
+  "remainingBefore": 2682,
+  "remainingAfter": 2609,
+  "sourceMethod": {
+    "document": "UN DESA Statistics Division, Demographic Yearbook 2025, Table 8",
+    "tableSha256": "c8655f7e02ccdd7cedf5ea90089418cc27983251fac9899c415cef615de081c9",
+    "notes": "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/Notes08_2025.pdf",
+    "rule": "A nemzeti jelentésben fővárosként jelölt nagybetűs sor, a hozzá tartozó országszakasszal együtt. Minden rekordnál az adott PDF-oldal szerepel."
+  },
+  "changes": [],
+  "evidence": [
+    {
+      "id": "q-11f751af135cef9138c8",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik város Magyarország fővárosa?",
+      "choices": [
+        "Pécs",
+        "Debrecen",
+        "Szeged",
+        "Budapest"
+      ],
+      "correctIndex": 3,
+      "answer": "Budapest",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=64"
+      ],
+      "sourceRow": {
+        "pdfPage": 64,
+        "countryHeading": "Hungary - Hongrie75",
+        "capital": "BUDAPEST"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-2f781472a0985330de80",
+      "kind": "source",
+      "category": "Világjáró",
+      "text": "Melyik ország fővárosa Berlin?",
+      "choices": [
+        "Svédország",
+        "Németország",
+        "Ausztria",
+        "Olaszország"
+      ],
+      "correctIndex": 1,
+      "answer": "Németország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=63"
+      ],
+      "sourceRow": {
+        "pdfPage": 63,
+        "countryHeading": "Germany - Allemagne3",
+        "capital": "BERLIN"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-f32babd1b6626e95a8e0",
+      "kind": "source",
+      "category": "Világjáró",
+      "text": "Melyik ország fővárosa Párizs?",
+      "choices": [
+        "Spanyolország",
+        "Portugália",
+        "Belgium",
+        "Franciaország"
+      ],
+      "correctIndex": 3,
+      "answer": "Franciaország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+      ],
+      "sourceRow": {
+        "pdfPage": 62,
+        "countryHeading": "France",
+        "capital": "PARIS"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-89af79c86877c0afb31b",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Madrid?",
+      "choices": [
+        "Görögország",
+        "Spanyolország",
+        "Portugália",
+        "Olaszország"
+      ],
+      "correctIndex": 1,
+      "answer": "Spanyolország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=71"
+      ],
+      "sourceRow": {
+        "pdfPage": 71,
+        "countryHeading": "Spain - Espagne80",
+        "capital": "MADRID"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-620b8371986bce30dcfb",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Lisszabon?",
+      "choices": [
+        "Portugália",
+        "Spanyolország",
+        "Franciaország",
+        "Belgium"
+      ],
+      "correctIndex": 0,
+      "answer": "Portugália",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=67"
+      ],
+      "sourceRow": {
+        "pdfPage": 67,
+        "countryHeading": "Portugal",
+        "capital": "LISBOA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-2e042d9c8a8b0d05c5a9",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Oslo?",
+      "choices": [
+        "Svédország",
+        "Finnország",
+        "Dánia",
+        "Norvégia"
+      ],
+      "correctIndex": 3,
+      "answer": "Norvégia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=66"
+      ],
+      "sourceRow": {
+        "pdfPage": 66,
+        "countryHeading": "Norway - Norvège",
+        "capital": "OSLO"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-cda97b4f167ffce3c557",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Helsinki?",
+      "choices": [
+        "Észtország",
+        "Izland",
+        "Finnország",
+        "Norvégia"
+      ],
+      "correctIndex": 2,
+      "answer": "Finnország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+      ],
+      "sourceRow": {
+        "pdfPage": 62,
+        "countryHeading": "Finland - Finlande69",
+        "capital": "HELSINKI"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-f40573c7d2ad1e5aba65",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Stockholm?",
+      "choices": [
+        "Svájc",
+        "Svédország",
+        "Dánia",
+        "Hollandia"
+      ],
+      "correctIndex": 1,
+      "answer": "Svédország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=72"
+      ],
+      "sourceRow": {
+        "pdfPage": 72,
+        "countryHeading": "Sweden - Suède",
+        "capital": "STOCKHOLM"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-336dd1049d30f535fd19",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Dublin?",
+      "choices": [
+        "Írország",
+        "Skócia",
+        "Wales",
+        "Izland"
+      ],
+      "correctIndex": 0,
+      "answer": "Írország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=64"
+      ],
+      "sourceRow": {
+        "pdfPage": 64,
+        "countryHeading": "Ireland - Irlande",
+        "capital": "DUBLIN"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-d4cfc0a7c86789113610",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Varsó?",
+      "choices": [
+        "Csehország",
+        "Szlovákia",
+        "Ukrajna",
+        "Lengyelország"
+      ],
+      "correctIndex": 3,
+      "answer": "Lengyelország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=67"
+      ],
+      "sourceRow": {
+        "pdfPage": 67,
+        "countryHeading": "Poland - Pologne78",
+        "capital": "WARSZAWA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-b85d693d6fdaf171233d",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Prága?",
+      "choices": [
+        "Ausztria",
+        "Lengyelország",
+        "Csehország",
+        "Szlovákia"
+      ],
+      "correctIndex": 2,
+      "answer": "Csehország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+      ],
+      "sourceRow": {
+        "pdfPage": 61,
+        "countryHeading": "Czechia - Tchéquie",
+        "capital": "PRAHA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-940f5547de501c4fcbf1",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Pozsony?",
+      "choices": [
+        "Szerbia",
+        "Szlovákia",
+        "Szlovénia",
+        "Horvátország"
+      ],
+      "correctIndex": 1,
+      "answer": "Szlovákia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=70"
+      ],
+      "sourceRow": {
+        "pdfPage": 70,
+        "countryHeading": "Slovakia - Slovaquie",
+        "capital": "BRATISLAVA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-be618e1f1a1187a89c93",
+      "kind": "source",
+      "category": "Földrajz",
+      "text": "Melyik ország fővárosa Ljubljana?",
+      "choices": [
+        "Szlovénia",
+        "Szlovákia",
+        "Horvátország",
+        "Ausztria"
+      ],
+      "correctIndex": 0,
+      "answer": "Szlovénia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=70"
+      ],
+      "sourceRow": {
+        "pdfPage": 70,
+        "countryHeading": "Slovenia - Slovénie",
+        "capital": "LJUBLJANA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-2ea6d8453981c35ecf35",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Mi Ausztrália fővárosa?",
+      "choices": [
+        "Sydney",
+        "Perth",
+        "Melbourne",
+        "Canberra"
+      ],
+      "correctIndex": 3,
+      "answer": "Canberra",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=73"
+      ],
+      "sourceRow": {
+        "pdfPage": 73,
+        "countryHeading": "Australia - Australie85",
+        "capital": "CANBERRA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-ce4d6865c5e18b239eb8",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Ottawa?",
+      "choices": [
+        "Új-Zéland",
+        "Ausztrália",
+        "Kanada",
+        "Svájc"
+      ],
+      "correctIndex": 2,
+      "answer": "Kanada",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=9"
+      ],
+      "sourceRow": {
+        "pdfPage": 9,
+        "countryHeading": "Canada21",
+        "capital": "OTTAWA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-bd47e356035debdbbb2c",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Buenos Aires?",
+      "choices": [
+        "Chile",
+        "Peru",
+        "Uruguay",
+        "Argentína"
+      ],
+      "correctIndex": 3,
+      "answer": "Argentína",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=19"
+      ],
+      "sourceRow": {
+        "pdfPage": 19,
+        "countryHeading": "Argentina - Argentine26",
+        "capital": "BUENOS AIRES"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-882df35946d7e014cf29",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Nairobi?",
+      "choices": [
+        "Kenya",
+        "Uganda",
+        "Etiópia",
+        "Tanzánia"
+      ],
+      "correctIndex": 0,
+      "answer": "Kenya",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=4"
+      ],
+      "sourceRow": {
+        "pdfPage": 4,
+        "countryHeading": "Kenya",
+        "capital": "NAIROBI"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-12d4a29422b44747541c",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Kairó?",
+      "choices": [
+        "Szudán",
+        "Líbia",
+        "Egyiptom",
+        "Marokkó"
+      ],
+      "correctIndex": 2,
+      "answer": "Egyiptom",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=3"
+      ],
+      "sourceRow": {
+        "pdfPage": 3,
+        "countryHeading": "Egypt - Égypte",
+        "capital": "CAIRO"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-7608a4fd32dbdd64db80",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Bangkok?",
+      "choices": [
+        "Kambodzsa",
+        "Thaiföld",
+        "Vietnam",
+        "Laosz"
+      ],
+      "correctIndex": 1,
+      "answer": "Thaiföld",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=57"
+      ],
+      "sourceRow": {
+        "pdfPage": 57,
+        "countryHeading": "Thailand - Thaïlande4",
+        "capital": "BANGKOK"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-3106f54c60b281f97c48",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Hanoi?",
+      "choices": [
+        "Vietnam",
+        "Thaiföld",
+        "Mianmar",
+        "Kambodzsa"
+      ],
+      "correctIndex": 0,
+      "answer": "Vietnam",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=60"
+      ],
+      "sourceRow": {
+        "pdfPage": 60,
+        "countryHeading": "Viet Nam63",
+        "capital": "HA NOI"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-622db61de91ee2009358",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Ulánbátor?",
+      "choices": [
+        "Mongólia",
+        "Kirgizisztán",
+        "Üzbegisztán",
+        "Kazahsztán"
+      ],
+      "correctIndex": 0,
+      "answer": "Mongólia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=50"
+      ],
+      "sourceRow": {
+        "pdfPage": 50,
+        "countryHeading": "Mongolia - Mongolie",
+        "capital": "ULAANBAATAR"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-c136e93574974b5c287b",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Reykjavík?",
+      "choices": [
+        "Svédország",
+        "Norvégia",
+        "Finnország",
+        "Izland"
+      ],
+      "correctIndex": 3,
+      "answer": "Izland",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=64"
+      ],
+      "sourceRow": {
+        "pdfPage": 64,
+        "countryHeading": "Iceland - Islande",
+        "capital": "REYKJAVIK"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-e0216c12e462bcd2cf25",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Wellington?",
+      "choices": [
+        "Új-Zéland",
+        "Fidzsi-szigetek",
+        "Papua Új-Guinea",
+        "Ausztrália"
+      ],
+      "correctIndex": 0,
+      "answer": "Új-Zéland",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=74"
+      ],
+      "sourceRow": {
+        "pdfPage": 74,
+        "countryHeading": "New Zealand - Nouvelle-Zélande87",
+        "capital": "WELLINGTON"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-853666872eee1788b61c",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Lima?",
+      "choices": [
+        "Ecuador",
+        "Peru",
+        "Chile",
+        "Bolívia"
+      ],
+      "correctIndex": 1,
+      "answer": "Peru",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=28"
+      ],
+      "sourceRow": {
+        "pdfPage": 28,
+        "countryHeading": "Peru - Pérou",
+        "capital": "LIMA32"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-555c37c837a2f11f69ec",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Quito?",
+      "choices": [
+        "Venezuela",
+        "Kolumbia",
+        "Ecuador",
+        "Peru"
+      ],
+      "correctIndex": 2,
+      "answer": "Ecuador",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=27"
+      ],
+      "sourceRow": {
+        "pdfPage": 27,
+        "countryHeading": "Ecuador - Équateur",
+        "capital": "QUITO"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-6ee8e0952389f93afe5f",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Caracas?",
+      "choices": [
+        "Brazília",
+        "Argentína",
+        "Venezuela",
+        "Kolumbia"
+      ],
+      "correctIndex": 2,
+      "answer": "Venezuela",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=28"
+      ],
+      "sourceRow": {
+        "pdfPage": 28,
+        "countryHeading": "Venezuela (Bolivarian Republic of) - Venezuela (République bolivarienne du)",
+        "capital": "CARACAS"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-572ce65c5fb74d4764e8",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Montevideo?",
+      "choices": [
+        "Uruguay",
+        "Argentína",
+        "Paraguay",
+        "Chile"
+      ],
+      "correctIndex": 0,
+      "answer": "Uruguay",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=28"
+      ],
+      "sourceRow": {
+        "pdfPage": 28,
+        "countryHeading": "Uruguay33",
+        "capital": "MONTEVIDEO"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-ed02d45a9c3eaef9a9d1",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Asunción?",
+      "choices": [
+        "Uruguay",
+        "Bolívia",
+        "Paraguay",
+        "Ecuador"
+      ],
+      "correctIndex": 2,
+      "answer": "Paraguay",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=28"
+      ],
+      "sourceRow": {
+        "pdfPage": 28,
+        "countryHeading": "Paraguay",
+        "capital": "ASUNCIÓN"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-1daeeffa670290f907f1",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Havanna?",
+      "choices": [
+        "Dominikai Köztársaság",
+        "Kuba",
+        "Haiti",
+        "Jamaica"
+      ],
+      "correctIndex": 1,
+      "answer": "Kuba",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=10"
+      ],
+      "sourceRow": {
+        "pdfPage": 10,
+        "countryHeading": "Cuba",
+        "capital": "LA HABANA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-7081303dab4890d8deaf",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Zágráb?",
+      "choices": [
+        "Szlovénia",
+        "Horvátország",
+        "Szerbia",
+        "Montenegró"
+      ],
+      "correctIndex": 1,
+      "answer": "Horvátország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+      ],
+      "sourceRow": {
+        "pdfPage": 61,
+        "countryHeading": "Croatia - Croatie",
+        "capital": "ZAGREB"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-307c3c5c739cc1bbd7e4",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Koppenhága?",
+      "choices": [
+        "Dánia",
+        "Svédország",
+        "Norvégia",
+        "Finnország"
+      ],
+      "correctIndex": 0,
+      "answer": "Dánia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+      ],
+      "sourceRow": {
+        "pdfPage": 62,
+        "countryHeading": "Denmark - Danemark65",
+        "capital": "KOBENHAVN"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-a367594b137c95d8e409",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Tallinn?",
+      "choices": [
+        "Litvánia",
+        "Észtország",
+        "Finnország",
+        "Lettország"
+      ],
+      "correctIndex": 1,
+      "answer": "Észtország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=62"
+      ],
+      "sourceRow": {
+        "pdfPage": 62,
+        "countryHeading": "Estonia - Estonie",
+        "capital": "TALLINN"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-26183808a237e3d21f2d",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Riga?",
+      "choices": [
+        "Lengyelország",
+        "Észtország",
+        "Litvánia",
+        "Lettország"
+      ],
+      "correctIndex": 3,
+      "answer": "Lettország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=65"
+      ],
+      "sourceRow": {
+        "pdfPage": 65,
+        "countryHeading": "Latvia - Lettonie75",
+        "capital": "RIGA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-a56135bba4a6fb41bd49",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Vilnius?",
+      "choices": [
+        "Fehéroroszország",
+        "Lettország",
+        "Litvánia",
+        "Lengyelország"
+      ],
+      "correctIndex": 2,
+      "answer": "Litvánia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=65"
+      ],
+      "sourceRow": {
+        "pdfPage": 65,
+        "countryHeading": "Lithuania - Lituanie75",
+        "capital": "VILNIUS"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-0fe6954fd416e36c59bf",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Minszk?",
+      "choices": [
+        "Fehéroroszország",
+        "Litvánia",
+        "Ukrajna",
+        "Moldova"
+      ],
+      "correctIndex": 0,
+      "answer": "Fehéroroszország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+      ],
+      "sourceRow": {
+        "pdfPage": 61,
+        "countryHeading": "Belarus - Bélarus",
+        "capital": "MINSK"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-26567abeb51bdc79df6a",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Kijev?",
+      "choices": [
+        "Ukrajna",
+        "Moldova",
+        "Oroszország",
+        "Fehéroroszország"
+      ],
+      "correctIndex": 0,
+      "answer": "Ukrajna",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=72"
+      ],
+      "sourceRow": {
+        "pdfPage": 72,
+        "countryHeading": "Ukraine",
+        "capital": "KYIV"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-d8bee33e43172d631284",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Bukarest?",
+      "choices": [
+        "Szerbia",
+        "Moldova",
+        "Bulgária",
+        "Románia"
+      ],
+      "correctIndex": 3,
+      "answer": "Románia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=67"
+      ],
+      "sourceRow": {
+        "pdfPage": 67,
+        "countryHeading": "Romania - Roumanie",
+        "capital": "BUCURESTI"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-a08961d20e7afbf1d246",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Szófia?",
+      "choices": [
+        "Görögország",
+        "Szerbia",
+        "Románia",
+        "Bulgária"
+      ],
+      "correctIndex": 3,
+      "answer": "Bulgária",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+      ],
+      "sourceRow": {
+        "pdfPage": 61,
+        "countryHeading": "Bulgaria - Bulgarie",
+        "capital": "SOFIA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-463b22062a7daf659887",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Athén?",
+      "choices": [
+        "Ciprus",
+        "Albánia",
+        "Törökország",
+        "Görögország"
+      ],
+      "correctIndex": 3,
+      "answer": "Görögország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=64"
+      ],
+      "sourceRow": {
+        "pdfPage": 64,
+        "countryHeading": "Greece - Grèce",
+        "capital": "ATHINAI"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-5afd3e8cf1a4f0b27c05",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Róma?",
+      "choices": [
+        "Spanyolország",
+        "Horvátország",
+        "Olaszország",
+        "Görögország"
+      ],
+      "correctIndex": 2,
+      "answer": "Olaszország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=65"
+      ],
+      "sourceRow": {
+        "pdfPage": 65,
+        "countryHeading": "Italy - Italie76",
+        "capital": "ROMA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-a1c38fea57bad6cdc58c",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Brüsszel?",
+      "choices": [
+        "Hollandia",
+        "Franciaország",
+        "Belgium",
+        "Luxemburg"
+      ],
+      "correctIndex": 2,
+      "answer": "Belgium",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+      ],
+      "sourceRow": {
+        "pdfPage": 61,
+        "countryHeading": "Belgium - Belgique",
+        "capital": "BRUXELLES (BRUSSEL)"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-8cfad2f16fa990350b92",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Amszterdam?",
+      "choices": [
+        "Németország",
+        "Hollandia",
+        "Dánia",
+        "Belgium"
+      ],
+      "correctIndex": 1,
+      "answer": "Hollandia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=66"
+      ],
+      "sourceRow": {
+        "pdfPage": 66,
+        "countryHeading": "Netherlands (Kingdom of the) - Pays-Bas (Royaume des)",
+        "capital": "AMSTERDAM"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-4abc77cd9a5bed858775",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa London?",
+      "choices": [
+        "Írország",
+        "Egyesült Királyság",
+        "Skócia",
+        "Ausztrália"
+      ],
+      "correctIndex": 1,
+      "answer": "Egyesült Királyság",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=73"
+      ],
+      "sourceRow": {
+        "pdfPage": 73,
+        "countryHeading": "United Kingdom of Great Britain and Northern Ireland",
+        "capital": "LONDON"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-ed1d1570c46cb4391767",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Bécs?",
+      "choices": [
+        "Svájc",
+        "Csehország",
+        "Szlovákia",
+        "Ausztria"
+      ],
+      "correctIndex": 3,
+      "answer": "Ausztria",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=61"
+      ],
+      "sourceRow": {
+        "pdfPage": 61,
+        "countryHeading": "Austria - Autriche",
+        "capital": "WIEN"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-5ca6a013d3d34c54dbf2",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Ankara?",
+      "choices": [
+        "Irán",
+        "Szíria",
+        "Irak",
+        "Törökország"
+      ],
+      "correctIndex": 3,
+      "answer": "Törökország",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=59"
+      ],
+      "sourceRow": {
+        "pdfPage": 59,
+        "countryHeading": "Türkiye62",
+        "capital": "ANKARA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-282c94740e70e009375d",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Teherán?",
+      "choices": [
+        "Irán",
+        "Irak",
+        "Pakisztán",
+        "Afganisztán"
+      ],
+      "correctIndex": 0,
+      "answer": "Irán",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=41"
+      ],
+      "sourceRow": {
+        "pdfPage": 41,
+        "countryHeading": "Iran (Islamic Republic of) - Iran (République islamique d')",
+        "capital": "TEHRAN"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-6a874bb11772e2e28a90",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Bagdad?",
+      "choices": [
+        "Jordánia",
+        "Szíria",
+        "Irak",
+        "Irán"
+      ],
+      "correctIndex": 2,
+      "answer": "Irak",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=42"
+      ],
+      "sourceRow": {
+        "pdfPage": 42,
+        "countryHeading": "Iraq",
+        "capital": "BAGHDAD42"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-6bd0913e77aba4659684",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Damaszkusz?",
+      "choices": [
+        "Irak",
+        "Jordánia",
+        "Libanon",
+        "Szíria"
+      ],
+      "correctIndex": 3,
+      "answer": "Szíria",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=57"
+      ],
+      "sourceRow": {
+        "pdfPage": 57,
+        "countryHeading": "Syrian Arab Republic - République arabe syrienne",
+        "capital": "DAMASCUS"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-6bb6d0425e9721f4226a",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Bejrút?",
+      "choices": [
+        "Jordánia",
+        "Izrael",
+        "Szíria",
+        "Libanon"
+      ],
+      "correctIndex": 3,
+      "answer": "Libanon",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=48"
+      ],
+      "sourceRow": {
+        "pdfPage": 48,
+        "countryHeading": "Lebanon - Liban49",
+        "capital": "BEIRUT"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-c38c0a8704f108136a13",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Ammán?",
+      "choices": [
+        "Libanon",
+        "Jordánia",
+        "Irak",
+        "Izrael"
+      ],
+      "correctIndex": 1,
+      "answer": "Jordánia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=47"
+      ],
+      "sourceRow": {
+        "pdfPage": 47,
+        "countryHeading": "Jordan - Jordanie",
+        "capital": "AMMAN"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-e52e795b5540098316ab",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Rijád?",
+      "choices": [
+        "Kuvait",
+        "Egyesült Arab Emírségek",
+        "Szaúd-Arábia",
+        "Katar"
+      ],
+      "correctIndex": 2,
+      "answer": "Szaúd-Arábia",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=57"
+      ],
+      "sourceRow": {
+        "pdfPage": 57,
+        "countryHeading": "Saudi Arabia - Arabie saoudite",
+        "capital": "RIYADH"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-500d9f804273145c51b6",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Doha?",
+      "choices": [
+        "Omán",
+        "Katar",
+        "Bahrein",
+        "Kuvait"
+      ],
+      "correctIndex": 1,
+      "answer": "Katar",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=56"
+      ],
+      "sourceRow": {
+        "pdfPage": 56,
+        "countryHeading": "Qatar",
+        "capital": "DOHA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-0a8e6a687e686ded8de2",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Kabul?",
+      "choices": [
+        "Tádzsikisztán",
+        "Irán",
+        "Pakisztán",
+        "Afganisztán"
+      ],
+      "correctIndex": 3,
+      "answer": "Afganisztán",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=29"
+      ],
+      "sourceRow": {
+        "pdfPage": 29,
+        "countryHeading": "Afghanistan",
+        "capital": "KABUL CENTER"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-6519fee197ebb39f4a7e",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Iszlámábád?",
+      "choices": [
+        "Pakisztán",
+        "India",
+        "Banglades",
+        "Afganisztán"
+      ],
+      "correctIndex": 0,
+      "answer": "Pakisztán",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=51"
+      ],
+      "sourceRow": {
+        "pdfPage": 51,
+        "countryHeading": "Pakistan",
+        "capital": "ISLAMABAD"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-4cfc3c1a0deda7fdca60",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Katmandu?",
+      "choices": [
+        "Banglades",
+        "Bhután",
+        "Nepál",
+        "India"
+      ],
+      "correctIndex": 2,
+      "answer": "Nepál",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=50"
+      ],
+      "sourceRow": {
+        "pdfPage": 50,
+        "countryHeading": "Nepal - Népal",
+        "capital": "KATHMANDU53"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-9e9c90889933dd6287c5",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Thimphu?",
+      "choices": [
+        "Bhután",
+        "Mianmar",
+        "Srí Lanka",
+        "Nepál"
+      ],
+      "correctIndex": 0,
+      "answer": "Bhután",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=30"
+      ],
+      "sourceRow": {
+        "pdfPage": 30,
+        "countryHeading": "Bhutan - Bhoutan",
+        "capital": "THIMPHU"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-7a3784a8a49054b9c82f",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Malé?",
+      "choices": [
+        "Srí Lanka",
+        "Mauritius",
+        "Seychelle-szigetek",
+        "Maldív-szigetek"
+      ],
+      "correctIndex": 3,
+      "answer": "Maldív-szigetek",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=49"
+      ],
+      "sourceRow": {
+        "pdfPage": 49,
+        "countryHeading": "Maldives51",
+        "capital": "MALÉ"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-19b19bacbd6e514a6297",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Peking?",
+      "choices": [
+        "Korea",
+        "Japán",
+        "Mongólia",
+        "Kína"
+      ],
+      "correctIndex": 3,
+      "answer": "Kína",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=30"
+      ],
+      "sourceRow": {
+        "pdfPage": 30,
+        "countryHeading": "China - Chine37",
+        "capital": "BEIJING (PEKING)"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-3810c04e4433bd78de58",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Tokió?",
+      "choices": [
+        "Kína",
+        "Japán",
+        "Korea",
+        "Thaiföld"
+      ],
+      "correctIndex": 1,
+      "answer": "Japán",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=47"
+      ],
+      "sourceRow": {
+        "pdfPage": 47,
+        "countryHeading": "Japan - Japon",
+        "capital": "TOKYO"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-a68a33e671bc0175c7ea",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Szöul?",
+      "choices": [
+        "Dél-Korea",
+        "Japán",
+        "Kína",
+        "Mongólia"
+      ],
+      "correctIndex": 0,
+      "answer": "Dél-Korea",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=56"
+      ],
+      "sourceRow": {
+        "pdfPage": 56,
+        "countryHeading": "Republic of Korea - République de Corée",
+        "capital": "SEOUL"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-867ed83fda1695827180",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Manila?",
+      "choices": [
+        "Indonézia",
+        "Malajzia",
+        "Fülöp-szigetek",
+        "Thaiföld"
+      ],
+      "correctIndex": 2,
+      "answer": "Fülöp-szigetek",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=54"
+      ],
+      "sourceRow": {
+        "pdfPage": 54,
+        "countryHeading": "Philippines",
+        "capital": "MANILA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-321e4f3237c4014c54b3",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Szingapúr?",
+      "choices": [
+        "Szingapúr",
+        "Malajzia",
+        "Indonézia",
+        "Brunei"
+      ],
+      "correctIndex": 0,
+      "answer": "Szingapúr",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=57"
+      ],
+      "sourceRow": {
+        "pdfPage": 57,
+        "countryHeading": "Singapore - Singapour",
+        "capital": "SINGAPORE"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-5deb0b9c765cd7e6bea7",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Kingston?",
+      "choices": [
+        "Jamaica",
+        "Trinidad és Tobago",
+        "Bahama-szigetek",
+        "Barbados"
+      ],
+      "correctIndex": 0,
+      "answer": "Jamaica",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=11"
+      ],
+      "sourceRow": {
+        "pdfPage": 11,
+        "countryHeading": "Jamaica - Jamaïque",
+        "capital": "KINGSTON25"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-f8c967df9ac79d057a86",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Mexikóváros?",
+      "choices": [
+        "Mexikó",
+        "Kuba",
+        "Guatemala",
+        "Honduras"
+      ],
+      "correctIndex": 0,
+      "answer": "Mexikó",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=12"
+      ],
+      "sourceRow": {
+        "pdfPage": 12,
+        "countryHeading": "Mexico - Mexique4",
+        "capital": "MEXICO, CIUDAD DE"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-342b8813ae5b617a00f0",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Guatemalaváros?",
+      "choices": [
+        "Nicaragua",
+        "Salvador",
+        "Guatemala",
+        "Honduras"
+      ],
+      "correctIndex": 2,
+      "answer": "Guatemala",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=11"
+      ],
+      "sourceRow": {
+        "pdfPage": 11,
+        "countryHeading": "Guatemala",
+        "capital": "CUIDAD DE GUATEMALA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-bb5c434f8eade77d9ec8",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Tegucigalpa?",
+      "choices": [
+        "Guatemala",
+        "Nicaragua",
+        "Honduras",
+        "Salvador"
+      ],
+      "correctIndex": 2,
+      "answer": "Honduras",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=11"
+      ],
+      "sourceRow": {
+        "pdfPage": 11,
+        "countryHeading": "Honduras",
+        "capital": "TEGUCIGALPA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-0ab12de771629e0a9f48",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Managua?",
+      "choices": [
+        "Costa Rica",
+        "Panama",
+        "Nicaragua",
+        "Honduras"
+      ],
+      "correctIndex": 2,
+      "answer": "Nicaragua",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=13"
+      ],
+      "sourceRow": {
+        "pdfPage": 13,
+        "countryHeading": "Nicaragua",
+        "capital": "MANAGUA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-02cfd663c7f09238bafb",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa San José?",
+      "choices": [
+        "Costa Rica",
+        "Panama",
+        "Honduras",
+        "Nicaragua"
+      ],
+      "correctIndex": 0,
+      "answer": "Costa Rica",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=10"
+      ],
+      "sourceRow": {
+        "pdfPage": 10,
+        "countryHeading": "Costa Rica",
+        "capital": "SAN JOSÉ"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-171fa550b66f70872db8",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Panama-város?",
+      "choices": [
+        "Kolumbia",
+        "Costa Rica",
+        "Ecuador",
+        "Panama"
+      ],
+      "correctIndex": 3,
+      "answer": "Panama",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=13"
+      ],
+      "sourceRow": {
+        "pdfPage": 13,
+        "countryHeading": "Panama",
+        "capital": "CIUDAD DE PANAMÁ"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-12fe30443b057a743008",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Brasília?",
+      "choices": [
+        "Argentína",
+        "Kolumbia",
+        "Brazília",
+        "Chile"
+      ],
+      "correctIndex": 2,
+      "answer": "Brazília",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=20"
+      ],
+      "sourceRow": {
+        "pdfPage": 20,
+        "countryHeading": "Brazil - Brésil29",
+        "capital": "BRASÍLIA"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-3758581b2b46227c4249",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Santiago?",
+      "choices": [
+        "Argentína",
+        "Bolívia",
+        "Chile",
+        "Peru"
+      ],
+      "correctIndex": 2,
+      "answer": "Chile",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=26"
+      ],
+      "sourceRow": {
+        "pdfPage": 26,
+        "countryHeading": "Chile - Chili",
+        "capital": "SANTIAGO"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-c2f3dc8a7ac91ea5cf1b",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Taskent?",
+      "choices": [
+        "Üzbegisztán",
+        "Tádzsikisztán",
+        "Kazahsztán",
+        "Türkmenisztán"
+      ],
+      "correctIndex": 0,
+      "answer": "Üzbegisztán",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=60"
+      ],
+      "sourceRow": {
+        "pdfPage": 60,
+        "countryHeading": "Uzbekistan - Ouzbékistan47",
+        "capital": "TASHKENT"
+      },
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "id": "q-0487aa6a889f5cbfb0ed",
+      "kind": "source",
+      "category": "altalanos",
+      "text": "Melyik ország fővárosa Astana?",
+      "choices": [
+        "Kirgizisztán",
+        "Kazahsztán",
+        "Üzbegisztán",
+        "Türkmenisztán"
+      ],
+      "correctIndex": 1,
+      "answer": "Kazahsztán",
+      "reason": "A nemzeti jelentésen alapuló ENSZ-táblában az ország alatt a város nagybetűvel, fővárosként szerepel.",
+      "sources": [
+        "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table08.pdf#page=47"
+      ],
+      "sourceRow": {
+        "pdfPage": 47,
+        "countryHeading": "Kazakhstan47",
+        "capital": "ASTANA"
+      },
+      "checkedOn": "2026-12-04"
+    }
+  ],
+  "notCounted": [
+    {
+      "id": "q-18529457e9ae7fa69d90",
+      "text": "Mi Magyarország fővárosa?",
+      "issue": "Ismétli a már ellenőrzött Budapest-kérdést."
+    },
+    {
+      "id": "q-50fecaef88ed1f10f1dd",
+      "text": "Melyik ország fővárosa Bogotá?",
+      "issue": "Az ENSZ e táblájában nincs megfelelő ország–főváros sor; használj külön elsődleges forrást."
+    },
+    {
+      "id": "q-53a38885864e2c555124",
+      "text": "Melyik ország fővárosa Port-au-Prince?",
+      "issue": "Az ENSZ e táblájában nincs megfelelő ország–főváros sor; használj külön elsődleges forrást."
+    },
+    {
+      "id": "q-5f126045a6253bcfa6d4",
+      "text": "Melyik ország fővárosa Bern?",
+      "issue": "Svájc külügyminisztériuma szerint Bern de facto főváros, hivatalosan szövetségi város; pontosítsd a szöveget.",
+      "source": "https://www.aboutswitzerland.eda.admin.ch/en/political-system"
+    },
+    {
+      "id": "q-a5efa9e77b1b16bc63f6",
+      "text": "Melyik ország fővárosa Abu-Dzabi?",
+      "issue": "Az ENSZ táblájából hiányzik a megfelelő sor; használj külön hivatalos forrást."
+    },
+    {
+      "id": "q-2d237165295775204ebc",
+      "text": "Melyik ország fővárosa Újdelhi?",
+      "issue": "Az ENSZ táblájából az egyértelmű Újdelhi-sor nem volt igazolható; használj külön hivatalos forrást."
+    },
+    {
+      "id": "q-79cd52ebf5c9b4415113",
+      "text": "Melyik ország fővárosa Jakarta?",
+      "issue": "A főváros áthelyezése elnöki rendelethez kötött; dátumozott vagy történeti kérdés legyen.",
+      "source": "https://setkab.go.id/en/president-jokowi-signs-law-on-special-regional-province-of-jakarta/"
+    },
+    {
+      "id": "q-cd6bea3aeecf8b443abb",
+      "text": "Melyik ország fővárosa Kuala Lumpur?",
+      "issue": "Kuala Lumpur a főváros, de Putrajaya a kormányzati központ; ezt külön hivatalos forrásból igazold."
+    },
+    {
+      "id": "q-5427de4e7fad2f03fbf4",
+      "text": "Melyik ország fővárosa Washington?",
+      "issue": "A várost jelölő Washington, D.C. megnevezés legyen egyértelmű."
+    },
+    {
+      "id": "q-9b90df55983330616670",
+      "text": "Melyik ország fővárosa La Paz?",
+      "issue": "A forrás La Pazt és Sucrét is jelöli; a kormány székhelyére szűkítsd a kérdést külön jogi forrással."
+    },
+    {
+      "id": "q-36ddbcb9bc6c07ea5c3a",
+      "text": "Melyik ország fővárosa Ulan-Bator?",
+      "issue": "Az Ulánbátor-kérdés szemantikai ismétlése."
+    }
+  ]
+}
