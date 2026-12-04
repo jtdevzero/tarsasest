@@ -32,3 +32,7 @@ A [tételes napló](answer-evidence-02.json) 21 fizika tudáskérdés jelenlegi 
 ## 03. válaszellenőrzési csomag
 
 A [tételes napló](answer-evidence-03.json) 10 csillagászati és két irodalmi választ igazol. Négy kérdés megfogalmazását pontosítottuk; a válaszlehetőségek, a válaszkulcsok és az ID-k változatlanok. A három szemantikai ismétléspár későbbi példányát nem számoltuk lezártnak. A csomag után 2682 tudáskérdés marad nyitva.
+
+## 04. válaszellenőrzési csomag
+
+A [tételes napló](answer-evidence-04.json) 73 fővárosos kvízválaszt igazol az ENSZ Demográfiai évkönyve alapján, külön oldalszámmal és az országhoz tartozó forrássorral. A kérdésbank változatlan. Tizenegy további kérdés egyelőre nyitott: ismétlés, pontosítandó megfogalmazás vagy külön forrás szükséges. A csomaggal 2609 tudáskérdés marad nyitva.
