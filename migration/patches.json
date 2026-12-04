@@ -56,8 +56,8 @@
   {
     "path": "tarsas/sw.js",
     "before": "51377758135da2b3f8ba577fee8196ef2caac97835168dbdddcd67e52e194105",
-    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai. v75: a javított kvízbank offline frissítése. A portál belépő erőforrásainak verziója szintén v75. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat.",
-    "after": "ef71f2b9852b7aabe5e94f2128b8f6a0686438102bd49678d87b74c73b27ee15"
+    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai. v75: a javított kvízbank offline frissítése. A portál belépő erőforrásainak verziója szintén v75. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat.",
+    "after": "6e67dc62e0663c125c2cb420c06a07cfad05de38deb4381899f371e43ce2d36b"
   },
   {
     "path": "tarsas/theme.css",
@@ -92,8 +92,8 @@
   {
     "path": "tarsas/index.html",
     "before": "dd9b61cce33faa535dc754eee9b27b25b8b6a7413a03785d6b6d8b07dfd39a0e",
-    "reason": "7–12. fázis: v74 portálbelépők és egyező offline cache-verzió. v75: a portál belépő erőforrásai egyeznek az offline cache verziójával. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat.",
-    "after": "a8f1944cd48ec64256eece31a19862bacebcf153d73e69ac216d1ff515f03712"
+    "reason": "7–12. fázis: v74 portálbelépők és egyező offline cache-verzió. v75: a portál belépő erőforrásai egyeznek az offline cache verziójával. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat.",
+    "after": "001bec71be5d689ac8af0844d4113752135b5a031ae64072b6bb30a5cf8310b3"
   },
   {
     "path": "tarsas/theme.js",
@@ -116,14 +116,14 @@
   {
     "path": "tarsas/kozos-kviz/bank/questions.mjs",
     "before": "f821cbee1f5b1de2927ab554d1eb13aef769524f1983e30cea6709219d8fb2d5",
-    "after": "84ae79f3fc2b55b42439b012149cfb48dce4c235558f078fdec60e412b17734f",
-    "reason": "A #127-es audit 612 javítása és hét forrásolt pontosítás; stabil ID, sorrend és válaszindex. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat."
+    "after": "a10e2612bb151bc44eabe8749ab5f75b67a7c1113d9c299b4636c5618b34aa8d",
+    "reason": "A #127-es audit 612 javítása és hét forrásolt pontosítás; stabil ID, sorrend és válaszindex. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat."
   },
   {
     "path": "tarsas/kozos-kviz/bank/provenance.json",
     "before": "c1d69bafbfa861c98dcaced74db7005a2dd3bc926361521e4615ed54d2d1a7c3",
-    "after": "30bfeb8e0522c0d3e837d546d20dd8ec7fa0102564ce0a942329eb2da1d6e240",
-    "reason": "A tartalmi forrás és ellenőrzési korlát dokumentálása. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat."
+    "after": "aeb2f313b0008ab9db12279b14621382f6c003cb422a19422ba81c13a3ec97d9",
+    "reason": "A tartalmi forrás és ellenőrzési korlát dokumentálása. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat."
   },
   {
     "path": "tarsas/kozos-kviz/questions.js",
