@@ -13,11 +13,11 @@ for(const size of [2,5,8])test(`TV-kijelző és ${size} telefon: nincs fantomjá
  const twice=await call(db,path+'/answer',guests[0],{round:0,choice:(correct+1)%4},1008000);assert.equal(twice.countAnswered,size);assert.ok(twice.players.every(p=>p.score===0));
  const reveal=await call(db,path+'/reveal',host,{round:0},1009000);assert.equal(reveal.question.correct,correct);assert.equal(reveal.countAnswered,size);assert.ok(reveal.players.every(p=>p.score===750));
  const next=await call(db,path+'/next',host,{round:0},1010000);assert.equal(next.round,1);assert.equal((await call(db,path+'/answer',guests[0],{round:0,choice:correct},1011000)).http,409);
- const late=await call(db,'join',{}, {name:'Késő',code:host.code},1011000);assert.equal(late.http,200,'futó banki partiba be lehet ülni');const seated=await call(db,path,late,undefined,1011500);assert.equal(seated.status,'question');assert.equal(seated.players.length,size+1);assert.equal(seated.players.find(p=>p.isYou).score,0);
+ assert.equal((await call(db,'join',{}, {name:'Késő',code:host.code},1011000)).http,409);
  assert.equal((await call(db,path,guests[0],undefined,1040500)).status,'question','a határidő utáni türelmi időn belül még nincs felfedés');const auto=await call(db,path,guests[0],undefined,1041000);assert.equal(auto.status,'reveal','lejárt kört a szerver házigazda nélkül is felfed');assert.ok(Number.isInteger(auto.question.correct));assert.equal((await call(db,path+'/answer',guests[0],{round:1,choice:correct},1041500)).http,409);assert.equal((await call(db,path+'/reveal',host,{round:1},1042000)).http,409);assert.equal((await call(db,path+'/next',host,{round:1},1043000)).round,2);
  assert.equal((await call(db,path,host,undefined,1012000)).role,'display');assert.equal((await call(db,path,guests[0],undefined,1012000)).role,'player');
  assert.equal((await call(db,path+'/close',host,{})).closed,true);assert.equal((await call(db,path+'/close',host,{})).closed,true);assert.equal((await call(db,path,guests[0])).http,410);
- assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM answers').get().n,size);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM players').get().n,size+2);
+ assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM answers').get().n,size);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM players').get().n,size+1);
  assert.equal((await call(db,'join',{}, {code:host.code,name:'Új'})).http,410);
  }finally{db.sqlite.close();}
 });

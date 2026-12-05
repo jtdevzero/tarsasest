@@ -1,0 +1,252 @@
+:root {
+  color-scheme: dark;
+  font:
+    clamp(18px, 1.5vw, 32px) / 1.38 system-ui,
+    sans-serif;
+  background: #161421;
+  color: #fff8ed;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  max-width: 60rem;
+  margin: auto;
+  padding: 1rem;
+}
+header,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+header {
+  justify-content: space-between;
+  border-bottom: 1px solid #756981;
+  padding-bottom: 0.6rem;
+}
+main {
+  padding-block: 1.2rem;
+}
+h1,
+.card {
+  font-size: clamp(2rem, 5.3vw, 5rem);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+  margin: 0.3em 0;
+}
+h2 {
+  line-height: 1.2;
+}
+a {
+  color: #ffdf86;
+}
+button,
+input {
+  font: inherit;
+  border-radius: 0.55rem;
+  min-height: 48px;
+  padding: 0.55em 0.85em;
+}
+button {
+  border: 1px solid #a997bc;
+  background: #332b44;
+  color: #fff;
+  cursor: pointer;
+}
+button:first-child,
+button[type='submit'] {
+  background: #ffda73;
+  color: #261c10;
+}
+button:disabled {
+  opacity: 0.6;
+}
+form,
+label {
+  display: grid;
+  gap: 0.4rem;
+}
+form {
+  max-width: 25rem;
+  margin-top: 1rem;
+}
+input {
+  background: #fff;
+  color: #1e1928;
+  border: 2px solid #aba0bb;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 4px solid #78dbff;
+  outline-offset: 3px;
+}
+.score {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+  margin: 0.8rem 0;
+}
+.score section,
+.card {
+  background: #30283c;
+  border-radius: 0.8rem;
+  padding: 0.7rem 1rem;
+}
+.score section:first-child {
+  border-left: 0.35rem solid #ffa963;
+}
+.score section:last-child {
+  border-left: 0.35rem solid #85d5ff;
+}
+.score b,
+#clock {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-variant-numeric: tabular-nums;
+}
+.score p {
+  margin: 0.15em 0;
+  overflow-wrap: anywhere;
+}
+.card {
+  background: #ffdf86;
+  color: #211b26;
+  margin-bottom: 0.6em;
+}
+#notice {
+  color: #ffdfa4;
+}
+#code {
+  letter-spacing: 0.1em;
+}
+summary,
+select {
+  font: inherit;
+  cursor: pointer;
+}
+fieldset {
+  border: 1px solid #8e819d;
+  border-radius: 0.6rem;
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 0.8rem 0;
+}
+select {
+  min-height: 44px;
+}
+.game h1 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+.game p {
+  margin: 0.3em 0;
+}
+.standings,
+.track {
+  display: grid;
+  gap: 0.35rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr));
+  margin: 0.5rem 0;
+}
+.standings section,
+.track li {
+  background: #30283c;
+  border-radius: 0.35rem;
+  padding: 0.35rem 0.5rem;
+  overflow-wrap: anywhere;
+}
+.track {
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.track li {
+  display: grid;
+  align-content: start;
+  min-height: 2.8rem;
+  position: relative;
+}
+.track small {
+  font-size: 0.66rem;
+}
+.track .open {
+  background: #45375f;
+}
+.track .target {
+  outline: 3px solid #ffda73;
+  outline-offset: -3px;
+}
+.pawn {
+  display: inline-block;
+  margin-right: 0.12em;
+}
+.p0 {
+  color: #ffaf6f;
+}
+.p1 {
+  color: #8bdcff;
+}
+.p2 {
+  color: #9eeeac;
+}
+.p3 {
+  color: #ecb4ff;
+}
+.dice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.dice b {
+  font-size: 2rem;
+  line-height: 1;
+  animation: roll 0.45s ease-out;
+}
+@keyframes roll {
+  from {
+    transform: rotate(-85deg) scale(0.5);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dice b {
+    animation: none;
+  }
+}
+.urgent {
+  color: #ffab90;
+  text-decoration: underline;
+}
+.controls button {
+  margin: 0.15rem;
+}
+@media (max-width: 650px) {
+  .track {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 950px) {
+  body:has(.track) {
+    max-width: 96vw;
+  }
+  .game:has(.track) {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    column-gap: 1.4rem;
+    align-content: start;
+  }
+  .game:has(.track) > :not(.track) {
+    grid-column: 1;
+  }
+  .game .track {
+    grid-column: 2;
+    grid-row: 1 / span 7;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-self: start;
+  }
+  .track li {
+    min-height: 3.6rem;
+  }
+}

@@ -25,9 +25,9 @@
   },
   {
     "path": "tarsas/kozos-kviz/worker.js",
-    "reason": "Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, késői belépés banki szobába, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend.",
+    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend.",
     "before": "331e52347b8e1608eaaced232b1058818b16c9514ce53c054066d96445eacc49",
-    "after": "d04df0af759b09d26734947ffb8aa26440e4a6595cc869fc877846e61a0217a4"
+    "after": "6064df2fb38d1b5078622c4600a851f60930470e064b944573ddcc751ed62972"
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",
@@ -146,7 +146,7 @@
   {
     "path": "tarsas/kozos-kviz/managed.test.mjs",
     "before": "92f88c230e6d65a6641a0ec85e98a5fe8067c782d73c031484e776dcdb18da17",
-    "after": "8f3708c6ffada59a22bfd9fcce4d9599d3fbce02683169ab8dc729566de8c080",
-    "reason": "RC2 bankszám + Kvízaréna: késői belépés és automatikus felfedés új elvárása."
+    "after": "d0c66c6a352a6279041330137805315a4eac5edd4a52618b9d8c3c5e7fdb6831",
+    "reason": "RC2: frissített katalógusbankszám ellenőrzése. Kvízaréna: automatikus felfedés új elvárása."
   }
 ]
