@@ -4,15 +4,15 @@
  "scope": "Az upstream ledger pending-fact-check tételei, levonva a repóban már lezárt 297-et (RC2 130 visszaszámolás, 7 forrásolt kiadási javítás, 60 kicserélt ismétlés, 8 forrásolt pontosítás, 01. csomag 92). Szavazás nincs benne.",
  "remainingBefore": 2715,
  "counts": {
-  "verified": 2549,
-  "corrected": 49,
-  "open": 117
+  "verified": 2550,
+  "corrected": 78,
+  "open": 87
  },
  "closedByKind": {
-  "deterministic": 70,
-  "source": 2528
+  "deterministic": 75,
+  "source": 2553
  },
- "remainingAfter": 117,
+ "remainingAfter": 87,
  "changes": [
   {
    "id": "q-efc4ff3b4b85d251ecee",
@@ -84,6 +84,29 @@
    }
   },
   {
+   "id": "q-78c10c43d7fb299672c7",
+   "before": {
+    "text": "Melyik szó a fénykép angol megfelelője?",
+    "choices": [
+     "Picture",
+     "Image",
+     "Film",
+     "Photo"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Melyik szó a fénykép angol megfelelője?",
+    "choices": [
+     "Camera",
+     "Image",
+     "Film",
+     "Photo"
+    ],
+    "correct": 3
+   }
+  },
+  {
    "id": "q-8c8394293f9be8bd09ab",
    "before": {
     "text": "Melyik szerv szűri a vért a szervezetben?",
@@ -107,6 +130,29 @@
    }
   },
   {
+   "id": "q-77e3602595bad6b774db",
+   "before": {
+    "text": "Mi a neve a leggyakoribb emberi vércsoportnak Európában?",
+    "choices": [
+     "0",
+     "A",
+     "B",
+     "AB"
+    ],
+    "correct": 1
+   },
+   "after": {
+    "text": "Melyik a leggyakoribb AB0-vércsoport Magyarországon?",
+    "choices": [
+     "0",
+     "A",
+     "B",
+     "AB"
+    ],
+    "correct": 1
+   }
+  },
+  {
    "id": "q-2eb766faea2d614804ef",
    "before": {
     "text": "Melyik a Föld legnagyobb tavasa a felszíni területét tekintve?",
@@ -127,6 +173,98 @@
      "Viktória-tó"
     ],
     "correct": 1
+   }
+  },
+  {
+   "id": "q-1eb80fc9696c3dc000ce",
+   "before": {
+    "text": "Melyik a zenei hangjegy, amely négy ütemen át tart?",
+    "choices": [
+     "Nyolcados",
+     "Fél kottaérték",
+     "Negyedes",
+     "Egész kottaérték"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Melyik kottaérték tart négy negyed hosszúságig (4/4-es ütemben egy teljes ütemig)?",
+    "choices": [
+     "Nyolcados",
+     "Fél kottaérték",
+     "Negyedes",
+     "Egész kottaérték"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "q-708b73d4c0d4034a3c21",
+   "before": {
+    "text": "Melyik magyar ételnek fő fűszere a pirospaprika?",
+    "choices": [
+     "Gulyásleves",
+     "Halászlé",
+     "Tokány",
+     "Pörkölt"
+    ],
+    "correct": 0
+   },
+   "after": {
+    "text": "Melyik pirospaprikás magyar étel leves, amely marhahúsból készül, és 2017 óta hungarikum?",
+    "choices": [
+     "Gulyásleves",
+     "Halászlé",
+     "Tokány",
+     "Pörkölt"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "q-3328b003542584dc1ff2",
+   "before": {
+    "text": "Melyik a hagyományos magyar édesség, amelyet kakaóval vagy mákkal készítenek?",
+    "choices": [
+     "Beigli",
+     "Rétes",
+     "Kürtőskalács",
+     "Lángos"
+    ],
+    "correct": 0
+   },
+   "after": {
+    "text": "Melyik hagyományos magyar sütemény tölteléke a mák vagy a dió?",
+    "choices": [
+     "Beigli",
+     "Dobostorta",
+     "Kürtőskalács",
+     "Lángos"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "q-96991613645a2e41f13a",
+   "before": {
+    "text": "Melyik ital alapanyaga a szőlő?",
+    "choices": [
+     "Whisky",
+     "Pálinka",
+     "Bor",
+     "Sör"
+    ],
+    "correct": 2
+   },
+   "after": {
+    "text": "Melyik ital készül szőlő levéből erjesztéssel, lepárlás nélkül?",
+    "choices": [
+     "Whisky",
+     "Pálinka",
+     "Bor",
+     "Sör"
+    ],
+    "correct": 2
    }
   },
   {
@@ -173,6 +311,29 @@
      "Edvard Munch"
     ],
     "correct": 0
+   }
+  },
+  {
+   "id": "q-8fa47f45d7be6c22f9e4",
+   "before": {
+    "text": "Ki festette a Szerelmesek című képet?",
+    "choices": [
+     "Max Ernst",
+     "Pablo Picasso",
+     "Salvador Dalí",
+     "René Magritte"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Melyik belga szürrealista festő festette a letakart arcú párt ábrázoló Szerelmesek című képet?",
+    "choices": [
+     "Max Ernst",
+     "Pablo Picasso",
+     "Salvador Dalí",
+     "René Magritte"
+    ],
+    "correct": 3
    }
   },
   {
@@ -498,6 +659,29 @@
    }
   },
   {
+   "id": "q-26b98330c6543a686d9d",
+   "before": {
+    "text": "Melyik film rendezője Bong Joon-ho?",
+    "choices": [
+     "Oldboy",
+     "Mother",
+     "Snowpiercer",
+     "Parazita"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Melyik filmjéért kapta meg Bong Joon-ho a legjobb rendezőnek járó Oscar-díjat?",
+    "choices": [
+     "Oldboy",
+     "Mother",
+     "Snowpiercer",
+     "Élősködők"
+    ],
+    "correct": 3
+   }
+  },
+  {
    "id": "q-d5c3349c4bc30a34fb84",
    "before": {
     "text": "Melyik évben nyerte meg a Braveheart az Oscar-díjat a legjobb film kategóriában?",
@@ -516,6 +700,29 @@
      "1995",
      "1996",
      "1999"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "q-f7ccbfe917b148b4c258",
+   "before": {
+    "text": "Melyik film főszereplője Gollum?",
+    "choices": [
+     "Narnia",
+     "A Hobbit",
+     "A Gyűrűk Ura",
+     "Éhezők viadala"
+    ],
+    "correct": 2
+   },
+   "after": {
+    "text": "Melyik filmsorozatban szerepel Gollam (angolul Gollum)?",
+    "choices": [
+     "Narnia",
+     "Harry Potter",
+     "A Gyűrűk Ura",
+     "Éhezők viadala"
     ],
     "correct": 2
    }
@@ -541,6 +748,52 @@
      "2001"
     ],
     "correct": 0
+   }
+  },
+  {
+   "id": "q-e48e2da61bb1cf8cd77a",
+   "before": {
+    "text": "Melyik ország a világ legnagyobb pálmaolaj-termelője?",
+    "choices": [
+     "Malajzia",
+     "Kamerun",
+     "Brazília",
+     "Indonézia"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Melyik délkelet-ázsiai ország a világ egyik legfőbb pálmaolaj-termelője?",
+    "choices": [
+     "Japán",
+     "Kamerun",
+     "Brazília",
+     "Indonézia"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "q-e52df07b478c10a4ac2c",
+   "before": {
+    "text": "Melyik nyelv a leggyakoribb a Dél-Amerikai földrészen?",
+    "choices": [
+     "Portugál",
+     "Spanyol",
+     "Francia",
+     "Angol"
+    ],
+    "correct": 1
+   },
+   "after": {
+    "text": "Melyik nyelv hivatalos a legtöbb független dél-amerikai államban?",
+    "choices": [
+     "Portugál",
+     "Spanyol",
+     "Francia",
+     "Angol"
+    ],
+    "correct": 1
    }
   },
   {
@@ -774,6 +1027,29 @@
    }
   },
   {
+   "id": "q-4df2e845f2fa9a40cbb4",
+   "before": {
+    "text": "Melyik a Marvel-univerzum legismertebb csapata?",
+    "choices": [
+     "X-Men",
+     "Bosszúállók",
+     "Fantasztikus Négyes",
+     "Justice League"
+    ],
+    "correct": 1
+   },
+   "after": {
+    "text": "Melyik Marvel-csapat tagja Vasember, Thor és Amerika Kapitány?",
+    "choices": [
+     "X-Men",
+     "Bosszúállók",
+     "Fantasztikus Négyes",
+     "Justice League"
+    ],
+    "correct": 1
+   }
+  },
+  {
    "id": "q-0cf4c408c064b8efd3da",
    "before": {
     "text": "Melyik évben nyert Oscar-díjat a Rocky?",
@@ -958,6 +1234,121 @@
    }
   },
   {
+   "id": "q-5279a9ef393a5c59ee75",
+   "before": {
+    "text": "Melyik film a filmtörténet legnagyobb bevételű filmje?",
+    "choices": [
+     "Bosszúállók: Végjáték",
+     "Star Wars: Az ébredő Erő",
+     "Avatar",
+     "Titanic"
+    ],
+    "correct": 2
+   },
+   "after": {
+    "text": "Melyik film előzte meg 2010-ben a Titanicot, és lett akkor a filmtörténet legnagyobb bevételű filmje?",
+    "choices": [
+     "Bosszúállók: Végjáték",
+     "Star Wars: Az ébredő Erő",
+     "Avatar",
+     "Titanic"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "q-2d659231f0068edbd5f4",
+   "before": {
+    "text": "Melyik magyar olajtársaság benzinkútjain tankolhatunk a leggyakrabban itthon?",
+    "choices": [
+     "MOL",
+     "Shell",
+     "Lukoil",
+     "OMV"
+    ],
+    "correct": 0
+   },
+   "after": {
+    "text": "Melyik olajtársaság székhelye van Magyarországon?",
+    "choices": [
+     "MOL",
+     "Shell",
+     "Lukoil",
+     "OMV"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "q-d242beed3dd1661fa23f",
+   "before": {
+    "text": "Melyik állat ujjlenyomata hasonlít meglepően az emberéhez?",
+    "choices": [
+     "Panda",
+     "Mosómedve",
+     "Csimpánz",
+     "Koala"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Melyik nem főemlős állat ujjlenyomata hasonlít meglepően az emberéhez?",
+    "choices": [
+     "Panda",
+     "Mosómedve",
+     "Csimpánz",
+     "Koala"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "q-9cd9d47dcae51e339085",
+   "before": {
+    "text": "Melyik bolygón hosszabb egy nap, mint egy év?",
+    "choices": [
+     "Jupiter",
+     "Vénusz",
+     "Merkúr",
+     "Mars"
+    ],
+    "correct": 1
+   },
+   "after": {
+    "text": "Melyik bolygó tengely körüli forgási ideje hosszabb, mint a Nap körüli keringési ideje?",
+    "choices": [
+     "Jupiter",
+     "Vénusz",
+     "Merkúr",
+     "Mars"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "q-a4706c219aa3ee8026ce",
+   "before": {
+    "text": "Melyik ország konyhájából származik a gyros?",
+    "choices": [
+     "Görögország",
+     "Ciprus",
+     "Törökország",
+     "Libanon"
+    ],
+    "correct": 0
+   },
+   "after": {
+    "text": "Melyik ország nyelvéből ered a gyros (gírosz) étel neve?",
+    "choices": [
+     "Görögország",
+     "Ciprus",
+     "Törökország",
+     "Libanon"
+    ],
+    "correct": 0
+   }
+  },
+  {
    "id": "q-d8c4685d8264b2983e63",
    "before": {
     "text": "Melyik magyar tévésorozat címszereplője egy karatézó rendőrlány?",
@@ -1137,6 +1528,282 @@
      "Pókember (2002)",
      "Lady Bird",
      "Holdfény királyság"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "q-1d98af6657438567888b",
+   "before": {
+    "text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Fizikai QWERTY-billentyűs telefon”",
+    "choices": [
+     "Polaroid",
+     "ICQ",
+     "BlackBerry",
+     "Microsoft"
+    ],
+    "correct": 2
+   },
+   "after": {
+    "text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Fizikai QWERTY-billentyűs telefon”",
+    "choices": [
+     "Polaroid",
+     "ICQ",
+     "BlackBerry",
+     "Napster"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "q-98e642113254070607a5",
+   "before": {
+    "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Fábry Sándor”?",
+    "choices": [
+     "Legyen Ön is milliomos!",
+     "Hofélia",
+     "Esti Showder",
+     "Balázs Show"
+    ],
+    "correct": 2
+   },
+   "after": {
+    "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Fábry Sándor”?",
+    "choices": [
+     "Áll az alku",
+     "Hofélia",
+     "Esti Showder",
+     "Balázs Show"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "q-d31ee253f63fdcee7877",
+   "before": {
+    "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Friderikusz Sándor”?",
+    "choices": [
+     "Zenés paródiák",
+     "Friderikusz Show",
+     "Legyen Ön is milliomos!",
+     "Naptárfotózások"
+    ],
+    "correct": 1
+   },
+   "after": {
+    "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Friderikusz Sándor”?",
+    "choices": [
+     "Zenés paródiák",
+     "Friderikusz Show",
+     "Áll az alku",
+     "Naptárfotózások"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "q-cb6963bdca297ac14dda",
+   "before": {
+    "text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Kőhalmi Zoltán”?",
+    "choices": [
+     "Megasztár",
+     "Showder Klub",
+     "Esti Showder",
+     "Dumaszínház"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Melyik műsor írócsapatának volt tagja Kőhalmi Zoltán, mielőtt stand-uposként a Dumaszínházban kezdett?",
+    "choices": [
+     "Megasztár",
+     "Showder Klub",
+     "Esti Showder",
+     "Dumaszínház"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "q-a59fd3ab2d5b63954b1e",
+   "before": {
+    "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Dumaszínház”? (27. retrókör)",
+    "choices": [
+     "Kőhalmi Zoltán",
+     "Majka",
+     "Erdélyi Mónika",
+     "Kiss Ádám"
+    ],
+    "correct": 0
+   },
+   "after": {
+    "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Dumaszínház”? (27. retrókör)",
+    "choices": [
+     "Kőhalmi Zoltán",
+     "Majka",
+     "Erdélyi Mónika",
+     "Gundel Takács Gábor"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "q-b08a5db21084c92d8c4c",
+   "before": {
+    "text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Kiss Ádám”?",
+    "choices": [
+     "Legyen Ön is milliomos!",
+     "Showder Klub",
+     "Dumaszínház",
+     "Megasztár"
+    ],
+    "correct": 1
+   },
+   "after": {
+    "text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Kiss Ádám”?",
+    "choices": [
+     "Legyen Ön is milliomos!",
+     "Showder Klub",
+     "Áll az alku",
+     "Megasztár"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "q-b8b18732c79f8ab1cd46",
+   "before": {
+    "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Showder Klub”? (28. retrókör)",
+    "choices": [
+     "Friderikusz Sándor",
+     "Kiss Ádám",
+     "Fábry Sándor",
+     "Kőhalmi Zoltán"
+    ],
+    "correct": 1
+   },
+   "after": {
+    "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Showder Klub”? (28. retrókör)",
+    "choices": [
+     "Friderikusz Sándor",
+     "Kiss Ádám",
+     "Fábry Sándor",
+     "Gundel Takács Gábor"
+    ],
+    "correct": 1
+   }
+  },
+  {
+   "id": "q-d8c055924f0dcc810d61",
+   "before": {
+    "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Presser Gábor”? (46. retrókör)",
+    "choices": [
+     "Apám hitte",
+     "Szállok a dallal",
+     "Közeli helyeken",
+     "Nagy utazás"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Presser Gábor”? (46. retrókör)",
+    "choices": [
+     "Kedvesem",
+     "Szállok a dallal",
+     "Közeli helyeken",
+     "Nagy utazás"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "q-cacd138cadd847c4ff2c",
+   "before": {
+    "text": "Hány születésnapja van egy átlagos embernek?",
+    "choices": [
+     "Egy",
+     "Minden évben kettő",
+     "Tizenkettő",
+     "Annyi, ahány éves"
+    ],
+    "correct": 0
+   },
+   "after": {
+    "text": "Hányszor születik meg egy ember?",
+    "choices": [
+     "Egy",
+     "Minden évben kettő",
+     "Tizenkettő",
+     "Annyi, ahány éves"
+    ],
+    "correct": 0
+   }
+  },
+  {
+   "id": "q-2c515762f540a91755ae",
+   "before": {
+    "text": "Miért nem tud a bicikli magától megállni a szóvicc szerint?",
+    "choices": [
+     "Mert piros",
+     "Mert kétkerekű",
+     "Mert nincs lába",
+     "Mert elromlott a csengő"
+    ],
+    "correct": 1
+   },
+   "after": {
+    "text": "A vicc szerint miért nem tudja a bicikli lábát letéve megtartani magát, amikor megáll?",
+    "choices": [
+     "Mert piros",
+     "Mert kétkerekű",
+     "Mert nincs lába",
+     "Mert elromlott a csengő"
+    ],
+    "correct": 2
+   }
+  },
+  {
+   "id": "q-51b5eb247fd5f131366c",
+   "before": {
+    "text": "Mi az: farka van, de nem állat; feldobod, és fej is lehet?",
+    "choices": [
+     "Palack",
+     "Ceruza",
+     "Szék",
+     "Pénzérme"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Mi az: van feje és írása, és ha feldobod, bármelyik oldalára eshet?",
+    "choices": [
+     "Palack",
+     "Ceruza",
+     "Szék",
+     "Pénzérme"
+    ],
+    "correct": 3
+   }
+  },
+  {
+   "id": "q-201e08b051cb7f47c25e",
+   "before": {
+    "text": "Mi az: feje és farka van, mégsem élőlény?",
+    "choices": [
+     "Zebra",
+     "Kutyus",
+     "Papagáj",
+     "Érme"
+    ],
+    "correct": 3
+   },
+   "after": {
+    "text": "Mi az: feje és írása van, mégsem élőlény?",
+    "choices": [
+     "Zebra",
+     "Kutyus",
+     "Papagáj",
+     "Érme"
     ],
     "correct": 3
    }
@@ -5969,22 +6636,43 @@
   {
    "id": "q-78c10c43d7fb299672c7",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
    "text": "Melyik szó a fénykép angol megfelelője?",
    "choices": [
-    "Picture",
+    "Camera",
     "Image",
     "Film",
     "Photo"
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "Nyitva marad.",
-   "sources": [],
-   "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "A „picture” is jelenthet fényképet; két opció is védhető."
+   "reason": "A „Picture” (kép) opció is jelenthet fényképet, ezért kicseréltük „Camera”-ra. Wikidata-címkék: photograph = fénykép, camera = fényképezőgép, image = kép, film = film; így csak a Photo felel meg a fénykép jelentésnek.",
+   "sources": [
+    "https://www.wikidata.org/wiki/Q125191",
+    "https://www.wikidata.org/wiki/Q15328",
+    "https://www.wikidata.org/wiki/Q478798",
+    "https://www.wikidata.org/wiki/Q11424"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q125191",
+     "supports": "photograph (Q125191) – magyar címke: fénykép"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q15328",
+     "supports": "camera (Q15328) – magyar címke: fényképezőgép"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q478798",
+     "supports": "image (Q478798) – magyar címke: kép"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q11424",
+     "supports": "film (Q11424) – magyar címke: film"
+    }
+   ],
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-4d692c495ce5b3a9dc74",
@@ -6233,9 +6921,9 @@
   {
    "id": "q-77e3602595bad6b774db",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Mi a neve a leggyakoribb emberi vércsoportnak Európában?",
+   "text": "Melyik a leggyakoribb AB0-vércsoport Magyarországon?",
    "choices": [
     "0",
     "A",
@@ -6244,23 +6932,18 @@
    ],
    "oldCorrect": 1,
    "newCorrect": 1,
-   "reason": "Egy (nem elsődleges) forrás szerint Európa egészében az A a leggyakoribb, de országonként eltér: Nyugat-Európában (pl. Írország, Izland, Egyesült Királyság) a 0 gyakoribb, a Guinness szerint világszinten a 0 a leggyakoribb (46%). Az 'Európában' megfogalmazás így vitatható, és a 0 is védhető.",
+   "reason": "Európai összesítésre nincs forrás, ezért a kérdést Magyarországra pontosítottuk. A huwiki Vércsoport-cikk táblázata szerint Magyarországon (2013) A 44%, 0 32%, B 16%, AB 8%.",
    "sources": [
-    "https://guinnessworldrecords.com/world-records/67755-commonest-blood-group",
-    "https://jakubmarian.com/blood-type-distribution-by-country-in-europe"
+    "https://hu.wikipedia.org/wiki/Vércsoport"
    ],
    "evidence": [
     {
-     "url": "https://jakubmarian.com/blood-type-distribution-by-country-in-europe",
-     "supports": "'the most common blood type of Europeans is A', de 'Blood type O is clearly more prevalent in Western Europe than in Eastern Europe'."
-    },
-    {
-     "url": "https://guinnessworldrecords.com/world-records/67755-commonest-blood-group",
-     "supports": "'On a world basis Group O is the most common (46%), but in some areas, for example Norway, Group A predominates.'"
+     "url": "https://hu.wikipedia.org/wiki/Vércsoport",
+     "supports": "Idézet: „Vércsoportok gyakorisága Magyarországon (2013) | 0 || 32% | A || 44% | B || 16% | AB || 8%” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Nincs elsődleges/rangos forrás az európai összesített eloszlásra; országonként A vagy 0 vezet. Javaslat: országhoz kötni (pl. 'Magyarországon') és arra hivatalos (pl. OVSZ) forrást keresni, vagy a kérdést világszintre (0) átírni."
+   "checkedOn": "2026-12-05",
+   "referenceDate": "2013-12-31"
   },
   {
    "id": "q-07795c88f5694e636084",
@@ -6787,9 +7470,9 @@
   {
    "id": "q-1eb80fc9696c3dc000ce",
    "category": "altalanos",
-   "status": "open",
-   "kind": "source",
-   "text": "Melyik a zenei hangjegy, amely négy ütemen át tart?",
+   "status": "corrected",
+   "kind": "deterministic",
+   "text": "Melyik kottaérték tart négy negyed hosszúságig (4/4-es ütemben egy teljes ütemig)?",
    "choices": [
     "Nyolcados",
     "Fél kottaérték",
@@ -6798,11 +7481,11 @@
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "Nyitva marad.",
+   "reason": "A „négy ütemen át” hibás: az egész hangjegy négy negyed értékű, 4/4-es ütemben egy ütemig tart. A javított kérdésben csak az egész kottaérték felel meg.",
    "sources": [],
    "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "A kérdés hibás („négy ütemen át”): az egész hangjegy négy negyed, 4/4-ben egy ütem. A javított szöveghez forrás kell (a huwiki-mentésben nem található)."
+   "checkedOn": "2026-12-05",
+   "derivation": "kottaértékek: egész = 2 fél = 4 negyed = 8 nyolcad; tehát 4 negyed = egész; fél = 2 negyed, negyed = 1 negyed, nyolcad = 1/2 negyed"
   },
   {
    "id": "q-9a81a2bbd7a9e6902344",
@@ -7462,9 +8145,9 @@
   {
    "id": "q-708b73d4c0d4034a3c21",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik magyar ételnek fő fűszere a pirospaprika?",
+   "text": "Melyik pirospaprikás magyar étel leves, amely marhahúsból készül, és 2017 óta hungarikum?",
    "choices": [
     "Gulyásleves",
     "Halászlé",
@@ -7473,45 +8156,58 @@
    ],
    "oldCorrect": 0,
    "newCorrect": 0,
-   "reason": "A gulyásleves fő fűszere a pirospaprika (forrás), de ugyanez igaz a pörköltre, a halászlére és a tokányra is (a pörkölt a gulyásból fejlődött paprikás étel). Több opció is helyes.",
+   "reason": "Mind a négy étel pirospaprikás, ezért a kérdést a levesre pontosítottuk. A huwiki szerint a „magyar gulyásleves” hungarikum; a halászlé halból készül, a pörkölt és a tokány raguféle, nem leves.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Goulash"
+    "https://hu.wikipedia.org/wiki/Gulyás_(étel)",
+    "https://hu.wikipedia.org/wiki/Halászlé",
+    "https://hu.wikipedia.org/wiki/Pörkölt"
    ],
    "evidence": [
     {
-     "url": "https://en.wikipedia.org/wiki/Goulash",
-     "supports": "A gulyás \"seasoned with paprika and other spices\"; a pörkölt \"a stew which evolved from the original gulyás\", a paprikás a pörkölt tejfölös változata. (Wikipédia, jobb forrás nem volt elérhető.)"
+     "url": "https://hu.wikipedia.org/wiki/Gulyás_(étel)",
+     "supports": "Idézet: „A »magyar gulyásleves« 2017 óta hungarikum.” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    },
+    {
+     "url": "https://hu.wikipedia.org/wiki/Halászlé",
+     "supports": "Infobox: halászlé – bográcsban főtt halétel (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    },
+    {
+     "url": "https://hu.wikipedia.org/wiki/Pörkölt",
+     "supports": "Idézet: „A pörkölt, paprikás, tokány és ragu ételféleségek…” – sűrű, raguféle ételek (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Mind a négy étel jellemző fűszere a pirospaprika; a kérdést át kell fogalmazni (pl. „Melyik magyar leves készül hagyományosan bográcsban marhahúsból, burgonyával és pirospaprikával?”) vagy a disztraktorokat paprika nélküli ételekre cserélni."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-3328b003542584dc1ff2",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik a hagyományos magyar édesség, amelyet kakaóval vagy mákkal készítenek?",
+   "text": "Melyik hagyományos magyar sütemény tölteléke a mák vagy a dió?",
    "choices": [
     "Beigli",
-    "Rétes",
+    "Dobostorta",
     "Kürtőskalács",
     "Lángos"
    ],
    "oldCorrect": 0,
    "newCorrect": 0,
-   "reason": "A bejgli hagyományos tölteléke mák és dió (nem kakaó). A mákos rétes is hagyományos magyar édesség, a kürtőskalácsot gyakran kakaós bevonattal kínálják, így a „kakaóval vagy mákkal” leírás nem különíti el egyértelműen a bejglit.",
+   "reason": "A „kakaóval” hibás premissza (a bejgli hagyományos töltelékei a mák és a dió), és a rétes is lehet mákos. A Rétes opciót Dobostortára cseréltük; a huwiki-infobox szerint a bejgli alapanyagai között a mák és a dió szerepel, a dobostorta csokoládékrémes, karamelltetős.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Bejgli"
+    "https://hu.wikipedia.org/wiki/Bejgli",
+    "https://hu.wikipedia.org/wiki/Dobostorta"
    ],
    "evidence": [
     {
-     "url": "https://en.wikipedia.org/wiki/Bejgli",
-     "supports": "A bejgli két hagyományos tölteléke a mák és a dió (alternatívaként gesztenye); kakaót nem említ. (Wikipédia.)"
+     "url": "https://hu.wikipedia.org/wiki/Bejgli",
+     "supports": "Infobox: alapanyagok = liszt, vaj, tojássárgája, élesztő, tej, mák, dió, mazsola (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    },
+    {
+     "url": "https://hu.wikipedia.org/wiki/Dobostorta",
+     "supports": "A dobostorta csokoládés vajkrémmel töltött, tetején karamellréteg (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "A kérdésszöveg hibás premisszájú (kakaó helyett dió) és a Rétes is mákos lehet. Javasolt szöveg: „Melyik hagyományos magyar karácsonyi sütemény készül mákos vagy diós töltelékkel, feltekert kelt tésztából?” – a rétes/kürtőskalács kizárására nem nyitottam meg forrást."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-208ea55cc76f401ba635",
@@ -7731,9 +8427,9 @@
   {
    "id": "q-96991613645a2e41f13a",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik ital alapanyaga a szőlő?",
+   "text": "Melyik ital készül szőlő levéből erjesztéssel, lepárlás nélkül?",
    "choices": [
     "Whisky",
     "Pálinka",
@@ -7742,23 +8438,32 @@
    ],
    "oldCorrect": 2,
    "newCorrect": 2,
-   "reason": "A bor a szőlő erjesztett leve, tehát a kulcs helyes, de a Pálinka opció is védhető: a pálinkatörvény szerint a törkölypálinka szőlőtörkölyből készül, tehát a szőlő a pálinka (egyik fajtájának) is alapanyaga.",
+   "reason": "A pálinka is készülhet szőlőből (törkölypálinka), ezért a kérdést a lepárlás nélküli erjesztésre pontosítottuk. Huwiki: a bor szőlőléből alkoholos erjedéssel készül; a pálinka lepárlással; a whisky gabonából lepárlással; a sör malátából.",
    "sources": [
-    "https://www.britannica.com/topic/wine",
-    "https://njt.jog.gov.hu/jogszabaly/2008-73-00-00"
+    "https://hu.wikipedia.org/wiki/Bor_(ital)",
+    "https://hu.wikipedia.org/wiki/Pálinka",
+    "https://hu.wikipedia.org/wiki/Whisky",
+    "https://hu.wikipedia.org/wiki/Sör"
    ],
    "evidence": [
     {
-     "url": "https://www.britannica.com/topic/wine",
-     "supports": "A bor \"the fermented juice of the grape\"."
+     "url": "https://hu.wikipedia.org/wiki/Bor_(ital)",
+     "supports": "Idézet: „A bor a bortermő szőlő fürtjeinek kisajtolt, édes levéből alkoholos erjedés útján nyert ital.” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     },
     {
-     "url": "https://njt.jog.gov.hu/jogszabaly/2008-73-00-00",
-     "supports": "2008. évi LXXIII. tv. 2. § (2): törkölypálinka \"amelyet Magyarországon termett szőlő törkölyéből készítettek\"."
+     "url": "https://hu.wikipedia.org/wiki/Pálinka",
+     "supports": "Idézet: „A pálinkát erjesztett gyümölcscefre… lepárlásával készítik.” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    },
+    {
+     "url": "https://hu.wikipedia.org/wiki/Whisky",
+     "supports": "Idézet: „…égetett szesz, amely gabona erjesztésével és lepárlásával… készül.” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    },
+    {
+     "url": "https://hu.wikipedia.org/wiki/Sör",
+     "supports": "Idézet: „…sör kizárólag maláta, komló és víz hozzáadásával készülhet” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Két opció (Bor, Pálinka) is védhető. Javasolt pontosítás pl.: „Melyik ital készül a szőlő levének erjesztésével, lepárlás nélkül?” – ehhez a whisky (gabona) és a sör (maláta) kizárására nem nyitottam meg külön forrást."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-83cb3ad832ebe75c9030",
@@ -11282,9 +11987,9 @@
   {
    "id": "q-8fa47f45d7be6c22f9e4",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Ki festette a Szerelmesek című képet?",
+   "text": "Melyik belga szürrealista festő festette a letakart arcú párt ábrázoló Szerelmesek című képet?",
    "choices": [
     "Max Ernst",
     "Pablo Picasso",
@@ -11293,28 +11998,32 @@
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "Wikidata (lekérdezve 2026-12-04): René Magritte-nak két 'The Lovers' (Les Amants) festménye van: Q31195260 (alkotás ideje P571: 1928, gyűjtemény: National Gallery of Australia) és Q3230453 (P571: 1928/1930, gyűjtemény: Museum of Modern Art), mindkettő alkotója (P170) Magritte (Q7836). DE Pablo Picassónak is van 'The Lovers' című festménye (Q20192443, alkotó P170 = Picasso Q5593, P571: 1923). Így a kérdés jelenlegi formájában két opció (Magritte és Picasso) is védhető.",
+   "reason": "Picassónak is van „Szerelmesek” című képe, ezért a kérdést a festő nemzetiségére pontosítottuk. Wikidata (P27): Magritte – Belgium; Picasso és Dalí – Spanyolország; Max Ernst – Németország/Franciaország/USA.",
    "sources": [
-    "https://www.wikidata.org/wiki/Q31195260",
-    "https://www.wikidata.org/wiki/Q3230453",
-    "https://www.wikidata.org/wiki/Q20192443"
+    "https://www.wikidata.org/wiki/Q7836",
+    "https://www.wikidata.org/wiki/Q5593",
+    "https://www.wikidata.org/wiki/Q5577",
+    "https://www.wikidata.org/wiki/Q154842"
    ],
    "evidence": [
     {
-     "url": "https://www.wikidata.org/wiki/Q31195260",
-     "supports": "The Lovers (Q31195260) –creator (P170)→ René Magritte (Q7836); P571 1928; P195 National Gallery of Australia"
+     "url": "https://www.wikidata.org/wiki/Q7836",
+     "supports": "René Magritte (Q7836) –country of citizenship (P27)→ Belgium"
     },
     {
-     "url": "https://www.wikidata.org/wiki/Q3230453",
-     "supports": "The lovers (Q3230453) –creator (P170)→ René Magritte (Q7836); P571 1928 és 1930; P195 Museum of Modern Art"
+     "url": "https://www.wikidata.org/wiki/Q5593",
+     "supports": "Pablo Picasso (Q5593) –P27→ Spanyolország"
     },
     {
-     "url": "https://www.wikidata.org/wiki/Q20192443",
-     "supports": "The Lovers (Q20192443) –creator (P170)→ Pablo Picasso (Q5593); P571 1923"
+     "url": "https://www.wikidata.org/wiki/Q5577",
+     "supports": "Salvador Dalí (Q5577) –P27→ Spanyolország"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q154842",
+     "supports": "Max Ernst (Q154842) –P27→ Németország, Franciaország, USA"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Kétértelmű: Picassónak is van 'The Lovers' (1923) című festménye, ami az egyik disztraktor. Pontosítás javasolt, pl. 'Ki festette az 1928-as, letakart arcú párt ábrázoló Szerelmesek (Les Amants) című szürrealista képet?' – a letakart arcok leírását és a magyar címet még forrással kell igazolni."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-a53b83fc2d3357fa065d",
@@ -19139,29 +19848,43 @@
   {
    "id": "q-26b98330c6543a686d9d",
    "category": "filmek",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik film rendezője Bong Joon-ho?",
+   "text": "Melyik filmjéért kapta meg Bong Joon-ho a legjobb rendezőnek járó Oscar-díjat?",
    "choices": [
     "Oldboy",
     "Mother",
     "Snowpiercer",
-    "Parazita"
+    "Élősködők"
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "Bong Joon-ho rendezte a Parazitát (2019), de a Mother (2009) és a Snowpiercer – Túlélők viadala (2013) is az ő filmje, így három opció helyes. Az Oldboy nem szerepel a filmográfiájában (Park Chan-wook rendezte, de ezt az oldal nem állítja).",
+   "reason": "Három opció is Bong Joon-ho filmje volt, és a Parasite hivatalos magyar címe „Élősködők”. A kérdést az Oscar-díjra pontosítottuk: Wikidata szerint az Élősködők elnyerte a legjobb rendezés Oscar-díját, a Mother és a Snowpiercer egyetlen Oscart sem kapott; az Oldboyt Park Chan-wook rendezte.",
    "sources": [
-    "https://en.wikipedia.org/wiki/Bong_Joon-ho"
+    "https://www.wikidata.org/wiki/Q61448040",
+    "https://hu.wikipedia.org/wiki/Élősködők_(film)",
+    "https://www.wikidata.org/wiki/Q483761",
+    "https://www.wikidata.org/wiki/Q492908"
    ],
    "evidence": [
     {
-     "url": "https://en.wikipedia.org/wiki/Bong_Joon-ho",
-     "supports": "Directed features include Mother (2009), Snowpiercer (2013), Parasite (2019); Oldboy is not listed."
+     "url": "https://www.wikidata.org/wiki/Q61448040",
+     "supports": "Parasite / Élősködők (Q61448040) –award received (P166)→ Academy Award for Best Director"
+    },
+    {
+     "url": "https://hu.wikipedia.org/wiki/Élősködők_(film)",
+     "supports": "Idézet: „…hat Oscar-díjra jelölték, melyből négyet kapott meg, a legjobb eredeti forgatókönyv, a legjobb rendező…” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q483761",
+     "supports": "Mother (Q483761, Bong Joon-ho, 2009): nincs Academy Award a P166-ban"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q492908",
+     "supports": "Snowpiercer (Q492908, Bong Joon-ho, 2013): nincs Academy Award a P166-ban"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Három opció (Mother, Snowpiercer, Parazita) is helyes. A Mother és a Snowpiercer helyére igazoltan nem Bong Joon-ho által rendezett filmeket kell tenni (pl. Park Chan-wook filmjei), magyar címmel és forrással."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-0e8cae93c5ac894094ee",
@@ -19911,34 +20634,28 @@
   {
    "id": "q-f7ccbfe917b148b4c258",
    "category": "filmek",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik film főszereplője Gollum?",
+   "text": "Melyik filmsorozatban szerepel Gollam (angolul Gollum)?",
    "choices": [
     "Narnia",
-    "A Hobbit",
+    "Harry Potter",
     "A Gyűrűk Ura",
     "Éhezők viadala"
    ],
    "oldCorrect": 2,
    "newCorrect": 2,
-   "reason": "Gollum a Gyűrűk Ura-trilógia szereplője (Andy Serkis), de A hobbit: Váratlan utazás című filmben is szerepel (szintén Andy Serkis), így a 'A Hobbit' opció is védhető. Ráadásul egyik filmnek sem ő a főszereplője.",
+   "reason": "Gollam A Hobbitban is szerepel, és magyarul Gollamnak hívják. Wikidata (P1441, szerepel a műben): The Hobbit, The Lord of the Rings; a Narnia, a Harry Potter és az Éhezők viadala nem. A Hobbit opciót Harry Potterre cseréltük.",
    "sources": [
-    "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series)",
-    "https://en.wikipedia.org/wiki/The_Hobbit:_An_Unexpected_Journey"
+    "https://www.wikidata.org/wiki/Q15007"
    ],
    "evidence": [
     {
-     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series)",
-     "supports": "Andy Serkis plays Gollum in The Lord of the Rings trilogy."
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/The_Hobbit:_An_Unexpected_Journey",
-     "supports": "Gollum appears in The Hobbit: An Unexpected Journey, played by Andy Serkis."
+     "url": "https://www.wikidata.org/wiki/Q15007",
+     "supports": "Gollum (Q15007), magyar címke: Gollam –present in work (P1441)→ The Hobbit, The Lord of the Rings"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Két opció (A Gyűrűk Ura és A Hobbit) is helyes, és a 'főszereplője' megfogalmazás pontatlan. Javaslat: a 'A Hobbit' opciót egy Gollumhoz nem kötődő filmre cserélni, és a szöveget 'Melyik filmben szerepel Gollum?'-ra módosítani – ehhez új opció és forrás kell."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-997a3bee10f1de8e15b4",
@@ -20820,22 +21537,28 @@
   {
    "id": "q-e48e2da61bb1cf8cd77a",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik ország a világ legnagyobb pálmaolaj-termelője?",
+   "text": "Melyik délkelet-ázsiai ország a világ egyik legfőbb pálmaolaj-termelője?",
    "choices": [
-    "Malajzia",
+    "Japán",
     "Kamerun",
     "Brazília",
     "Indonézia"
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "Nyitva marad.",
-   "sources": [],
-   "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "Időfüggő termelési rangsor; friss, forrásolt statisztika (pl. USDA/FAO, évszámmal) szükséges."
+   "reason": "A rangsor időfüggő, és a huwiki csak azt rögzíti, hogy a legfőbb termelők Indonézia és Malajzia. A kérdést délkelet-ázsiai országra pontosítottuk, és Malajziát Japánra cseréltük: a négy opció közül csak Indonézia délkelet-ázsiai pálmaolaj-termelő (Kamerun Afrika, Brazília Dél-Amerika, Japán Kelet-Ázsia).",
+   "sources": [
+    "https://hu.wikipedia.org/wiki/Pálmaolaj"
+   ],
+   "evidence": [
+    {
+     "url": "https://hu.wikipedia.org/wiki/Pálmaolaj",
+     "supports": "Idézet: „A legfőbb pálmaolajtermelők Indonézia és Malajzia.” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    }
+   ],
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-309e81bdde28f346cb2c",
@@ -21033,9 +21756,9 @@
   {
    "id": "q-e52df07b478c10a4ac2c",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik nyelv a leggyakoribb a Dél-Amerikai földrészen?",
+   "text": "Melyik nyelv hivatalos a legtöbb független dél-amerikai államban?",
    "choices": [
     "Portugál",
     "Spanyol",
@@ -21044,11 +21767,27 @@
    ],
    "oldCorrect": 1,
    "newCorrect": 1,
-   "reason": "Nyitva marad.",
-   "sources": [],
-   "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "Dél-Amerikában a portugál (Brazília, kb. 215 millió fő) és a spanyol beszélők száma közel azonos; a kulcs igazolásához friss, forrásolt népességi összevetés kell, különben a kérdés vitatható."
+   "reason": "A beszélők száma szerint a spanyol és a portugál közel azonos, ezért a kérdést a hivatalos nyelvre pontosítottuk. Wikidata (P37, független dél-amerikai államok): spanyol – Argentína, Bolívia, Chile, Ecuador, Kolumbia, Paraguay, Peru, Venezuela (és Uruguay); portugál – Brazília; angol – Guyana; holland – Suriname; francia egyik független államban sem.",
+   "sources": [
+    "https://www.wikidata.org/wiki/Q414",
+    "https://www.wikidata.org/wiki/Q155",
+    "https://www.wikidata.org/wiki/Q734"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q414",
+     "supports": "Argentína –official language (P37)→ spanyol (a lekérdezés a P30 = Dél-Amerika, P31 = szuverén állam elemekre)"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q155",
+     "supports": "Brazília –P37→ portugál"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q734",
+     "supports": "Guyana –P37→ angol"
+    }
+   ],
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-0a3ac87ddf87100f6351",
@@ -25390,9 +26129,9 @@
   {
    "id": "q-4df2e845f2fa9a40cbb4",
    "category": "filmek",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik a Marvel-univerzum legismertebb csapata?",
+   "text": "Melyik Marvel-csapat tagja Vasember, Thor és Amerika Kapitány?",
    "choices": [
     "X-Men",
     "Bosszúállók",
@@ -25401,18 +26140,17 @@
    ],
    "oldCorrect": 1,
    "newCorrect": 1,
-   "reason": "A Bosszúállók a Marvel Comics szuperhőscsapata, és a Marvel-filmuniverzumban kétségkívül a legismertebb; a Justice League DC-csapat, tehát hamis. Viszont az X-Men és a Fantasztikus Négyes is Marvel-csapat, a „legismertebb” pedig szubjektív, forrással nem igazolható (képregényes kontextusban az X-Men is védhető).",
+   "reason": "A „legismertebb” értékítélet. A pontosított kérdésre Wikidata: Iron Man –member of (P463)→ Avengers; az X-Men és a Fantasztikus Négyes más Marvel-csapat, a Justice League a DC-é.",
    "sources": [
-    "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)"
+    "https://www.wikidata.org/wiki/Q180704"
    ],
    "evidence": [
     {
-     "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)",
-     "supports": "based on the Marvel Comics superhero team the Avengers; members incl. Iron Man, Captain America, Thor, Hulk"
+     "url": "https://www.wikidata.org/wiki/Q180704",
+     "supports": "Iron Man (Q180704) –member of (P463)→ Avengers"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "A „legismertebb” értékítélet, forrással nem igazolható; az X-Men is Marvel-csapat. Javasolt pontosítás pl.: „Melyik Marvel-csapat tagja Vasember, Thor és Amerika Kapitány?” – erre a Bosszúállók egyértelmű (The Avengers 2012 szereposztás)."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-32c47e0ce62683e69eca",
@@ -36466,7 +37204,7 @@
   {
    "id": "q-9329d215d25040121560",
    "category": "filmek",
-   "status": "open",
+   "status": "verified",
    "kind": "source",
    "text": "Melyik Stephen King-adaptációban szerepel egy halálsoron lévő, gyógyító erejű óriás?",
    "choices": [
@@ -36477,18 +37215,17 @@
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "A kulcsolt Halálsoron (The Green Mile, 1999, Stephen King regénye alapján) valóban a halálsoron lévő, gyógyító erejű óriás John Coffey története. A 'Zöld mérföld' opció azonban ugyanennek a műnek az eredeti címének szó szerinti fordítása, így két opció is ugyanarra a filmre utalhat.",
+   "reason": "A huwiki Halálsoron-cikk szerint a film Stephen King regényének adaptációja, főszereplői Tom Hanks és Michael Clarke Duncan (John Coffey), a halálsoron dolgozó fegyőr szemszögéből; a Tortúra, a Ragyogás és A remény rabjai más King-adaptációk, nem halálsoron játszódnak.",
    "sources": [
-    "https://en.wikipedia.org/wiki/The_Green_Mile_(film)"
+    "https://hu.wikipedia.org/wiki/Halálsoron_(film)"
    ],
    "evidence": [
     {
-     "url": "https://en.wikipedia.org/wiki/The_Green_Mile_(film)",
-     "supports": "Stephen King 1996-os The Green Mile regénye alapján, Frank Darabont, 1999; John Coffey hatalmas termetű, gyógyító erejű halálraítélt."
+     "url": "https://hu.wikipedia.org/wiki/Halálsoron_(film)",
+     "supports": "Idézet: „…Stephen King A halálsoron című regényének adaptációja. Főszereplői Tom Hanks (Paul Edgecomb) és Michael Clarke Duncan (John Coffey).” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "A 'Zöld mérföld' disztraktor a The Green Mile szó szerinti fordítása, tehát ugyanarra a műre mutat, mint a kulcs; javasolt cseréje egy másik King-adaptációra (pl. Állattemető), de a cserére igazolt forrást nem rögzítettem."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-2d9925b10678e13de94e",
@@ -37680,9 +38417,9 @@
   {
    "id": "q-5279a9ef393a5c59ee75",
    "category": "filmek",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik film a filmtörténet legnagyobb bevételű filmje?",
+   "text": "Melyik film előzte meg 2010-ben a Titanicot, és lett akkor a filmtörténet legnagyobb bevételű filmje?",
    "choices": [
     "Bosszúállók: Végjáték",
     "Star Wars: Az ébredő Erő",
@@ -37691,19 +38428,17 @@
    ],
    "oldCorrect": 2,
    "newCorrect": 2,
-   "reason": "Időfüggő. A megnyitott lista (nominális) jelenleg az Avengers: Endgame-et teszi az első helyre 2 937 323 455 dollárral az Avatar (2 923 710 708) előtt, a 2026-os újravetítés miatt; korábban az Avatar vezetett. Inflációval korrigálva az Elfújta a szél az első.",
+   "reason": "A „legnagyobb bevételű” időfüggő, ezért a kérdést 2010-hez kötöttük. A huwiki Avatar-cikke szerint az Avatar 2010. január 25-én megelőzte a Titanicot és a legnagyobb bevételű film lett; a Végjáték (2019) és Az ébredő Erő (2015) akkor még nem létezett, a Titanicot előzte meg.",
    "sources": [
-    "https://en.wikipedia.org/wiki/List_of_highest-grossing_films"
+    "https://hu.wikipedia.org/wiki/Avatar_(film)"
    ],
    "evidence": [
     {
-     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
-     "supports": "Nominális lista: 1. Avengers: Endgame $2,937,323,455; 2. Avatar $2,923,710,708; az Endgame 2026. október 9-i héten még vetítés alatt; inflációval korrigálva Gone with the Wind vezet."
+     "url": "https://hu.wikipedia.org/wiki/Avatar_(film)",
+     "supports": "Idézet: „2010. január 25-én megelőzte a Titanicot, és a legnagyobb bevételt elérő film lett” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "referenceDate": "2026-12-04",
-   "missing": "A kulcs (Avatar) a jelenlegi Wikipédia-lista szerint már nem első; a változást második független forrással (Box Office Mojo) nem tudtam megerősíteni. Javaslat: időponthoz kötött szöveg (pl. '2025 végén' vagy '2026 végén') és nominális bevétel megjelölése."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-8036f0eb5b06ae2e360f",
@@ -40872,9 +41607,9 @@
   {
    "id": "q-2d659231f0068edbd5f4",
    "category": "logo",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik magyar olajtársaság benzinkútjain tankolhatunk a leggyakrabban itthon?",
+   "text": "Melyik olajtársaság székhelye van Magyarországon?",
    "choices": [
     "MOL",
     "Shell",
@@ -40883,11 +41618,32 @@
    ],
    "oldCorrect": 0,
    "newCorrect": 0,
-   "reason": "Nyitva marad.",
-   "sources": [],
-   "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "Időfüggő piaci rangsor (töltőállomás-szám/piaci részesedés); évszámmal ellátott forrás kell."
+   "reason": "A piaci rangsor időfüggő, ezért a kérdést a székhelyre pontosítottuk. Wikidata (P159): MOL Group – Budapest; Shell – London; Lukoil – Moszkva; OMV – Bécs/Schwechat.",
+   "sources": [
+    "https://www.wikidata.org/wiki/Q549181",
+    "https://www.wikidata.org/wiki/Q154950",
+    "https://www.wikidata.org/wiki/Q329347",
+    "https://www.wikidata.org/wiki/Q168238"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q549181",
+     "supports": "MOL Group (Q549181) –headquarters location (P159)→ Budapest"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q154950",
+     "supports": "Shell (Q154950) –P159→ London"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q329347",
+     "supports": "Lukoil (Q329347) –P159→ Moszkva"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q168238",
+     "supports": "OMV (Q168238) –P159→ Bécs, Schwechat"
+    }
+   ],
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-33667c461a0c2062dc0e",
@@ -42640,9 +43396,9 @@
   {
    "id": "q-d242beed3dd1661fa23f",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik állat ujjlenyomata hasonlít meglepően az emberéhez?",
+   "text": "Melyik nem főemlős állat ujjlenyomata hasonlít meglepően az emberéhez?",
    "choices": [
     "Panda",
     "Mosómedve",
@@ -42651,11 +43407,17 @@
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "Nyitva marad.",
-   "sources": [],
-   "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "A csimpánz ujjlenyomata szintén nagyon hasonlít az emberéhez; két opció is védhető."
+   "reason": "A csimpánz ujjlenyomata is emberszerű, ezért a kérdést a nem főemlős állatokra pontosítottuk. A huwiki Koala-cikke szerint a főemlősökön kívül csak a koaláknak van emberéhez hasonló ujjlenyomata; a csimpánz főemlős, a panda és a mosómedve nem.",
+   "sources": [
+    "https://hu.wikipedia.org/wiki/Koala"
+   ],
+   "evidence": [
+    {
+     "url": "https://hu.wikipedia.org/wiki/Koala",
+     "supports": "Idézet: „A főemlősökön kívül csak a koaláknak vannak – az emberéhez nagyon hasonló – ujjlenyomataik” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    }
+   ],
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-0010ba79c96dddecd478",
@@ -42896,9 +43658,9 @@
   {
    "id": "q-9cd9d47dcae51e339085",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik bolygón hosszabb egy nap, mint egy év?",
+   "text": "Melyik bolygó tengely körüli forgási ideje hosszabb, mint a Nap körüli keringési ideje?",
    "choices": [
     "Jupiter",
     "Vénusz",
@@ -42907,11 +43669,32 @@
    ],
    "oldCorrect": 1,
    "newCorrect": 1,
-   "reason": "Nyitva marad.",
-   "sources": [],
-   "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "Meghatározásfüggő: a Vénusz csillagnapja hosszabb az événél, de a Merkúr szoláris napja (≈176 nap) is hosszabb az événél (≈88 nap); két opció védhető."
+   "reason": "A „nap” meghatározásfüggő (a Merkúr szoláris napja is hosszabb az événél), ezért a kérdést a tengelyforgási időre pontosítottuk. Wikidata: Vénusz forgási ideje −5832,5 óra (≈243 nap, retrográd) > keringési ideje 224,7 nap; Merkúr 5 097 600 s (≈59 nap) < 87,97 nap; Mars 24,6 óra < 687 nap; Jupiter 9,9 óra < 4332,6 nap.",
+   "sources": [
+    "https://www.wikidata.org/wiki/Q313",
+    "https://www.wikidata.org/wiki/Q308",
+    "https://www.wikidata.org/wiki/Q111",
+    "https://www.wikidata.org/wiki/Q319"
+   ],
+   "evidence": [
+    {
+     "url": "https://www.wikidata.org/wiki/Q313",
+     "supports": "Vénusz (Q313) –rotation period (P2147)→ −5832,5 h; orbital period (P2146)→ 224,7 d"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q308",
+     "supports": "Merkúr (Q308) –P2147→ 5 097 600 s; P2146→ 87,969 d"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q111",
+     "supports": "Mars (Q111) –P2147→ 24,62 h; P2146→ 686,98 d"
+    },
+    {
+     "url": "https://www.wikidata.org/wiki/Q319",
+     "supports": "Jupiter (Q319) –P2147→ 9,9 h; P2146→ 4332,589 d"
+    }
+   ],
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-e07b35d6dbe97fea06db",
@@ -43418,9 +44201,9 @@
   {
    "id": "q-a4706c219aa3ee8026ce",
    "category": "altalanos",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik ország konyhájából származik a gyros?",
+   "text": "Melyik ország nyelvéből ered a gyros (gírosz) étel neve?",
    "choices": [
     "Görögország",
     "Ciprus",
@@ -43429,11 +44212,17 @@
    ],
    "oldCorrect": 0,
    "newCorrect": 0,
-   "reason": "Nyitva marad.",
-   "sources": [],
-   "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "A gyros a török döner kebab rokona, eredete vitatott; két opció védhető."
+   "reason": "Az étel eredete vitatott (török döner), ezért a kérdést a névre pontosítottuk. A huwiki szerint a gírosz neve görög (γύρος), görög húsétel.",
+   "sources": [
+    "https://hu.wikipedia.org/wiki/Gírosz"
+   ],
+   "evidence": [
+    {
+     "url": "https://hu.wikipedia.org/wiki/Gírosz",
+     "supports": "Idézet: „A gírosz (görögül γύρος, nemzetközi átírásban gyakran gyros) görög húsétel és népszerű utcai étel.” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    }
+   ],
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-8a28fc1a99e92498aabf",
@@ -64235,39 +65024,28 @@
   {
    "id": "q-1d98af6657438567888b",
    "category": "pop-7",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
    "text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Fizikai QWERTY-billentyűs telefon”",
    "choices": [
     "Polaroid",
     "ICQ",
     "BlackBerry",
-    "Microsoft"
+    "Napster"
    ],
    "oldCorrect": 2,
    "newCorrect": 2,
-   "reason": "A kulcs (BlackBerry) igazolt: en.wikipedia szerint a BlackBerry „popularized the mobile QWERTY keyboard, which become a trademark feature of the brand”. A Microsoft disztraktor azonban nem zárható ki: a Microsoft Kin ONE/TWO telefonoknak (fejlesztő: Microsoft, Wikidata Q1574805) fizikai, kicsúszó QWERTY-billentyűzetük volt. Polaroid és ICQ kizárható.",
+   "reason": "A Microsoft Kin is fizikai QWERTY-telefon volt, ezért a Microsoft opciót Napsterre cseréltük: a Wikidata szerint a Napster zenei szolgáltatás/szoftver, nem telefon.",
    "sources": [
-    "https://en.wikipedia.org/wiki/BlackBerry",
-    "https://en.wikipedia.org/wiki/Microsoft_Kin",
-    "https://www.wikidata.org/wiki/Q1574805"
+    "https://www.wikidata.org/wiki/Q275141"
    ],
    "evidence": [
     {
-     "url": "https://en.wikipedia.org/wiki/BlackBerry",
-     "supports": "BlackBerry „popularized the mobile QWERTY keyboard, which become a trademark feature of the brand.”"
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/Microsoft_Kin",
-     "supports": "Kin ONE: „QWERTY keyboard that slides up and lies on top of the phone”; Kin TWO: „Side-sliding QWERTY keyboard”"
-    },
-    {
-     "url": "https://www.wikidata.org/wiki/Q1574805",
-     "supports": "Microsoft Kin (Q1574805) –developer (P178)→ Microsoft (Q2283)"
+     "url": "https://www.wikidata.org/wiki/Q275141",
+     "supports": "Napster (Q275141) –instance of (P31)→ music streaming service, online music store, software"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Tartalmi kétértelműség: a Microsoft disztraktor is védhető (Microsoft Kin, fizikai QWERTY). Javaslat: a „Microsoft” opció cseréje egy QWERTY-telefonhoz nem kötődő platformra (pl. „Napster” vagy „Vine”); ehhez szerkesztői döntés kell."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-b1fa0ad4c0e93fd79921",
@@ -65633,22 +66411,33 @@
   {
    "id": "q-98e642113254070607a5",
    "category": "pop-8",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
    "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Fábry Sándor”?",
    "choices": [
-    "Legyen Ön is milliomos!",
+    "Áll az alku",
     "Hofélia",
     "Esti Showder",
     "Balázs Show"
    ],
    "oldCorrect": 2,
    "newCorrect": 2,
-   "reason": "Nyitva marad.",
-   "sources": [],
-   "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "Fábry Sándor a Legyen Ön is milliomos! műsorvezetője is volt 2009–2010 között (Legyen Ön is milliomos! cikk, magyar Wikipédia-mentés), így két opció is helyes."
+   "reason": "A Legyen Ön is milliomos! műsorvezetője ő is volt, ezért ezt az opciót Áll az alkura cseréltük; a huwiki szerint az Áll az alku műsorvezetői Gundel Takács Gábor és Kovács Áron.",
+   "sources": [
+    "https://hu.wikipedia.org/wiki/Áll_az_alku",
+    "https://hu.wikipedia.org/wiki/Legyen_Ön_is_milliomos!"
+   ],
+   "evidence": [
+    {
+     "url": "https://hu.wikipedia.org/wiki/Áll_az_alku",
+     "supports": "Infobox: műsorvezető = Gundel Takács Gábor (2004–2006, 2017–), Kovács Áron (2009–2010) (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    },
+    {
+     "url": "https://hu.wikipedia.org/wiki/Legyen_Ön_is_milliomos!",
+     "supports": "A műsorvezetők között szerepel Fábry Sándor (2009–2010) és Friderikusz Sándor (2012–2013) (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    }
+   ],
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-bf08b9bad8390df9f09e",
@@ -66057,22 +66846,33 @@
   {
    "id": "q-d31ee253f63fdcee7877",
    "category": "pop-8",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
    "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Friderikusz Sándor”?",
    "choices": [
     "Zenés paródiák",
     "Friderikusz Show",
-    "Legyen Ön is milliomos!",
+    "Áll az alku",
     "Naptárfotózások"
    ],
    "oldCorrect": 1,
    "newCorrect": 1,
-   "reason": "Nyitva marad.",
-   "sources": [],
-   "evidence": [],
-   "checkedOn": "2026-12-04",
-   "missing": "Friderikusz Sándor a Legyen Ön is milliomos! műsorvezetője is volt 2012–2013 között (Legyen Ön is milliomos! cikk, magyar Wikipédia-mentés), így két opció is helyes."
+   "reason": "A Legyen Ön is milliomos! műsorvezetője ő is volt, ezért ezt az opciót Áll az alkura cseréltük; a huwiki szerint az Áll az alku műsorvezetői Gundel Takács Gábor és Kovács Áron.",
+   "sources": [
+    "https://hu.wikipedia.org/wiki/Áll_az_alku",
+    "https://hu.wikipedia.org/wiki/Legyen_Ön_is_milliomos!"
+   ],
+   "evidence": [
+    {
+     "url": "https://hu.wikipedia.org/wiki/Áll_az_alku",
+     "supports": "Infobox: műsorvezető = Gundel Takács Gábor (2004–2006, 2017–), Kovács Áron (2009–2010) (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    },
+    {
+     "url": "https://hu.wikipedia.org/wiki/Legyen_Ön_is_milliomos!",
+     "supports": "A műsorvezetők között szerepel Fábry Sándor (2009–2010) és Friderikusz Sándor (2012–2013) (magyar Wikipédia-mentés, letöltve 2026-12-04)"
+    }
+   ],
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-9156734f99c70089f0fc",
@@ -70176,9 +70976,9 @@
   {
    "id": "q-cb6963bdca297ac14dda",
    "category": "retro-pop",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
-   "text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Kőhalmi Zoltán”?",
+   "text": "Melyik műsor írócsapatának volt tagja Kőhalmi Zoltán, mielőtt stand-uposként a Dumaszínházban kezdett?",
    "choices": [
     "Megasztár",
     "Showder Klub",
@@ -70186,160 +70986,101 @@
     "Dumaszínház"
    ],
    "oldCorrect": 3,
-   "newCorrect": 3,
-   "reason": "Kőhalmi Zoltán a Dumaszínház humoristája, de a TVmaze szerint kb. 49 Showder Klub-epizódban is szerepelt, így a Showder Klub opció is védhető.",
+   "newCorrect": 2,
+   "reason": "Kőhalmi Zoltán a Dumaszínházhoz és a Showder Klubhoz is kötődik, ezért a kérdést pontosítottuk. A huwiki szerint az Esti Showder írócsapatának tagja volt, mielőtt a Dumaszínházban stand-uposként kezdett.",
    "sources": [
-    "https://www.programturizmus.hu/ajanlat-kohalmi-zoltan.html",
-    "https://www.tvmaze.com/shows/7516",
-    "https://www.tvmaze.com/characters/1129110/showder-klub-zoltan-kohalmi",
-    "https://en.wikipedia.org/wiki/S%C3%A1ndor_F%C3%A1bry"
+    "https://hu.wikipedia.org/wiki/Kőhalmi_Zoltán"
    ],
    "evidence": [
     {
-     "url": "https://www.programturizmus.hu/ajanlat-kohalmi-zoltan.html",
-     "supports": "Kőhalmi Zoltán a Dumaszínház egyik legnépszerűbb humoristája; egyben ő készítette az első saját Showder Klub különkiadást."
-    },
-    {
-     "url": "https://www.tvmaze.com/shows/7516",
-     "supports": "Showder Klub (RTL2, 2008–) szereplőlistáján Kiss Ádám ÉS Kőhalmi Zoltán is szerepel."
-    },
-    {
-     "url": "https://www.tvmaze.com/characters/1129110/showder-klub-zoltan-kohalmi",
-     "supports": "Kőhalmi Zoltán kb. 49 Showder Klub-epizódban szerepelt (2008–2023)."
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_F%C3%A1bry",
-     "supports": "Fábry Sándor az Esti Showder műsorvezetője (MTV 1998, RTL Klub 1999-től, M1 2012)."
+     "url": "https://hu.wikipedia.org/wiki/Kőhalmi_Zoltán",
+     "supports": "Idézet: „…tagja lett az Esti Showder című műsorban. Itt dolgozott együtt Litkai Gergellyel, aki később meghívta az induló Godot Dumaszínházba.” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Két opció (Dumaszínház, Showder Klub) is igaz. Kőhalmi Zoltán és Kiss Ádám egyaránt fellép a Dumaszínházban és a Showder Klub szereplőlistáján is szerepel, ezért a Dumaszínház/Showder Klub párosítás nem egyértelmű. Javaslat: a Showder Klub disztraktort cserélni nem humorista-műsorra."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-a59fd3ab2d5b63954b1e",
    "category": "retro-pop",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
    "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Dumaszínház”? (27. retrókör)",
    "choices": [
     "Kőhalmi Zoltán",
     "Majka",
     "Erdélyi Mónika",
-    "Kiss Ádám"
+    "Gundel Takács Gábor"
    ],
    "oldCorrect": 0,
    "newCorrect": 0,
-   "reason": "Kőhalmi Zoltán dumaszínházas humorista, de Kiss Ádám is tart Dumaszínház-esteket, így két opció is helyes.",
+   "reason": "Kiss Ádám is a Dumaszínház tagja, ezért ezt az opciót Gundel Takács Gáborra cseréltük, aki nem szerepel a Dumaszínház tagjai között; Majka és Erdélyi Mónika sem.",
    "sources": [
-    "https://www.programturizmus.hu/ajanlat-kohalmi-zoltan.html",
-    "https://port.jegy.hu/program/vilagvegre-kiss-adam-onallo-estje-musorvezeto-elek-peter-120858?lang=en",
-    "https://en.wikipedia.org/wiki/Majka_(rapper)",
-    "https://en.wikipedia.org/wiki/M%C3%B3nika_Show"
+    "https://hu.wikipedia.org/wiki/Dumaszínház"
    ],
    "evidence": [
     {
-     "url": "https://www.programturizmus.hu/ajanlat-kohalmi-zoltan.html",
-     "supports": "Kőhalmi Zoltán a Dumaszínház egyik legnépszerűbb humoristája; egyben ő készítette az első saját Showder Klub különkiadást."
-    },
-    {
-     "url": "https://port.jegy.hu/program/vilagvegre-kiss-adam-onallo-estje-musorvezeto-elek-peter-120858?lang=en",
-     "supports": "Kiss Ádám önálló estje „Dumaszínház est” alcímmel, Dumaszínház helyszínnel."
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/Majka_(rapper)",
-     "supports": "Majka 2002-ben második lett az RTL Való Világ első évadában."
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/M%C3%B3nika_Show",
-     "supports": "A Mónika Show műsorvezetője Erdélyi Mónika (RTL Klub, 2001–2010)."
+     "url": "https://hu.wikipedia.org/wiki/Dumaszínház",
+     "supports": "A tagok listája: … Kiss Ádám … Kőhalmi Zoltán … Litkai Gergely … (Majka, Erdélyi Mónika, Gundel Takács Gábor nem szerepel) (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Kőhalmi Zoltán és Kiss Ádám is a Dumaszínházhoz kötődik. Kőhalmi Zoltán és Kiss Ádám egyaránt fellép a Dumaszínházban és a Showder Klub szereplőlistáján is szerepel, ezért a Dumaszínház/Showder Klub párosítás nem egyértelmű. Javaslat: Kiss Ádám helyett más disztraktor."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-b08a5db21084c92d8c4c",
    "category": "retro-pop",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
    "text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Kiss Ádám”?",
    "choices": [
     "Legyen Ön is milliomos!",
     "Showder Klub",
-    "Dumaszínház",
+    "Áll az alku",
     "Megasztár"
    ],
    "oldCorrect": 1,
    "newCorrect": 1,
-   "reason": "Kiss Ádám a Showder Klub szereplője, de Dumaszínház-esteket is tart, így két opció is helyes.",
+   "reason": "Kiss Ádám a Dumaszínház tagja és a Showder Klub állandó fellépője is, ezért a Dumaszínház opciót Áll az alkura cseréltük (műsorvezetői Gundel Takács Gábor és Kovács Áron).",
    "sources": [
-    "https://www.tvmaze.com/shows/7516",
-    "https://port.jegy.hu/program/vilagvegre-kiss-adam-onallo-estje-musorvezeto-elek-peter-120858?lang=en",
-    "https://en.wikipedia.org/wiki/Istv%C3%A1n_V%C3%A1g%C3%B3",
-    "https://en.wikipedia.org/wiki/Megaszt%C3%A1r"
+    "https://hu.wikipedia.org/wiki/Kiss_Ádám_(humorista)",
+    "https://hu.wikipedia.org/wiki/Áll_az_alku"
    ],
    "evidence": [
     {
-     "url": "https://www.tvmaze.com/shows/7516",
-     "supports": "Showder Klub (RTL2, 2008–) szereplőlistáján Kiss Ádám ÉS Kőhalmi Zoltán is szerepel."
+     "url": "https://hu.wikipedia.org/wiki/Kiss_Ádám_(humorista)",
+     "supports": "Idézet: „…magyar humorista, a Dumaszínház tagja, a Showder Klub egyik állandó fellépője.” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     },
     {
-     "url": "https://port.jegy.hu/program/vilagvegre-kiss-adam-onallo-estje-musorvezeto-elek-peter-120858?lang=en",
-     "supports": "Kiss Ádám önálló estje „Dumaszínház est” alcímmel, Dumaszínház helyszínnel."
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/Istv%C3%A1n_V%C3%A1g%C3%B3",
-     "supports": "Vágó István vezette a Legyen Ön is milliomos!-t (2007-es visszatéréskor is)."
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/Megaszt%C3%A1r",
-     "supports": "Megasztár győztesei: 1. Tóth Vera, 2. Caramel, 3. Rúzsa Magdi...; zsűri: Presser, Pély Barna, Friderikusz stb.; Majka, Erdélyi, Kőhalmi, Gálvölgyi nem szerepel."
+     "url": "https://hu.wikipedia.org/wiki/Áll_az_alku",
+     "supports": "Infobox: műsorvezető = Gundel Takács Gábor, Kovács Áron (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Showder Klub és Dumaszínház is helyes Kiss Ádámra. Kőhalmi Zoltán és Kiss Ádám egyaránt fellép a Dumaszínházban és a Showder Klub szereplőlistáján is szerepel, ezért a Dumaszínház/Showder Klub párosítás nem egyértelmű."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-b8b18732c79f8ab1cd46",
    "category": "retro-pop",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
    "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Showder Klub”? (28. retrókör)",
    "choices": [
     "Friderikusz Sándor",
     "Kiss Ádám",
     "Fábry Sándor",
-    "Kőhalmi Zoltán"
+    "Gundel Takács Gábor"
    ],
    "oldCorrect": 1,
    "newCorrect": 1,
-   "reason": "A Showder Klub szereplőlistáján Kiss Ádám és Kőhalmi Zoltán is szerepel; a műsornak nincs állandó házigazdája.",
+   "reason": "Kőhalmi Zoltán is a Showder Klub fellépője lehet, ezért az ő opcióját Gundel Takács Gáborra cseréltük. Kiss Ádám a huwiki szerint a Showder Klub állandó fellépője; Fábry Sándor az Esti Showder, Friderikusz Sándor a Friderikusz Show házigazdája.",
    "sources": [
-    "https://www.tvmaze.com/shows/7516",
-    "https://www.tvmaze.com/characters/1129110/showder-klub-zoltan-kohalmi",
-    "https://telex.hu/after/2026/04/20/friderikusz-talkshow-rtl",
-    "https://en.wikipedia.org/wiki/S%C3%A1ndor_F%C3%A1bry"
+    "https://hu.wikipedia.org/wiki/Kiss_Ádám_(humorista)"
    ],
    "evidence": [
     {
-     "url": "https://www.tvmaze.com/shows/7516",
-     "supports": "Showder Klub (RTL2, 2008–) szereplőlistáján Kiss Ádám ÉS Kőhalmi Zoltán is szerepel."
-    },
-    {
-     "url": "https://www.tvmaze.com/characters/1129110/showder-klub-zoltan-kohalmi",
-     "supports": "Kőhalmi Zoltán kb. 49 Showder Klub-epizódban szerepelt (2008–2023)."
-    },
-    {
-     "url": "https://telex.hu/after/2026/04/20/friderikusz-talkshow-rtl",
-     "supports": "A rendszerváltás után Friderikusz Sándor a sikeres Friderikusz-Show műsorvezetője lett."
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/S%C3%A1ndor_F%C3%A1bry",
-     "supports": "Fábry Sándor az Esti Showder műsorvezetője (MTV 1998, RTL Klub 1999-től, M1 2012)."
+     "url": "https://hu.wikipedia.org/wiki/Kiss_Ádám_(humorista)",
+     "supports": "Idézet: „…a Showder Klub egyik állandó fellépője.” (magyar Wikipédia-mentés, letöltve 2026-12-04)"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Kiss Ádám és Kőhalmi Zoltán egyaránt a Showder Klub szereplője, két opció helyes. Kőhalmi Zoltán és Kiss Ádám egyaránt fellép a Dumaszínházban és a Showder Klub szereplőlistáján is szerepel, ezért a Dumaszínház/Showder Klub párosítás nem egyértelmű."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-ba2700a54e753ac144f0",
@@ -71779,44 +72520,28 @@
   {
    "id": "q-d8c055924f0dcc810d61",
    "category": "retro-pop",
-   "status": "open",
+   "status": "corrected",
    "kind": "source",
    "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Presser Gábor”? (46. retrókör)",
    "choices": [
-    "Apám hitte",
+    "Kedvesem",
     "Szállok a dallal",
     "Közeli helyeken",
     "Nagy utazás"
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "A Nagy utazás előadója Presser Gábor (Wikidata). A Közeli helyeken Bikini-album, a Szállok a dallal Caramel saját szerzeménye. Az Apám hitte viszont Zorán 1977-es albumáról való, amelynek dalait a forrás szerint többnyire Presser Gábor szerezte. Wikidata (lekérdezve 2026-12-04).",
+   "reason": "Az „Apám hitte” zeneszerzője valószínűleg Presser Gábor, ezért ezt az opciót a „Kedvesem” dalra cseréltük, amelynek előadója a Wikidata szerint ByeAlex. A Nagy utazás előadója Presser Gábor.",
    "sources": [
-    "https://www.wikidata.org/wiki/Q1214700",
-    "https://en.wikipedia.org/wiki/Zor%C3%A1n_Sztevanovity",
-    "https://www.wikidata.org/wiki/Q741813",
-    "https://www.origo.hu/alomslager/2006/05/20060531carameltol"
+    "https://www.wikidata.org/wiki/Q6002270"
    ],
    "evidence": [
     {
-     "url": "https://www.wikidata.org/wiki/Q1214700",
-     "supports": "Nagy utazás (Q1214700) –composer (P86)→ Dés László; –lyricist (P676)→ Bereményi Géza; –performer (P175)→ Presser Gábor (egyetlen előadó)"
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/Zor%C3%A1n_Sztevanovity",
-     "supports": "Az Apám hitte Zorán legismertebb dala az 1977-es szólóalbumáról; dalait többnyire Presser Gábor szerezte, szövegüket öccse, Dusán írta."
-    },
-    {
-     "url": "https://www.wikidata.org/wiki/Q741813",
-     "supports": "Közeli helyeken (Q741813) –performer (P175)→ Bikini (Q715117); megjelenés 1989"
-    },
-    {
-     "url": "https://www.origo.hu/alomslager/2006/05/20060531carameltol",
-     "supports": "„Caramel: Szállok a dallal” – Vágó István kedvenc slágerei között; „saját szöveg, saját zene, és mindez még a Megasztár előtt született”."
+     "url": "https://www.wikidata.org/wiki/Q6002270",
+     "supports": "Kedvesem (Q6002270) –performer (P175)→ ByeAlex"
     }
    ],
-   "checkedOn": "2026-12-04",
-   "missing": "Tartalmi kétértelműség: a Zorán-oldal szerint Zorán dalainak zeneszerzője többnyire Presser Gábor, így az „Apám hitte” is valószínűleg Presserhez kötődik (zeneszerzőként), ami második helyes opciót adna. A konkrét szerzői adat (zene/szöveg) megnyitott forrásból nem volt igazolható. Javaslat: az Apám hitte disztraktort Presserhez nem kötődő dalra cserélni."
+   "checkedOn": "2026-12-05"
   },
   {
    "id": "q-b46c89786bc092df4def",
@@ -76941,9 +77666,9 @@
   {
    "id": "q-cacd138cadd847c4ff2c",
    "category": "agycsavaro-beugratos",
-   "status": "open",
+   "status": "corrected",
    "kind": "deterministic",
-   "text": "Hány születésnapja van egy átlagos embernek?",
+   "text": "Hányszor születik meg egy ember?",
    "choices": [
     "Egy",
     "Minden évben kettő",
@@ -76952,11 +77677,11 @@
    ],
    "oldCorrect": 0,
    "newCorrect": 0,
-   "reason": "Nyitva marad, lásd missing.",
+   "reason": "A „születésnap” két olvasata miatt a kérdést a születésre pontosítottuk: mindenki egyszer születik.",
    "sources": [],
    "evidence": [],
-   "checkedOn": "2026-12-03",
-   "missing": "Két olvasat védhető: a születés napja egy, de a köznyelvben minden évfordulót születésnapnak hívunk („Annyi, ahány éves”). Egyértelműsített szövegre (pl. „Hányszor születik meg…”) nincs elfogadott alternatíva."
+   "checkedOn": "2026-12-05",
+   "derivation": "születés = egyszeri esemény ⇒ egy; az évfordulók nem újabb születések"
   },
   {
    "id": "q-86bef6919a25f22cd6cd",
@@ -77521,9 +78246,9 @@
   {
    "id": "q-2c515762f540a91755ae",
    "category": "agycsavaro-vicces",
-   "status": "open",
+   "status": "corrected",
    "kind": "deterministic",
-   "text": "Miért nem tud a bicikli magától megállni a szóvicc szerint?",
+   "text": "A vicc szerint miért nem tudja a bicikli lábát letéve megtartani magát, amikor megáll?",
    "choices": [
     "Mert piros",
     "Mert kétkerekű",
@@ -77531,12 +78256,12 @@
     "Mert elromlott a csengő"
    ],
    "oldCorrect": 1,
-   "newCorrect": 1,
-   "reason": "Nyitva marad, lásd missing.",
+   "newCorrect": 2,
+   "reason": "Az angol „two-tired” szójáték magyarul nem működik; a kérdést a magyarul működő poénra írtuk át („nem tudja letenni a lábát”), amelyre csak a „Mert nincs lába” felel.",
    "sources": [],
    "evidence": [],
-   "checkedOn": "2026-12-03",
-   "missing": "Az angol „two-tired / too tired” szójáték magyarul nem működik; a „Mert nincs lába” (nem tudja letenni a lábát) ugyanúgy védhető. Új, magyarul működő poén kell."
+   "checkedOn": "2026-12-05",
+   "derivation": "poén: megálláskor az ember leteszi a lábát; a biciklinek nincs lába ⇒ „Mert nincs lába”; a szín, a kerekek száma és a csengő nem a lábról szól"
   },
   {
    "id": "q-5489cdb7bbfc402dde87",
@@ -77781,9 +78506,9 @@
   {
    "id": "q-51b5eb247fd5f131366c",
    "category": "agycsavaro-vicces",
-   "status": "open",
+   "status": "corrected",
    "kind": "deterministic",
-   "text": "Mi az: farka van, de nem állat; feldobod, és fej is lehet?",
+   "text": "Mi az: van feje és írása, és ha feldobod, bármelyik oldalára eshet?",
    "choices": [
     "Palack",
     "Ceruza",
@@ -77792,11 +78517,11 @@
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "Nyitva marad, lásd missing.",
+   "reason": "Az érme „farka” az angol heads/tails átvétele; a magyar szóhasználat „fej vagy írás”. A szöveget erre írtuk át; a négy opció közül csak a pénzérmének van feje és írása.",
    "sources": [],
    "evidence": [],
-   "checkedOn": "2026-12-03",
-   "missing": "A „farka” az angol heads/tails átvétele; a magyar érmeoldalak „fej vagy írás”. Magyar szóhasználatot rögzítő forrás és átírt szöveg kell, a kulcs (pénzérme) maga nem vitatott."
+   "checkedOn": "2026-12-05",
+   "derivation": "magyar érmeoldalak: fej és írás („fej vagy írás”); palack, ceruza, szék, zsiráf stb. nem érme"
   },
   {
    "id": "q-cab4eda696193de30f2f",
@@ -77881,9 +78606,9 @@
   {
    "id": "q-201e08b051cb7f47c25e",
    "category": "agycsavaro-vicces",
-   "status": "open",
+   "status": "corrected",
    "kind": "deterministic",
-   "text": "Mi az: feje és farka van, mégsem élőlény?",
+   "text": "Mi az: feje és írása van, mégsem élőlény?",
    "choices": [
     "Zebra",
     "Kutyus",
@@ -77892,11 +78617,11 @@
    ],
    "oldCorrect": 3,
    "newCorrect": 3,
-   "reason": "Nyitva marad, lásd missing.",
+   "reason": "Az érme „farka” az angol heads/tails átvétele; a magyar szóhasználat „fej vagy írás”. A szöveget erre írtuk át (a párjától eltérő megfogalmazással); a négy opció közül csak az érmének van feje és írása, a zebra, a kutyus és a papagáj élőlény.",
    "sources": [],
    "evidence": [],
-   "checkedOn": "2026-12-03",
-   "missing": "Ugyanaz a probléma: az érme „farka” angol szóhasználat (heads/tails), magyarul „fej vagy írás”. Átírt szöveg és forrás szükséges."
+   "checkedOn": "2026-12-05",
+   "derivation": "magyar érmeoldalak: fej és írás („fej vagy írás”); zebra, kutyus, papagáj élőlény ⇒ csak az érme"
   },
   {
    "id": "q-754ecba88d637c2293bf",

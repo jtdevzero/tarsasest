@@ -116,13 +116,13 @@
   {
     "path": "tarsas/kozos-kviz/bank/questions.mjs",
     "before": "f821cbee1f5b1de2927ab554d1eb13aef769524f1983e30cea6709219d8fb2d5",
-    "after": "e052fdb3e6a50b2659bf6d3c837d8a7388351bea9ff903901f5a8ae8274c97c3",
+    "after": "ec24b97df1cafe2a4557854bd2a48b44509e0a94e353a782b1b0710a61d71fb5",
     "reason": "A #127-es audit 612 javítása és hét forrásolt pontosítás; stabil ID, sorrend és válaszindex. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 02. válaszellenőrzési csomag; v78 offline változat."
   },
   {
     "path": "tarsas/kozos-kviz/bank/provenance.json",
     "before": "c1d69bafbfa861c98dcaced74db7005a2dd3bc926361521e4615ed54d2d1a7c3",
-    "after": "73e60ec1d2ce0c62c4de3ed454cbfec8abac0fc7f90a329310d80644f1bcd141",
+    "after": "2c3816f60d2f8538df2c17423d09bce55ccdaa18f82e5f403c86927aebb62adf",
     "reason": "A tartalmi forrás és ellenőrzési korlát dokumentálása. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 02. válaszellenőrzési csomag; v78 offline változat."
   },
   {

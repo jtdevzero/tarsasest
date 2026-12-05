@@ -20,12 +20,12 @@
       "remaining": 2715
     },
     "answerEvidenceBatch02": {
-      "verified": 2549,
-      "corrected": 49,
-      "deterministic": 70,
-      "source": 2528,
-      "changedRecords": 49,
-      "remaining": 117
+      "verified": 2550,
+      "corrected": 78,
+      "deterministic": 75,
+      "source": 2553,
+      "changedRecords": 78,
+      "remaining": 87
     }
   }
 }
