@@ -5,3 +5,9 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 .game-quiz{padding-top:max(12px,env(safe-area-inset-top));padding-right:max(12px,env(safe-area-inset-right));padding-bottom:max(12px,env(safe-area-inset-bottom));padding-left:max(12px,env(safe-area-inset-left))}.game-flow{padding-top:max(12px,env(safe-area-inset-top))}
+/* A válasz szövege a színes mező közepén áll; a betűjel a bal felső sarokban marad. */
+.game-answer{align-items:center;text-align:center;padding-top:16px;padding-bottom:16px;padding-inline:max(20px,2.6em)}
+.game-answer>*{max-width:100%}
+@media(min-width:1440px){.game-answer{padding-top:26px;padding-bottom:26px}}
+@media(max-width:600px){.game-answer{padding-top:14px;padding-bottom:14px;padding-inline:26px}}
+@media(max-height:550px) and (orientation:landscape){.game-answer{padding-top:10px;padding-bottom:10px;padding-inline:30px}}
