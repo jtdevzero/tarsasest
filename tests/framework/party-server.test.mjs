@@ -4,7 +4,7 @@ async function call(db,path,session={},body,now=1000000){const r=await handle(ne
 async function room(db,party,names){const host=await call(db,'rooms',{}, {name:names[0],mode:'phones',party});assert.equal(host.http,200);const all=[host];for(const [i,name] of names.slice(1).entries())all.push(await call(db,'join',{}, {name,code:host.code},1000001+i));return {path:'rooms/'+host.code,all,steps:JSON.parse(db.sqlite.prepare('SELECT question_order FROM rooms WHERE code=?').get(host.code).question_order).refs};}
 const score=(s,name)=>s.players.find(p=>p.name===name).score;
 test('Társasjáték: katalógus, ismeretlen játék és minimális létszám',async()=>{const db=quizDB();try{
- const catalog=await call(db,'catalog');assert.equal(catalog.features.party,true);assert.deepEqual(Object.keys(catalog.partyGames),['likely','bluff','bid','draw']);
+ const catalog=await call(db,'catalog');assert.equal(catalog.features.party,true);assert.deepEqual(Object.keys(catalog.partyGames),['likely','bluff','bid','draw','race']);
  assert.equal((await call(db,'rooms',{}, {name:'A',mode:'phones',party:'nincs'})).http,400);
  const {path,all}=await room(db,'likely',['Anna','Béla']);const lobby=await call(db,path,all[0]);assert.equal(lobby.status,'lobby');assert.equal(lobby.party.game,'likely');assert.equal((await call(db,path+'/start',all[0],{})).http,409,'három játékos kell');
  }finally{db.sqlite.close();}});
@@ -47,4 +47,14 @@ test('Rajzolj és találd ki: a szó csak a rajzolónál, vonások összefűzve,
  s=await call(db,path+'/answer',all[1],{round:0,value:' '+word.toUpperCase()+'! '},t+7000);assert.equal(s.answered,true);assert.equal(s.status,'question');assert.deepEqual(s.party.found,['Béla']);assert.deepEqual((await call(db,path,all[2],undefined,t+7000)).party.strokes,[[9,9,9,9]]);
  s=await call(db,path+'/answer',all[2],{round:0,value:word},t+35000);assert.equal(s.status,'reveal');assert.equal(s.party.word,word);assert.equal(score(s,'Béla'),200+270);assert.equal(score(s,'Cili'),200+150);assert.equal(score(s,'Anna'),200);
  s=await call(db,path,all[2],undefined,t+35000+5000);assert.equal(s.round,1);assert.equal(s.party.drawer,'Béla');assert.equal(s.party.word,undefined);
+ }finally{db.sqlite.close();}});
+test('Villámkör: csak a leggyorsabb helyes válasz ér pontot, a hibás tipp levonás, találatra a kör lezár',async()=>{const db=quizDB();try{
+ const {path,all,steps}=await room(db,'race',['Anna','Béla','Cili']);assert.equal(steps.length,10);let t=1000000;const q=bankQuestion(steps[0].q),bad=(q.correct+1)%4;
+ let s=await call(db,path+'/start',all[0],{},t);assert.equal(s.party.type,'race');assert.deepEqual(s.party.options,q.a);assert.equal(s.party.correct,undefined);assert.equal(s.durationMs,15000);
+ s=await call(db,path+'/answer',all[0],{round:0,value:bad},t+1000);assert.equal(s.status,'question','hibás tipp után megy tovább a kör');assert.equal(s.answered,true);
+ s=await call(db,path+'/answer',all[1],{round:0,value:q.correct},t+2000);assert.equal(s.status,'reveal');assert.equal(s.party.winner,'Béla');assert.deepEqual(s.party.wrong,['Anna']);assert.equal(score(s,'Béla'),300);assert.equal(score(s,'Anna'),0);
+ assert.equal((await call(db,path+'/answer',all[2],{round:0,value:q.correct},t+2500)).http,409,'találat után nincs több válasz');
+ s=await call(db,path,all[2],undefined,t+6000);assert.equal(s.round,1);
+ // a második körben Anna előbb téved (−50), Béla megint talál: 600; Anna nem megy nulla alá
+ const q2=bankQuestion(steps[1].q);await call(db,path+'/answer',all[0],{round:1,value:(q2.correct+1)%4},t+7000);s=await call(db,path+'/answer',all[1],{round:1,value:q2.correct},t+8000);assert.equal(score(s,'Béla'),600);assert.equal(score(s,'Anna'),0);
  }finally{db.sqlite.close();}});

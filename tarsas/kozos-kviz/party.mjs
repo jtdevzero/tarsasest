@@ -7,10 +7,11 @@ export const PARTY_GAMES = Object.freeze({
   likely: 'Ki a legvalószínűbb?',
   bluff: 'Hazugságvadász',
   bid: 'Licit-kvíz',
-  draw: 'Rajzolj és találd ki'
+  draw: 'Rajzolj és találd ki',
+  race: 'Villámkör'
 });
-const DURATION = {vote: 30000, write: 60000, pick: 30000, number: 40000, draw: 70000};
-const SHOW = {vote: 6000, write: 0, pick: 8000, number: 7000, draw: 5000};
+const DURATION = {vote: 30000, write: 60000, pick: 30000, number: 40000, draw: 70000, race: 15000};
+const SHOW = {vote: 6000, write: 0, pick: 8000, number: 7000, draw: 5000, race: 4000};
 const GRACE = 1000, MAX_STROKE_BYTES = 60000;
 const BLUFF_SOURCES = ['Furcsa tények', 'Állatvilág', 'Földrajz', 'Általános műveltség', 'Gasztronómia'];
 
@@ -25,7 +26,11 @@ export function partySpec(game, random = Math.random) {
   if (game === 'likely') steps = shuffle(LIKELY.map((_, i) => i), random).slice(0, 8).map(p => ({t: 'vote', p}));
   else if (game === 'bid') steps = shuffle(BID.map((_, i) => i), random).slice(0, 6).map(b => ({t: 'number', b}));
   else if (game === 'draw') steps = shuffle(DRAW.map((_, i) => i), random).slice(0, 8).map((w, d) => ({t: 'draw', w, d}));
-  else {
+  else if (game === 'race') {
+    const pool = []; for (let i = 0; i < 4; i++) pool.push(...bankRound({kind: 'quiz', timeLimit: 15}).refs);
+    steps = shuffle([...new Set(pool)].filter(ref => !bankQuestion(ref)?.image), random).slice(0, 10).map(q => ({t: 'race', q}));
+    if (steps.length < 10) throw Error('Ehhez a játékhoz most nincs elég kérdés.');
+  } else {
     const pool = [];
     for (const category of BLUFF_SOURCES) { try { pool.push(...bankRound({kind: 'quiz', category, timeLimit: 30}).refs); } catch { /* hiányzó kategória nem akadály */ } }
     const usable = [...new Set(pool)].filter(ref => { const q = bankQuestion(ref); return q && !q.image && clean(q.a[q.correct]).length <= 48 && clean(q.q).length <= 140; });
@@ -62,6 +67,11 @@ function scoreStep(roomCode, index, step, answers, contestants, gain) {
     const truth = BID[step.b][1], guesses = mine.map(a => ({id: a.player_id, ...parse(a)})).filter(g => Number.isFinite(g.v));
     const best = Math.min(Infinity, ...guesses.map(g => Math.abs(g.v - truth)));
     for (const g of guesses) { const w = [1, 2, 3].includes(g.w) ? g.w : 1; if (Math.abs(g.v - truth) === best) gain(g.id, 300 * w + (best === 0 ? 200 : 0)); else gain(g.id, -100 * (w - 1)); }
+  } else if (step.t === 'race') {
+    // Villámkör: csak a leggyorsabb helyes válasz ér pontot, a hibás tipp levonás.
+    const correct = bankQuestion(step.q).correct, right = mine.filter(a => parse(a).v === correct).sort((a, b) => a.answered_at - b.answered_at || a.player_id.localeCompare(b.player_id));
+    if (right[0]) gain(right[0].player_id, 300);
+    for (const a of mine) if (parse(a).v !== correct) gain(a.player_id, -50);
   } else if (step.t === 'draw') {
     const drawer = drawerOf(step, contestants); let found = 0;
     for (const a of mine) { if (a.player_id === drawer.id) continue; const left = Math.max(0, 1 - (a.answered_at - a.round_started) / DURATION.draw); gain(a.player_id, 200 + Math.round(300 * left)); found++; }
@@ -90,7 +100,7 @@ export async function partyRoom({env, now, roomCode, room, spec, player, host, d
   if (action === 'start') {
     if (!host) return fail('Csak a házigazda vezérelheti a játékot.', 403);
     if (room.status !== 'lobby') return fail('Ez a művelet most nem végezhető el.', 409);
-    if (contestants.length < (spec.party === 'bid' ? 2 : 3)) return fail(spec.party === 'bid' ? 'Ehhez a játékhoz legalább két játékos kell.' : 'Ehhez a játékhoz legalább három játékos kell.', 409);
+    if (contestants.length < (['bid', 'race'].includes(spec.party) ? 2 : 3)) return fail(['bid', 'race'].includes(spec.party) ? 'Ehhez a játékhoz legalább két játékos kell.' : 'Ehhez a játékhoz legalább három játékos kell.', 409);
     await DB.prepare("UPDATE rooms SET status='question',round_started=? WHERE code=? AND status='lobby' AND question_order=?").bind(now, roomCode, room.question_order).run();
     room = await DB.prepare('SELECT * FROM rooms WHERE code=?').bind(roomCode).first();
   } else if (action === 'reveal' || action === 'next') {
@@ -117,6 +127,9 @@ export async function partyRoom({env, now, roomCode, room, spec, player, host, d
       else await save({s: merged});
     } else if (existing) {
       /* a megismételt válasz nem ír felül */
+    } else if (step.t === 'race') {
+      const v = payload.value; if (!Number.isInteger(v) || v < 0 || v > 3) return fail('Érvénytelen válasz.');
+      await save({v});
     } else if (step.t === 'vote') {
       const v = payload.value; if (!Number.isInteger(v) || v < 0 || v >= contestants.length) return fail('Érvénytelen szavazat.');
       await save({v});
@@ -143,7 +156,7 @@ export async function partyRoom({env, now, roomCode, room, spec, player, host, d
   let answers = await load(), autoNextAt = 0;
   if (room.status === 'question' || room.status === 'reveal') {
     const step = current(), need = expected(step), given = answers.filter(a => a.round === room.round && a.round_started === room.round_started && need.some(p => p.id === a.player_id));
-    const all = need.length > 0 && given.length >= need.length, timeout = room.round_started + DURATION[step.t] + GRACE;
+    const all = need.length > 0 && (given.length >= need.length || step.t === 'race' && given.some(a => parse(a).v === bankQuestion(step.q).correct)), timeout = room.round_started + DURATION[step.t] + GRACE;
     if (room.status === 'question' && (all || now >= timeout)) await reveal();
     const revealAt = all ? Math.max(...given.map(a => a.answered_at)) : now >= timeout ? timeout : 0;
     if (room.status === 'reveal' && revealAt) { if (now >= revealAt + SHOW[step.t]) { await advance(); answers = await load(); } else autoNextAt = revealAt + SHOW[step.t]; }
@@ -168,6 +181,8 @@ export async function partyRoom({env, now, roomCode, room, spec, player, host, d
         if (revealed) view.result = options.map((o, i) => ({text: o.text, truth: !!o.truth, authors: o.authors.map(name), pickedBy: here.filter(a => parse(a).v === i).map(a => name(a.player_id))})); } }
     else if (step.t === 'number') { const [prompt, truth, unit] = BID[step.b]; view.prompt = prompt; view.unit = unit; if (mine) view.mine = {v: mine.v, w: mine.w};
       if (revealed) { view.truth = truth; view.result = here.filter(a => contestants.some(p => p.id === a.player_id)).map(a => ({name: name(a.player_id), ...parse(a)})).map(g => ({name: g.name, value: g.v, wager: g.w, off: Math.abs(g.v - truth)})).sort((a, b) => a.off - b.off); } }
+    else if (step.t === 'race') { const q = bankQuestion(step.q); view.prompt = q.q; view.category = q.category; view.options = q.a; if (mine) view.mine = mine.v;
+      if (revealed) { const right = here.filter(a => parse(a).v === q.correct && contestants.some(p => p.id === a.player_id)).sort((a, b) => a.answered_at - b.answered_at || a.player_id.localeCompare(b.player_id)); view.correct = q.correct; view.winner = right[0] ? name(right[0].player_id) : ''; view.wrong = here.filter(a => parse(a).v !== q.correct).map(a => name(a.player_id)); } }
     else if (step.t === 'draw') { const drawer = drawerOf(step, contestants), row = here.find(a => a.player_id === drawer.id);
       view.drawer = drawer.name; view.drawing = player.id === drawer.id; view.strokes = row ? parse(row).s || [] : []; view.length = DRAW[step.w].length;
       if (view.drawing || revealed) view.word = DRAW[step.w];
