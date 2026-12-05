@@ -80,3 +80,11 @@ Saját, megbízható helyi hálózaton a `CLUB_PREVIEW_HOST=0.0.0.0 npm run prev
 A szerver felváltva osztja két csapatba a belépőket. Az első körsorozatban mindenki egyszer mutogat, a másodikban mindenki egyszer körülír. Az előadó indítja a 45 másodperces órát, találatot vagy passzt rögzíthet, és korábban is lezárhatja a körét. A TV a következő előadóra léptet és a meccs végén visszavágót indíthat. A meccsen belül egy helyes megfejtés egy pont. A játékos ugyanazon böngészőprofilban frissítéskor és a klub újranyitásakor visszakapja a szerepét.
 
 A feladványtár a szerver forrásában van, a statikus webbuild kizárólag a felületet tartalmazza. A teljes játékhoz a Node szobaszervernek is futnia kell. A szobák egy szerverfolyamat memóriájában élnek, 24 óra után vagy folyamat-újraindításkor megszűnnek. Indított előnézet mellett a `npm run test:activity-live` futtatja a TV és négy telefon teljes böngészős próbáját.
+
+### Activity Live pályás játék
+
+A klub kezdőlapján válaszd az **Activity Live megnyitása** gombot. A tévén válassz 2–4 csapatot és 30, 45 vagy 60 másodpercet, majd nyiss pályás szobát. A telefonok a hatkarakteres kóddal lépnek be. A váróban szabad a csapatválasztás, induláshoz mindegyik csapatba legalább két játékos kell. A szoba legfeljebb 12 játékost fogad.
+
+Az előadó telefonon dob, majd felfedi a kártyát és elindítja az órát. A „Jel” mezőn mutogatni kell, a „Szó” mezőn körülírni. A nyílt mezőkön mindenki tippelhet, a tévén a házigazda ítéli meg a találatot. A megfejtő csapat a saját bábujával lép a dobás értékével. A cél a 18. mező. Ha nyolcszor sorra került minden csapat, a helyezés dönt, azonos első helyen döntetlen van. A korábbi gyors mód külön indítható.
+
+Helyi Wi-Fi-próbához futtasd: `CLUB_PREVIEW_HOST=0.0.0.0 npm run preview:club`. A tévén és minden telefonon ugyanazt a `http://<számítógép-IP>:3101/club/` címet nyisd meg. Az elkülönített böngészős meccseket futó szerver mellett az `npm run test:activity-board` indítja.

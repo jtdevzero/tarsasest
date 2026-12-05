@@ -1,5 +1,7 @@
 import { esc } from '../runtime/ui.mjs';
 
+import { setup, boardGame } from './track.mjs';
+
 const board = document.querySelector('#board'),
   notice = document.querySelector('#notice');
 const key = 'tarsasest.activity.session.v1',
@@ -16,7 +18,7 @@ try {
 const button = (id, label) =>
   `<button type="button" data-action="${id}">${label}</button>`;
 function entry() {
-  board.innerHTML = `<h1>Activity Live</h1><p>A TV mutatja a táblát. A titkos feladványt csak az előadó telefonja kapja meg.</p>${button('create', 'Szobát nyitok a TV-n')}<form><h2>Belépés telefonról</h2><label>Szobakód<input name="code" maxlength="6" minlength="6" required autocapitalize="characters"></label><label>Játékosnév<input name="name" maxlength="24" required autocomplete="nickname"></label><button type="submit">Csatlakozom</button></form>`;
+  board.innerHTML = `<h1>Activity Live</h1><p><a href="#belepes">Belépés telefonról ↓</a></p><p>A TV mutatja a táblát. A titkos feladványt csak az előadó telefonja kapja meg.</p>${setup()}${button('create', 'Szobát nyitok a TV-n')}<form id="belepes"><h2>Belépés telefonról</h2><label>Szobakód<input name="code" maxlength="6" minlength="6" required autocapitalize="characters"></label><label>Játékosnév<input name="name" maxlength="24" required autocomplete="nickname"></label><button type="submit">Csatlakozom</button></form>`;
 }
 function scoreboard(s) {
   return (
@@ -42,7 +44,8 @@ function render() {
   const active = s.players.find((p) => p.id === s.presenter),
     presenting = active && active.id === s.you;
   let content;
-  if (s.phase === 'lobby') {
+  if (s.board) content = boardGame(s);
+  else if (s.phase === 'lobby') {
     content = `<h1>Szobakód <span id="code">${esc(s.code)}</span></h1><p>A telefonokon nyissátok meg az Activity Live-ot, és írjátok be a kódot.</p>${scoreboard(s)}${tv ? (s.players.length >= 4 && s.players.length % 2 === 0 ? button('start', 'Meccs indítása') : '<p>Két egyforma csapatra várunk, legalább két-két játékossal.</p>') : '<p>A TV-ről indul a meccs.</p>'}`;
   } else if (s.phase === 'finished') {
     const title =
@@ -163,7 +166,10 @@ async function send(action, data = {}) {
         localStorage.setItem(key, JSON.stringify(result));
       } catch {}
       accept(await api('/' + session.code));
-    } else accept(await api('/' + session.code + '/' + action, { revision }));
+    } else
+      accept(
+        await api('/' + session.code + '/' + action, { ...data, revision }),
+      );
     notice.textContent = '';
   } catch (e) {
     notice.textContent = e.message;
@@ -179,6 +185,7 @@ function tick() {
     Math.ceil((state.deadline - Date.now() - clockOffset) / 1000),
   );
   clock.textContent = left;
+  clock.classList.toggle('urgent', left <= 5);
   if (!left) {
     board.querySelector('.card')?.remove();
     board.querySelectorAll('button').forEach((b) => (b.disabled = true));
@@ -194,7 +201,18 @@ board.addEventListener('submit', (e) => {
 });
 board.addEventListener('click', (e) => {
   const b = e.target.closest('[data-action]');
-  if (b) send(b.dataset.action);
+  if (!b) return;
+  if (b.dataset.action === 'boardroom') {
+    send('create', {
+      variant: 'board',
+      count: Number(board.querySelector('#count').value),
+      seconds: Number(board.querySelector('#seconds').value),
+    });
+  } else
+    send(
+      b.dataset.action,
+      b.hasAttribute('data-team') ? { team: Number(b.dataset.team) } : {},
+    );
 });
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) board.querySelector('.card')?.setAttribute('hidden', '');
