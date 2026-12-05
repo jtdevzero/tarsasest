@@ -30,6 +30,14 @@
       "source": 12,
       "changedStems": 4,
       "remaining": 2682
+    },
+    "answerEvidenceBatch04": {
+      "verified": 2518,
+      "corrected": 77,
+      "deterministic": 75,
+      "source": 2520,
+      "changedRecords": 77,
+      "remaining": 87
     }
   }
 }

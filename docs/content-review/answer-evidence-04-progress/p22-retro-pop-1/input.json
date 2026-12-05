@@ -1,0 +1,1289 @@
+[
+{
+"id": "q-084aabf64371284c86af",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Grabowski”?",
+"choices": [
+"Frakk, a macskák réme",
+"Dr. Bubó",
+"Mézga család",
+"Macskafogó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Macskafogó"
+},
+{
+"id": "q-4562b6a1be7ceb4bb53a",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Safranek”?",
+"choices": [
+"Vuk",
+"Dr. Bubó",
+"Macskafogó",
+"Pom Pom meséi"
+],
+"correctIndex": 2,
+"keyedAnswer": "Macskafogó"
+},
+{
+"id": "q-5925a6de7e6a2bcbf2c3",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Macskafogó”? (2. retrókör)",
+"choices": [
+"Süsü",
+"Safranek",
+"Gombóc Artúr",
+"Frakk"
+],
+"correctIndex": 1,
+"keyedAnswer": "Safranek"
+},
+{
+"id": "q-d1625aee52b005a8e3f4",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Aladár”?",
+"choices": [
+"Pom Pom meséi",
+"Süsü, a sárkány",
+"Frakk, a macskák réme",
+"Mézga család"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mézga család"
+},
+{
+"id": "q-008397c4fd94508c6e94",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Mézga család”? (3. retrókör)",
+"choices": [
+"Ursula",
+"Süsü",
+"Gombóc Artúr",
+"Aladár"
+],
+"correctIndex": 3,
+"keyedAnswer": "Aladár"
+},
+{
+"id": "q-77fc851150d25da53e5d",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Paula”?",
+"choices": [
+"Macskafogó",
+"A nagy ho-ho-horgász",
+"Mézga család",
+"Süsü, a sárkány"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mézga család"
+},
+{
+"id": "q-d17c09823a7dc5982ad7",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Süsü”?",
+"choices": [
+"Vuk",
+"Dr. Bubó",
+"Süsü, a sárkány",
+"Mézga család"
+],
+"correctIndex": 2,
+"keyedAnswer": "Süsü, a sárkány"
+},
+{
+"id": "q-82d66314e365843dea8b",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Süsü, a sárkány”? (5. retrókör)",
+"choices": [
+"Frakk",
+"Paula",
+"Süsü",
+"Aladár"
+],
+"correctIndex": 2,
+"keyedAnswer": "Süsü"
+},
+{
+"id": "q-7ca46f39533f342b5621",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Frakk”?",
+"choices": [
+"Süsü, a sárkány",
+"Frakk, a macskák réme",
+"Mézga család",
+"Macskafogó"
+],
+"correctIndex": 1,
+"keyedAnswer": "Frakk, a macskák réme"
+},
+{
+"id": "q-f1d422d6bf7c2a4ee11d",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Frakk, a macskák réme”? (6. retrókör)",
+"choices": [
+"Paula",
+"Safranek",
+"Grabowski",
+"Frakk"
+],
+"correctIndex": 3,
+"keyedAnswer": "Frakk"
+},
+{
+"id": "q-1c123b9225ea8ae14550",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Gombóc Artúr”?",
+"choices": [
+"A nagy ho-ho-horgász",
+"Vuk",
+"Süsü, a sárkány",
+"Pom Pom meséi"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pom Pom meséi"
+},
+{
+"id": "q-94ad3108fcb53760e8ae",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Pom Pom meséi”? (7. retrókör)",
+"choices": [
+"Főkukac",
+"Ursula",
+"Paula",
+"Gombóc Artúr"
+],
+"correctIndex": 3,
+"keyedAnswer": "Gombóc Artúr"
+},
+{
+"id": "q-4990d9aed0ef2bfe64fe",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Főkukac”?",
+"choices": [
+"Mézga család",
+"Vuk",
+"A nagy ho-ho-horgász",
+"Süsü, a sárkány"
+],
+"correctIndex": 2,
+"keyedAnswer": "A nagy ho-ho-horgász"
+},
+{
+"id": "q-c07fce35e61593e2828d",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „A nagy ho-ho-horgász”? (8. retrókör)",
+"choices": [
+"Főkukac",
+"Safranek",
+"Paula",
+"Aladár"
+],
+"correctIndex": 0,
+"keyedAnswer": "Főkukac"
+},
+{
+"id": "q-21ea36103fc5489cee64",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Ursula”?",
+"choices": [
+"Süsü, a sárkány",
+"A nagy ho-ho-horgász",
+"Pom Pom meséi",
+"Dr. Bubó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Dr. Bubó"
+},
+{
+"id": "q-1c1419487b8ee0307b61",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Dr. Bubó”? (9. retrókör)",
+"choices": [
+"Süsü",
+"Grabowski",
+"Ursula",
+"Safranek"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ursula"
+},
+{
+"id": "q-234089702f933225c718",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Karak”?",
+"choices": [
+"Mézga család",
+"Pom Pom meséi",
+"Süsü, a sárkány",
+"Vuk"
+],
+"correctIndex": 3,
+"keyedAnswer": "Vuk"
+},
+{
+"id": "q-53a8304309edf95bfea3",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Vuk”? (10. retrókör)",
+"choices": [
+"Karak",
+"Ursula",
+"Grabowski",
+"Aladár"
+],
+"correctIndex": 0,
+"keyedAnswer": "Karak"
+},
+{
+"id": "q-6cc6928b0a4f77dae070",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Pelikán József”?",
+"choices": [
+"A mi kis falunk",
+"Szomszédok",
+"Csinibaba",
+"A tanú"
+],
+"correctIndex": 3,
+"keyedAnswer": "A tanú"
+},
+{
+"id": "q-907d63d93dc86275ffab",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „A tanú”? (11. retrókör)",
+"choices": [
+"Miklósi Attila",
+"Bendegúz",
+"Pajkaszeg",
+"Pelikán József"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pelikán József"
+},
+{
+"id": "q-72365cbfa5fa8fa61130",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Lali”?",
+"choices": [
+"Valami Amerika",
+"Szomszédok",
+"Csinibaba",
+"Üvegtigris"
+],
+"correctIndex": 3,
+"keyedAnswer": "Üvegtigris"
+},
+{
+"id": "q-a2dbcaba5efb45311626",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Üvegtigris”? (12. retrókör)",
+"choices": [
+"Lali",
+"Miklósi Attila",
+"Pelikán József",
+"Bulcsú"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lali"
+},
+{
+"id": "q-155f0a6737f6ab861fe9",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Tamás”?",
+"choices": [
+"Valami Amerika",
+"Aranyélet",
+"Üvegtigris",
+"Kontroll"
+],
+"correctIndex": 0,
+"keyedAnswer": "Valami Amerika"
+},
+{
+"id": "q-a2e9837208769dd5545d",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Valami Amerika”? (13. retrókör)",
+"choices": [
+"Bendegúz",
+"Lenke néni",
+"Tímár Péter",
+"Tamás"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tamás"
+},
+{
+"id": "q-a3ceb593a1607af37dc9",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Bendegúz”?",
+"choices": [
+"Kontroll",
+"Linda",
+"Csinibaba",
+"Indul a bakterház"
+],
+"correctIndex": 3,
+"keyedAnswer": "Indul a bakterház"
+},
+{
+"id": "q-1b945fe35da23eb15c07",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Indul a bakterház”? (14. retrókör)",
+"choices": [
+"Veszprémi Linda",
+"Miklósi Attila",
+"Pajkaszeg",
+"Bendegúz"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bendegúz"
+},
+{
+"id": "q-b1cef3ba45d4c302a248",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Tímár Péter”?",
+"choices": [
+"A mi kis falunk",
+"Aranyélet",
+"Csinibaba",
+"A tanú"
+],
+"correctIndex": 2,
+"keyedAnswer": "Csinibaba"
+},
+{
+"id": "q-be3c87a8e44ac9664b7c",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Csinibaba”? (15. retrókör)",
+"choices": [
+"Tamás",
+"Pelikán József",
+"Pajkaszeg",
+"Tímár Péter"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tímár Péter"
+},
+{
+"id": "q-926e75fcfe0d821cce61",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Bulcsú”?",
+"choices": [
+"Kontroll",
+"Üvegtigris",
+"Szomszédok",
+"Csinibaba"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kontroll"
+},
+{
+"id": "q-d5be84000e190727e069",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Kontroll”? (16. retrókör)",
+"choices": [
+"Bulcsú",
+"Tamás",
+"Lenke néni",
+"Lali"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bulcsú"
+},
+{
+"id": "q-39a44718ce055f9ecb3e",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Miklósi Attila”?",
+"choices": [
+"Aranyélet",
+"Szomszédok",
+"Kontroll",
+"Valami Amerika"
+],
+"correctIndex": 0,
+"keyedAnswer": "Aranyélet"
+},
+{
+"id": "q-465b96707d4cd5601072",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Aranyélet”? (17. retrókör)",
+"choices": [
+"Lali",
+"Miklósi Attila",
+"Bulcsú",
+"Pajkaszeg"
+],
+"correctIndex": 1,
+"keyedAnswer": "Miklósi Attila"
+},
+{
+"id": "q-16b8f4f8c89a09595c16",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Pajkaszeg”?",
+"choices": [
+"Indul a bakterház",
+"A tanú",
+"Kontroll",
+"A mi kis falunk"
+],
+"correctIndex": 3,
+"keyedAnswer": "A mi kis falunk"
+},
+{
+"id": "q-384ea43eeb666884a4f0",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „A mi kis falunk”? (18. retrókör)",
+"choices": [
+"Lali",
+"Pajkaszeg",
+"Veszprémi Linda",
+"Miklósi Attila"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pajkaszeg"
+},
+{
+"id": "q-9c0bbf596fac1d3b5bc5",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Lenke néni”?",
+"choices": [
+"Aranyélet",
+"A tanú",
+"Üvegtigris",
+"Szomszédok"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szomszédok"
+},
+{
+"id": "q-cc0aa64f2b34f1060de1",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Szomszédok”? (19. retrókör)",
+"choices": [
+"Miklósi Attila",
+"Lenke néni",
+"Bendegúz",
+"Lali"
+],
+"correctIndex": 1,
+"keyedAnswer": "Lenke néni"
+},
+{
+"id": "q-cb386281b418f147fd32",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Veszprémi Linda”?",
+"choices": [
+"Szomszédok",
+"Indul a bakterház",
+"Linda",
+"Valami Amerika"
+],
+"correctIndex": 2,
+"keyedAnswer": "Linda"
+},
+{
+"id": "q-3a0098d8531872ae6fc8",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Linda”? (20. retrókör)",
+"choices": [
+"Pajkaszeg",
+"Veszprémi Linda",
+"Pelikán József",
+"Tímár Péter"
+],
+"correctIndex": 1,
+"keyedAnswer": "Veszprémi Linda"
+},
+{
+"id": "q-a9c024f767dac8b8f047",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Vágó István”?",
+"choices": [
+"Heti Hetes",
+"Friderikusz Show",
+"Legyen Ön is milliomos!",
+"Dumaszínház"
+],
+"correctIndex": 2,
+"keyedAnswer": "Legyen Ön is milliomos!"
+},
+{
+"id": "q-a7a73cfc10a1f5fb9f40",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Legyen Ön is milliomos!”? (21. retrókör)",
+"choices": [
+"Tóth Vera",
+"Vágó István",
+"Gáspár Győző",
+"Fábry Sándor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Vágó István"
+},
+{
+"id": "q-d85d174b5c7edb11ff0e",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Gálvölgyi János”?",
+"choices": [
+"Heti Hetes",
+"Mónika Show",
+"Győzike Show",
+"ValóVilág"
+],
+"correctIndex": 0,
+"keyedAnswer": "Heti Hetes"
+},
+{
+"id": "q-b576512b36cbca25ad20",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Heti Hetes”? (22. retrókör)",
+"choices": [
+"Kiss Ádám",
+"Fábry Sándor",
+"Tóth Vera",
+"Gálvölgyi János"
+],
+"correctIndex": 3,
+"keyedAnswer": "Gálvölgyi János"
+},
+{
+"id": "q-d0706dd9fac5d349751d",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Fábry Sándor”?",
+"choices": [
+"Esti Showder",
+"Megasztár",
+"Legyen Ön is milliomos!",
+"Győzike Show"
+],
+"correctIndex": 0,
+"keyedAnswer": "Esti Showder"
+},
+{
+"id": "q-7db18ae0dab51d7651ed",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Esti Showder”? (23. retrókör)",
+"choices": [
+"Tóth Vera",
+"Majka",
+"Fábry Sándor",
+"Vágó István"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fábry Sándor"
+},
+{
+"id": "q-8254958a42c7031b9b73",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Erdélyi Mónika”?",
+"choices": [
+"Heti Hetes",
+"ValóVilág",
+"Mónika Show",
+"Friderikusz Show"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mónika Show"
+},
+{
+"id": "q-9783429add8dd2a44443",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Mónika Show”? (24. retrókör)",
+"choices": [
+"Kőhalmi Zoltán",
+"Fábry Sándor",
+"Vágó István",
+"Erdélyi Mónika"
+],
+"correctIndex": 3,
+"keyedAnswer": "Erdélyi Mónika"
+},
+{
+"id": "q-a11a5aba28d7d1b60f04",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Gáspár Győző”?",
+"choices": [
+"Győzike Show",
+"Heti Hetes",
+"Megasztár",
+"ValóVilág"
+],
+"correctIndex": 0,
+"keyedAnswer": "Győzike Show"
+},
+{
+"id": "q-0f175b2ae84ee3561160",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Győzike Show”? (25. retrókör)",
+"choices": [
+"Friderikusz Sándor",
+"Gáspár Győző",
+"Kőhalmi Zoltán",
+"Gálvölgyi János"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gáspár Győző"
+},
+{
+"id": "q-af0270b66fa249f69e88",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Friderikusz Sándor”?",
+"choices": [
+"Dumaszínház",
+"Friderikusz Show",
+"Heti Hetes",
+"ValóVilág"
+],
+"correctIndex": 1,
+"keyedAnswer": "Friderikusz Show"
+},
+{
+"id": "q-70dc5385103aba684bc3",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Friderikusz Show”? (26. retrókör)",
+"choices": [
+"Tóth Vera",
+"Vágó István",
+"Friderikusz Sándor",
+"Majka"
+],
+"correctIndex": 2,
+"keyedAnswer": "Friderikusz Sándor"
+},
+{
+"id": "q-cb6963bdca297ac14dda",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Kőhalmi Zoltán”?",
+"choices": [
+"Megasztár",
+"Showder Klub",
+"Esti Showder",
+"Dumaszínház"
+],
+"correctIndex": 3,
+"keyedAnswer": "Dumaszínház"
+},
+{
+"id": "q-a59fd3ab2d5b63954b1e",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Dumaszínház”? (27. retrókör)",
+"choices": [
+"Kőhalmi Zoltán",
+"Majka",
+"Erdélyi Mónika",
+"Kiss Ádám"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kőhalmi Zoltán"
+},
+{
+"id": "q-b08a5db21084c92d8c4c",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Kiss Ádám”?",
+"choices": [
+"Legyen Ön is milliomos!",
+"Showder Klub",
+"Dumaszínház",
+"Megasztár"
+],
+"correctIndex": 1,
+"keyedAnswer": "Showder Klub"
+},
+{
+"id": "q-b8b18732c79f8ab1cd46",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Showder Klub”? (28. retrókör)",
+"choices": [
+"Friderikusz Sándor",
+"Kiss Ádám",
+"Fábry Sándor",
+"Kőhalmi Zoltán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kiss Ádám"
+},
+{
+"id": "q-ba2700a54e753ac144f0",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Majka”?",
+"choices": [
+"Legyen Ön is milliomos!",
+"Friderikusz Show",
+"ValóVilág",
+"Heti Hetes"
+],
+"correctIndex": 2,
+"keyedAnswer": "ValóVilág"
+},
+{
+"id": "q-4cb45a9a57e66cc00d34",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „ValóVilág”? (29. retrókör)",
+"choices": [
+"Majka",
+"Friderikusz Sándor",
+"Erdélyi Mónika",
+"Kőhalmi Zoltán"
+],
+"correctIndex": 0,
+"keyedAnswer": "Majka"
+},
+{
+"id": "q-7a293a1dfdb0cc702f58",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Tóth Vera”?",
+"choices": [
+"Esti Showder",
+"Mónika Show",
+"Megasztár",
+"Győzike Show"
+],
+"correctIndex": 2,
+"keyedAnswer": "Megasztár"
+},
+{
+"id": "q-f3ab0c7f8bd0a2cb1499",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Megasztár”? (30. retrókör)",
+"choices": [
+"Tóth Vera",
+"Kőhalmi Zoltán",
+"Erdélyi Mónika",
+"Gálvölgyi János"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tóth Vera"
+},
+{
+"id": "q-feba62a7a48ab6a95763",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Gyöngyhajú lány”?",
+"choices": [
+"Edda Művek",
+"Omega",
+"Animal Cannibals",
+"Quimby"
+],
+"correctIndex": 1,
+"keyedAnswer": "Omega"
+},
+{
+"id": "q-e780413184197a90541a",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Omega”? (31. retrókör)",
+"choices": [
+"Kölyköd voltam",
+"Szomorú szamuráj",
+"Santa Maria",
+"Gyöngyhajú lány"
+],
+"correctIndex": 3,
+"keyedAnswer": "Gyöngyhajú lány"
+},
+{
+"id": "q-9f7318cbe49fa23b1565",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „67-es út”?",
+"choices": [
+"Republic",
+"Kispál és a Borz",
+"Edda Művek",
+"Animal Cannibals"
+],
+"correctIndex": 0,
+"keyedAnswer": "Republic"
+},
+{
+"id": "q-cc08356930359f9ee277",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Republic”? (32. retrókör)",
+"choices": [
+"Szomorú szamuráj",
+"67-es út",
+"Most múlik pontosan",
+"Gyöngyhajú lány"
+],
+"correctIndex": 1,
+"keyedAnswer": "67-es út"
+},
+{
+"id": "q-fabdfd775b5daa4105ae",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Szomorú szamuráj”?",
+"choices": [
+"Republic",
+"Edda Művek",
+"Ámokfutók",
+"Omega"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ámokfutók"
+},
+{
+"id": "q-626f5b9dcd2abf1f2060",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Ámokfutók”? (33. retrókör)",
+"choices": [
+"Santa Maria",
+"Szomorú szamuráj",
+"Ha az életben",
+"Takarítónő"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szomorú szamuráj"
+},
+{
+"id": "q-d4eee1dfd15da3a61416",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Hajnal”?",
+"choices": [
+"Ámokfutók",
+"Kispál és a Borz",
+"Groovehouse",
+"Neoton Família"
+],
+"correctIndex": 2,
+"keyedAnswer": "Groovehouse"
+},
+{
+"id": "q-886c29d626d3f4250859",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Groovehouse”? (34. retrókör)",
+"choices": [
+"Ha az életben",
+"Hajnal",
+"Mennyország tourist",
+"Santa Maria"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hajnal"
+},
+{
+"id": "q-6fb13e1e2713746a628f",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Takarítónő”?",
+"choices": [
+"Neoton Família",
+"Kispál és a Borz",
+"Tankcsapda",
+"Animal Cannibals"
+],
+"correctIndex": 3,
+"keyedAnswer": "Animal Cannibals"
+},
+{
+"id": "q-aa379f4a0dabff270cca",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Animal Cannibals”? (35. retrókör)",
+"choices": [
+"Hajnal",
+"Most múlik pontosan",
+"Szomorú szamuráj",
+"Takarítónő"
+],
+"correctIndex": 3,
+"keyedAnswer": "Takarítónő"
+},
+{
+"id": "q-b8eed855f859e3aa5e85",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Ha az életben”?",
+"choices": [
+"Animal Cannibals",
+"Kispál és a Borz",
+"Groovehouse",
+"Republic"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kispál és a Borz"
+},
+{
+"id": "q-fc6ad8a8614e4ce5359f",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Kispál és a Borz”? (36. retrókör)",
+"choices": [
+"Kölyköd voltam",
+"Ha az életben",
+"Most múlik pontosan",
+"Gyöngyhajú lány"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ha az életben"
+},
+{
+"id": "q-59ec96377a3bafb895ab",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Most múlik pontosan”?",
+"choices": [
+"Edda Művek",
+"Quimby",
+"Animal Cannibals",
+"Tankcsapda"
+],
+"correctIndex": 1,
+"keyedAnswer": "Quimby"
+},
+{
+"id": "q-f0ccd82ca8a787dde0f4",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Quimby”? (37. retrókör)",
+"choices": [
+"Hajnal",
+"Most múlik pontosan",
+"Gyöngyhajú lány",
+"Takarítónő"
+],
+"correctIndex": 1,
+"keyedAnswer": "Most múlik pontosan"
+},
+{
+"id": "q-a7c1ce590d53f054b553",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Mennyország tourist”?",
+"choices": [
+"Tankcsapda",
+"Kispál és a Borz",
+"Republic",
+"Quimby"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tankcsapda"
+},
+{
+"id": "q-53f8f9d0dd28dd0f6002",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Tankcsapda”? (38. retrókör)",
+"choices": [
+"Kölyköd voltam",
+"Mennyország tourist",
+"Gyöngyhajú lány",
+"67-es út"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mennyország tourist"
+},
+{
+"id": "q-8e4aa566bf3bae451e23",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Santa Maria”?",
+"choices": [
+"Ámokfutók",
+"Tankcsapda",
+"Neoton Família",
+"Edda Művek"
+],
+"correctIndex": 2,
+"keyedAnswer": "Neoton Família"
+},
+{
+"id": "q-7fd77f06be16f6047466",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Neoton Família”? (39. retrókör)",
+"choices": [
+"Szomorú szamuráj",
+"Santa Maria",
+"Gyöngyhajú lány",
+"67-es út"
+],
+"correctIndex": 1,
+"keyedAnswer": "Santa Maria"
+},
+{
+"id": "q-fd7f445b490795520487",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Kölyköd voltam”?",
+"choices": [
+"Quimby",
+"Neoton Família",
+"Kispál és a Borz",
+"Edda Művek"
+],
+"correctIndex": 3,
+"keyedAnswer": "Edda Művek"
+},
+{
+"id": "q-35e2f9945ad51b1bdc1b",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Edda Művek”? (40. retrókör)",
+"choices": [
+"Mennyország tourist",
+"Takarítónő",
+"Ha az életben",
+"Kölyköd voltam"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kölyköd voltam"
+},
+{
+"id": "q-b37695abd6e2b9d0d023",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Induljon a banzáj!”?",
+"choices": [
+"Bikini",
+"Zorán",
+"Bonanza Banzai",
+"Presser Gábor"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bonanza Banzai"
+},
+{
+"id": "q-76c0cee87c38cc6d1447",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Bonanza Banzai”? (41. retrókör)",
+"choices": [
+"Apám hitte",
+"Induljon a banzáj!",
+"Ha én rózsa volnék",
+"Nagy utazás"
+],
+"correctIndex": 1,
+"keyedAnswer": "Induljon a banzáj!"
+},
+{
+"id": "q-1ccfbe0cd539f391d8b8",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Közeli helyeken”?",
+"choices": [
+"ByeAlex",
+"Bikini",
+"Presser Gábor",
+"Caramel"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bikini"
+},
+{
+"id": "q-a0655448755033d5c7a5",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Bikini”? (42. retrókör)",
+"choices": [
+"Közeli helyeken",
+"Szállok a dallal",
+"Ha én rózsa volnék",
+"Aprócska blues"
+],
+"correctIndex": 0,
+"keyedAnswer": "Közeli helyeken"
+},
+{
+"id": "q-cd7aa56be4e2fa7e6acc",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Szerelemvonat”?",
+"choices": [
+"Caramel",
+"Koncz Zsuzsa",
+"Bonanza Banzai",
+"Demjén Ferenc"
+],
+"correctIndex": 3,
+"keyedAnswer": "Demjén Ferenc"
+},
+{
+"id": "q-3ba2d56a524093cbab97",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Demjén Ferenc”? (43. retrókör)",
+"choices": [
+"United",
+"Aprócska blues",
+"Szerelemvonat",
+"Nagy utazás"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szerelemvonat"
+},
+{
+"id": "q-5f8ae959bc1d5333affc",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Ha én rózsa volnék”?",
+"choices": [
+"Demjén Ferenc",
+"Caramel",
+"Pély Barna",
+"Koncz Zsuzsa"
+],
+"correctIndex": 3,
+"keyedAnswer": "Koncz Zsuzsa"
+},
+{
+"id": "q-1907c14816b0751d860b",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Koncz Zsuzsa”? (44. retrókör)",
+"choices": [
+"Ha én rózsa volnék",
+"Kedvesem",
+"United",
+"Induljon a banzáj!"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ha én rózsa volnék"
+},
+{
+"id": "q-e61974d1712ac8a9770b",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Apám hitte”?",
+"choices": [
+"Zorán",
+"Bonanza Banzai",
+"Bikini",
+"Caramel"
+],
+"correctIndex": 0,
+"keyedAnswer": "Zorán"
+},
+{
+"id": "q-79d3a37d79645bc27078",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Zorán”? (45. retrókör)",
+"choices": [
+"Apám hitte",
+"Nagy utazás",
+"Ha én rózsa volnék",
+"Aprócska blues"
+],
+"correctIndex": 0,
+"keyedAnswer": "Apám hitte"
+},
+{
+"id": "q-40f99bec0374e748852d",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Nagy utazás”?",
+"choices": [
+"Koncz Zsuzsa",
+"Bikini",
+"Bonanza Banzai",
+"Presser Gábor"
+],
+"correctIndex": 3,
+"keyedAnswer": "Presser Gábor"
+},
+{
+"id": "q-d8c055924f0dcc810d61",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Presser Gábor”? (46. retrókör)",
+"choices": [
+"Apám hitte",
+"Szállok a dallal",
+"Közeli helyeken",
+"Nagy utazás"
+],
+"correctIndex": 3,
+"keyedAnswer": "Nagy utazás"
+},
+{
+"id": "q-b46c89786bc092df4def",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „United”?",
+"choices": [
+"ByeAlex",
+"Pély Barna",
+"Bonanza Banzai",
+"Rúzsa Magdi"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pély Barna"
+},
+{
+"id": "q-f02b6f2a15356978adb9",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Pély Barna”? (47. retrókör)",
+"choices": [
+"United",
+"Közeli helyeken",
+"Ha én rózsa volnék",
+"Szállok a dallal"
+],
+"correctIndex": 0,
+"keyedAnswer": "United"
+},
+{
+"id": "q-e4a292d428d860d3e3f2",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Szállok a dallal”?",
+"choices": [
+"Presser Gábor",
+"Pély Barna",
+"Caramel",
+"ByeAlex"
+],
+"correctIndex": 2,
+"keyedAnswer": "Caramel"
+},
+{
+"id": "q-eed052fef184d046b187",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Caramel”? (48. retrókör)",
+"choices": [
+"Induljon a banzáj!",
+"Szerelemvonat",
+"Kedvesem",
+"Szállok a dallal"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szállok a dallal"
+},
+{
+"id": "q-d1b8c6b25a80790cac4c",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Aprócska blues”?",
+"choices": [
+"Demjén Ferenc",
+"Pély Barna",
+"Rúzsa Magdi",
+"Bikini"
+],
+"correctIndex": 2,
+"keyedAnswer": "Rúzsa Magdi"
+},
+{
+"id": "q-69b7a65485087d96b0ed",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Rúzsa Magdi”? (49. retrókör)",
+"choices": [
+"Induljon a banzáj!",
+"Aprócska blues",
+"Szállok a dallal",
+"Apám hitte"
+],
+"correctIndex": 1,
+"keyedAnswer": "Aprócska blues"
+},
+{
+"id": "q-15a17519ca5c4a0f3589",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Kedvesem”?",
+"choices": [
+"ByeAlex",
+"Caramel",
+"Demjén Ferenc",
+"Bonanza Banzai"
+],
+"correctIndex": 0,
+"keyedAnswer": "ByeAlex"
+},
+{
+"id": "q-29fd3ac2fd0a8715efc3",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „ByeAlex”? (50. retrókör)",
+"choices": [
+"Ha én rózsa volnék",
+"Szállok a dallal",
+"Nagy utazás",
+"Kedvesem"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kedvesem"
+},
+{
+"id": "q-d92d91a7262bc29db71c",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Dobby”?",
+"choices": [
+"Kung Fu Panda",
+"Harry Potter",
+"Madagaszkár",
+"Jégkorszak"
+],
+"correctIndex": 1,
+"keyedAnswer": "Harry Potter"
+}
+]

@@ -1,0 +1,1575 @@
+[
+{
+"id": "q-dc482aed3e46192b545d",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „AOL”",
+"choices": [
+"Mega Drive",
+"Korai peer-to-peer zenemegosztás",
+"Hat másodperces rövidvideók",
+"AOL Instant Messenger"
+],
+"correctIndex": 3,
+"keyedAnswer": "AOL Instant Messenger"
+},
+{
+"id": "q-53e27039cc707275fce9",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Yahoo! Messenger”",
+"choices": [
+"Panasonic",
+"Flickr",
+"Yahoo!",
+"Napster"
+],
+"correctIndex": 2,
+"keyedAnswer": "Yahoo!"
+},
+{
+"id": "q-4adfc8863e4fa57fc9ca",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Yahoo!”",
+"choices": [
+"Flash Player",
+"Yahoo! Messenger",
+"Hat másodperces rövidvideók",
+"Zenei scrobbling"
+],
+"correctIndex": 1,
+"keyedAnswer": "Yahoo! Messenger"
+},
+{
+"id": "q-732b28bdeb178b0aa371",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „UIN-azonosítós chatprogram”",
+"choices": [
+"ICQ",
+"Microsoft",
+"Atari",
+"Orkut"
+],
+"correctIndex": 0,
+"keyedAnswer": "ICQ"
+},
+{
+"id": "q-e29c003da2864f0e712e",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „ICQ”",
+"choices": [
+"Zenei scrobbling",
+"2600-as játékkonzol",
+"UIN-azonosítós chatprogram",
+"Láma-emblémás zenelejátszó"
+],
+"correctIndex": 2,
+"keyedAnswer": "UIN-azonosítós chatprogram"
+},
+{
+"id": "q-a99af6e498bec57805c1",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Láma-emblémás zenelejátszó”",
+"choices": [
+"Nintendo",
+"Winamp",
+"Atari",
+"Last.fm"
+],
+"correctIndex": 1,
+"keyedAnswer": "Winamp"
+},
+{
+"id": "q-ee89a8e29fc97eb1e180",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Winamp”",
+"choices": [
+"Láma-emblémás zenelejátszó",
+"Instant fényképezőgép",
+"Korai peer-to-peer zenemegosztás",
+"Kodachrome film"
+],
+"correctIndex": 0,
+"keyedAnswer": "Láma-emblémás zenelejátszó"
+},
+{
+"id": "q-576a19d4a870fae0cc17",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Korai peer-to-peer zenemegosztás”",
+"choices": [
+"Polaroid",
+"AOL",
+"Apple",
+"Napster"
+],
+"correctIndex": 3,
+"keyedAnswer": "Napster"
+},
+{
+"id": "q-c28fb4d95af8f1e23c37",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Napster”",
+"choices": [
+"Instant fényképezőgép",
+"Online fotómegosztás",
+"Fizikai QWERTY-billentyűs telefon",
+"Korai peer-to-peer zenemegosztás"
+],
+"correctIndex": 3,
+"keyedAnswer": "Korai peer-to-peer zenemegosztás"
+},
+{
+"id": "q-2b43fb0aef55fa25faef",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Tom mint alapértelmezett ismerős”",
+"choices": [
+"Apple",
+"MySpace",
+"Atari",
+"Yahoo!"
+],
+"correctIndex": 1,
+"keyedAnswer": "MySpace"
+},
+{
+"id": "q-c4a233d37c4c69e93665",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „MySpace”",
+"choices": [
+"Instant fényképezőgép",
+"MSN Messenger",
+"Tom mint alapértelmezett ismerős",
+"Game Boy"
+],
+"correctIndex": 2,
+"keyedAnswer": "Tom mint alapértelmezett ismerős"
+},
+{
+"id": "q-be4715e6ee623bf62f06",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Google-féle közösségi oldal”",
+"choices": [
+"Orkut",
+"Napster",
+"Winamp",
+"Sony"
+],
+"correctIndex": 0,
+"keyedAnswer": "Orkut"
+},
+{
+"id": "q-9a7597b9688da8a0beb8",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Orkut”",
+"choices": [
+"2600-as játékkonzol",
+"Google-féle közösségi oldal",
+"Hat másodperces rövidvideók",
+"MSN Messenger"
+],
+"correctIndex": 1,
+"keyedAnswer": "Google-féle közösségi oldal"
+},
+{
+"id": "q-7573c57de8808bad3cc5",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Hat másodperces rövidvideók”",
+"choices": [
+"BlackBerry",
+"Vine",
+"Yahoo!",
+"Sony"
+],
+"correctIndex": 1,
+"keyedAnswer": "Vine"
+},
+{
+"id": "q-c48ff30e7f0636fa0cbe",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Vine”",
+"choices": [
+"3310-es mobiltelefon",
+"Korai peer-to-peer zenemegosztás",
+"AOL Instant Messenger",
+"Hat másodperces rövidvideók"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hat másodperces rövidvideók"
+},
+{
+"id": "q-ce70583d53b85212cfc2",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Mikroblog-közösség”",
+"choices": [
+"Flickr",
+"BlackBerry",
+"DeviantArt",
+"Tumblr"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tumblr"
+},
+{
+"id": "q-f1a65e1010178d20d9ef",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Tumblr”",
+"choices": [
+"iPod",
+"MSN Messenger",
+"Mikroblog-közösség",
+"Online fotómegosztás"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mikroblog-közösség"
+},
+{
+"id": "q-28f9460327c0f7f23796",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Online digitálisművész-közösség”",
+"choices": [
+"DeviantArt",
+"ICQ",
+"Microsoft",
+"Flickr"
+],
+"correctIndex": 0,
+"keyedAnswer": "DeviantArt"
+},
+{
+"id": "q-5f08afab23021f93a6ed",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „DeviantArt”",
+"choices": [
+"Online digitálisművész-közösség",
+"Online fotómegosztás",
+"iPod",
+"Fizikai QWERTY-billentyűs telefon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Online digitálisművész-közösség"
+},
+{
+"id": "q-37e6ecd73ad5a8d8befb",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Online fotómegosztás”",
+"choices": [
+"Flickr",
+"Orkut",
+"Last.fm",
+"Microsoft"
+],
+"correctIndex": 0,
+"keyedAnswer": "Flickr"
+},
+{
+"id": "q-c0720653165d8e0c9485",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Flickr”",
+"choices": [
+"Online fotómegosztás",
+"iPod",
+"UIN-azonosítós chatprogram",
+"Flash Player"
+],
+"correctIndex": 0,
+"keyedAnswer": "Online fotómegosztás"
+},
+{
+"id": "q-b259c96879f7416a7654",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Zenei scrobbling”",
+"choices": [
+"SEGA",
+"Last.fm",
+"Nokia",
+"Napster"
+],
+"correctIndex": 1,
+"keyedAnswer": "Last.fm"
+},
+{
+"id": "q-d7cac8fe66789eaeb859",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Last.fm”",
+"choices": [
+"Online digitálisművész-közösség",
+"Walkman",
+"Zenei scrobbling",
+"Tom mint alapértelmezett ismerős"
+],
+"correctIndex": 2,
+"keyedAnswer": "Zenei scrobbling"
+},
+{
+"id": "q-03f073952a2f5c0e6236",
+"category": "pop-7",
+"text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Hangfelvételek közösségi megosztása”",
+"choices": [
+"DeviantArt",
+"Nokia",
+"SoundCloud",
+"Sony"
+],
+"correctIndex": 2,
+"keyedAnswer": "SoundCloud"
+},
+{
+"id": "q-f1c4b1cb9fd66d0aef09",
+"category": "pop-7",
+"text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „SoundCloud”",
+"choices": [
+"Zenei scrobbling",
+"Game Boy",
+"Hangfelvételek közösségi megosztása",
+"Mega Drive"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hangfelvételek közösségi megosztása"
+},
+{
+"id": "q-69b0bf5d2bd566bd873c",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „ValóVilág 1”?",
+"choices": [
+"D. Tóth Kriszta",
+"Majka",
+"Vágó István",
+"Groovehouse"
+],
+"correctIndex": 1,
+"keyedAnswer": "Majka"
+},
+{
+"id": "q-849f8b61e7c56ff4648c",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Győzike Show”?",
+"choices": [
+"Győzike",
+"Fábry Sándor",
+"Kiszel Tünde",
+"Ördög Nóra"
+],
+"correctIndex": 0,
+"keyedAnswer": "Győzike"
+},
+{
+"id": "q-23cc612de6113a010004",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Győzike”?",
+"choices": [
+"Hofélia",
+"Győzike Show",
+"Balázs Show",
+"DTK: Elviszlek magammal"
+],
+"correctIndex": 1,
+"keyedAnswer": "Győzike Show"
+},
+{
+"id": "q-b4e818d6a942db87b4bc",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Naptárfotózások”?",
+"choices": [
+"Dumaszínház",
+"Animal Cannibals",
+"Kiszel Tünde",
+"V-Tech"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kiszel Tünde"
+},
+{
+"id": "q-55971c18bb2086588cde",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Kiszel Tünde”?",
+"choices": [
+"ValóVilág 1",
+"Heti Hetes",
+"Naptárfotózások",
+"ValóVilág műsorvezetés"
+],
+"correctIndex": 2,
+"keyedAnswer": "Naptárfotózások"
+},
+{
+"id": "q-34c75d71dd29907245d3",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Frizbi”?",
+"choices": [
+"Friderikusz Sándor",
+"Groovehouse",
+"Sebestyén Balázs",
+"Hajdú Péter"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hajdú Péter"
+},
+{
+"id": "q-7b6c2ffc65e18a485d78",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Hajdú Péter”?",
+"choices": [
+"Frizbi",
+"Mónika Show",
+"Naptárfotózások",
+"Vele minden jó"
+],
+"correctIndex": 0,
+"keyedAnswer": "Frizbi"
+},
+{
+"id": "q-98af31d9621b1bc6e170",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Esti Showder”?",
+"choices": [
+"Kozmix",
+"Fábry Sándor",
+"Groovehouse",
+"Stohl András"
+],
+"correctIndex": 1,
+"keyedAnswer": "Fábry Sándor"
+},
+{
+"id": "q-98e642113254070607a5",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Fábry Sándor”?",
+"choices": [
+"Legyen Ön is milliomos!",
+"Hofélia",
+"Esti Showder",
+"Balázs Show"
+],
+"correctIndex": 2,
+"keyedAnswer": "Esti Showder"
+},
+{
+"id": "q-bf08b9bad8390df9f09e",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Balázs Show”?",
+"choices": [
+"Kozmix",
+"Győzike",
+"Sebestyén Balázs",
+"Tilla"
+],
+"correctIndex": 2,
+"keyedAnswer": "Sebestyén Balázs"
+},
+{
+"id": "q-30368f362451e100d5d4",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Mónika Show”?",
+"choices": [
+"Vágó István",
+"Kiszel Tünde",
+"Bödőcs Tibor",
+"Mónika"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mónika"
+},
+{
+"id": "q-46a83fc134d55940cf92",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Mónika”?",
+"choices": [
+"Vele minden jó",
+"Áll az alku",
+"Mónika Show",
+"Naptárfotózások"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mónika Show"
+},
+{
+"id": "q-ba35c8744adcc75b09be",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „DTK: Elviszlek magammal”?",
+"choices": [
+"Győzike",
+"Irigy Hónaljmirigy",
+"D. Tóth Kriszta",
+"Sebestyén Balázs"
+],
+"correctIndex": 2,
+"keyedAnswer": "D. Tóth Kriszta"
+},
+{
+"id": "q-0279138f790c25581523",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „D. Tóth Kriszta”?",
+"choices": [
+"Nánásiék",
+"Takarítónő",
+"Szomorú szamuráj",
+"DTK: Elviszlek magammal"
+],
+"correctIndex": 3,
+"keyedAnswer": "DTK: Elviszlek magammal"
+},
+{
+"id": "q-495835b5e28a2cca531b",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Áll az alku”?",
+"choices": [
+"Majka",
+"Animal Cannibals",
+"Kiszel Tünde",
+"Gundel Takács Gábor"
+],
+"correctIndex": 3,
+"keyedAnswer": "Gundel Takács Gábor"
+},
+{
+"id": "q-7efe6844d33ea13ce8e0",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Gundel Takács Gábor”?",
+"choices": [
+"Heti Hetes",
+"Áll az alku",
+"Mónika Show",
+"Ripacsok"
+],
+"correctIndex": 1,
+"keyedAnswer": "Áll az alku"
+},
+{
+"id": "q-7622f6e24af06716e601",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Legyen Ön is milliomos!”?",
+"choices": [
+"Vágó István",
+"Groovehouse",
+"Majka",
+"Győzike"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vágó István"
+},
+{
+"id": "q-a62b9cc8e70bf9ce588d",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Vágó István”?",
+"choices": [
+"Szomorú szamuráj",
+"Legyen Ön is milliomos!",
+"Ripacsok",
+"Vele minden jó"
+],
+"correctIndex": 1,
+"keyedAnswer": "Legyen Ön is milliomos!"
+},
+{
+"id": "q-177b072a5737d10c8613",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „ValóVilág műsorvezetés”?",
+"choices": [
+"Groovehouse",
+"Kozmix",
+"Irigy Hónaljmirigy",
+"Stohl András"
+],
+"correctIndex": 3,
+"keyedAnswer": "Stohl András"
+},
+{
+"id": "q-8fe42fe066d957ff7873",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Stohl András”?",
+"choices": [
+"ValóVilág műsorvezetés",
+"Takarítónő",
+"Áll az alku",
+"Hajnal"
+],
+"correctIndex": 0,
+"keyedAnswer": "ValóVilág műsorvezetés"
+},
+{
+"id": "q-be0d9cfc961bc18840ac",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Nánásiék”?",
+"choices": [
+"Gundel Takács Gábor",
+"Ördög Nóra",
+"Győzike",
+"V-Tech"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ördög Nóra"
+},
+{
+"id": "q-eaa25a8276f70c3ddb4e",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Ördög Nóra”?",
+"choices": [
+"Szomorú szamuráj",
+"Nánásiék",
+"Naptárfotózások",
+"Balázs Show"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nánásiék"
+},
+{
+"id": "q-c0b7f84865ba8f5405d5",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Megasztár műsorvezetés”?",
+"choices": [
+"Animal Cannibals",
+"Győzike",
+"D. Tóth Kriszta",
+"Tilla"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tilla"
+},
+{
+"id": "q-8a50e3c7e23c6f4fd0bd",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Tilla”?",
+"choices": [
+"Áll az alku",
+"Zenés paródiák",
+"Nánásiék",
+"Megasztár műsorvezetés"
+],
+"correctIndex": 3,
+"keyedAnswer": "Megasztár műsorvezetés"
+},
+{
+"id": "q-203e869feece0436dd5f",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Friderikusz Show”?",
+"choices": [
+"Bödőcs Tibor",
+"Fábry Sándor",
+"D. Tóth Kriszta",
+"Friderikusz Sándor"
+],
+"correctIndex": 3,
+"keyedAnswer": "Friderikusz Sándor"
+},
+{
+"id": "q-d31ee253f63fdcee7877",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Friderikusz Sándor”?",
+"choices": [
+"Zenés paródiák",
+"Friderikusz Show",
+"Legyen Ön is milliomos!",
+"Naptárfotózások"
+],
+"correctIndex": 1,
+"keyedAnswer": "Friderikusz Show"
+},
+{
+"id": "q-9156734f99c70089f0fc",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Heti Hetes”?",
+"choices": [
+"Havas Henrik",
+"Kozmix",
+"D. Tóth Kriszta",
+"Fábry Sándor"
+],
+"correctIndex": 0,
+"keyedAnswer": "Havas Henrik"
+},
+{
+"id": "q-9c5a865b98d9accc18d6",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Havas Henrik”?",
+"choices": [
+"ValóVilág műsorvezetés",
+"Áll az alku",
+"Stand-up comedy fellépések",
+"Heti Hetes"
+],
+"correctIndex": 3,
+"keyedAnswer": "Heti Hetes"
+},
+{
+"id": "q-4ed2d7c484109f869e58",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Ripacsok”?",
+"choices": [
+"Animal Cannibals",
+"Kern András",
+"Havas Henrik",
+"V-Tech"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kern András"
+},
+{
+"id": "q-24a1a3d8b8b21290389e",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Hofélia”?",
+"choices": [
+"V-Tech",
+"Hofi Géza",
+"Irigy Hónaljmirigy",
+"Kern András"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hofi Géza"
+},
+{
+"id": "q-cb59de056db4519307fc",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Hofi Géza”?",
+"choices": [
+"ValóVilág műsorvezetés",
+"Hofélia",
+"Holnapután",
+"DTK: Elviszlek magammal"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hofélia"
+},
+{
+"id": "q-4a3acf7519d5e64372ac",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Bödőcs: Mulat a Manézs”?",
+"choices": [
+"D. Tóth Kriszta",
+"Havas Henrik",
+"Bödőcs Tibor",
+"Győzike"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bödőcs Tibor"
+},
+{
+"id": "q-d1c9ccca35174cb6ccc0",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Bödőcs Tibor”?",
+"choices": [
+"Bödőcs: Mulat a Manézs",
+"Nánásiék",
+"Friderikusz Show",
+"Holnapután"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bödőcs: Mulat a Manézs"
+},
+{
+"id": "q-676e3e3e1f420b33fbd5",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Dumaszínház”?",
+"choices": [
+"Naptárfotózások",
+"Hajnal",
+"ValóVilág műsorvezetés",
+"Stand-up comedy fellépések"
+],
+"correctIndex": 3,
+"keyedAnswer": "Stand-up comedy fellépések"
+},
+{
+"id": "q-fd31dd3e6294220d048a",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Zenés paródiák”?",
+"choices": [
+"Friderikusz Sándor",
+"Tilla",
+"D. Tóth Kriszta",
+"Irigy Hónaljmirigy"
+],
+"correctIndex": 3,
+"keyedAnswer": "Irigy Hónaljmirigy"
+},
+{
+"id": "q-6ed61b451f77ac843645",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Irigy Hónaljmirigy”?",
+"choices": [
+"Zenés paródiák",
+"Áll az alku",
+"Megasztár műsorvezetés",
+"Takarítónő"
+],
+"correctIndex": 0,
+"keyedAnswer": "Zenés paródiák"
+},
+{
+"id": "q-53d7176d9071c808122e",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Takarítónő”?",
+"choices": [
+"Hajdú Péter",
+"Animal Cannibals",
+"Dumaszínház",
+"Gundel Takács Gábor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Animal Cannibals"
+},
+{
+"id": "q-95e5ca592af17f05c23f",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Animal Cannibals”?",
+"choices": [
+"Mónika Show",
+"Stand-up comedy fellépések",
+"Hofélia",
+"Takarítónő"
+],
+"correctIndex": 3,
+"keyedAnswer": "Takarítónő"
+},
+{
+"id": "q-98fc93ba3592d6ef89b7",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Szomorú szamuráj”?",
+"choices": [
+"Bödőcs Tibor",
+"Dumaszínház",
+"Kozmix",
+"Ámokfutók"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ámokfutók"
+},
+{
+"id": "q-7f8870314b8b6b868626",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Ámokfutók”?",
+"choices": [
+"ValóVilág műsorvezetés",
+"Balázs Show",
+"Bödőcs: Mulat a Manézs",
+"Szomorú szamuráj"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szomorú szamuráj"
+},
+{
+"id": "q-fb36ab9f1dc99aab72ae",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Holnapután”?",
+"choices": [
+"Bödőcs Tibor",
+"Kern András",
+"Mónika",
+"Kozmix"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kozmix"
+},
+{
+"id": "q-e07e1aa14ae51044feb2",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Kozmix”?",
+"choices": [
+"Esti Showder",
+"Friderikusz Show",
+"Frizbi",
+"Holnapután"
+],
+"correctIndex": 3,
+"keyedAnswer": "Holnapután"
+},
+{
+"id": "q-617603b8ffd5b2d4c612",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Vele minden jó”?",
+"choices": [
+"Kozmix",
+"Vágó István",
+"V-Tech",
+"Bödőcs Tibor"
+],
+"correctIndex": 2,
+"keyedAnswer": "V-Tech"
+},
+{
+"id": "q-db4fc5564c41f51e6cb0",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „V-Tech”?",
+"choices": [
+"Vele minden jó",
+"Takarítónő",
+"DTK: Elviszlek magammal",
+"Hajnal"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vele minden jó"
+},
+{
+"id": "q-16d50eb560959d2e0d15",
+"category": "pop-8",
+"text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Hajnal”?",
+"choices": [
+"Friderikusz Sándor",
+"Ámokfutók",
+"Dumaszínház",
+"Groovehouse"
+],
+"correctIndex": 3,
+"keyedAnswer": "Groovehouse"
+},
+{
+"id": "q-f59150c09d3cf24dc948",
+"category": "pop-8",
+"text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Groovehouse”?",
+"choices": [
+"Esti Showder",
+"DTK: Elviszlek magammal",
+"Hajnal",
+"Naptárfotózások"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hajnal"
+},
+{
+"id": "q-fed56abb9c7fcd1fd3e4",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Mr. Bean”?",
+"choices": [
+"John Oliver",
+"Rowan Atkinson",
+"Jamie Oliver",
+"Sacha Baron Cohen"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rowan Atkinson"
+},
+{
+"id": "q-43060ea4c678d8848162",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Rowan Atkinson”?",
+"choices": [
+"Man vs. Wild",
+"The Late Show",
+"My Next Guest Needs No Introduction",
+"Mr. Bean"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mr. Bean"
+},
+{
+"id": "q-0b4a3b58d3340d1152aa",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Borat”?",
+"choices": [
+"Jimmy Fallon",
+"Sacha Baron Cohen",
+"Oprah Winfrey",
+"Ken Jeong"
+],
+"correctIndex": 1,
+"keyedAnswer": "Sacha Baron Cohen"
+},
+{
+"id": "q-9838a29ca2eef561da4d",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Sacha Baron Cohen”?",
+"choices": [
+"Between Two Ferns",
+"Borat",
+"My Next Guest Needs No Introduction",
+"The Tonight Show"
+],
+"correctIndex": 1,
+"keyedAnswer": "Borat"
+},
+{
+"id": "q-8f95dc3ccea9236bf7a7",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „David Brent”?",
+"choices": [
+"Ricky Gervais",
+"Trevor Noah",
+"Jeremy Clarkson",
+"Rowan Atkinson"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ricky Gervais"
+},
+{
+"id": "q-0367fa987b72916e8314",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Ricky Gervais”?",
+"choices": [
+"The Naked Chef",
+"David Brent",
+"Planet Earth",
+"The Tonight Show"
+],
+"correctIndex": 1,
+"keyedAnswer": "David Brent"
+},
+{
+"id": "q-fe15397dcc9784ccaf3a",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Jackass”?",
+"choices": [
+"Bear Grylls",
+"Conan O’Brien",
+"David Letterman",
+"Steve-O"
+],
+"correctIndex": 3,
+"keyedAnswer": "Steve-O"
+},
+{
+"id": "q-1658164d115d4cfe2282",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Steve-O”?",
+"choices": [
+"Carpool Karaoke",
+"The Masked Singer (USA)",
+"Jackass Presents: Bad Grandpa",
+"Jackass"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jackass"
+},
+{
+"id": "q-2c1f8bee6618ee4b5aba",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Jackass Presents: Bad Grandpa”?",
+"choices": [
+"David Attenborough",
+"Steve-O",
+"Conan O’Brien",
+"Johnny Knoxville"
+],
+"correctIndex": 3,
+"keyedAnswer": "Johnny Knoxville"
+},
+{
+"id": "q-e2db84174cae6235084a",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Johnny Knoxville”?",
+"choices": [
+"The Grand Tour",
+"RuPaul’s Drag Race",
+"My Next Guest Needs No Introduction",
+"Jackass Presents: Bad Grandpa"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jackass Presents: Bad Grandpa"
+},
+{
+"id": "q-93689010515d45000119",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Between Two Ferns”?",
+"choices": [
+"John Oliver",
+"Steve-O",
+"Zach Galifianakis",
+"David Attenborough"
+],
+"correctIndex": 2,
+"keyedAnswer": "Zach Galifianakis"
+},
+{
+"id": "q-f90d42617f79d27a4928",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Zach Galifianakis”?",
+"choices": [
+"The Daily Show (2015–2022)",
+"Carpool Karaoke",
+"Between Two Ferns",
+"Hell’s Kitchen"
+],
+"correctIndex": 2,
+"keyedAnswer": "Between Two Ferns"
+},
+{
+"id": "q-15d8b00b09d91359c413",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Tonight Show”?",
+"choices": [
+"Ricky Gervais",
+"Johnny Knoxville",
+"Jimmy Fallon",
+"Rowan Atkinson"
+],
+"correctIndex": 2,
+"keyedAnswer": "Jimmy Fallon"
+},
+{
+"id": "q-e33c741b388170d2a0a8",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Jimmy Fallon”?",
+"choices": [
+"My Next Guest Needs No Introduction",
+"Planet Earth",
+"The Daily Show (2015–2022)",
+"The Tonight Show"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Tonight Show"
+},
+{
+"id": "q-d16c4dd5c603087d3b59",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Jimmy Kimmel Live!”?",
+"choices": [
+"Jimmy Kimmel",
+"Trevor Noah",
+"Jeremy Clarkson",
+"Gordon Ramsay"
+],
+"correctIndex": 0,
+"keyedAnswer": "Jimmy Kimmel"
+},
+{
+"id": "q-b5f88322883695cc6ee8",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Jimmy Kimmel”?",
+"choices": [
+"Between Two Ferns",
+"Jimmy Kimmel Live!",
+"The Daily Show (2015–2022)",
+"Planet Earth"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jimmy Kimmel Live!"
+},
+{
+"id": "q-e9e81ae30b136a6362b7",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Conan”?",
+"choices": [
+"Gordon Ramsay",
+"James Corden",
+"Ricky Gervais",
+"Conan O’Brien"
+],
+"correctIndex": 3,
+"keyedAnswer": "Conan O’Brien"
+},
+{
+"id": "q-9b263e254cb0cc464923",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Conan O’Brien”?",
+"choices": [
+"Conan",
+"Between Two Ferns",
+"The Masked Singer (USA)",
+"The Naked Chef"
+],
+"correctIndex": 0,
+"keyedAnswer": "Conan"
+},
+{
+"id": "q-9924417580cc13f2cf83",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Daily Show (2015–2022)”?",
+"choices": [
+"Trevor Noah",
+"Oprah Winfrey",
+"Johnny Knoxville",
+"Jimmy Fallon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Trevor Noah"
+},
+{
+"id": "q-0939720dcf719b7dcafc",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Trevor Noah”?",
+"choices": [
+"The Daily Show (2015–2022)",
+"The Masked Singer (USA)",
+"Last Week Tonight",
+"The Naked Chef"
+],
+"correctIndex": 0,
+"keyedAnswer": "The Daily Show (2015–2022)"
+},
+{
+"id": "q-4ab4b901e5d259d05f17",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Last Week Tonight”?",
+"choices": [
+"David Letterman",
+"John Oliver",
+"James Corden",
+"Jimmy Fallon"
+],
+"correctIndex": 1,
+"keyedAnswer": "John Oliver"
+},
+{
+"id": "q-56e55af1c18eb623f2bd",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „John Oliver”?",
+"choices": [
+"RuPaul’s Drag Race",
+"Jackass Presents: Bad Grandpa",
+"Last Week Tonight",
+"My Next Guest Needs No Introduction"
+],
+"correctIndex": 2,
+"keyedAnswer": "Last Week Tonight"
+},
+{
+"id": "q-5212d5b1c563f50367a7",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Late Show”?",
+"choices": [
+"Conan O’Brien",
+"Ken Jeong",
+"RuPaul",
+"Stephen Colbert"
+],
+"correctIndex": 3,
+"keyedAnswer": "Stephen Colbert"
+},
+{
+"id": "q-536d646357cc7407fa97",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Stephen Colbert”?",
+"choices": [
+"Jackass Presents: Bad Grandpa",
+"The Late Show",
+"RuPaul’s Drag Race",
+"The Oprah Winfrey Show"
+],
+"correctIndex": 1,
+"keyedAnswer": "The Late Show"
+},
+{
+"id": "q-bcb1f1b98add870c13eb",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Graham Norton Show”?",
+"choices": [
+"Ellen DeGeneres",
+"Bear Grylls",
+"Graham Norton",
+"Stephen Colbert"
+],
+"correctIndex": 2,
+"keyedAnswer": "Graham Norton"
+},
+{
+"id": "q-1879837efc02037b1c5a",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Graham Norton”?",
+"choices": [
+"The Graham Norton Show",
+"My Next Guest Needs No Introduction",
+"Jackass Presents: Bad Grandpa",
+"The Naked Chef"
+],
+"correctIndex": 0,
+"keyedAnswer": "The Graham Norton Show"
+},
+{
+"id": "q-bb064fc7d476bd4cc114",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Oprah Winfrey Show”?",
+"choices": [
+"Bear Grylls",
+"Simon Cowell",
+"Zach Galifianakis",
+"Oprah Winfrey"
+],
+"correctIndex": 3,
+"keyedAnswer": "Oprah Winfrey"
+},
+{
+"id": "q-38007746e3830924bf77",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Oprah Winfrey”?",
+"choices": [
+"The Late Show",
+"The Tonight Show",
+"The Oprah Winfrey Show",
+"Mr. Bean"
+],
+"correctIndex": 2,
+"keyedAnswer": "The Oprah Winfrey Show"
+},
+{
+"id": "q-31cdcd8e325d004189fa",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Ellen DeGeneres Show”?",
+"choices": [
+"Johnny Knoxville",
+"Trevor Noah",
+"James Corden",
+"Ellen DeGeneres"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ellen DeGeneres"
+},
+{
+"id": "q-9e56b4200f5011e551e4",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Ellen DeGeneres”?",
+"choices": [
+"The Ellen DeGeneres Show",
+"Between Two Ferns",
+"The Grand Tour",
+"Jackass Presents: Bad Grandpa"
+],
+"correctIndex": 0,
+"keyedAnswer": "The Ellen DeGeneres Show"
+},
+{
+"id": "q-0d3fa9a11c2f941277fc",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Hell’s Kitchen”?",
+"choices": [
+"Gordon Ramsay",
+"Oprah Winfrey",
+"Stephen Colbert",
+"Bear Grylls"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gordon Ramsay"
+},
+{
+"id": "q-771ac5f49054fa7d5a26",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Gordon Ramsay”?",
+"choices": [
+"My Next Guest Needs No Introduction",
+"Planet Earth",
+"Hell’s Kitchen",
+"Jackass Presents: Bad Grandpa"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hell’s Kitchen"
+},
+{
+"id": "q-7cbf5d35d54bd0666795",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Naked Chef”?",
+"choices": [
+"David Letterman",
+"Jamie Oliver",
+"James Corden",
+"Ellen DeGeneres"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jamie Oliver"
+},
+{
+"id": "q-cad4329e6178ababb357",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Jamie Oliver”?",
+"choices": [
+"Last Week Tonight",
+"The Graham Norton Show",
+"The Naked Chef",
+"The X Factor"
+],
+"correctIndex": 2,
+"keyedAnswer": "The Naked Chef"
+},
+{
+"id": "q-e19f5c4bc375fafcf53f",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Man vs. Wild”?",
+"choices": [
+"Bear Grylls",
+"RuPaul",
+"Conan O’Brien",
+"Jimmy Kimmel"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bear Grylls"
+},
+{
+"id": "q-7e780861120bf157dd7e",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Bear Grylls”?",
+"choices": [
+"Man vs. Wild",
+"The Tonight Show",
+"The Graham Norton Show",
+"The Grand Tour"
+],
+"correctIndex": 0,
+"keyedAnswer": "Man vs. Wild"
+},
+{
+"id": "q-4c80f28359878e34040c",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Planet Earth”?",
+"choices": [
+"Graham Norton",
+"Rowan Atkinson",
+"Zach Galifianakis",
+"David Attenborough"
+],
+"correctIndex": 3,
+"keyedAnswer": "David Attenborough"
+},
+{
+"id": "q-9c10d6ca8154316bc2b2",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „David Attenborough”?",
+"choices": [
+"Planet Earth",
+"Borat",
+"Man vs. Wild",
+"The Tonight Show"
+],
+"correctIndex": 0,
+"keyedAnswer": "Planet Earth"
+},
+{
+"id": "q-ec412b3914a225bf0aa1",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Grand Tour”?",
+"choices": [
+"Sacha Baron Cohen",
+"Oprah Winfrey",
+"David Letterman",
+"Jeremy Clarkson"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jeremy Clarkson"
+},
+{
+"id": "q-fbf7fb6509c8d4846943",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Jeremy Clarkson”?",
+"choices": [
+"Planet Earth",
+"The Masked Singer (USA)",
+"The Grand Tour",
+"The Tonight Show"
+],
+"correctIndex": 2,
+"keyedAnswer": "The Grand Tour"
+},
+{
+"id": "q-305e08e83c70c6d46e60",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „Carpool Karaoke”?",
+"choices": [
+"Jamie Oliver",
+"John Oliver",
+"James Corden",
+"Rowan Atkinson"
+],
+"correctIndex": 2,
+"keyedAnswer": "James Corden"
+},
+{
+"id": "q-269257a82153072c23f5",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „James Corden”?",
+"choices": [
+"My Next Guest Needs No Introduction",
+"David Brent",
+"Conan",
+"Carpool Karaoke"
+],
+"correctIndex": 3,
+"keyedAnswer": "Carpool Karaoke"
+},
+{
+"id": "q-3821778b4f4f378d57bf",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „My Next Guest Needs No Introduction”?",
+"choices": [
+"Graham Norton",
+"David Letterman",
+"RuPaul",
+"Gordon Ramsay"
+],
+"correctIndex": 1,
+"keyedAnswer": "David Letterman"
+},
+{
+"id": "q-d2f0846b73632d56cd26",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „David Letterman”?",
+"choices": [
+"My Next Guest Needs No Introduction",
+"The Daily Show (2015–2022)",
+"Jimmy Kimmel Live!",
+"The Ellen DeGeneres Show"
+],
+"correctIndex": 0,
+"keyedAnswer": "My Next Guest Needs No Introduction"
+},
+{
+"id": "q-b660017e4d07da61b785",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Masked Singer (USA)”?",
+"choices": [
+"Ken Jeong",
+"Jimmy Fallon",
+"Ellen DeGeneres",
+"Rowan Atkinson"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ken Jeong"
+},
+{
+"id": "q-3e4f7c7b714d9da50a97",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Ken Jeong”?",
+"choices": [
+"Borat",
+"Jackass",
+"My Next Guest Needs No Introduction",
+"The Masked Singer (USA)"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Masked Singer (USA)"
+},
+{
+"id": "q-19d8a23b9e6e48dbbd4b",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „RuPaul’s Drag Race”?",
+"choices": [
+"RuPaul",
+"Jeremy Clarkson",
+"Jamie Oliver",
+"Bear Grylls"
+],
+"correctIndex": 0,
+"keyedAnswer": "RuPaul"
+},
+{
+"id": "q-2018eda9363493a404a7",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „RuPaul”?",
+"choices": [
+"Planet Earth",
+"My Next Guest Needs No Introduction",
+"The Tonight Show",
+"RuPaul’s Drag Race"
+],
+"correctIndex": 3,
+"keyedAnswer": "RuPaul’s Drag Race"
+},
+{
+"id": "q-1bd64e15ce7db9f1c61d",
+"category": "pop-9",
+"text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The X Factor”?",
+"choices": [
+"Stephen Colbert",
+"Oprah Winfrey",
+"Simon Cowell",
+"Johnny Knoxville"
+],
+"correctIndex": 2,
+"keyedAnswer": "Simon Cowell"
+},
+{
+"id": "q-1639b992ea6a9ff3df02",
+"category": "pop-9",
+"text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Simon Cowell”?",
+"choices": [
+"The Late Show",
+"The Grand Tour",
+"Conan",
+"The X Factor"
+],
+"correctIndex": 3,
+"keyedAnswer": "The X Factor"
+}
+]

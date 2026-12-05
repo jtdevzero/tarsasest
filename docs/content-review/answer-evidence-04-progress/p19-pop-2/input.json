@@ -1,0 +1,1614 @@
+[
+{
+"id": "q-d042bea2ca1d8aaee73c",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Harry Potter”",
+"choices": [
+"Daniel Radcliffe",
+"Christian Bale",
+"Joaquin Phoenix",
+"Margot Robbie"
+],
+"correctIndex": 0,
+"keyedAnswer": "Daniel Radcliffe"
+},
+{
+"id": "q-618a32804f4cdf87841b",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Daniel Radcliffe”",
+"choices": [
+"Aragorn",
+"Harry Potter",
+"Joker (A sötét lovag)",
+"T-800"
+],
+"correctIndex": 1,
+"keyedAnswer": "Harry Potter"
+},
+{
+"id": "q-4e9ea2d4d1f70a97084e",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Hermione Granger”",
+"choices": [
+"Joaquin Phoenix",
+"Tom Cruise",
+"Emma Watson",
+"Hugh Jackman"
+],
+"correctIndex": 2,
+"keyedAnswer": "Emma Watson"
+},
+{
+"id": "q-9002703249b70214e6eb",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Emma Watson”",
+"choices": [
+"Aragorn",
+"Jack Sparrow",
+"Jason Bourne",
+"Hermione Granger"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hermione Granger"
+},
+{
+"id": "q-47f4acebc248b2e5919b",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Ron Weasley”",
+"choices": [
+"Keanu Reeves",
+"Margot Robbie",
+"Rupert Grint",
+"Heath Ledger"
+],
+"correctIndex": 2,
+"keyedAnswer": "Rupert Grint"
+},
+{
+"id": "q-90de22b3b95877a8a2ab",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Rupert Grint”",
+"choices": [
+"Neo",
+"Thor",
+"Wade Wilson (Deadpool)",
+"Ron Weasley"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ron Weasley"
+},
+{
+"id": "q-74ab2f747e0ae5fb0557",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Aragorn”",
+"choices": [
+"Daniel Radcliffe",
+"Viggo Mortensen",
+"Christian Bale",
+"Ryan Reynolds"
+],
+"correctIndex": 1,
+"keyedAnswer": "Viggo Mortensen"
+},
+{
+"id": "q-3c25acbdb94458430e3a",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Viggo Mortensen”",
+"choices": [
+"Jason Bourne",
+"Aragorn",
+"Wade Wilson (Deadpool)",
+"Peter Parker"
+],
+"correctIndex": 1,
+"keyedAnswer": "Aragorn"
+},
+{
+"id": "q-e3e7b026891040d6be60",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Legolas”",
+"choices": [
+"Viggo Mortensen",
+"Joaquin Phoenix",
+"Margot Robbie",
+"Orlando Bloom"
+],
+"correctIndex": 3,
+"keyedAnswer": "Orlando Bloom"
+},
+{
+"id": "q-3e46613ae8bf70a71f2d",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Orlando Bloom”",
+"choices": [
+"Peter Parker",
+"Tony Stark",
+"Legolas",
+"Diana Prince"
+],
+"correctIndex": 2,
+"keyedAnswer": "Legolas"
+},
+{
+"id": "q-1813bf42dda7c16c97b5",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Gandalf”",
+"choices": [
+"Joaquin Phoenix",
+"Tom Cruise",
+"Gal Gadot",
+"Ian McKellen"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ian McKellen"
+},
+{
+"id": "q-70872e9df877aeec6a3b",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Ian McKellen”",
+"choices": [
+"Aragorn",
+"Legolas",
+"Gandalf",
+"Jack Sparrow"
+],
+"correctIndex": 2,
+"keyedAnswer": "Gandalf"
+},
+{
+"id": "q-c1239b175290ed568f6c",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Frodó”",
+"choices": [
+"Matt Damon",
+"Chris Evans",
+"Orlando Bloom",
+"Elijah Wood"
+],
+"correctIndex": 3,
+"keyedAnswer": "Elijah Wood"
+},
+{
+"id": "q-7e563ef018eb739d9622",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Elijah Wood”",
+"choices": [
+"Tony Stark",
+"Frodó",
+"Wade Wilson (Deadpool)",
+"Legolas"
+],
+"correctIndex": 1,
+"keyedAnswer": "Frodó"
+},
+{
+"id": "q-0bb9e3d932a6ec571b17",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Indiana Jones”",
+"choices": [
+"Hugh Jackman",
+"Ian McKellen",
+"Daniel Radcliffe",
+"Harrison Ford"
+],
+"correctIndex": 3,
+"keyedAnswer": "Harrison Ford"
+},
+{
+"id": "q-8127a847c51e8f55d156",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Harrison Ford”",
+"choices": [
+"Steve Rogers",
+"Wade Wilson (Deadpool)",
+"Indiana Jones",
+"Jason Bourne"
+],
+"correctIndex": 2,
+"keyedAnswer": "Indiana Jones"
+},
+{
+"id": "q-d4c19f60af049b32210a",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Neo”",
+"choices": [
+"Tom Cruise",
+"Matt Damon",
+"Keanu Reeves",
+"Ryan Reynolds"
+],
+"correctIndex": 2,
+"keyedAnswer": "Keanu Reeves"
+},
+{
+"id": "q-784708e6a0740fc04b21",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Keanu Reeves”",
+"choices": [
+"Logan (Rozsomák)",
+"Tony Stark",
+"Neo",
+"Joker (A sötét lovag)"
+],
+"correctIndex": 2,
+"keyedAnswer": "Neo"
+},
+{
+"id": "q-dcdcf388445d02a44ab6",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Ethan Hunt”",
+"choices": [
+"Tom Cruise",
+"Matt Damon",
+"Ian McKellen",
+"Sylvester Stallone"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tom Cruise"
+},
+{
+"id": "q-2547c116034f89f1d99a",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Tom Cruise”",
+"choices": [
+"Wade Wilson (Deadpool)",
+"Ethan Hunt",
+"Rocky Balboa",
+"Diana Prince"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ethan Hunt"
+},
+{
+"id": "q-e00a04db2ce5df65c23a",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Jason Bourne”",
+"choices": [
+"Joaquin Phoenix",
+"Viggo Mortensen",
+"Tom Holland",
+"Matt Damon"
+],
+"correctIndex": 3,
+"keyedAnswer": "Matt Damon"
+},
+{
+"id": "q-254a2517c4dc6747fb9f",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Matt Damon”",
+"choices": [
+"T-800",
+"Jason Bourne",
+"Harley Quinn",
+"Aragorn"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jason Bourne"
+},
+{
+"id": "q-1d7f15507dc528493704",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „T-800”",
+"choices": [
+"Hugh Jackman",
+"Daniel Radcliffe",
+"Ian McKellen",
+"Arnold Schwarzenegger"
+],
+"correctIndex": 3,
+"keyedAnswer": "Arnold Schwarzenegger"
+},
+{
+"id": "q-74b6db6f0c88f7ef973f",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Arnold Schwarzenegger”",
+"choices": [
+"Peter Parker",
+"Indiana Jones",
+"Legolas",
+"T-800"
+],
+"correctIndex": 3,
+"keyedAnswer": "T-800"
+},
+{
+"id": "q-835accbaa231eaaa97bd",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Rocky Balboa”",
+"choices": [
+"Tom Holland",
+"Sylvester Stallone",
+"Gal Gadot",
+"Heath Ledger"
+],
+"correctIndex": 1,
+"keyedAnswer": "Sylvester Stallone"
+},
+{
+"id": "q-cacc9fa646d9379be14c",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Sylvester Stallone”",
+"choices": [
+"Rocky Balboa",
+"Frodó",
+"Ethan Hunt",
+"Diana Prince"
+],
+"correctIndex": 0,
+"keyedAnswer": "Rocky Balboa"
+},
+{
+"id": "q-149c1c0c5ae0fe36b778",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Walter White”",
+"choices": [
+"Pedro Pascal",
+"Bryan Cranston",
+"Courteney Cox",
+"Sarah Jessica Parker"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bryan Cranston"
+},
+{
+"id": "q-fab425487455c9892d64",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Bryan Cranston”",
+"choices": [
+"Chandler Bing",
+"Walter White",
+"Beth Harmon",
+"Gregory House"
+],
+"correctIndex": 1,
+"keyedAnswer": "Walter White"
+},
+{
+"id": "q-45528218f9947d748dc9",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Jesse Pinkman”",
+"choices": [
+"Aaron Paul",
+"Benedict Cumberbatch",
+"Sarah Jessica Parker",
+"Pedro Pascal"
+],
+"correctIndex": 0,
+"keyedAnswer": "Aaron Paul"
+},
+{
+"id": "q-0d8a2f75636dbeaff015",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Aaron Paul”",
+"choices": [
+"Joey Tribbiani",
+"Chandler Bing",
+"Ross Geller",
+"Jesse Pinkman"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jesse Pinkman"
+},
+{
+"id": "q-69b98cf299b5a4ed29dc",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Saul Goodman”",
+"choices": [
+"Aaron Paul",
+"Peter Dinklage",
+"Anya Taylor-Joy",
+"Bob Odenkirk"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bob Odenkirk"
+},
+{
+"id": "q-7cee569df0508b04a3a5",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Bob Odenkirk”",
+"choices": [
+"Eleven",
+"Saul Goodman",
+"Joel Miller (HBO)",
+"Tyrion Lannister"
+],
+"correctIndex": 1,
+"keyedAnswer": "Saul Goodman"
+},
+{
+"id": "q-63d556ae5428f539c5e3",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Tyrion Lannister”",
+"choices": [
+"Anya Taylor-Joy",
+"Peter Dinklage",
+"James Gandolfini",
+"Benedict Cumberbatch"
+],
+"correctIndex": 1,
+"keyedAnswer": "Peter Dinklage"
+},
+{
+"id": "q-6392327c8a2a892ad84b",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Peter Dinklage”",
+"choices": [
+"Phoebe Buffay",
+"Daenerys Targaryen",
+"Tyrion Lannister",
+"Jon Snow"
+],
+"correctIndex": 2,
+"keyedAnswer": "Tyrion Lannister"
+},
+{
+"id": "q-063b4e38361d0bc99ea9",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Daenerys Targaryen”",
+"choices": [
+"Jason Bateman",
+"Jenna Ortega",
+"Emilia Clarke",
+"Hugh Laurie"
+],
+"correctIndex": 2,
+"keyedAnswer": "Emilia Clarke"
+},
+{
+"id": "q-6e8f1866559280bfb583",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Emilia Clarke”",
+"choices": [
+"Gregory House",
+"Monica Geller",
+"Daenerys Targaryen",
+"Carrie Bradshaw"
+],
+"correctIndex": 2,
+"keyedAnswer": "Daenerys Targaryen"
+},
+{
+"id": "q-722c59d0f359f780c349",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Jon Snow”",
+"choices": [
+"Bob Odenkirk",
+"Steve Carell",
+"Kit Harington",
+"Cillian Murphy"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kit Harington"
+},
+{
+"id": "q-f04c0a664e39677fcfb9",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Kit Harington”",
+"choices": [
+"Jon Snow",
+"Eleven",
+"Joey Tribbiani",
+"Rachel Green"
+],
+"correctIndex": 0,
+"keyedAnswer": "Jon Snow"
+},
+{
+"id": "q-08a1fccfbc023db50096",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Thomas Shelby”",
+"choices": [
+"Lisa Kudrow",
+"Kit Harington",
+"Cillian Murphy",
+"Aaron Paul"
+],
+"correctIndex": 2,
+"keyedAnswer": "Cillian Murphy"
+},
+{
+"id": "q-cc593435c8d9efdf9ba3",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Cillian Murphy”",
+"choices": [
+"Thomas Shelby",
+"Ross Geller",
+"Michael Scott",
+"Chandler Bing"
+],
+"correctIndex": 0,
+"keyedAnswer": "Thomas Shelby"
+},
+{
+"id": "q-58bdd969f1bd5946c6cb",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Sheldon Cooper”",
+"choices": [
+"Millie Bobby Brown",
+"Anya Taylor-Joy",
+"Bryan Cranston",
+"Jim Parsons"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jim Parsons"
+},
+{
+"id": "q-58e21d2f157b58576ba5",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Jim Parsons”",
+"choices": [
+"Sherlock Holmes (BBC)",
+"Wednesday Addams",
+"Walter White",
+"Sheldon Cooper"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sheldon Cooper"
+},
+{
+"id": "q-1f5d4c97346ade08a103",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Michael Scott”",
+"choices": [
+"Bob Odenkirk",
+"Kit Harington",
+"Pedro Pascal",
+"Steve Carell"
+],
+"correctIndex": 3,
+"keyedAnswer": "Steve Carell"
+},
+{
+"id": "q-2181d0e870f87a511f27",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Steve Carell”",
+"choices": [
+"Joey Tribbiani",
+"Michael Scott",
+"Monica Geller",
+"Tyrion Lannister"
+],
+"correctIndex": 1,
+"keyedAnswer": "Michael Scott"
+},
+{
+"id": "q-64903a88e72c5ac532f2",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Dwight Schrute”",
+"choices": [
+"James Gandolfini",
+"Jenna Ortega",
+"Rainn Wilson",
+"Sarah Jessica Parker"
+],
+"correctIndex": 2,
+"keyedAnswer": "Rainn Wilson"
+},
+{
+"id": "q-cf4559250575f92465bd",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Rainn Wilson”",
+"choices": [
+"Joel Miller (HBO)",
+"Tyrion Lannister",
+"Monica Geller",
+"Dwight Schrute"
+],
+"correctIndex": 3,
+"keyedAnswer": "Dwight Schrute"
+},
+{
+"id": "q-7ba6b056f87636b7b17b",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Rachel Green”",
+"choices": [
+"David Schwimmer",
+"Rainn Wilson",
+"Jennifer Aniston",
+"Lisa Kudrow"
+],
+"correctIndex": 2,
+"keyedAnswer": "Jennifer Aniston"
+},
+{
+"id": "q-dfba8e1657e61abd820f",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Jennifer Aniston”",
+"choices": [
+"Eleven",
+"Tony Soprano",
+"Rachel Green",
+"Monica Geller"
+],
+"correctIndex": 2,
+"keyedAnswer": "Rachel Green"
+},
+{
+"id": "q-b6abddcf8ceeca19a3a6",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Monica Geller”",
+"choices": [
+"Cillian Murphy",
+"Matt LeBlanc",
+"Courteney Cox",
+"Benedict Cumberbatch"
+],
+"correctIndex": 2,
+"keyedAnswer": "Courteney Cox"
+},
+{
+"id": "q-8d4746f12b442bd3aa42",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Courteney Cox”",
+"choices": [
+"Carrie Bradshaw",
+"Monica Geller",
+"Rachel Green",
+"Saul Goodman"
+],
+"correctIndex": 1,
+"keyedAnswer": "Monica Geller"
+},
+{
+"id": "q-3590241b0a8cb39d8d48",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Chandler Bing”",
+"choices": [
+"Matthew Perry",
+"Aaron Paul",
+"Kit Harington",
+"Anya Taylor-Joy"
+],
+"correctIndex": 0,
+"keyedAnswer": "Matthew Perry"
+},
+{
+"id": "q-94f9a31e1d412cb2d0be",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Matthew Perry”",
+"choices": [
+"Jesse Pinkman",
+"Marty Byrde",
+"Chandler Bing",
+"Rachel Green"
+],
+"correctIndex": 2,
+"keyedAnswer": "Chandler Bing"
+},
+{
+"id": "q-f8e6d050d3354b5729fc",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Joey Tribbiani”",
+"choices": [
+"Aaron Paul",
+"Jennifer Aniston",
+"Jason Bateman",
+"Matt LeBlanc"
+],
+"correctIndex": 3,
+"keyedAnswer": "Matt LeBlanc"
+},
+{
+"id": "q-cc394b11ce4eb09a601d",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Matt LeBlanc”",
+"choices": [
+"Marty Byrde",
+"Monica Geller",
+"Tyrion Lannister",
+"Joey Tribbiani"
+],
+"correctIndex": 3,
+"keyedAnswer": "Joey Tribbiani"
+},
+{
+"id": "q-8400e33426a7bb2184d7",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Phoebe Buffay”",
+"choices": [
+"Emilia Clarke",
+"Lisa Kudrow",
+"Jennifer Aniston",
+"David Schwimmer"
+],
+"correctIndex": 1,
+"keyedAnswer": "Lisa Kudrow"
+},
+{
+"id": "q-8de5c91a1a71d92026d1",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Lisa Kudrow”",
+"choices": [
+"Chandler Bing",
+"Phoebe Buffay",
+"Michael Scott",
+"Walter White"
+],
+"correctIndex": 1,
+"keyedAnswer": "Phoebe Buffay"
+},
+{
+"id": "q-ca9a7a440ed32a9ff6f8",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Ross Geller”",
+"choices": [
+"Peter Dinklage",
+"David Schwimmer",
+"Jim Parsons",
+"Kit Harington"
+],
+"correctIndex": 1,
+"keyedAnswer": "David Schwimmer"
+},
+{
+"id": "q-5cfe9bada7c5710b4876",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „David Schwimmer”",
+"choices": [
+"Joel Miller (HBO)",
+"Chandler Bing",
+"Ross Geller",
+"Phoebe Buffay"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ross Geller"
+},
+{
+"id": "q-8edd92625846a2aff53b",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Gregory House”",
+"choices": [
+"Hugh Laurie",
+"Steve Carell",
+"Pedro Pascal",
+"Jim Parsons"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hugh Laurie"
+},
+{
+"id": "q-76a96ca66bf2ec7c6fa4",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Hugh Laurie”",
+"choices": [
+"Gregory House",
+"Jesse Pinkman",
+"Daenerys Targaryen",
+"Ross Geller"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gregory House"
+},
+{
+"id": "q-2675123f35bf63960f31",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Sherlock Holmes (BBC)”",
+"choices": [
+"Benedict Cumberbatch",
+"Bryan Cranston",
+"Hugh Laurie",
+"Kit Harington"
+],
+"correctIndex": 0,
+"keyedAnswer": "Benedict Cumberbatch"
+},
+{
+"id": "q-a4435fdeb7f306bd4ec5",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Benedict Cumberbatch”",
+"choices": [
+"Sherlock Holmes (BBC)",
+"Beth Harmon",
+"Gregory House",
+"Eleven"
+],
+"correctIndex": 0,
+"keyedAnswer": "Sherlock Holmes (BBC)"
+},
+{
+"id": "q-8fde5c5663bd66118688",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Joel Miller (HBO)”",
+"choices": [
+"Anya Taylor-Joy",
+"Millie Bobby Brown",
+"Kit Harington",
+"Pedro Pascal"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pedro Pascal"
+},
+{
+"id": "q-7b9489ff791c37d592fd",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Pedro Pascal”",
+"choices": [
+"Joel Miller (HBO)",
+"Joey Tribbiani",
+"Tyrion Lannister",
+"Saul Goodman"
+],
+"correctIndex": 0,
+"keyedAnswer": "Joel Miller (HBO)"
+},
+{
+"id": "q-7d29eda36ce802f26aa1",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Wednesday Addams”",
+"choices": [
+"Emilia Clarke",
+"Peter Dinklage",
+"Jenna Ortega",
+"Hugh Laurie"
+],
+"correctIndex": 2,
+"keyedAnswer": "Jenna Ortega"
+},
+{
+"id": "q-72452170a02debb2d185",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Jenna Ortega”",
+"choices": [
+"Sheldon Cooper",
+"Walter White",
+"Wednesday Addams",
+"Tony Soprano"
+],
+"correctIndex": 2,
+"keyedAnswer": "Wednesday Addams"
+},
+{
+"id": "q-74bc5dc4b885dc8788eb",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Eleven”",
+"choices": [
+"Lisa Kudrow",
+"Pedro Pascal",
+"Millie Bobby Brown",
+"Courteney Cox"
+],
+"correctIndex": 2,
+"keyedAnswer": "Millie Bobby Brown"
+},
+{
+"id": "q-2f752643a2d34b190ce4",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Millie Bobby Brown”",
+"choices": [
+"Tyrion Lannister",
+"Eleven",
+"Rachel Green",
+"Sherlock Holmes (BBC)"
+],
+"correctIndex": 1,
+"keyedAnswer": "Eleven"
+},
+{
+"id": "q-c2555d7b283e9d86b04c",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Beth Harmon”",
+"choices": [
+"Steve Carell",
+"Matt LeBlanc",
+"Anya Taylor-Joy",
+"Kit Harington"
+],
+"correctIndex": 2,
+"keyedAnswer": "Anya Taylor-Joy"
+},
+{
+"id": "q-c124a0d54bf718dfd37a",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Anya Taylor-Joy”",
+"choices": [
+"Eleven",
+"Carrie Bradshaw",
+"Beth Harmon",
+"Jesse Pinkman"
+],
+"correctIndex": 2,
+"keyedAnswer": "Beth Harmon"
+},
+{
+"id": "q-00e3ffc046bd8d9424e0",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Carrie Bradshaw”",
+"choices": [
+"David Schwimmer",
+"Bob Odenkirk",
+"Sarah Jessica Parker",
+"Anya Taylor-Joy"
+],
+"correctIndex": 2,
+"keyedAnswer": "Sarah Jessica Parker"
+},
+{
+"id": "q-bb9544aa757c16fd05dd",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Sarah Jessica Parker”",
+"choices": [
+"Tony Soprano",
+"Marty Byrde",
+"Carrie Bradshaw",
+"Thomas Shelby"
+],
+"correctIndex": 2,
+"keyedAnswer": "Carrie Bradshaw"
+},
+{
+"id": "q-6b530d64fc51dc1a2ebd",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Tony Soprano”",
+"choices": [
+"Aaron Paul",
+"Hugh Laurie",
+"Jennifer Aniston",
+"James Gandolfini"
+],
+"correctIndex": 3,
+"keyedAnswer": "James Gandolfini"
+},
+{
+"id": "q-35e5a4a063af10653d57",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „James Gandolfini”",
+"choices": [
+"Chandler Bing",
+"Carrie Bradshaw",
+"Tony Soprano",
+"Beth Harmon"
+],
+"correctIndex": 2,
+"keyedAnswer": "Tony Soprano"
+},
+{
+"id": "q-dfa03ae9d118552cdff6",
+"category": "pop-3",
+"text": "Melyik színész alakította ezt a sorozatkaraktert? „Marty Byrde”",
+"choices": [
+"Benedict Cumberbatch",
+"Jason Bateman",
+"Aaron Paul",
+"Jim Parsons"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jason Bateman"
+},
+{
+"id": "q-5636034e54ae54474cb8",
+"category": "pop-3",
+"text": "Melyik sorozatkaraktert alakította ez a színész? „Jason Bateman”",
+"choices": [
+"Jesse Pinkman",
+"Thomas Shelby",
+"Marty Byrde",
+"Joel Miller (HBO)"
+],
+"correctIndex": 2,
+"keyedAnswer": "Marty Byrde"
+},
+{
+"id": "q-0041f21c1570b677c7f6",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Tenet”",
+"choices": [
+"Christopher Nolan",
+"Martin Scorsese",
+"David Fincher",
+"Ridley Scott"
+],
+"correctIndex": 0,
+"keyedAnswer": "Christopher Nolan"
+},
+{
+"id": "q-7b20080ebc29788784d6",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Christopher Nolan”",
+"choices": [
+"Kaliforniai álom",
+"Pókember (2002)",
+"Tenet",
+"Elveszett jelentés"
+],
+"correctIndex": 2,
+"keyedAnswer": "Tenet"
+},
+{
+"id": "q-f7a87ed5fb189d2f6339",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „E.T., a földönkívüli”",
+"choices": [
+"Wes Anderson",
+"Alfred Hitchcock",
+"Steven Spielberg",
+"Sam Raimi"
+],
+"correctIndex": 2,
+"keyedAnswer": "Steven Spielberg"
+},
+{
+"id": "q-8cd0218eb4d6d62a660c",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Steven Spielberg”",
+"choices": [
+"Kill Bill",
+"E.T., a földönkívüli",
+"Nagymenők",
+"Csillagok háborúja (1977)"
+],
+"correctIndex": 1,
+"keyedAnswer": "E.T., a földönkívüli"
+},
+{
+"id": "q-09a34447e33aeb13a825",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „A mélység titka”",
+"choices": [
+"Tim Burton",
+"Guillermo del Toro",
+"James Cameron",
+"Martin Scorsese"
+],
+"correctIndex": 2,
+"keyedAnswer": "James Cameron"
+},
+{
+"id": "q-0189bd1b2c5d678a2f98",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „James Cameron”",
+"choices": [
+"Lady Bird",
+"Tenet",
+"A mélység titka",
+"Edward Ollókezű"
+],
+"correctIndex": 2,
+"keyedAnswer": "A mélység titka"
+},
+{
+"id": "q-16910c27be119d0255e0",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Kill Bill”",
+"choices": [
+"Quentin Tarantino",
+"David Fincher",
+"James Cameron",
+"Denis Villeneuve"
+],
+"correctIndex": 0,
+"keyedAnswer": "Quentin Tarantino"
+},
+{
+"id": "q-9d347e84315716908225",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Quentin Tarantino”",
+"choices": [
+"Kaliforniai álom",
+"Kill Bill",
+"Tűnj el!",
+"Apokalipszis most"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kill Bill"
+},
+{
+"id": "q-0bc416a99277cd3732f6",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Nagymenők”",
+"choices": [
+"George Lucas",
+"Jordan Peele",
+"Martin Scorsese",
+"Peter Jackson"
+],
+"correctIndex": 2,
+"keyedAnswer": "Martin Scorsese"
+},
+{
+"id": "q-043cee86df5cad459f4e",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Martin Scorsese”",
+"choices": [
+"Pókember (2002)",
+"Edward Ollókezű",
+"Nagymenők",
+"Szemet szemért (Do the Right Thing)"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nagymenők"
+},
+{
+"id": "q-e81beb6e5c9cde29375f",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Apokalipszis most”",
+"choices": [
+"David Fincher",
+"Francis Ford Coppola",
+"Quentin Tarantino",
+"Christopher Nolan"
+],
+"correctIndex": 1,
+"keyedAnswer": "Francis Ford Coppola"
+},
+{
+"id": "q-6254a985521306e63257",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Francis Ford Coppola”",
+"choices": [
+"Apokalipszis most",
+"A faun labirintusa",
+"Hetedik",
+"Érkezés"
+],
+"correctIndex": 0,
+"keyedAnswer": "Apokalipszis most"
+},
+{
+"id": "q-16a063acaebfa5484b94",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Edward Ollókezű”",
+"choices": [
+"Tim Burton",
+"Quentin Tarantino",
+"Francis Ford Coppola",
+"Martin Scorsese"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tim Burton"
+},
+{
+"id": "q-203228d7db7be5b510c3",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Tim Burton”",
+"choices": [
+"Csillagok háborúja (1977)",
+"Kill Bill",
+"Edward Ollókezű",
+"Pókember (2002)"
+],
+"correctIndex": 2,
+"keyedAnswer": "Edward Ollókezű"
+},
+{
+"id": "q-9fccf284d9bbf08d7d47",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Holdfény királyság”",
+"choices": [
+"Guillermo del Toro",
+"Ridley Scott",
+"Bong Joon-ho",
+"Wes Anderson"
+],
+"correctIndex": 3,
+"keyedAnswer": "Wes Anderson"
+},
+{
+"id": "q-d5687e907f4862809bdf",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Wes Anderson”",
+"choices": [
+"Edward Ollókezű",
+"Pókember (2002)",
+"Lady Bird",
+"Holdfény királyság"
+],
+"correctIndex": 3,
+"keyedAnswer": "Holdfény királyság"
+},
+{
+"id": "q-1ad5c1aeb4f93b793dee",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Hetedik”",
+"choices": [
+"Stanley Kubrick",
+"Taika Waititi",
+"David Fincher",
+"Guillermo del Toro"
+],
+"correctIndex": 2,
+"keyedAnswer": "David Fincher"
+},
+{
+"id": "q-250f04cc6bf4c19921c5",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „David Fincher”",
+"choices": [
+"Hetedik",
+"E.T., a földönkívüli",
+"Apokalipszis most",
+"Tűnj el!"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hetedik"
+},
+{
+"id": "q-081c07c204e826077e71",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Szárnyas fejvadász”",
+"choices": [
+"Wes Anderson",
+"Greta Gerwig",
+"Ridley Scott",
+"Tim Burton"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ridley Scott"
+},
+{
+"id": "q-2a4daa8ed20624aba31e",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Ridley Scott”",
+"choices": [
+"King Kong (2005)",
+"Kaliforniai álom",
+"Szárnyas fejvadász",
+"Hátsó ablak"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szárnyas fejvadász"
+},
+{
+"id": "q-2312a5833afb36a777aa",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „King Kong (2005)”",
+"choices": [
+"Stanley Kubrick",
+"Taika Waititi",
+"Ridley Scott",
+"Peter Jackson"
+],
+"correctIndex": 3,
+"keyedAnswer": "Peter Jackson"
+},
+{
+"id": "q-75f46fc45179411c4704",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Peter Jackson”",
+"choices": [
+"Szemet szemért (Do the Right Thing)",
+"Jojo Nyuszi",
+"Pókember (2002)",
+"King Kong (2005)"
+],
+"correctIndex": 3,
+"keyedAnswer": "King Kong (2005)"
+},
+{
+"id": "q-8f6557881cec51fcd503",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „A faun labirintusa”",
+"choices": [
+"Peter Jackson",
+"Christopher Nolan",
+"Guillermo del Toro",
+"Quentin Tarantino"
+],
+"correctIndex": 2,
+"keyedAnswer": "Guillermo del Toro"
+},
+{
+"id": "q-5689acd2ed5102b0aadd",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Guillermo del Toro”",
+"choices": [
+"A faun labirintusa",
+"Szemet szemért (Do the Right Thing)",
+"Jojo Nyuszi",
+"Hátsó ablak"
+],
+"correctIndex": 0,
+"keyedAnswer": "A faun labirintusa"
+},
+{
+"id": "q-00b54e3159d496deeed1",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Érkezés”",
+"choices": [
+"Denis Villeneuve",
+"Quentin Tarantino",
+"David Fincher",
+"Robert Zemeckis"
+],
+"correctIndex": 0,
+"keyedAnswer": "Denis Villeneuve"
+},
+{
+"id": "q-16861b17e93ab92f3ec5",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Denis Villeneuve”",
+"choices": [
+"Jojo Nyuszi",
+"Érkezés",
+"Holdfény királyság",
+"King Kong (2005)"
+],
+"correctIndex": 1,
+"keyedAnswer": "Érkezés"
+},
+{
+"id": "q-96c8f879609e37f82b9c",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Lady Bird”",
+"choices": [
+"Peter Jackson",
+"Greta Gerwig",
+"Damien Chazelle",
+"David Fincher"
+],
+"correctIndex": 1,
+"keyedAnswer": "Greta Gerwig"
+},
+{
+"id": "q-f5f1f4e0d3a27a21ce4d",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Greta Gerwig”",
+"choices": [
+"Hátsó ablak",
+"Kill Bill",
+"Hetedik",
+"Lady Bird"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lady Bird"
+},
+{
+"id": "q-1dbcbed3352272342953",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Élősködők”",
+"choices": [
+"Bong Joon-ho",
+"Francis Ford Coppola",
+"Alfred Hitchcock",
+"Robert Zemeckis"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bong Joon-ho"
+},
+{
+"id": "q-9b96d2e5d5ae0059c9f8",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Bong Joon-ho”",
+"choices": [
+"Kill Bill",
+"Élősködők",
+"Csillagok háborúja (1977)",
+"Szárnyas fejvadász"
+],
+"correctIndex": 1,
+"keyedAnswer": "Élősködők"
+},
+{
+"id": "q-38c4a7aa68fa958a379f",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Tűnj el!”",
+"choices": [
+"Damien Chazelle",
+"Christopher Nolan",
+"Greta Gerwig",
+"Jordan Peele"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jordan Peele"
+},
+{
+"id": "q-d555cc010a291c3a9d7e",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Jordan Peele”",
+"choices": [
+"E.T., a földönkívüli",
+"Tűnj el!",
+"A mélység titka",
+"Nagymenők"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tűnj el!"
+},
+{
+"id": "q-5b7b8bf5f3e923ae0627",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Kaliforniai álom”",
+"choices": [
+"Sofia Coppola",
+"Damien Chazelle",
+"Ridley Scott",
+"Steven Spielberg"
+],
+"correctIndex": 1,
+"keyedAnswer": "Damien Chazelle"
+},
+{
+"id": "q-011a218440d0695de68e",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Damien Chazelle”",
+"choices": [
+"Kaliforniai álom",
+"Pókember (2002)",
+"A mélység titka",
+"Elveszett jelentés"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kaliforniai álom"
+},
+{
+"id": "q-172b0fbecad0495f611e",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Forrest Gump”",
+"choices": [
+"Robert Zemeckis",
+"Sam Raimi",
+"Greta Gerwig",
+"Jordan Peele"
+],
+"correctIndex": 0,
+"keyedAnswer": "Robert Zemeckis"
+},
+{
+"id": "q-14d02fec8d09eeecff70",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Robert Zemeckis”",
+"choices": [
+"Hátsó ablak",
+"Forrest Gump",
+"A faun labirintusa",
+"Élősködők"
+],
+"correctIndex": 1,
+"keyedAnswer": "Forrest Gump"
+},
+{
+"id": "q-43c6281f2510070d8190",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Csillagok háborúja (1977)”",
+"choices": [
+"Denis Villeneuve",
+"George Lucas",
+"Spike Lee",
+"Bong Joon-ho"
+],
+"correctIndex": 1,
+"keyedAnswer": "George Lucas"
+},
+{
+"id": "q-baede329f177226a7612",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „George Lucas”",
+"choices": [
+"Csillagok háborúja (1977)",
+"Elveszett jelentés",
+"Mechanikus narancs",
+"Pókember (2002)"
+],
+"correctIndex": 0,
+"keyedAnswer": "Csillagok háborúja (1977)"
+},
+{
+"id": "q-d5b869bd9854aeb06bf2",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Mechanikus narancs”",
+"choices": [
+"Robert Zemeckis",
+"Peter Jackson",
+"Stanley Kubrick",
+"Denis Villeneuve"
+],
+"correctIndex": 2,
+"keyedAnswer": "Stanley Kubrick"
+},
+{
+"id": "q-dd35e354cb199868cd7c",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Stanley Kubrick”",
+"choices": [
+"Mechanikus narancs",
+"Szemet szemért (Do the Right Thing)",
+"Apokalipszis most",
+"Forrest Gump"
+],
+"correctIndex": 0,
+"keyedAnswer": "Mechanikus narancs"
+},
+{
+"id": "q-a65258a99f61b5a6566e",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Hátsó ablak”",
+"choices": [
+"Alfred Hitchcock",
+"Sam Raimi",
+"Sofia Coppola",
+"Tim Burton"
+],
+"correctIndex": 0,
+"keyedAnswer": "Alfred Hitchcock"
+},
+{
+"id": "q-132f02241677afb44852",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Alfred Hitchcock”",
+"choices": [
+"Szemet szemért (Do the Right Thing)",
+"King Kong (2005)",
+"Nagymenők",
+"Hátsó ablak"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hátsó ablak"
+},
+{
+"id": "q-4fa1860dd10c226186ed",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Elveszett jelentés”",
+"choices": [
+"Bong Joon-ho",
+"Sofia Coppola",
+"David Fincher",
+"Denis Villeneuve"
+],
+"correctIndex": 1,
+"keyedAnswer": "Sofia Coppola"
+},
+{
+"id": "q-e34963b3fa720e90707b",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Sofia Coppola”",
+"choices": [
+"Holdfény királyság",
+"Forrest Gump",
+"Tűnj el!",
+"Elveszett jelentés"
+],
+"correctIndex": 3,
+"keyedAnswer": "Elveszett jelentés"
+},
+{
+"id": "q-beb2d6c83c246fa48a6e",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Szemet szemért (Do the Right Thing)”",
+"choices": [
+"Tim Burton",
+"Peter Jackson",
+"Spike Lee",
+"Quentin Tarantino"
+],
+"correctIndex": 2,
+"keyedAnswer": "Spike Lee"
+},
+{
+"id": "q-08a8e67e61b764fcc16d",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Spike Lee”",
+"choices": [
+"Lady Bird",
+"A faun labirintusa",
+"Jojo Nyuszi",
+"Szemet szemért (Do the Right Thing)"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szemet szemért (Do the Right Thing)"
+},
+{
+"id": "q-de2cf80aad8b64f4efde",
+"category": "pop-4",
+"text": "Ki rendezte ezt a filmet? „Jojo Nyuszi”",
+"choices": [
+"Stanley Kubrick",
+"Taika Waititi",
+"Jordan Peele",
+"Greta Gerwig"
+],
+"correctIndex": 1,
+"keyedAnswer": "Taika Waititi"
+},
+{
+"id": "q-5c2d7dba03fb448eb0e8",
+"category": "pop-4",
+"text": "Melyik filmet rendezte ez az alkotó? „Taika Waititi”",
+"choices": [
+"Jojo Nyuszi",
+"Tűnj el!",
+"Nagymenők",
+"Lady Bird"
+],
+"correctIndex": 0,
+"keyedAnswer": "Jojo Nyuszi"
+}
+]

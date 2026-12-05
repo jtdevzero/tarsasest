@@ -1,0 +1,1289 @@
+[
+{
+"id": "q-dca931ac3c0aa7763f3a",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Harry Potter”? (51. retrókör)",
+"choices": [
+"Derű",
+"BB-8",
+"Dobby",
+"Tigris"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dobby"
+},
+{
+"id": "q-bbfed5d96df901c96492",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Samu”?",
+"choices": [
+"Shrek",
+"Agymanók",
+"A Gyűrűk Ura",
+"Toy Story"
+],
+"correctIndex": 2,
+"keyedAnswer": "A Gyűrűk Ura"
+},
+{
+"id": "q-99d170b5f1af69128e1e",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „A Gyűrűk Ura”? (52. retrókör)",
+"choices": [
+"Dobby",
+"Sid",
+"Samu",
+"BB-8"
+],
+"correctIndex": 2,
+"keyedAnswer": "Samu"
+},
+{
+"id": "q-05f75435da24168c4777",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „BB-8”?",
+"choices": [
+"Toy Story",
+"A Gyűrűk Ura",
+"Harry Potter",
+"Star Wars"
+],
+"correctIndex": 3,
+"keyedAnswer": "Star Wars"
+},
+{
+"id": "q-9db9924a241fb11ed36f",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Star Wars”? (53. retrókör)",
+"choices": [
+"Tigris",
+"Julien király",
+"BB-8",
+"Samu"
+],
+"correctIndex": 2,
+"keyedAnswer": "BB-8"
+},
+{
+"id": "q-12961b78f1a9ffd36717",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Fiona”?",
+"choices": [
+"Kung Fu Panda",
+"Shrek",
+"Némó nyomában",
+"A Gyűrűk Ura"
+],
+"correctIndex": 1,
+"keyedAnswer": "Shrek"
+},
+{
+"id": "q-d75f9e3bb10a5a320dda",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Shrek”? (54. retrókör)",
+"choices": [
+"Tigris",
+"Dobby",
+"Fiona",
+"BB-8"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fiona"
+},
+{
+"id": "q-d315857c9f70d7ca4d8b",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Sid”?",
+"choices": [
+"Jégkorszak",
+"A Gyűrűk Ura",
+"Kung Fu Panda",
+"Harry Potter"
+],
+"correctIndex": 0,
+"keyedAnswer": "Jégkorszak"
+},
+{
+"id": "q-0cbe485d9383c0d393e5",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Jégkorszak”? (55. retrókör)",
+"choices": [
+"Krumplifej úr",
+"Szenilla",
+"Sid",
+"Samu"
+],
+"correctIndex": 2,
+"keyedAnswer": "Sid"
+},
+{
+"id": "q-706927072b2921c85168",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Julien király”?",
+"choices": [
+"Kung Fu Panda",
+"Madagaszkár",
+"Némó nyomában",
+"Agymanók"
+],
+"correctIndex": 1,
+"keyedAnswer": "Madagaszkár"
+},
+{
+"id": "q-9f0b219709658b309abc",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Madagaszkár”? (56. retrókör)",
+"choices": [
+"Julien király",
+"BB-8",
+"Fiona",
+"Samu"
+],
+"correctIndex": 0,
+"keyedAnswer": "Julien király"
+},
+{
+"id": "q-f00fb88298401fc6bd9f",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Tigris”?",
+"choices": [
+"Kung Fu Panda",
+"Star Wars",
+"Agymanók",
+"Toy Story"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kung Fu Panda"
+},
+{
+"id": "q-db99fd667989bd0be56b",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Kung Fu Panda”? (57. retrókör)",
+"choices": [
+"Derű",
+"Krumplifej úr",
+"Dobby",
+"Tigris"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tigris"
+},
+{
+"id": "q-2a70bdbf28168e3cd694",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Szenilla”?",
+"choices": [
+"Jégkorszak",
+"Némó nyomában",
+"A Gyűrűk Ura",
+"Toy Story"
+],
+"correctIndex": 1,
+"keyedAnswer": "Némó nyomában"
+},
+{
+"id": "q-dff0b8905266aae91969",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Némó nyomában”? (58. retrókör)",
+"choices": [
+"Dobby",
+"Sid",
+"Julien király",
+"Szenilla"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szenilla"
+},
+{
+"id": "q-d292de8975e7fbb0dcce",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Derű”?",
+"choices": [
+"Agymanók",
+"Némó nyomában",
+"A Gyűrűk Ura",
+"Harry Potter"
+],
+"correctIndex": 0,
+"keyedAnswer": "Agymanók"
+},
+{
+"id": "q-3ffc0d4cffe8fbb263ce",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Agymanók”? (59. retrókör)",
+"choices": [
+"Krumplifej úr",
+"Szenilla",
+"Derű",
+"Sid"
+],
+"correctIndex": 2,
+"keyedAnswer": "Derű"
+},
+{
+"id": "q-fb49c82c734a5c919176",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Krumplifej úr”?",
+"choices": [
+"Kung Fu Panda",
+"Toy Story",
+"A Gyűrűk Ura",
+"Agymanók"
+],
+"correctIndex": 1,
+"keyedAnswer": "Toy Story"
+},
+{
+"id": "q-83327e4141bc288c394a",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Toy Story”? (60. retrókör)",
+"choices": [
+"Krumplifej úr",
+"Julien király",
+"BB-8",
+"Samu"
+],
+"correctIndex": 0,
+"keyedAnswer": "Krumplifej úr"
+},
+{
+"id": "q-5fc9e7b530add05ac4e1",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Janice”?",
+"choices": [
+"Wednesday",
+"A Simpson család",
+"Breaking Bad",
+"Jóbarátok"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jóbarátok"
+},
+{
+"id": "q-1bfb4d8109622f337e0b",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Jóbarátok”? (61. retrókör)",
+"choices": [
+"Jake Peralta",
+"Dustin Henderson",
+"Gus Fring",
+"Janice"
+],
+"correctIndex": 3,
+"keyedAnswer": "Janice"
+},
+{
+"id": "q-1c97a31d5fd1a4e50eff",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Howard Wolowitz”?",
+"choices": [
+"A Simpson család",
+"Agymenők",
+"Trónok harca",
+"Brooklyn 99"
+],
+"correctIndex": 1,
+"keyedAnswer": "Agymenők"
+},
+{
+"id": "q-49abbdae7c06a075ffad",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Agymenők”? (62. retrókör)",
+"choices": [
+"Janice",
+"Howard Wolowitz",
+"Jake Peralta",
+"Izé"
+],
+"correctIndex": 1,
+"keyedAnswer": "Howard Wolowitz"
+},
+{
+"id": "q-d735a1594264b93c1439",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Moe”?",
+"choices": [
+"Wednesday",
+"A nagy pénzrablás",
+"A Simpson család",
+"Így jártam anyátokkal"
+],
+"correctIndex": 2,
+"keyedAnswer": "A Simpson család"
+},
+{
+"id": "q-fa48797dab3f071a359a",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „A Simpson család”? (63. retrókör)",
+"choices": [
+"Howard Wolowitz",
+"Moe",
+"Dustin Henderson",
+"Tokió"
+],
+"correctIndex": 1,
+"keyedAnswer": "Moe"
+},
+{
+"id": "q-6d55ad5ad0a15678f27c",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Gus Fring”?",
+"choices": [
+"Brooklyn 99",
+"Agymenők",
+"Breaking Bad",
+"Wednesday"
+],
+"correctIndex": 2,
+"keyedAnswer": "Breaking Bad"
+},
+{
+"id": "q-3aa56a84778dda7d03af",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Breaking Bad”? (64. retrókör)",
+"choices": [
+"Howard Wolowitz",
+"Tokió",
+"Gus Fring",
+"Izé"
+],
+"correctIndex": 2,
+"keyedAnswer": "Gus Fring"
+},
+{
+"id": "q-94f68c09cfec8adc1371",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Arya Stark”?",
+"choices": [
+"Így jártam anyátokkal",
+"Trónok harca",
+"Agymenők",
+"Stranger Things"
+],
+"correctIndex": 1,
+"keyedAnswer": "Trónok harca"
+},
+{
+"id": "q-27d8a20ad19f22c8e095",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Trónok harca”? (65. retrókör)",
+"choices": [
+"Howard Wolowitz",
+"Tokió",
+"Arya Stark",
+"Dustin Henderson"
+],
+"correctIndex": 2,
+"keyedAnswer": "Arya Stark"
+},
+{
+"id": "q-35016e11392422d91a9a",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Dustin Henderson”?",
+"choices": [
+"Wednesday",
+"Brooklyn 99",
+"Breaking Bad",
+"Stranger Things"
+],
+"correctIndex": 3,
+"keyedAnswer": "Stranger Things"
+},
+{
+"id": "q-bf09668a61c180f842ed",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Stranger Things”? (66. retrókör)",
+"choices": [
+"Moe",
+"Arya Stark",
+"Gus Fring",
+"Dustin Henderson"
+],
+"correctIndex": 3,
+"keyedAnswer": "Dustin Henderson"
+},
+{
+"id": "q-6160215185c344c2608e",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Izé”?",
+"choices": [
+"Trónok harca",
+"Agymenők",
+"Wednesday",
+"Breaking Bad"
+],
+"correctIndex": 2,
+"keyedAnswer": "Wednesday"
+},
+{
+"id": "q-24d8a034aa7561db528b",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Wednesday”? (67. retrókör)",
+"choices": [
+"Izé",
+"Tokió",
+"Arya Stark",
+"Dustin Henderson"
+],
+"correctIndex": 0,
+"keyedAnswer": "Izé"
+},
+{
+"id": "q-9be516721b2de42b70e5",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Tokió”?",
+"choices": [
+"A nagy pénzrablás",
+"Így jártam anyátokkal",
+"Trónok harca",
+"Brooklyn 99"
+],
+"correctIndex": 0,
+"keyedAnswer": "A nagy pénzrablás"
+},
+{
+"id": "q-1b21146b5e751693ce0f",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „A nagy pénzrablás”? (68. retrókör)",
+"choices": [
+"Tokió",
+"Robin Scherbatsky",
+"Izé",
+"Janice"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tokió"
+},
+{
+"id": "q-06dfd83bbb2243cecce1",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Jake Peralta”?",
+"choices": [
+"Agymenők",
+"Így jártam anyátokkal",
+"A nagy pénzrablás",
+"Brooklyn 99"
+],
+"correctIndex": 3,
+"keyedAnswer": "Brooklyn 99"
+},
+{
+"id": "q-53c4f49169ff78ac615a",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Brooklyn 99”? (69. retrókör)",
+"choices": [
+"Janice",
+"Jake Peralta",
+"Arya Stark",
+"Dustin Henderson"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jake Peralta"
+},
+{
+"id": "q-0d2aab40eac2842aa420",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Robin Scherbatsky”?",
+"choices": [
+"Stranger Things",
+"A Simpson család",
+"Jóbarátok",
+"Így jártam anyátokkal"
+],
+"correctIndex": 3,
+"keyedAnswer": "Így jártam anyátokkal"
+},
+{
+"id": "q-621a50ac3a4e93921b10",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Így jártam anyátokkal”? (70. retrókör)",
+"choices": [
+"Janice",
+"Robin Scherbatsky",
+"Izé",
+"Howard Wolowitz"
+],
+"correctIndex": 1,
+"keyedAnswer": "Robin Scherbatsky"
+},
+{
+"id": "q-d7dca2577075541d1646",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „We Will Rock You”?",
+"choices": [
+"Coldplay",
+"Daft Punk",
+"Queen",
+"Metallica"
+],
+"correctIndex": 2,
+"keyedAnswer": "Queen"
+},
+{
+"id": "q-bc247238adf9d28073b8",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Queen”? (71. retrókör)",
+"choices": [
+"The Scientist",
+"Fernando",
+"We Will Rock You",
+"One"
+],
+"correctIndex": 2,
+"keyedAnswer": "We Will Rock You"
+},
+{
+"id": "q-1442a9260de699ada4ae",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Fernando”?",
+"choices": [
+"ABBA",
+"Linkin Park",
+"Coldplay",
+"Daft Punk"
+],
+"correctIndex": 0,
+"keyedAnswer": "ABBA"
+},
+{
+"id": "q-58d2d0629e1beb68c779",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „ABBA”? (72. retrókör)",
+"choices": [
+"Fernando",
+"One",
+"In the End",
+"Let It Be"
+],
+"correctIndex": 0,
+"keyedAnswer": "Fernando"
+},
+{
+"id": "q-b50bfd33f05d3f399b10",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Let It Be”?",
+"choices": [
+"The Beatles",
+"Nirvana",
+"ABBA",
+"Metallica"
+],
+"correctIndex": 0,
+"keyedAnswer": "The Beatles"
+},
+{
+"id": "q-f3a7968b60500eb030cd",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „The Beatles”? (73. retrókör)",
+"choices": [
+"Lithium",
+"We Will Rock You",
+"In the End",
+"Let It Be"
+],
+"correctIndex": 3,
+"keyedAnswer": "Let It Be"
+},
+{
+"id": "q-9885077bffeb75693b90",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Lithium”?",
+"choices": [
+"Coldplay",
+"Daft Punk",
+"Metallica",
+"Nirvana"
+],
+"correctIndex": 3,
+"keyedAnswer": "Nirvana"
+},
+{
+"id": "q-fd828e4e7db289edd17c",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Nirvana”? (74. retrókör)",
+"choices": [
+"One More Time",
+"Fernando",
+"We Will Rock You",
+"Lithium"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lithium"
+},
+{
+"id": "q-ade1c892767ca428ecb3",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „One”?",
+"choices": [
+"Coldplay",
+"Metallica",
+"Linkin Park",
+"Spice Girls"
+],
+"correctIndex": 1,
+"keyedAnswer": "Metallica"
+},
+{
+"id": "q-1dcea09b4c4b527bef83",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Metallica”? (75. retrókör)",
+"choices": [
+"Let It Be",
+"The Scientist",
+"One",
+"We Will Rock You"
+],
+"correctIndex": 2,
+"keyedAnswer": "One"
+},
+{
+"id": "q-829cabbc90f77f164bba",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „In the End”?",
+"choices": [
+"Queen",
+"Spice Girls",
+"Linkin Park",
+"Nirvana"
+],
+"correctIndex": 2,
+"keyedAnswer": "Linkin Park"
+},
+{
+"id": "q-221a58823bd07230d8b1",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Linkin Park”? (76. retrókör)",
+"choices": [
+"One More Time",
+"We Will Rock You",
+"Lithium",
+"In the End"
+],
+"correctIndex": 3,
+"keyedAnswer": "In the End"
+},
+{
+"id": "q-b0d609a9e719a7e26fac",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „The Scientist”?",
+"choices": [
+"Daft Punk",
+"Linkin Park",
+"Backstreet Boys",
+"Coldplay"
+],
+"correctIndex": 3,
+"keyedAnswer": "Coldplay"
+},
+{
+"id": "q-b43f57bdd769d282f639",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Coldplay”? (77. retrókör)",
+"choices": [
+"Lithium",
+"The Scientist",
+"In the End",
+"Let It Be"
+],
+"correctIndex": 1,
+"keyedAnswer": "The Scientist"
+},
+{
+"id": "q-0f7afcc15cce471cd302",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Everybody”?",
+"choices": [
+"Nirvana",
+"ABBA",
+"Daft Punk",
+"Backstreet Boys"
+],
+"correctIndex": 3,
+"keyedAnswer": "Backstreet Boys"
+},
+{
+"id": "q-3d0ac877579a0e9a5a4d",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Backstreet Boys”? (78. retrókör)",
+"choices": [
+"Fernando",
+"Lithium",
+"Everybody",
+"Stop"
+],
+"correctIndex": 2,
+"keyedAnswer": "Everybody"
+},
+{
+"id": "q-8bbe13fcc248fbaa6305",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Stop”?",
+"choices": [
+"Spice Girls",
+"Metallica",
+"Nirvana",
+"Queen"
+],
+"correctIndex": 0,
+"keyedAnswer": "Spice Girls"
+},
+{
+"id": "q-0628404ae076834dc65e",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Spice Girls”? (79. retrókör)",
+"choices": [
+"Stop",
+"Lithium",
+"Fernando",
+"In the End"
+],
+"correctIndex": 0,
+"keyedAnswer": "Stop"
+},
+{
+"id": "q-dfc46c3dc5b07586d81d",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „One More Time”?",
+"choices": [
+"Nirvana",
+"Coldplay",
+"Daft Punk",
+"ABBA"
+],
+"correctIndex": 2,
+"keyedAnswer": "Daft Punk"
+},
+{
+"id": "q-248cccf13f00ff063ede",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Daft Punk”? (80. retrókör)",
+"choices": [
+"One More Time",
+"One",
+"Fernando",
+"Everybody"
+],
+"correctIndex": 0,
+"keyedAnswer": "One More Time"
+},
+{
+"id": "q-2a139f50a04ebe760c17",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Beat It”?",
+"choices": [
+"Beyoncé",
+"Michael Jackson",
+"Shakira",
+"Madonna"
+],
+"correctIndex": 1,
+"keyedAnswer": "Michael Jackson"
+},
+{
+"id": "q-d2f5bd79aab6bc27d929",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Michael Jackson”? (81. retrókör)",
+"choices": [
+"Beat It",
+"Crazy in Love",
+"La La La (Brazil 2014)",
+"Alejandro"
+],
+"correctIndex": 0,
+"keyedAnswer": "Beat It"
+},
+{
+"id": "q-5da4ee5246da9eedbe87",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Material Girl”?",
+"choices": [
+"Shakira",
+"Madonna",
+"Rihanna",
+"Britney Spears"
+],
+"correctIndex": 1,
+"keyedAnswer": "Madonna"
+},
+{
+"id": "q-268fa725bdc1eaa5f430",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Madonna”? (82. retrókör)",
+"choices": [
+"Alejandro",
+"Only Girl (In the World)",
+"Material Girl",
+"Lucky"
+],
+"correctIndex": 2,
+"keyedAnswer": "Material Girl"
+},
+{
+"id": "q-48a08b68c9e8fc1a8273",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Lucky”?",
+"choices": [
+"Britney Spears",
+"Taylor Swift",
+"Lady Gaga",
+"Rihanna"
+],
+"correctIndex": 0,
+"keyedAnswer": "Britney Spears"
+},
+{
+"id": "q-45133e222f7bf67863f2",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Britney Spears”? (83. retrókör)",
+"choices": [
+"La La La (Brazil 2014)",
+"Lucky",
+"Love Story",
+"Beat It"
+],
+"correctIndex": 1,
+"keyedAnswer": "Lucky"
+},
+{
+"id": "q-f02ecf09923d0b4d6da1",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Skyfall”?",
+"choices": [
+"Rihanna",
+"Britney Spears",
+"Adele",
+"Taylor Swift"
+],
+"correctIndex": 2,
+"keyedAnswer": "Adele"
+},
+{
+"id": "q-823e3188777ce7fa9a8c",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Adele”? (84. retrókör)",
+"choices": [
+"Lucky",
+"Skyfall",
+"Love Story",
+"Material Girl"
+],
+"correctIndex": 1,
+"keyedAnswer": "Skyfall"
+},
+{
+"id": "q-ee42adf7257123560444",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Love Story”?",
+"choices": [
+"Taylor Swift",
+"Ed Sheeran",
+"Michael Jackson",
+"Beyoncé"
+],
+"correctIndex": 0,
+"keyedAnswer": "Taylor Swift"
+},
+{
+"id": "q-371b9ee92f45035b5b77",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Taylor Swift”? (85. retrókör)",
+"choices": [
+"Thinking Out Loud",
+"Alejandro",
+"Love Story",
+"Only Girl (In the World)"
+],
+"correctIndex": 2,
+"keyedAnswer": "Love Story"
+},
+{
+"id": "q-400cd3dbae318dbcec99",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Alejandro”?",
+"choices": [
+"Shakira",
+"Lady Gaga",
+"Britney Spears",
+"Adele"
+],
+"correctIndex": 1,
+"keyedAnswer": "Lady Gaga"
+},
+{
+"id": "q-df2c17ee159e58274ae9",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Lady Gaga”? (86. retrókör)",
+"choices": [
+"Love Story",
+"Lucky",
+"Alejandro",
+"Beat It"
+],
+"correctIndex": 2,
+"keyedAnswer": "Alejandro"
+},
+{
+"id": "q-738e40c6d46afd320e40",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Only Girl (In the World)”?",
+"choices": [
+"Shakira",
+"Beyoncé",
+"Lady Gaga",
+"Rihanna"
+],
+"correctIndex": 3,
+"keyedAnswer": "Rihanna"
+},
+{
+"id": "q-2579d1645e5364dd63f3",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Rihanna”? (87. retrókör)",
+"choices": [
+"Only Girl (In the World)",
+"Beat It",
+"Thinking Out Loud",
+"Crazy in Love"
+],
+"correctIndex": 0,
+"keyedAnswer": "Only Girl (In the World)"
+},
+{
+"id": "q-2c432ff07e0f7e552d56",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Crazy in Love”?",
+"choices": [
+"Beyoncé",
+"Adele",
+"Ed Sheeran",
+"Taylor Swift"
+],
+"correctIndex": 0,
+"keyedAnswer": "Beyoncé"
+},
+{
+"id": "q-f5393507302e1311e084",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Beyoncé”? (88. retrókör)",
+"choices": [
+"Lucky",
+"Crazy in Love",
+"Beat It",
+"Material Girl"
+],
+"correctIndex": 1,
+"keyedAnswer": "Crazy in Love"
+},
+{
+"id": "q-f41da7aef80d7a4edc81",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „La La La (Brazil 2014)”?",
+"choices": [
+"Shakira",
+"Beyoncé",
+"Ed Sheeran",
+"Adele"
+],
+"correctIndex": 0,
+"keyedAnswer": "Shakira"
+},
+{
+"id": "q-e74ad91dcbb0055301d6",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Shakira”? (89. retrókör)",
+"choices": [
+"Beat It",
+"Thinking Out Loud",
+"Crazy in Love",
+"La La La (Brazil 2014)"
+],
+"correctIndex": 3,
+"keyedAnswer": "La La La (Brazil 2014)"
+},
+{
+"id": "q-5b0fdac36eb4d52124d9",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Thinking Out Loud”?",
+"choices": [
+"Beyoncé",
+"Lady Gaga",
+"Adele",
+"Ed Sheeran"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ed Sheeran"
+},
+{
+"id": "q-96ebdfc596192f223d2a",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Ed Sheeran”? (90. retrókör)",
+"choices": [
+"Material Girl",
+"Thinking Out Loud",
+"Skyfall",
+"Lucky"
+],
+"correctIndex": 1,
+"keyedAnswer": "Thinking Out Loud"
+},
+{
+"id": "q-dd1057c0b5213d50e082",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Creeper”?",
+"choices": [
+"Minecraft",
+"Among Us",
+"GTA: San Andreas",
+"Pac-Man"
+],
+"correctIndex": 0,
+"keyedAnswer": "Minecraft"
+},
+{
+"id": "q-cc9b240a1bf59b7e6e20",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Minecraft”? (91. retrókör)",
+"choices": [
+"Creeper",
+"Battle Bus",
+"Dr. Eggman",
+"Meowth"
+],
+"correctIndex": 0,
+"keyedAnswer": "Creeper"
+},
+{
+"id": "q-81ea91ad8859fa4287c9",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Luigi”?",
+"choices": [
+"GTA: San Andreas",
+"Pac-Man",
+"The Sims",
+"Super Mario"
+],
+"correctIndex": 3,
+"keyedAnswer": "Super Mario"
+},
+{
+"id": "q-8b128ca476a75651bfa6",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Super Mario”? (92. retrókör)",
+"choices": [
+"Tetrominó",
+"Dr. Eggman",
+"Luigi",
+"Blinky"
+],
+"correctIndex": 2,
+"keyedAnswer": "Luigi"
+},
+{
+"id": "q-7403c576b92fe42dcd43",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Meowth”?",
+"choices": [
+"Tetris",
+"Pac-Man",
+"Pokémon",
+"The Sims"
+],
+"correctIndex": 2,
+"keyedAnswer": "Pokémon"
+},
+{
+"id": "q-f97917470b59f7ac6b9d",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Pokémon”? (93. retrókör)",
+"choices": [
+"Creeper",
+"Meowth",
+"Blinky",
+"Dr. Eggman"
+],
+"correctIndex": 1,
+"keyedAnswer": "Meowth"
+},
+{
+"id": "q-e5e68c44f6bb6a3a1fcd",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Dr. Eggman”?",
+"choices": [
+"Tetris",
+"Pac-Man",
+"Super Mario",
+"Sonic"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sonic"
+},
+{
+"id": "q-8d55cff575291a9dd177",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Sonic”? (94. retrókör)",
+"choices": [
+"CJ",
+"Dr. Eggman",
+"Battle Bus",
+"Meowth"
+],
+"correctIndex": 1,
+"keyedAnswer": "Dr. Eggman"
+},
+{
+"id": "q-f01c82f95d02e9850329",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Simlish”?",
+"choices": [
+"Pac-Man",
+"Fortnite",
+"Tetris",
+"The Sims"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Sims"
+},
+{
+"id": "q-3b02f69eabfb499344ab",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „The Sims”? (95. retrókör)",
+"choices": [
+"Creeper",
+"Simlish",
+"Meowth",
+"Battle Bus"
+],
+"correctIndex": 1,
+"keyedAnswer": "Simlish"
+},
+{
+"id": "q-57d9b56d2d6ef7cc68a5",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Tetrominó”?",
+"choices": [
+"Fortnite",
+"Tetris",
+"The Sims",
+"Among Us"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tetris"
+},
+{
+"id": "q-bab509837e4e41e051ea",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Tetris”? (96. retrókör)",
+"choices": [
+"Meowth",
+"Simlish",
+"Tetrominó",
+"Dr. Eggman"
+],
+"correctIndex": 2,
+"keyedAnswer": "Tetrominó"
+},
+{
+"id": "q-5b83ad60606b30d82cb2",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Blinky”?",
+"choices": [
+"Super Mario",
+"Fortnite",
+"Pac-Man",
+"Minecraft"
+],
+"correctIndex": 2,
+"keyedAnswer": "Pac-Man"
+},
+{
+"id": "q-aa99b0a427eeff11f36b",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Pac-Man”? (97. retrókör)",
+"choices": [
+"Luigi",
+"Dr. Eggman",
+"Simlish",
+"Blinky"
+],
+"correctIndex": 3,
+"keyedAnswer": "Blinky"
+},
+{
+"id": "q-88b9cc7fb3ae44291556",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Battle Bus”?",
+"choices": [
+"Minecraft",
+"GTA: San Andreas",
+"Super Mario",
+"Fortnite"
+],
+"correctIndex": 3,
+"keyedAnswer": "Fortnite"
+},
+{
+"id": "q-fa92262072872b29e5b3",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Fortnite”? (98. retrókör)",
+"choices": [
+"Tetrominó",
+"CJ",
+"Simlish",
+"Battle Bus"
+],
+"correctIndex": 3,
+"keyedAnswer": "Battle Bus"
+},
+{
+"id": "q-72ea0c4cd00bb69c36a6",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „CJ”?",
+"choices": [
+"Pac-Man",
+"Fortnite",
+"GTA: San Andreas",
+"The Sims"
+],
+"correctIndex": 2,
+"keyedAnswer": "GTA: San Andreas"
+},
+{
+"id": "q-8d1bc1ded36640b0defa",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „GTA: San Andreas”? (99. retrókör)",
+"choices": [
+"CJ",
+"Blinky",
+"Creeper",
+"Simlish"
+],
+"correctIndex": 0,
+"keyedAnswer": "CJ"
+},
+{
+"id": "q-3079093990b90b3f1448",
+"category": "retro-pop",
+"text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Imposztor”?",
+"choices": [
+"Minecraft",
+"Among Us",
+"Super Mario",
+"The Sims"
+],
+"correctIndex": 1,
+"keyedAnswer": "Among Us"
+},
+{
+"id": "q-d36eefcc20fcb81abb39",
+"category": "retro-pop",
+"text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Among Us”? (100. retrókör)",
+"choices": [
+"Tetrominó",
+"Luigi",
+"Simlish",
+"Imposztor"
+],
+"correctIndex": 3,
+"keyedAnswer": "Imposztor"
+}
+]

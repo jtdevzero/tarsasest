@@ -1,0 +1,1484 @@
+[
+{
+"id": "q-9d97b70969609d2be759",
+"category": "filmek",
+"text": "Melyik filmben játszik Emma Stone és Ryan Gosling egy Los Angeles-i zenés szerelmi történetet?",
+"choices": [
+"Őrült, dilis, szerelem",
+"Kaliforniai álom",
+"Lady Bird",
+"Kőkemény szerelem"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kaliforniai álom"
+},
+{
+"id": "q-79e3691586ff1bf946cb",
+"category": "filmek",
+"text": "Melyik film nyerte a legjobb film Oscar-díját 2017-ben a híres borítékcsere után?",
+"choices": [
+"Kaliforniai álom",
+"Érkezés",
+"Manchester by the Sea",
+"Holdfény"
+],
+"correctIndex": 3,
+"keyedAnswer": "Holdfény"
+},
+{
+"id": "q-6f8ad96002502ea8a1f8",
+"category": "filmek",
+"text": "Melyik Spielberg-film szól egy német gyárosról, aki zsidókat ment meg a holokauszt idején?",
+"choices": [
+"A zongorista",
+"Az élet szép",
+"Ryan közlegény megmentése",
+"Schindler listája"
+],
+"correctIndex": 3,
+"keyedAnswer": "Schindler listája"
+},
+{
+"id": "q-c8b26ff58a1ecc9aebce",
+"category": "filmek",
+"text": "Melyik Spielberg-film kezdődik a normandiai partraszállás jelenetével?",
+"choices": [
+"Schindler listája",
+"Ryan közlegény megmentése",
+"Az elit alakulat",
+"A Dunkirk"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ryan közlegény megmentése"
+},
+{
+"id": "q-3a6ef986ec9527dc3fb0",
+"category": "filmek",
+"text": "Melyik film szól két börtöntársról, és Tim Robbins meg Morgan Freeman játssza a főszerepet?",
+"choices": [
+"A remény rabjai",
+"Zöld mérföld",
+"Alcatraz",
+"A szökés"
+],
+"correctIndex": 0,
+"keyedAnswer": "A remény rabjai"
+},
+{
+"id": "q-9329d215d25040121560",
+"category": "filmek",
+"text": "Melyik Stephen King-adaptációban szerepel egy halálsoron lévő, gyógyító erejű óriás?",
+"choices": [
+"Tortúra",
+"Ragyogás",
+"A remény rabjai",
+"Halálsoron"
+],
+"correctIndex": 3,
+"keyedAnswer": "Halálsoron"
+},
+{
+"id": "q-2d9925b10678e13de94e",
+"category": "filmek",
+"text": "Hogy hívják a kannibál pszichiátert A bárányok hallgatnak című filmben?",
+"choices": [
+"Jigsaw",
+"Hannibal Lecter",
+"Norman Bates",
+"Patrick Bateman"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hannibal Lecter"
+},
+{
+"id": "q-858e64acf195e52876b8",
+"category": "filmek",
+"text": "Ki alakította Hannibal Lectert A bárányok hallgatnakban?",
+"choices": [
+"Jack Nicholson",
+"Robert De Niro",
+"Anthony Hopkins",
+"Gary Oldman"
+],
+"correctIndex": 2,
+"keyedAnswer": "Anthony Hopkins"
+},
+{
+"id": "q-19467782c9ffe30d98c4",
+"category": "filmek",
+"text": "Melyik David Fincher-filmben hangzik el, hogy erről a klubról nem beszélünk?",
+"choices": [
+"Harcosok klubja",
+"Holtodiglan",
+"Social Network",
+"Hetedik"
+],
+"correctIndex": 0,
+"keyedAnswer": "Harcosok klubja"
+},
+{
+"id": "q-9d516f8d750ef2a188bc",
+"category": "filmek",
+"text": "Melyik horrorfilm gyilkosa Freddy Krueger?",
+"choices": [
+"Péntek 13",
+"Rémálom az Elm utcában",
+"Sikoly",
+"Halloween"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rémálom az Elm utcában"
+},
+{
+"id": "q-17fe7c0769a4e703ccb0",
+"category": "filmek",
+"text": "Melyik horrorfilm-sorozat gyilkosa a hokimaszkos Jason Voorhees?",
+"choices": [
+"Péntek 13",
+"Halloween",
+"Fűrész",
+"Sikoly"
+],
+"correctIndex": 0,
+"keyedAnswer": "Péntek 13"
+},
+{
+"id": "q-5d7558e6605514474fdb",
+"category": "filmek",
+"text": "Melyik horrorfilm gyilkosa Michael Myers?",
+"choices": [
+"Péntek 13",
+"Az",
+"Sikoly",
+"Halloween"
+],
+"correctIndex": 3,
+"keyedAnswer": "Halloween"
+},
+{
+"id": "q-020c28e4224441303de3",
+"category": "filmek",
+"text": "Hogy hívják a bohócot Stephen King Az című regényében és filmjeiben?",
+"choices": [
+"Jigsaw",
+"Chucky",
+"Joker",
+"Pennywise"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pennywise"
+},
+{
+"id": "q-9b51536241f21b8433d4",
+"category": "filmek",
+"text": "Mi a neve a Fűrész-filmek gyilkosának?",
+"choices": [
+"Ghostface",
+"Jigsaw",
+"Pennywise",
+"Chucky"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jigsaw"
+},
+{
+"id": "q-0a0c44b504ca8ffab94a",
+"category": "filmek",
+"text": "Melyik horrorfilm gyilkosa a Ghostface maszkos alak?",
+"choices": [
+"Rémálom az Elm utcában",
+"Halloween",
+"Sikoly",
+"Péntek 13"
+],
+"correctIndex": 2,
+"keyedAnswer": "Sikoly"
+},
+{
+"id": "q-6aee78921c8b25fe4409",
+"category": "filmek",
+"text": "Melyik gyilkos baba a Gyerekjáték című horror főszereplője?",
+"choices": [
+"Billy",
+"Chucky",
+"Robert",
+"Annabelle"
+],
+"correctIndex": 1,
+"keyedAnswer": "Chucky"
+},
+{
+"id": "q-6a3ef2a8dce09ef0650f",
+"category": "filmek",
+"text": "Ki alakította Harry Pottert a filmekben?",
+"choices": [
+"Tom Felton",
+"Elijah Wood",
+"Daniel Radcliffe",
+"Rupert Grint"
+],
+"correctIndex": 2,
+"keyedAnswer": "Daniel Radcliffe"
+},
+{
+"id": "q-323455ac3c5853b31114",
+"category": "filmek",
+"text": "Ki alakította Ron Weasleyt a Harry Potter-filmekben?",
+"choices": [
+"Daniel Radcliffe",
+"Matthew Lewis",
+"Rupert Grint",
+"Tom Felton"
+],
+"correctIndex": 2,
+"keyedAnswer": "Rupert Grint"
+},
+{
+"id": "q-9c017d0a350910b01adf",
+"category": "filmek",
+"text": "Ki alakította Perselus Pitont a Harry Potter-filmekben?",
+"choices": [
+"Jason Isaacs",
+"Alan Rickman",
+"Ralph Fiennes",
+"Gary Oldman"
+],
+"correctIndex": 1,
+"keyedAnswer": "Alan Rickman"
+},
+{
+"id": "q-59f15be5baee05c35d07",
+"category": "filmek",
+"text": "Ki alakította Voldemortot a Harry Potter-filmekben?",
+"choices": [
+"Alan Rickman",
+"Ralph Fiennes",
+"Gary Oldman",
+"Jason Isaacs"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ralph Fiennes"
+},
+{
+"id": "q-5cd605150addb331270d",
+"category": "filmek",
+"text": "Ki alakította Minerva McGalagonyt a Harry Potter-filmekben?",
+"choices": [
+"Judi Dench",
+"Maggie Smith",
+"Emma Thompson",
+"Helena Bonham Carter"
+],
+"correctIndex": 1,
+"keyedAnswer": "Maggie Smith"
+},
+{
+"id": "q-724d7fa686377dd52add",
+"category": "filmek",
+"text": "Ki alakította Hagridot a Harry Potter-filmekben?",
+"choices": [
+"Brendan Gleeson",
+"Timothy Spall",
+"Robbie Coltrane",
+"Michael Gambon"
+],
+"correctIndex": 2,
+"keyedAnswer": "Robbie Coltrane"
+},
+{
+"id": "q-f533e95b33cc644d7a55",
+"category": "filmek",
+"text": "Milyen sportot játszanak seprűn a Harry Potterben?",
+"choices": [
+"Kviddics",
+"Póló",
+"Krikett",
+"Lacrosse"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kviddics"
+},
+{
+"id": "q-4d189d6079bcf5d090fc",
+"category": "filmek",
+"text": "Melyik pályaudvar melyik vágányáról indul a Roxfort Expressz?",
+"choices": [
+"Waterloo, 10",
+"King's Cross, 9 és ¾",
+"Paddington, 3",
+"Victoria, 7 és ½"
+],
+"correctIndex": 1,
+"keyedAnswer": "King's Cross, 9 és ¾"
+},
+{
+"id": "q-817928e65d4d5a6e5b2f",
+"category": "filmek",
+"text": "Hogy hívják Harry Potter baglyát?",
+"choices": [
+"Pig",
+"Fawkes",
+"Errol",
+"Hedvig"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hedvig"
+},
+{
+"id": "q-201ce449adf2311cc348",
+"category": "filmek",
+"text": "Ki alakította Aragornt A Gyűrűk Ura-filmekben?",
+"choices": [
+"Viggo Mortensen",
+"Sean Bean",
+"Hugo Weaving",
+"Orlando Bloom"
+],
+"correctIndex": 0,
+"keyedAnswer": "Viggo Mortensen"
+},
+{
+"id": "q-b2fe1b57fe312848727c",
+"category": "filmek",
+"text": "Ki alakította Legolast A Gyűrűk Ura-filmekben?",
+"choices": [
+"Orlando Bloom",
+"Elijah Wood",
+"Viggo Mortensen",
+"Dominic Monaghan"
+],
+"correctIndex": 0,
+"keyedAnswer": "Orlando Bloom"
+},
+{
+"id": "q-9dc824de923d9107aa79",
+"category": "filmek",
+"text": "Melyik országban forgatták A Gyűrűk Ura trilógiát?",
+"choices": [
+"Új-Zéland",
+"Írország",
+"Kanada",
+"Ausztrália"
+],
+"correctIndex": 0,
+"keyedAnswer": "Új-Zéland"
+},
+{
+"id": "q-03f454d2bdd86e980f2b",
+"category": "filmek",
+"text": "Hol kell megsemmisíteni az Egy Gyűrűt A Gyűrűk Urában?",
+"choices": [
+"Megyében",
+"A Végzet Hegyében",
+"Völgyzugolyban",
+"Gondorban"
+],
+"correctIndex": 1,
+"keyedAnswer": "A Végzet Hegyében"
+},
+{
+"id": "q-d1debabbb8f8bb3da0b9",
+"category": "filmek",
+"text": "Mi Frodó vezetékneve A Gyűrűk Ura magyar fordításában?",
+"choices": [
+"Gamgee",
+"Brandybak",
+"Csavardi",
+"Zsákos"
+],
+"correctIndex": 3,
+"keyedAnswer": "Zsákos"
+},
+{
+"id": "q-e46875de4dbb28519c52",
+"category": "filmek",
+"text": "Milyen faj Csubakka a Csillagok háborújában?",
+"choices": [
+"Vuki",
+"Hutt",
+"Jawa",
+"Ewok"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vuki"
+},
+{
+"id": "q-69c90bfcab9b53e60ab2",
+"category": "filmek",
+"text": "Hogy hívják a Csillagok háborúja két híres droidját?",
+"choices": [
+"C-3PO és IG-88",
+"R2-D2 és C-3PO",
+"BB-8 és K-2SO",
+"R2-D2 és BB-8"
+],
+"correctIndex": 1,
+"keyedAnswer": "R2-D2 és C-3PO"
+},
+{
+"id": "q-7eec51109d62657898c1",
+"category": "filmek",
+"text": "Ki alakította Leia hercegnőt az eredeti Csillagok háborúja-trilógiában?",
+"choices": [
+"Carrie Fisher",
+"Sigourney Weaver",
+"Natalie Portman",
+"Daisy Ridley"
+],
+"correctIndex": 0,
+"keyedAnswer": "Carrie Fisher"
+},
+{
+"id": "q-2f022c070375b395cfe9",
+"category": "filmek",
+"text": "Mi Darth Vader eredeti neve?",
+"choices": [
+"Anakin Skywalker",
+"Obi-Wan Kenobi",
+"Luke Skywalker",
+"Ben Solo"
+],
+"correctIndex": 0,
+"keyedAnswer": "Anakin Skywalker"
+},
+{
+"id": "q-5d90341981135cec7f95",
+"category": "filmek",
+"text": "Melyik sivatagos bolygón nőtt fel Luke Skywalker?",
+"choices": [
+"Hoth",
+"Tatooine",
+"Endor",
+"Naboo"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tatooine"
+},
+{
+"id": "q-ccf9c2d2f3e541d29a00",
+"category": "filmek",
+"text": "Melyik mondattal búcsúznak a jedik a Csillagok háborújában?",
+"choices": [
+"Isten veled!",
+"Az Erő legyen veled!",
+"Sok szerencsét!",
+"Élj hosszan és virágozz!"
+],
+"correctIndex": 1,
+"keyedAnswer": "Az Erő legyen veled!"
+},
+{
+"id": "q-5a3add4bbf7f0d6ccfb4",
+"category": "filmek",
+"text": "Ki a kis zöld jedimester, aki fordított szórendben beszél?",
+"choices": [
+"Mace Windu",
+"Dooku",
+"Yoda",
+"Qui-Gon Jinn"
+],
+"correctIndex": 2,
+"keyedAnswer": "Yoda"
+},
+{
+"id": "q-5be2160101028ab7ee94",
+"category": "filmek",
+"text": "Hány végtelen kő szerepel a Bosszúállók-filmekben?",
+"choices": [
+"Öt",
+"Hat",
+"Négy",
+"Hét"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hat"
+},
+{
+"id": "q-a1e0dac8186a77d7cb78",
+"category": "filmek",
+"text": "Ki a Bosszúállók: Végtelen háború fő gonosza?",
+"choices": [
+"Loki",
+"Ultron",
+"Red Skull",
+"Thanos"
+],
+"correctIndex": 3,
+"keyedAnswer": "Thanos"
+},
+{
+"id": "q-3315e6baf88dda4d0e4a",
+"category": "filmek",
+"text": "Melyik kitalált afrikai országból származik a Fekete Párduc?",
+"choices": [
+"Zamunda",
+"Wakanda",
+"Genovia",
+"Latveria"
+],
+"correctIndex": 1,
+"keyedAnswer": "Wakanda"
+},
+{
+"id": "q-bd731bd56df3405e8b21",
+"category": "filmek",
+"text": "Ki alakította a Fekete Párducot?",
+"choices": [
+"Denzel Washington",
+"Michael B. Jordan",
+"Idris Elba",
+"Chadwick Boseman"
+],
+"correctIndex": 3,
+"keyedAnswer": "Chadwick Boseman"
+},
+{
+"id": "q-586c38e80f5664ddab9b",
+"category": "filmek",
+"text": "Ki alakítja Deadpoolt?",
+"choices": [
+"Hugh Jackman",
+"Ryan Reynolds",
+"Chris Pratt",
+"Ryan Gosling"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ryan Reynolds"
+},
+{
+"id": "q-1e17eca514a2b67c5946",
+"category": "filmek",
+"text": "Ki alakította Rozsomákot az X-Men-filmekben?",
+"choices": [
+"Christian Bale",
+"Hugh Jackman",
+"Ryan Reynolds",
+"Russell Crowe"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hugh Jackman"
+},
+{
+"id": "q-9884cb8ad7adaf383272",
+"category": "filmek",
+"text": "Ki alakítja Fekete Özvegyet a Marvel-filmekben?",
+"choices": [
+"Zoe Saldaña",
+"Elizabeth Olsen",
+"Scarlett Johansson",
+"Brie Larson"
+],
+"correctIndex": 2,
+"keyedAnswer": "Scarlett Johansson"
+},
+{
+"id": "q-bda533c43c2d9cde3dc6",
+"category": "filmek",
+"text": "Mit mond szinte mindig Groot A galaxis őrzőiben?",
+"choices": [
+"Én Groot",
+"Groot vagyok én",
+"Mi vagyunk Groot",
+"Én vagyok Groot"
+],
+"correctIndex": 3,
+"keyedAnswer": "Én vagyok Groot"
+},
+{
+"id": "q-b4fb3ebaa07b1174fb21",
+"category": "filmek",
+"text": "Melyik Marvel-alkotó tűnt fel cameoszerepekben a filmekben?",
+"choices": [
+"Jack Kirby",
+"Steve Ditko",
+"Kevin Feige",
+"Stan Lee"
+],
+"correctIndex": 3,
+"keyedAnswer": "Stan Lee"
+},
+{
+"id": "q-c03d5e0e0096de3f7e67",
+"category": "filmek",
+"text": "Ki alakította Wonder Womant a DC-filmekben?",
+"choices": [
+"Brie Larson",
+"Gal Gadot",
+"Scarlett Johansson",
+"Margot Robbie"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gal Gadot"
+},
+{
+"id": "q-6d42950bd4889ecda62e",
+"category": "filmek",
+"text": "Melyik kitalált városban él Batman?",
+"choices": [
+"Metropolis",
+"Star City",
+"Gotham",
+"Central City"
+],
+"correctIndex": 2,
+"keyedAnswer": "Gotham"
+},
+{
+"id": "q-ee4a99d8b1d37fb7f5e3",
+"category": "filmek",
+"text": "Melyik kitalált városban él Superman?",
+"choices": [
+"Metropolis",
+"Star City",
+"Smallville",
+"Gotham"
+],
+"correctIndex": 0,
+"keyedAnswer": "Metropolis"
+},
+{
+"id": "q-5279a9ef393a5c59ee75",
+"category": "filmek",
+"text": "Melyik film a filmtörténet legnagyobb bevételű filmje?",
+"choices": [
+"Bosszúállók: Végjáték",
+"Star Wars: Az ébredő Erő",
+"Avatar",
+"Titanic"
+],
+"correctIndex": 2,
+"keyedAnswer": "Avatar"
+},
+{
+"id": "q-8036f0eb5b06ae2e360f",
+"category": "filmek",
+"text": "Melyik animációs filmsorozatban szolgálják a sárga minyonok Grut?",
+"choices": [
+"Shrek",
+"Jégkorszak",
+"Gru",
+"Madagaszkár"
+],
+"correctIndex": 2,
+"keyedAnswer": "Gru"
+},
+{
+"id": "q-1029db634f14ddb77355",
+"category": "filmek",
+"text": "Mit üldöz mindig Motkány a Jégkorszak-filmekben?",
+"choices": [
+"Egy almát",
+"Egy makkot",
+"Egy diót",
+"Egy mogyorót"
+],
+"correctIndex": 1,
+"keyedAnswer": "Egy makkot"
+},
+{
+"id": "q-700c28240129b39c7421",
+"category": "filmek",
+"text": "Melyik Pixar-film szereplői Öröm, Bánat, Harag, Undor és Félelem?",
+"choices": [
+"Coco",
+"Elemi",
+"Lelki ismeretek",
+"Agymanók"
+],
+"correctIndex": 3,
+"keyedAnswer": "Agymanók"
+},
+{
+"id": "q-03b5db7c793e60bcd7ef",
+"category": "filmek",
+"text": "Melyik mexikói ünnep köré épül a Coco?",
+"choices": [
+"A halottak napja",
+"Húsvét",
+"Karácsony",
+"Függetlenség napja"
+],
+"correctIndex": 0,
+"keyedAnswer": "A halottak napja"
+},
+{
+"id": "q-2d053dfd6221e581dc08",
+"category": "filmek",
+"text": "Mi a Moana című Disney-film magyar címe?",
+"choices": [
+"Moana",
+"Tengerlány",
+"Vaiana",
+"Szigetek hercegnője"
+],
+"correctIndex": 2,
+"keyedAnswer": "Vaiana"
+},
+{
+"id": "q-dff0d7c14b36532d0d95",
+"category": "filmek",
+"text": "Melyik Disney-film játszódik egy állatok lakta nagyvárosban, egy nyúl rendőrnővel?",
+"choices": [
+"Tigris és sárkány",
+"Robin Hood",
+"Zootropolis",
+"Madagaszkár"
+],
+"correctIndex": 2,
+"keyedAnswer": "Zootropolis"
+},
+{
+"id": "q-d92e1a74c524f9f74f82",
+"category": "filmek",
+"text": "Melyik 1969-es Bacsó Péter-filmben hangzik el, hogy „a magyar narancs”?",
+"choices": [
+"Indul a bakterház",
+"A tanú",
+"Valami Amerika",
+"Üvegtigris"
+],
+"correctIndex": 1,
+"keyedAnswer": "A tanú"
+},
+{
+"id": "q-c8586870820155ec3ab0",
+"category": "filmek",
+"text": "Hogy hívják A tanú gátőr főszereplőjét?",
+"choices": [
+"Pelikán József",
+"Bástya elvtárs",
+"Virág elvtárs",
+"Gulyás János"
+],
+"correctIndex": 0,
+"keyedAnswer": "Pelikán József"
+},
+{
+"id": "q-71fa631776c97cccbdf4",
+"category": "filmek",
+"text": "Melyik magyar filmvígjáték játszódik egy út menti büfé körül, Lali főszereplésével?",
+"choices": [
+"Indul a bakterház",
+"Üvegtigris",
+"Valami Amerika",
+"Csinibaba"
+],
+"correctIndex": 1,
+"keyedAnswer": "Üvegtigris"
+},
+{
+"id": "q-d7ce57dcbb37177ef29f",
+"category": "filmek",
+"text": "Melyik magyar film játszódik a budapesti metróban, jegyellenőrök között?",
+"choices": [
+"Taxidermia",
+"Kontroll",
+"Üvegtigris",
+"Hukkle"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kontroll"
+},
+{
+"id": "q-a1e48a3c717e1f9cde55",
+"category": "filmek",
+"text": "Ki rendezte A Pál utcai fiúk 1969-es, Oscar-díjra jelölt filmváltozatát?",
+"choices": [
+"Fábri Zoltán",
+"Jancsó Miklós",
+"Várkonyi Zoltán",
+"Szabó István"
+],
+"correctIndex": 0,
+"keyedAnswer": "Fábri Zoltán"
+},
+{
+"id": "q-b639416e877ceb2b128a",
+"category": "filmek",
+"text": "Ki rendezte az 1968-as Egri csillagok filmet?",
+"choices": [
+"Bacsó Péter",
+"Várkonyi Zoltán",
+"Fábri Zoltán",
+"Koltay Gábor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Várkonyi Zoltán"
+},
+{
+"id": "q-a5b6d640651145d8868d",
+"category": "filmek",
+"text": "Ki rendezte a Vuk című rajzfilmet?",
+"choices": [
+"Jankovics Marcell",
+"Dargay Attila",
+"Nepp József",
+"Ternovszky Béla"
+],
+"correctIndex": 1,
+"keyedAnswer": "Dargay Attila"
+},
+{
+"id": "q-e4362ebfee2f53b16cce",
+"category": "filmek",
+"text": "Ki rendezte a Macskafogó című rajzfilmet?",
+"choices": [
+"Jankovics Marcell",
+"Nepp József",
+"Ternovszky Béla",
+"Dargay Attila"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ternovszky Béla"
+},
+{
+"id": "q-89642e7bf5e468933a01",
+"category": "filmek",
+"text": "Ki rendezte a János vitéz 1973-as rajzfilmváltozatát?",
+"choices": [
+"Gémes József",
+"Ternovszky Béla",
+"Jankovics Marcell",
+"Dargay Attila"
+],
+"correctIndex": 2,
+"keyedAnswer": "Jankovics Marcell"
+},
+{
+"id": "q-e5c95d2b9374a98bd6f2",
+"category": "filmek",
+"text": "Ki írta a Vuk alapjául szolgáló regényt?",
+"choices": [
+"Lázár Ervin",
+"Fekete István",
+"Bálint Ágnes",
+"Csukás István"
+],
+"correctIndex": 1,
+"keyedAnswer": "Fekete István"
+},
+{
+"id": "q-5e8482e196b5ec5e1b1d",
+"category": "filmek",
+"text": "Melyik volt az első James Bond-mozifilm 1962-ben?",
+"choices": [
+"Dr. No",
+"Oroszországból szeretettel",
+"Tűzgolyó",
+"Goldfinger"
+],
+"correctIndex": 0,
+"keyedAnswer": "Dr. No"
+},
+{
+"id": "q-407ba83a128ce501e12f",
+"category": "filmek",
+"text": "Hogyan kéri a martinit James Bond?",
+"choices": [
+"Citrommal",
+"Jéggel",
+"Keverve, nem rázva",
+"Rázva, nem keverve"
+],
+"correctIndex": 3,
+"keyedAnswer": "Rázva, nem keverve"
+},
+{
+"id": "q-94277e5c3c4b4267db60",
+"category": "filmek",
+"text": "Melyik brit titkosszolgálatnak dolgozik James Bond?",
+"choices": [
+"MI5",
+"CIA",
+"MI6",
+"KGB"
+],
+"correctIndex": 2,
+"keyedAnswer": "MI6"
+},
+{
+"id": "q-554ba2ed37e1f248c47c",
+"category": "filmek",
+"text": "Melyik Bond-filmmel búcsúzott Daniel Craig a szereptől?",
+"choices": [
+"Spectre",
+"Skyfall",
+"Nincs idő meghalni",
+"A Quantum csendje"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nincs idő meghalni"
+},
+{
+"id": "q-abeb0742ebc6806b8065",
+"category": "filmek",
+"text": "Ki alakította M-et a Daniel Craig-féle Bond-filmek elején?",
+"choices": [
+"Helen Mirren",
+"Maggie Smith",
+"Emma Thompson",
+"Judi Dench"
+],
+"correctIndex": 3,
+"keyedAnswer": "Judi Dench"
+},
+{
+"id": "q-89bce00ddfbe6e2bd345",
+"category": "filmek",
+"text": "Melyik filmben hangzik el a „Houston, baj van!” mondat?",
+"choices": [
+"Mentőexpedíció",
+"Apollo 13",
+"Interstellar",
+"Gravitáció"
+],
+"correctIndex": 1,
+"keyedAnswer": "Apollo 13"
+},
+{
+"id": "q-c9682ec86c537e873fce",
+"category": "filmek",
+"text": "Melyik filmben hangzik el a „Hasta la vista, baby!”?",
+"choices": [
+"Rambo",
+"Ragadozó",
+"Terminátor 2",
+"Robotzsaru"
+],
+"correctIndex": 2,
+"keyedAnswer": "Terminátor 2"
+},
+{
+"id": "q-9a154240f4c79ae45f5e",
+"category": "filmek",
+"text": "Melyik filmben hangzik el az „Itt van Johnny!” mondat?",
+"choices": [
+"Halloween",
+"Psycho",
+"Ragyogás",
+"Az ördögűző"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ragyogás"
+},
+{
+"id": "q-8be0939461c5d1344b28",
+"category": "filmek",
+"text": "Melyik filmben kiáltja a főszereplő a hajó orrán, hogy ő a világ királya?",
+"choices": [
+"Hook",
+"Az óriás",
+"Kapitány",
+"Titanic"
+],
+"correctIndex": 3,
+"keyedAnswer": "Titanic"
+},
+{
+"id": "q-abac503da123a375a09d",
+"category": "filmek",
+"text": "Melyik Al Pacino-film főhőse Tony Montana?",
+"choices": [
+"Kutyaszorítóban",
+"Keresztapa",
+"Carlito útja",
+"A sebhelyesarcú"
+],
+"correctIndex": 3,
+"keyedAnswer": "A sebhelyesarcú"
+},
+{
+"id": "q-f1fd569d5136ff47dae5",
+"category": "filmek",
+"text": "Melyik 1939-es film dala az Over the Rainbow?",
+"choices": [
+"Hófehérke",
+"Óz, a csodák csodája",
+"Elfújta a szél",
+"Mary Poppins"
+],
+"correctIndex": 1,
+"keyedAnswer": "Óz, a csodák csodája"
+},
+{
+"id": "q-44d752bca8df26237412",
+"category": "filmek",
+"text": "Melyik színű úton indul el Dorothy Óz, a csodák csodájában?",
+"choices": [
+"Zöld úton",
+"Sárga téglás úton",
+"Ezüst úton",
+"Piros úton"
+],
+"correctIndex": 1,
+"keyedAnswer": "Sárga téglás úton"
+},
+{
+"id": "q-b6c1601d6474b8ab322a",
+"category": "filmek",
+"text": "Melyik Kubrick-film egy szuperszámítógép, HAL 9000 lázadásáról is szól?",
+"choices": [
+"2001: Űrodüsszeia",
+"Full Metal Jacket",
+"Ragyogás",
+"Mechanikus narancs"
+],
+"correctIndex": 0,
+"keyedAnswer": "2001: Űrodüsszeia"
+},
+{
+"id": "q-6ace855aa59061256e11",
+"category": "filmek",
+"text": "Melyik Ridley Scott-filmben menekülnek egy űrhajón egy idegen lény elől?",
+"choices": [
+"A nyolcadik utas: a Halál",
+"Mentőexpedíció",
+"Prometheus",
+"Szárnyas fejvadász"
+],
+"correctIndex": 0,
+"keyedAnswer": "A nyolcadik utas: a Halál"
+},
+{
+"id": "q-5172c5c621d796b5656e",
+"category": "filmek",
+"text": "Ki alakította Ripleyt A nyolcadik utas: a Halál című filmben?",
+"choices": [
+"Jamie Lee Curtis",
+"Sigourney Weaver",
+"Linda Hamilton",
+"Jodie Foster"
+],
+"correctIndex": 1,
+"keyedAnswer": "Sigourney Weaver"
+},
+{
+"id": "q-44ce3a378a3fd7984218",
+"category": "filmek",
+"text": "Melyik filmben vadászik Harrison Ford replikánsokra?",
+"choices": [
+"Szárnyas fejvadász",
+"Robotzsaru",
+"A sziget",
+"Total Recall"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szárnyas fejvadász"
+},
+{
+"id": "q-efc5edda58effdd43976",
+"category": "filmek",
+"text": "Melyik filmben ragad egy űrhajós egyedül a Marson, és krumplit termeszt?",
+"choices": [
+"Apollo 13",
+"Gravitáció",
+"Mentőexpedíció",
+"Interstellar"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mentőexpedíció"
+},
+{
+"id": "q-7d52893d379564f62162",
+"category": "filmek",
+"text": "Ki alakította a Marson rekedt űrhajóst a Mentőexpedícióban?",
+"choices": [
+"Matt Damon",
+"Brad Pitt",
+"Ryan Gosling",
+"Tom Hanks"
+],
+"correctIndex": 0,
+"keyedAnswer": "Matt Damon"
+},
+{
+"id": "q-c8c56eabb009b042dac4",
+"category": "filmek",
+"text": "Melyik filmben ragad Tom Hanks egy lakatlan szigeten egy röplabdával?",
+"choices": [
+"Philadelphia",
+"Számkivetett",
+"Forrest Gump",
+"Terminál"
+],
+"correctIndex": 1,
+"keyedAnswer": "Számkivetett"
+},
+{
+"id": "q-b3b614a1e38d3244d4b8",
+"category": "filmek",
+"text": "Mi a neve a röplabdának a Számkivetettben?",
+"choices": [
+"Mikasa",
+"Wilson",
+"Molten",
+"Spalding"
+],
+"correctIndex": 1,
+"keyedAnswer": "Wilson"
+},
+{
+"id": "q-1b66452666358d0b2b45",
+"category": "filmek",
+"text": "Melyik filmben él Tom Hanks egy repülőtéren hónapokig?",
+"choices": [
+"Kapj el, ha tudsz",
+"Számkivetett",
+"Big",
+"Terminál"
+],
+"correctIndex": 3,
+"keyedAnswer": "Terminál"
+},
+{
+"id": "q-688b63a22bf7e66ce3e6",
+"category": "filmek",
+"text": "Melyik filmben üldöz egy FBI-ügynök egy fiatal szélhámost Leonardo DiCaprio főszereplésével?",
+"choices": [
+"Viharsziget",
+"Kapj el, ha tudsz",
+"Eredet",
+"A tégla"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kapj el, ha tudsz"
+},
+{
+"id": "q-67af920c691d8bbb2223",
+"category": "filmek",
+"text": "Melyik Scorsese-filmben játszik DiCaprio egy tőzsdei szélhámost?",
+"choices": [
+"A Wall Street farkasa",
+"A tégla",
+"Aviátor",
+"Viharsziget"
+],
+"correctIndex": 0,
+"keyedAnswer": "A Wall Street farkasa"
+},
+{
+"id": "q-0424a1e544583b70de38",
+"category": "filmek",
+"text": "Melyik filmben alakít Jim Carrey egy férfit, akinek az egész élete egy valóságshow?",
+"choices": [
+"Az élet sója",
+"Az ember a Holdon",
+"Truman Show",
+"Bruce, a mindenható"
+],
+"correctIndex": 2,
+"keyedAnswer": "Truman Show"
+},
+{
+"id": "q-4c9d4a1188e56ac6675e",
+"category": "filmek",
+"text": "Melyik filmben kapja meg Jim Carrey Isten hatalmát?",
+"choices": [
+"Bruce, a mindenható",
+"A maszk",
+"Ace Ventura",
+"Truman Show"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bruce, a mindenható"
+},
+{
+"id": "q-a15006825b330a535fbd",
+"category": "filmek",
+"text": "Melyik filmben változik zöld arcú figurává Jim Carrey egy ősi álarc miatt?",
+"choices": [
+"Grincs",
+"A maszk",
+"Dumb és Dumber",
+"Ace Ventura"
+],
+"correctIndex": 1,
+"keyedAnswer": "A maszk"
+},
+{
+"id": "q-d74e64d67ec26e2781fc",
+"category": "filmek",
+"text": "Melyik filmben ismétlődik újra és újra ugyanaz a nap Bill Murray számára?",
+"choices": [
+"Elveszett jelentés",
+"Szellemirtók",
+"Idétlen időkig",
+"Rushmore"
+],
+"correctIndex": 2,
+"keyedAnswer": "Idétlen időkig"
+},
+{
+"id": "q-e67262136e9764d559dc",
+"category": "filmek",
+"text": "Melyik filmben utazik időben egy DeLorean autó?",
+"choices": [
+"Terminátor",
+"Időcsapda",
+"Vissza a jövőbe",
+"Looper"
+],
+"correctIndex": 2,
+"keyedAnswer": "Vissza a jövőbe"
+},
+{
+"id": "q-87b3165756999c1b48ff",
+"category": "filmek",
+"text": "Mekkora sebességnél utazik időben a DeLorean a Vissza a jövőbe filmekben?",
+"choices": [
+"88 mérföld/óra",
+"100 mérföld/óra",
+"120 mérföld/óra",
+"60 mérföld/óra"
+],
+"correctIndex": 0,
+"keyedAnswer": "88 mérföld/óra"
+},
+{
+"id": "q-ece43cc7b9927fd454cd",
+"category": "filmek",
+"text": "Melyik filmben dolgozik egy kezdő riporter egy rettegett divatlap-főszerkesztő mellett?",
+"choices": [
+"Szex és New York",
+"Dögös nők",
+"Az ördög Pradát visel",
+"Bridget Jones naplója"
+],
+"correctIndex": 2,
+"keyedAnswer": "Az ördög Pradát visel"
+},
+{
+"id": "q-f49cfc803bf7cdf0afe3",
+"category": "filmek",
+"text": "Ki alakította Miranda Priestlyt Az ördög Pradát visel című filmben?",
+"choices": [
+"Glenn Close",
+"Helen Mirren",
+"Anne Hathaway",
+"Meryl Streep"
+],
+"correctIndex": 3,
+"keyedAnswer": "Meryl Streep"
+},
+{
+"id": "q-39d90405d097a1491da6",
+"category": "filmek",
+"text": "Melyik filmben kel életre éjszaka egy múzeum kiállítása?",
+"choices": [
+"Indiana Jones",
+"Hook",
+"Jumanji",
+"Éjszaka a múzeumban"
+],
+"correctIndex": 3,
+"keyedAnswer": "Éjszaka a múzeumban"
+},
+{
+"id": "q-c93e372bcf26dc647440",
+"category": "filmek",
+"text": "Melyik filmben válik egy 12 éves fiú egyik napról a másikra felnőtté Tom Hanks alakításában?",
+"choices": [
+"Big",
+"Szívtipró",
+"Hook",
+"Számkivetett"
+],
+"correctIndex": 0,
+"keyedAnswer": "Big"
+},
+{
+"id": "q-2c945288ba44694b1ea8",
+"category": "filmek",
+"text": "Melyik Pixar-film szól egy nagyapáról, aki házával repül léggömbök segítségével?",
+"choices": [
+"Hihetetlen család",
+"Wall-E",
+"Elemi",
+"Fel!"
+],
+"correctIndex": 3,
+"keyedAnswer": "Fel!"
+},
+{
+"id": "q-da1cf3f96a2790db9e73",
+"category": "filmek",
+"text": "Melyik Pixar-film szól egy szuperhős családról?",
+"choices": [
+"A hihetetlen család",
+"Luca",
+"Fel!",
+"Agymanók"
+],
+"correctIndex": 0,
+"keyedAnswer": "A hihetetlen család"
+},
+{
+"id": "q-4feada129158476eaf6d",
+"category": "filmek",
+"text": "Melyik Disney-filmben él egy szörnyeteg egy elátkozott kastélyban egy elvarázsolt rózsával?",
+"choices": [
+"A szépség és a szörnyeteg",
+"Csipkerózsika",
+"Aranyhaj",
+"Hófehérke"
+],
+"correctIndex": 0,
+"keyedAnswer": "A szépség és a szörnyeteg"
+},
+{
+"id": "q-7fe28c4ff9daa44aa593",
+"category": "filmek",
+"text": "Hogy hívják A szépség és a szörnyeteg hősnőjét?",
+"choices": [
+"Ariel",
+"Aurora",
+"Belle",
+"Jázmin"
+],
+"correctIndex": 2,
+"keyedAnswer": "Belle"
+},
+{
+"id": "q-accf1b84d98302d95a3d",
+"category": "filmek",
+"text": "Melyik Disney-filmben ölti magára egy lány a férfiruhát, hogy apja helyett harcba menjen?",
+"choices": [
+"Merida",
+"Pocahontas",
+"Mulan",
+"Vaiana"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mulan"
+},
+{
+"id": "q-ae201ac13b94b9a2f441",
+"category": "filmek",
+"text": "Hogy hívják Mulan kis sárkány kísérőjét?",
+"choices": [
+"Mushu",
+"Flounder",
+"Abu",
+"Sebastian"
+],
+"correctIndex": 0,
+"keyedAnswer": "Mushu"
+},
+{
+"id": "q-8b0268dd88f96ece924d",
+"category": "filmek",
+"text": "Hogy hívják Aladdin majmát?",
+"choices": [
+"Abu",
+"Rajah",
+"Mushu",
+"Iago"
+],
+"correctIndex": 0,
+"keyedAnswer": "Abu"
+},
+{
+"id": "q-e7b5578fe0ff769ea178",
+"category": "filmek",
+"text": "Hogy hívják Jázmin tigrisét az Aladdinban?",
+"choices": [
+"Shere Khan",
+"Rajah",
+"Iago",
+"Abu"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rajah"
+},
+{
+"id": "q-16ce659ce69ddfa41667",
+"category": "filmek",
+"text": "Hogy hívják a tigrist A dzsungel könyvében?",
+"choices": [
+"Balu",
+"Sir Kán",
+"Ká",
+"Bagira"
+],
+"correctIndex": 1,
+"keyedAnswer": "Sir Kán"
+},
+{
+"id": "q-2222a223b142415bb028",
+"category": "filmek",
+"text": "Milyen állat Bagira A dzsungel könyvében?",
+"choices": [
+"Medve",
+"Tigris",
+"Kígyó",
+"Fekete párduc"
+],
+"correctIndex": 3,
+"keyedAnswer": "Fekete párduc"
+},
+{
+"id": "q-aff272b8b0b61ff2afc2",
+"category": "filmek",
+"text": "Hogy hívják Pinokkió készítőjét?",
+"choices": [
+"Tücsök Tihamér",
+"Dzsepettó",
+"Lampwick",
+"Mangiafuoco"
+],
+"correctIndex": 1,
+"keyedAnswer": "Dzsepettó"
+},
+{
+"id": "q-c13c60f065f0cd1d3f24",
+"category": "filmek",
+"text": "Hogy hívják Simba gonosz nagybátyját Az oroszlánkirályban?",
+"choices": [
+"Rafiki",
+"Zordon",
+"Szazu",
+"Mufasa"
+],
+"correctIndex": 1,
+"keyedAnswer": "Zordon"
+},
+{
+"id": "q-c5d17a93ccc1b41d9e2a",
+"category": "filmek",
+"text": "Melyik állat Timon Az oroszlánkirályban?",
+"choices": [
+"Mandrill",
+"Varacskos disznó",
+"Hiéna",
+"Szurikáta"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szurikáta"
+},
+{
+"id": "q-02ff931283df1ece8479",
+"category": "filmek",
+"text": "Melyik állat Pumba Az oroszlánkirályban?",
+"choices": [
+"Szurikáta",
+"Mandrill",
+"Varacskos disznó",
+"Antilop"
+],
+"correctIndex": 2,
+"keyedAnswer": "Varacskos disznó"
+},
+{
+"id": "q-bdaec067de78c6c9db81",
+"category": "filmek",
+"text": "Mi Shrek kedvese, Fiona hercegnő titka?",
+"choices": [
+"Sárkány",
+"Sellő",
+"Éjszakánként ogrévá változik",
+"Boszorkány"
+],
+"correctIndex": 2,
+"keyedAnswer": "Éjszakánként ogrévá változik"
+}
+]

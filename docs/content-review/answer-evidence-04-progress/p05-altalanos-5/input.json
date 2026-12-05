@@ -1,0 +1,1328 @@
+[
+{
+"id": "q-4be72702a518b1c00869",
+"category": "altalanos",
+"text": "Hány lába van a pókoknak?",
+"choices": [
+"Négy",
+"Nyolc",
+"Tíz",
+"Hat"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nyolc"
+},
+{
+"id": "q-72c3652be80d9e416293",
+"category": "altalanos",
+"text": "Hány lába van a százlábúnak nagyjából?",
+"choices": [
+"Sok, általában több tucat",
+"Huszonkettő",
+"Száz",
+"Hat"
+],
+"correctIndex": 0,
+"keyedAnswer": "Sok, általában több tucat"
+},
+{
+"id": "q-dba0fb1dbe87938c43fa",
+"category": "altalanos",
+"text": "Melyik rovar ad fényt a sötétben?",
+"choices": [
+"Szentjánosbogár",
+"Méhecske",
+"Szúnyog",
+"Katicabogár"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szentjánosbogár"
+},
+{
+"id": "q-b3c97d94b22426845853",
+"category": "altalanos",
+"text": "Melyik állat tojja a legnagyobb tojásokat?",
+"choices": [
+"Pulyka",
+"Kacsa",
+"Csirke",
+"Strucc"
+],
+"correctIndex": 3,
+"keyedAnswer": "Strucc"
+},
+{
+"id": "q-60fc2fb4379be2765473",
+"category": "altalanos",
+"text": "Melyik vitamin fontos a véralvadáshoz?",
+"choices": [
+"K-vitamin",
+"A-vitamin",
+"E-vitamin",
+"C-vitamin"
+],
+"correctIndex": 0,
+"keyedAnswer": "K-vitamin"
+},
+{
+"id": "q-3168f8984a7ee6c59ef6",
+"category": "altalanos",
+"text": "Melyik vitamin hiánya okozza az angolkórt?",
+"choices": [
+"B12-vitamin",
+"C-vitamin",
+"D-vitamin",
+"K-vitamin"
+],
+"correctIndex": 2,
+"keyedAnswer": "D-vitamin"
+},
+{
+"id": "q-eb9a48bcc5d0859bdde8",
+"category": "altalanos",
+"text": "Melyik szervünk termeli az epét?",
+"choices": [
+"Vese",
+"Hasnyálmirigy",
+"Máj",
+"Lép"
+],
+"correctIndex": 2,
+"keyedAnswer": "Máj"
+},
+{
+"id": "q-95552a8dc03d87dae790",
+"category": "altalanos",
+"text": "Melyik szervünk pumpálja a vért a szervezetben?",
+"choices": [
+"Máj",
+"Gyomor",
+"Szív",
+"Tüdő"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szív"
+},
+{
+"id": "q-8df8b970e73aadde30c8",
+"category": "altalanos",
+"text": "Melyik a legnagyobb belső szervünk?",
+"choices": [
+"Tüdő",
+"Máj",
+"Vese",
+"Szív"
+],
+"correctIndex": 1,
+"keyedAnswer": "Máj"
+},
+{
+"id": "q-0ce5d542669a89d0ebcd",
+"category": "altalanos",
+"text": "Melyik a legkisebb csont az emberi testben?",
+"choices": [
+"Üllő",
+"Kengyel",
+"Kalapács",
+"Combcsont"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kengyel"
+},
+{
+"id": "q-e3ac6f8d9b5e342b5fad",
+"category": "altalanos",
+"text": "Melyik a legnagyobb csont az emberi testben?",
+"choices": [
+"Koponya",
+"Szárkapocs",
+"Combcsont",
+"Gerinc"
+],
+"correctIndex": 2,
+"keyedAnswer": "Combcsont"
+},
+{
+"id": "q-4ff515291db8c0d5770a",
+"category": "altalanos",
+"text": "Hány nyakcsigolyája van az embernek?",
+"choices": [
+"Kilenc",
+"Hét",
+"Hat",
+"Öt"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hét"
+},
+{
+"id": "q-da989c733f7bdf0dc98a",
+"category": "altalanos",
+"text": "Hány ujja van egy embernek mindkét kezén összesen?",
+"choices": [
+"Tizenkettő",
+"Tíz",
+"Nyolc",
+"Nyolcvan"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tíz"
+},
+{
+"id": "q-f796e099ec98c36b747a",
+"category": "altalanos",
+"text": "Melyik az a vérsejt, amely a kórokozók elleni védekezésben játszik szerepet?",
+"choices": [
+"Vérlemez",
+"Plazma",
+"Fehérvérsejt",
+"Vörösvérsejt"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fehérvérsejt"
+},
+{
+"id": "q-b04a4757d1fada72bbec",
+"category": "altalanos",
+"text": "Mi a neve a sejtben található kis, energiát termelő szervecskének?",
+"choices": [
+"Riboszóma",
+"Mitokondrium",
+"Sejtmag",
+"Golgi-készülék"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mitokondrium"
+},
+{
+"id": "q-4ebd68776806a1b4f343",
+"category": "altalanos",
+"text": "Melyik gáz a levegő legnagyobb része?",
+"choices": [
+"Oxigén",
+"Argon",
+"Szén-dioxid",
+"Nitrogén"
+],
+"correctIndex": 3,
+"keyedAnswer": "Nitrogén"
+},
+{
+"id": "q-8e7696b172e42f6f4433",
+"category": "altalanos",
+"text": "Melyik gáz szükséges az emberi légzéshez?",
+"choices": [
+"Nitrogén",
+"Hélium",
+"Oxigén",
+"Metán"
+],
+"correctIndex": 2,
+"keyedAnswer": "Oxigén"
+},
+{
+"id": "q-5c6a3a0aea402233b187",
+"category": "altalanos",
+"text": "Melyik gáz a növények számára a legfontosabb szénforrás?",
+"choices": [
+"Oxigén",
+"Nitrogén",
+"Szén-dioxid",
+"Hidrogén"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szén-dioxid"
+},
+{
+"id": "q-83199d029a02b120ef1a",
+"category": "altalanos",
+"text": "Melyik a víz kémiai neve?",
+"choices": [
+"Ammónia",
+"Dihidrogén-oxid",
+"Szén-dioxid",
+"Nátrium-klorid"
+],
+"correctIndex": 1,
+"keyedAnswer": "Dihidrogén-oxid"
+},
+{
+"id": "q-a3bc059defe28d386175",
+"category": "altalanos",
+"text": "Melyik fém a legkönnyebb a fémek közül?",
+"choices": [
+"Alumínium",
+"Magnézium",
+"Lítium",
+"Vas"
+],
+"correctIndex": 2,
+"keyedAnswer": "Lítium"
+},
+{
+"id": "q-96d060891528b7e18dd1",
+"category": "altalanos",
+"text": "Melyik fém a leggyakoribb a Föld kéregében?",
+"choices": [
+"Réz",
+"Vas",
+"Alumínium",
+"Ezüst"
+],
+"correctIndex": 2,
+"keyedAnswer": "Alumínium"
+},
+{
+"id": "q-da3f10c8129853986762",
+"category": "altalanos",
+"text": "Melyik elem vegyjele Fe?",
+"choices": [
+"Vas",
+"Ólom",
+"Fluor",
+"Foszfor"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vas"
+},
+{
+"id": "q-d9f9bc6a2d3aa6b27844",
+"category": "altalanos",
+"text": "Melyik elem vegyjele Pb?",
+"choices": [
+"Ólom",
+"Palládium",
+"Platina",
+"Pezsgő"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ólom"
+},
+{
+"id": "q-3ccdfd4e89283453cb2a",
+"category": "altalanos",
+"text": "Melyik elem vegyjele O?",
+"choices": [
+"Oxigén",
+"Ozmium",
+"Ozon",
+"Ón"
+],
+"correctIndex": 0,
+"keyedAnswer": "Oxigén"
+},
+{
+"id": "q-e79b7c8e15bcdf20dc42",
+"category": "altalanos",
+"text": "Melyik elem vegyjele K?",
+"choices": [
+"Kripton",
+"Kalcium",
+"Kálium",
+"Kobalt"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kálium"
+},
+{
+"id": "q-8ce30b377042e60107ff",
+"category": "altalanos",
+"text": "Melyik elem vegyjele Ca?",
+"choices": [
+"Kén",
+"Kálium",
+"Kalcium",
+"Szén"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kalcium"
+},
+{
+"id": "q-6bda05ddda1ff83c66d0",
+"category": "altalanos",
+"text": "Melyik elem vegyjele Ag?",
+"choices": [
+"Argon",
+"Ezüst",
+"Arany",
+"Alumínium"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ezüst"
+},
+{
+"id": "q-949819fbe8e3bf77c2fa",
+"category": "altalanos",
+"text": "Melyik elem vegyjele Cu?",
+"choices": [
+"Króm",
+"Réz",
+"Kobalt",
+"Kén"
+],
+"correctIndex": 1,
+"keyedAnswer": "Réz"
+},
+{
+"id": "q-d8f68361cef1416bfa18",
+"category": "altalanos",
+"text": "Melyik elem vegyjele Hg?",
+"choices": [
+"Holmium",
+"Hafnium",
+"Hélium",
+"Higany"
+],
+"correctIndex": 3,
+"keyedAnswer": "Higany"
+},
+{
+"id": "q-16551cb5ce909d45abb3",
+"category": "altalanos",
+"text": "Melyik elem a legkönnyebb a periódusos rendszerben?",
+"choices": [
+"Hélium",
+"Oxigén",
+"Hidrogén",
+"Lítium"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hidrogén"
+},
+{
+"id": "q-e0c771ae094a888f7c0d",
+"category": "altalanos",
+"text": "Melyik elem a legelterjedtebb az univerzumban?",
+"choices": [
+"Szén",
+"Hélium",
+"Hidrogén",
+"Oxigén"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hidrogén"
+},
+{
+"id": "q-7e7a2ce567faa61c98b3",
+"category": "altalanos",
+"text": "Melyik a víz fagyáspontja Fahrenheit-fokban?",
+"choices": [
+"32",
+"212",
+"100",
+"0"
+],
+"correctIndex": 0,
+"keyedAnswer": "32"
+},
+{
+"id": "q-5830254a138b5a813ee8",
+"category": "altalanos",
+"text": "Melyik a víz forráspontja Fahrenheit-fokban?",
+"choices": [
+"212",
+"373",
+"100",
+"180"
+],
+"correctIndex": 0,
+"keyedAnswer": "212"
+},
+{
+"id": "q-4fc5d1f930a27a2f220d",
+"category": "altalanos",
+"text": "Hány nap van egy szökőévben februárban?",
+"choices": [
+"31",
+"28",
+"30",
+"29"
+],
+"correctIndex": 3,
+"keyedAnswer": "29"
+},
+{
+"id": "q-d988de0f12ec30847c65",
+"category": "altalanos",
+"text": "Mikor kezdődött a 21. század?",
+"choices": [
+"2001",
+"2010",
+"2000",
+"1999"
+],
+"correctIndex": 0,
+"keyedAnswer": "2001"
+},
+{
+"id": "q-8b8692d11c7e17d48825",
+"category": "altalanos",
+"text": "Hány hét van egy évben, nagyjából?",
+"choices": [
+"56",
+"48",
+"52",
+"365"
+],
+"correctIndex": 2,
+"keyedAnswer": "52"
+},
+{
+"id": "q-a4dc4245829d7dbe6368",
+"category": "altalanos",
+"text": "Hány órából áll egy nap?",
+"choices": [
+"36",
+"24",
+"48",
+"12"
+],
+"correctIndex": 1,
+"keyedAnswer": "24"
+},
+{
+"id": "q-d827b1a18ce038684be0",
+"category": "altalanos",
+"text": "Hány kilométer egy mérföld hozzávetőleg?",
+"choices": [
+"2,5",
+"3",
+"1",
+"1,6"
+],
+"correctIndex": 3,
+"keyedAnswer": "1,6"
+},
+{
+"id": "q-362487cb771cf36c8688",
+"category": "altalanos",
+"text": "Melyik égitest kerüli meg a Földet?",
+"choices": [
+"Mars",
+"Vénusz",
+"Hold",
+"Nap"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hold"
+},
+{
+"id": "q-adc4511f11baf7c1333e",
+"category": "altalanos",
+"text": "Melyik bolygó a Föld szomszédja a Mars után?",
+"choices": [
+"Vénusz",
+"Jupiter",
+"Merkúr",
+"Szaturnusz"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jupiter"
+},
+{
+"id": "q-84d0faa580148970391b",
+"category": "altalanos",
+"text": "Melyik bolygó a legnagyobb a Naprendszerben?",
+"choices": [
+"Neptunusz",
+"Jupiter",
+"Uránusz",
+"Szaturnusz"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jupiter"
+},
+{
+"id": "q-d497fd76c92efba66737",
+"category": "altalanos",
+"text": "Melyik bolygón van a legtöbb hold?",
+"choices": [
+"Neptunusz",
+"Szaturnusz",
+"Uránusz",
+"Jupiter"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szaturnusz"
+},
+{
+"id": "q-b4d8a2ab1d9de9d244bc",
+"category": "altalanos",
+"text": "Melyik bolygó nevezik a Vörös bolygónak?",
+"choices": [
+"Jupiter",
+"Vénusz",
+"Mars",
+"Merkúr"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mars"
+},
+{
+"id": "q-f05f1d1ebe969d63eb30",
+"category": "altalanos",
+"text": "Melyik bolygó a Naprendszer legforróbb bolygója?",
+"choices": [
+"Jupiter",
+"Vénusz",
+"Mars",
+"Merkúr"
+],
+"correctIndex": 1,
+"keyedAnswer": "Vénusz"
+},
+{
+"id": "q-1956f632643e5e481a1e",
+"category": "altalanos",
+"text": "Melyik bolygó körül vannak jól látható gyűrűk?",
+"choices": [
+"Szaturnusz",
+"Jupiter",
+"Uránusz",
+"Mars"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szaturnusz"
+},
+{
+"id": "q-34a7775237f166ee62ef",
+"category": "altalanos",
+"text": "Melyik csillag a legközelebb a Földhöz?",
+"choices": [
+"Szíriusz",
+"Nap",
+"Proxima Centauri",
+"Betelgeuse"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nap"
+},
+{
+"id": "q-eae5357a2f1d8827abab",
+"category": "altalanos",
+"text": "Melyik a legfényesebb csillag az éjszakai égen a Nap után?",
+"choices": [
+"Antares",
+"Vega",
+"Betelgeuse",
+"Szíriusz"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szíriusz"
+},
+{
+"id": "q-82765871bb41ee8e7fc1",
+"category": "altalanos",
+"text": "Melyik az a fizikai mennyiség, amelyet kilogrammban mérnek?",
+"choices": [
+"Idő",
+"Hossz",
+"Hőmérséklet",
+"Tömeg"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tömeg"
+},
+{
+"id": "q-e320a7d784fcc7a5b17e",
+"category": "altalanos",
+"text": "Melyik az idő SI-mértékegysége?",
+"choices": [
+"Óra",
+"Nap",
+"Másodperc",
+"Perc"
+],
+"correctIndex": 2,
+"keyedAnswer": "Másodperc"
+},
+{
+"id": "q-34b41b4d0aefe7ea0830",
+"category": "altalanos",
+"text": "Melyik az SI-hosszmértékegység?",
+"choices": [
+"Hüvelyk",
+"Méter",
+"Láb",
+"Mérföld"
+],
+"correctIndex": 1,
+"keyedAnswer": "Méter"
+},
+{
+"id": "q-45af95bdeabf33f911c0",
+"category": "altalanos",
+"text": "Melyik a hőmérséklet SI-mértékegysége?",
+"choices": [
+"Kelvin",
+"Réaumur",
+"Celsius",
+"Fahrenheit"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kelvin"
+},
+{
+"id": "q-090840d28686e99c4b6e",
+"category": "altalanos",
+"text": "Melyik a nyomás SI-mértékegysége?",
+"choices": [
+"Pascal",
+"Joule",
+"Watt",
+"Newton"
+],
+"correctIndex": 0,
+"keyedAnswer": "Pascal"
+},
+{
+"id": "q-56ed6c561de3be3768fa",
+"category": "altalanos",
+"text": "Melyik a teljesítmény mértékegysége?",
+"choices": [
+"Volt",
+"Joule",
+"Watt",
+"Newton"
+],
+"correctIndex": 2,
+"keyedAnswer": "Watt"
+},
+{
+"id": "q-78d40a586cdb6a26c255",
+"category": "altalanos",
+"text": "Melyik a feszültség mértékegysége?",
+"choices": [
+"Watt",
+"Amper",
+"Ohm",
+"Volt"
+],
+"correctIndex": 3,
+"keyedAnswer": "Volt"
+},
+{
+"id": "q-473d436522514db3c47f",
+"category": "altalanos",
+"text": "Melyik a stromerősség mértékegysége?",
+"choices": [
+"Coulomb",
+"Amper",
+"Ohm",
+"Volt"
+],
+"correctIndex": 1,
+"keyedAnswer": "Amper"
+},
+{
+"id": "q-7d7e09485c0fb44dee35",
+"category": "altalanos",
+"text": "Melyik fizikai mennyiséget mérik ohmban?",
+"choices": [
+"Áramerősség",
+"Teljesítmény",
+"Feszültség",
+"Ellenállás"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ellenállás"
+},
+{
+"id": "q-f775820e87515a994523",
+"category": "altalanos",
+"text": "Mi a neve annak az eszköznek, amely a feszültséget méri?",
+"choices": [
+"Ampermérő",
+"Voltmérő",
+"Ohmmérő",
+"Hőmérő"
+],
+"correctIndex": 1,
+"keyedAnswer": "Voltmérő"
+},
+{
+"id": "q-c7acdcbce600692192c5",
+"category": "altalanos",
+"text": "Mi a neve annak az eszköznek, amely a hőmérsékletet méri?",
+"choices": [
+"Hőmérő",
+"Higrométer",
+"Barométer",
+"Mérleg"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hőmérő"
+},
+{
+"id": "q-9c5d2bd4009966026006",
+"category": "altalanos",
+"text": "Mi a neve annak az eszköznek, amellyel a tömeget mérik?",
+"choices": [
+"Hőmérő",
+"Barométer",
+"Órajel",
+"Mérleg"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mérleg"
+},
+{
+"id": "q-8548b404cc105c5e831f",
+"category": "altalanos",
+"text": "Mi a neve annak a tudománynak, amely a természetet és a növényeket tanulmányozza?",
+"choices": [
+"Biológia",
+"Csillagászat",
+"Kémia",
+"Fizika"
+],
+"correctIndex": 0,
+"keyedAnswer": "Biológia"
+},
+{
+"id": "q-cb6df33f79a42dcf661b",
+"category": "altalanos",
+"text": "Mi a neve annak a tudománynak, amely az égitesteket tanulmányozza?",
+"choices": [
+"Biológia",
+"Kémia",
+"Csillagászat",
+"Geológia"
+],
+"correctIndex": 2,
+"keyedAnswer": "Csillagászat"
+},
+{
+"id": "q-150089b40005fd00bef8",
+"category": "altalanos",
+"text": "Mi a neve annak a tudománynak, amely a kőzeteket tanulmányozza?",
+"choices": [
+"Ökológia",
+"Csillagászat",
+"Genetika",
+"Geológia"
+],
+"correctIndex": 3,
+"keyedAnswer": "Geológia"
+},
+{
+"id": "q-97615064e96a412f7255",
+"category": "altalanos",
+"text": "Mi a neve annak a tudománynak, amely az élőlények öröklődésével foglalkozik?",
+"choices": [
+"Genetika",
+"Ökológia",
+"Geológia",
+"Meteorológia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Genetika"
+},
+{
+"id": "q-b9a5f56047df89444ad8",
+"category": "altalanos",
+"text": "Mi a neve annak a tudománynak, amely az időjárással foglalkozik?",
+"choices": [
+"Csillagászat",
+"Geológia",
+"Biológia",
+"Meteorológia"
+],
+"correctIndex": 3,
+"keyedAnswer": "Meteorológia"
+},
+{
+"id": "q-cb00468b2e61eb680725",
+"category": "altalanos",
+"text": "Mi a neve annak a tudománynak, amely a Föld rétegeit és kőzeteit vizsgálja?",
+"choices": [
+"Meteorológia",
+"Geológia",
+"Biológia",
+"Csillagászat"
+],
+"correctIndex": 1,
+"keyedAnswer": "Geológia"
+},
+{
+"id": "q-b5ea656c11948b537cd5",
+"category": "altalanos",
+"text": "Melyik tudós nevéhez fűződik a gravitáció elmélete?",
+"choices": [
+"Nikola Tesla",
+"Isaac Newton",
+"Albert Einstein",
+"Galileo Galilei"
+],
+"correctIndex": 1,
+"keyedAnswer": "Isaac Newton"
+},
+{
+"id": "q-3edd2d8da5301a063429",
+"category": "altalanos",
+"text": "Melyik tudós mutatta ki, hogy a Föld kering a Nap körül?",
+"choices": [
+"Nicolaus Copernicus",
+"Tycho Brahe",
+"Ptolemaiosz",
+"Arisztotelész"
+],
+"correctIndex": 0,
+"keyedAnswer": "Nicolaus Copernicus"
+},
+{
+"id": "q-f4978dc68514609e4066",
+"category": "altalanos",
+"text": "Melyik tudós nevéhez fűződik az evolúcióelmélet?",
+"choices": [
+"Gregor Mendel",
+"Jean-Baptiste Lamarck",
+"Louis Pasteur",
+"Charles Darwin"
+],
+"correctIndex": 3,
+"keyedAnswer": "Charles Darwin"
+},
+{
+"id": "q-d0dc10b82a921a19d8b5",
+"category": "altalanos",
+"text": "Melyik tudós nevéhez fűződik az öröklődés törvényei?",
+"choices": [
+"Gregor Mendel",
+"Robert Koch",
+"Louis Pasteur",
+"Charles Darwin"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gregor Mendel"
+},
+{
+"id": "q-6695dfb55345ee15e806",
+"category": "altalanos",
+"text": "Melyik tudós nevéhez fűződik a rádió feltalálása?",
+"choices": [
+"Thomas Edison",
+"Alexander Graham Bell",
+"Guglielmo Marconi",
+"Nikola Tesla"
+],
+"correctIndex": 2,
+"keyedAnswer": "Guglielmo Marconi"
+},
+{
+"id": "q-24f343ea15d8cfde852f",
+"category": "altalanos",
+"text": "Melyik feltaláló nevéhez fűződik a telefon?",
+"choices": [
+"Samuel Morse",
+"Nikola Tesla",
+"Alexander Graham Bell",
+"Thomas Edison"
+],
+"correctIndex": 2,
+"keyedAnswer": "Alexander Graham Bell"
+},
+{
+"id": "q-cf700b1fa7e5b70a10ed",
+"category": "altalanos",
+"text": "Melyik feltaláló nevéhez fűződik a távíró Morse-kódja?",
+"choices": [
+"Samuel Morse",
+"Alexander Graham Bell",
+"Thomas Edison",
+"Guglielmo Marconi"
+],
+"correctIndex": 0,
+"keyedAnswer": "Samuel Morse"
+},
+{
+"id": "q-120dd2144fb424ac80c5",
+"category": "altalanos",
+"text": "Melyik feltaláló nevéhez fűződik a gőzgép kifejlesztése?",
+"choices": [
+"Richard Trevithick",
+"James Watt",
+"George Stephenson",
+"Thomas Newcomen"
+],
+"correctIndex": 1,
+"keyedAnswer": "James Watt"
+},
+{
+"id": "q-efd861a9e38713fb68a0",
+"category": "altalanos",
+"text": "Ki találta fel a nyomtatógépet Európában?",
+"choices": [
+"Martin Luther",
+"Johannes Gutenberg",
+"Leonardo da Vinci",
+"Galileo Galilei"
+],
+"correctIndex": 1,
+"keyedAnswer": "Johannes Gutenberg"
+},
+{
+"id": "q-d9709f03e5ae9d367d77",
+"category": "altalanos",
+"text": "Melyik feltaláló nevéhez fűződik a világháló kialakítása?",
+"choices": [
+"Bill Gates",
+"Tim Berners-Lee",
+"Steve Jobs",
+"Linus Torvalds"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tim Berners-Lee"
+},
+{
+"id": "q-b009a0d558926aac616f",
+"category": "altalanos",
+"text": "Melyik feltaláló nevéhez fűződik a Linux operációs rendszer?",
+"choices": [
+"Bill Gates",
+"Steve Wozniak",
+"Linus Torvalds",
+"Richard Stallman"
+],
+"correctIndex": 2,
+"keyedAnswer": "Linus Torvalds"
+},
+{
+"id": "q-17492fe7b6746353ee73",
+"category": "altalanos",
+"text": "Melyik cég készíti a Windows operációs rendszert?",
+"choices": [
+"Oracle",
+"Apple",
+"Microsoft",
+"Google"
+],
+"correctIndex": 2,
+"keyedAnswer": "Microsoft"
+},
+{
+"id": "q-e088fc56362af96260aa",
+"category": "altalanos",
+"text": "Melyik cég készíti a macOS operációs rendszert?",
+"choices": [
+"Apple",
+"Microsoft",
+"Samsung",
+"Google"
+],
+"correctIndex": 0,
+"keyedAnswer": "Apple"
+},
+{
+"id": "q-fd0e2bf938c32c3c2523",
+"category": "altalanos",
+"text": "Melyik cég készíti az Android operációs rendszert?",
+"choices": [
+"Google",
+"Huawei",
+"Apple",
+"Microsoft"
+],
+"correctIndex": 0,
+"keyedAnswer": "Google"
+},
+{
+"id": "q-bf77ce05912c46f60f3c",
+"category": "altalanos",
+"text": "Melyik cég készíti a Windows és az Office szoftvereket?",
+"choices": [
+"Adobe",
+"Microsoft",
+"Oracle",
+"IBM"
+],
+"correctIndex": 1,
+"keyedAnswer": "Microsoft"
+},
+{
+"id": "q-28f835b55ed2311fa779",
+"category": "altalanos",
+"text": "Melyik cég készíti a Photoshop programot?",
+"choices": [
+"Apple",
+"Adobe",
+"Autodesk",
+"Corel"
+],
+"correctIndex": 1,
+"keyedAnswer": "Adobe"
+},
+{
+"id": "q-67f11b0357fc2b27ff24",
+"category": "altalanos",
+"text": "Melyik szerkesztőprogram használható a Word fájlok írására?",
+"choices": [
+"PowerPoint",
+"Microsoft Word",
+"Excel",
+"Outlook"
+],
+"correctIndex": 1,
+"keyedAnswer": "Microsoft Word"
+},
+{
+"id": "q-cee1581a12814bf7e672",
+"category": "altalanos",
+"text": "Melyik program használható a táblázatok készítésére?",
+"choices": [
+"Microsoft Excel",
+"PowerPoint",
+"Word",
+"Outlook"
+],
+"correctIndex": 0,
+"keyedAnswer": "Microsoft Excel"
+},
+{
+"id": "q-b513266af1af6aac5ce1",
+"category": "altalanos",
+"text": "Melyik a legismertebb böngésző, amelyet a Google készít?",
+"choices": [
+"Firefox",
+"Chrome",
+"Safari",
+"Edge"
+],
+"correctIndex": 1,
+"keyedAnswer": "Chrome"
+},
+{
+"id": "q-2a09a684fb6c8eec921f",
+"category": "altalanos",
+"text": "Melyik keresőmotor a legnépszerűbb a világon?",
+"choices": [
+"Google",
+"DuckDuckGo",
+"Bing",
+"Yahoo"
+],
+"correctIndex": 0,
+"keyedAnswer": "Google"
+},
+{
+"id": "q-ba239085489d25abb8fb",
+"category": "altalanos",
+"text": "Mit jelent az USB rövidítés?",
+"choices": [
+"Ultra Standard Bus",
+"Universal Serial Bus",
+"Universal Storage Board",
+"Unified System Bridge"
+],
+"correctIndex": 1,
+"keyedAnswer": "Universal Serial Bus"
+},
+{
+"id": "q-c245017b9c2ae01e4fdd",
+"category": "altalanos",
+"text": "Mit jelent a PDF rövidítés?",
+"choices": [
+"Printable Data Format",
+"Personal Data File",
+"Program Document Form",
+"Portable Document Format"
+],
+"correctIndex": 3,
+"keyedAnswer": "Portable Document Format"
+},
+{
+"id": "q-6be4afdaa445de15f6ad",
+"category": "altalanos",
+"text": "Mit jelent az LCD rövidítés?",
+"choices": [
+"Folyadékkristályos kijelző",
+"Fényerő-kijelző",
+"Logikai kijelző",
+"Lézeres kijelző"
+],
+"correctIndex": 0,
+"keyedAnswer": "Folyadékkristályos kijelző"
+},
+{
+"id": "q-b0e5231076ed9195a0cc",
+"category": "altalanos",
+"text": "Mit jelent a GPS rövidítés?",
+"choices": [
+"Geo Position Sensor",
+"Global Program Services",
+"General Power Supply",
+"Global Positioning System"
+],
+"correctIndex": 3,
+"keyedAnswer": "Global Positioning System"
+},
+{
+"id": "q-ed3b1891fe761fe90039",
+"category": "altalanos",
+"text": "Hány húrja van egy hagyományos gitárnak?",
+"choices": [
+"Hat",
+"Nyolc",
+"Öt",
+"Négy"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hat"
+},
+{
+"id": "q-15234e24473d1b2eb01a",
+"category": "altalanos",
+"text": "Hány billentyűje van egy hagyományos zongorának?",
+"choices": [
+"61",
+"88",
+"100",
+"72"
+],
+"correctIndex": 1,
+"keyedAnswer": "88"
+},
+{
+"id": "q-cd02492ab5ea3c764664",
+"category": "altalanos",
+"text": "Hány húrja van egy hagyományos hegedűnek?",
+"choices": [
+"Hat",
+"Négy",
+"Öt",
+"Három"
+],
+"correctIndex": 1,
+"keyedAnswer": "Négy"
+},
+{
+"id": "q-65afa73fed5928c85cec",
+"category": "altalanos",
+"text": "Melyik hangszeren játszik a dobos?",
+"choices": [
+"Dob",
+"Gitár",
+"Zongora",
+"Hegedű"
+],
+"correctIndex": 0,
+"keyedAnswer": "Dob"
+},
+{
+"id": "q-ebdc0820a161e4e77604",
+"category": "altalanos",
+"text": "Melyik hangszer a vonós hangszerek közül a legnagyobb?",
+"choices": [
+"Nagybőgő",
+"Brácsa",
+"Csellő",
+"Hegedű"
+],
+"correctIndex": 0,
+"keyedAnswer": "Nagybőgő"
+},
+{
+"id": "q-b9a56b9382369cd11c5c",
+"category": "altalanos",
+"text": "Melyik hangszer a fúvós hangszerek közül a fuvola?",
+"choices": [
+"Trombita",
+"Tuba",
+"Kürt",
+"Fuvola"
+],
+"correctIndex": 3,
+"keyedAnswer": "Fuvola"
+},
+{
+"id": "q-1eba9cf9b81355639781",
+"category": "altalanos",
+"text": "Melyik hangszer a fafúvósok közé tartozik?",
+"choices": [
+"Kürt",
+"Trombita",
+"Harsona",
+"Klarinét"
+],
+"correctIndex": 3,
+"keyedAnswer": "Klarinét"
+},
+{
+"id": "q-f61882a079745552b4ac",
+"category": "altalanos",
+"text": "Melyik hangszer a rézfúvósok közé tartozik?",
+"choices": [
+"Fuvola",
+"Trombita",
+"Oboa",
+"Fagott"
+],
+"correctIndex": 1,
+"keyedAnswer": "Trombita"
+},
+{
+"id": "q-362be19f0603b2e44055",
+"category": "altalanos",
+"text": "Ki találta fel a zajtalan gyufát?",
+"choices": [
+"Jedlik Ányos",
+"Puskás Tivadar",
+"Bíró László",
+"Irinyi János"
+],
+"correctIndex": 3,
+"keyedAnswer": "Irinyi János"
+},
+{
+"id": "q-5cb93f0dbf1efb5dceaf",
+"category": "altalanos",
+"text": "Ki kapott Nobel-díjat a holográfia feltalálásáért?",
+"choices": [
+"Békésy György",
+"Hevesy György",
+"Gábor Dénes",
+"Szent-Györgyi Albert"
+],
+"correctIndex": 2,
+"keyedAnswer": "Gábor Dénes"
+},
+{
+"id": "q-45169d66c4e6d7211c80",
+"category": "altalanos",
+"text": "Kik találták fel a porlasztót (karburátort)?",
+"choices": [
+"Puskás Tivadar és Neumann János",
+"Bánki Donát és Csonka János",
+"Bláthy Ottó és Déri Miksa",
+"Jedlik Ányos és Irinyi János"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bánki Donát és Csonka János"
+},
+{
+"id": "q-264e94b33b5cc431557a",
+"category": "altalanos",
+"text": "Melyik három magyar mérnök nevéhez fűződik a transzformátor?",
+"choices": [
+"Bláthy, Déri, Zipernowsky",
+"Bánki, Csonka, Kandó",
+"Jedlik, Irinyi, Bíró",
+"Neumann, Teller, Szilárd"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bláthy, Déri, Zipernowsky"
+},
+{
+"id": "q-80bca99f9d766a913587",
+"category": "altalanos",
+"text": "Ki találta fel a telefonhírmondót?",
+"choices": [
+"Puskás Tivadar",
+"Bláthy Ottó",
+"Jedlik Ányos",
+"Kandó Kálmán"
+],
+"correctIndex": 0,
+"keyedAnswer": "Puskás Tivadar"
+}
+]

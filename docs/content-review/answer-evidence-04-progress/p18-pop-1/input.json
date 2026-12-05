@@ -1,0 +1,1614 @@
+[
+{
+"id": "q-12a02953c2df7a3bb655",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Poker Face”",
+"choices": [
+"Britney Spears",
+"Cher",
+"Lady Gaga",
+"Beyoncé"
+],
+"correctIndex": 2,
+"keyedAnswer": "Lady Gaga"
+},
+{
+"id": "q-1d4b391da0ddebe1baa2",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Lady Gaga”",
+"choices": [
+"Set Fire to the Rain",
+"Poker Face",
+"New Rules",
+"Whenever, Wherever"
+],
+"correctIndex": 1,
+"keyedAnswer": "Poker Face"
+},
+{
+"id": "q-cdd2d274ff9de8b2a1c1",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Vogue”",
+"choices": [
+"Adele",
+"Whitney Houston",
+"Madonna",
+"Lady Gaga"
+],
+"correctIndex": 2,
+"keyedAnswer": "Madonna"
+},
+{
+"id": "q-9849dacbe68d95cc047a",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Madonna”",
+"choices": [
+"Because You Loved Me",
+"Please Please Please",
+"Vogue",
+"Diamonds"
+],
+"correctIndex": 2,
+"keyedAnswer": "Vogue"
+},
+{
+"id": "q-9c263c0bffd3931ba5f9",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Oops!... I Did It Again”",
+"choices": [
+"Adele",
+"Britney Spears",
+"Billie Eilish",
+"Miley Cyrus"
+],
+"correctIndex": 1,
+"keyedAnswer": "Britney Spears"
+},
+{
+"id": "q-0f048b857479228aef86",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Britney Spears”",
+"choices": [
+"Oops!... I Did It Again",
+"New Rules",
+"Just Give Me a Reason",
+"The Best"
+],
+"correctIndex": 0,
+"keyedAnswer": "Oops!... I Did It Again"
+},
+{
+"id": "q-ae1a718a25b857b70093",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Halo”",
+"choices": [
+"Rihanna",
+"Beyoncé",
+"Ariana Grande",
+"Jennifer Lopez"
+],
+"correctIndex": 1,
+"keyedAnswer": "Beyoncé"
+},
+{
+"id": "q-83245ab7548adf688fa1",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Beyoncé”",
+"choices": [
+"On the Floor",
+"Just Give Me a Reason",
+"Halo",
+"good 4 u"
+],
+"correctIndex": 2,
+"keyedAnswer": "Halo"
+},
+{
+"id": "q-eb74fb3916b9555c00cd",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Diamonds”",
+"choices": [
+"Rihanna",
+"Sabrina Carpenter",
+"Britney Spears",
+"Lana Del Rey"
+],
+"correctIndex": 0,
+"keyedAnswer": "Rihanna"
+},
+{
+"id": "q-6162d4c61120188dbe3f",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Rihanna”",
+"choices": [
+"Oops!... I Did It Again",
+"Diamonds",
+"Party in the U.S.A.",
+"Whenever, Wherever"
+],
+"correctIndex": 1,
+"keyedAnswer": "Diamonds"
+},
+{
+"id": "q-9651399da239520952fd",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Set Fire to the Rain”",
+"choices": [
+"Beyoncé",
+"Adele",
+"Lorde",
+"Ariana Grande"
+],
+"correctIndex": 1,
+"keyedAnswer": "Adele"
+},
+{
+"id": "q-ccba6665c41f4d467b6a",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Adele”",
+"choices": [
+"Set Fire to the Rain",
+"Poker Face",
+"The Best",
+"Blank Space"
+],
+"correctIndex": 0,
+"keyedAnswer": "Set Fire to the Rain"
+},
+{
+"id": "q-c5ddbb06ed15881f09c3",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Blank Space”",
+"choices": [
+"Katy Perry",
+"Taylor Swift",
+"Whitney Houston",
+"Olivia Rodrigo"
+],
+"correctIndex": 1,
+"keyedAnswer": "Taylor Swift"
+},
+{
+"id": "q-df3151cd952a667def7f",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Taylor Swift”",
+"choices": [
+"Oops!... I Did It Again",
+"Whenever, Wherever",
+"Blank Space",
+"Roar"
+],
+"correctIndex": 2,
+"keyedAnswer": "Blank Space"
+},
+{
+"id": "q-1550e4370b9a547d8364",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Roar”",
+"choices": [
+"Billie Eilish",
+"Cher",
+"Miley Cyrus",
+"Katy Perry"
+],
+"correctIndex": 3,
+"keyedAnswer": "Katy Perry"
+},
+{
+"id": "q-8eb87d2e0764d9a6a52b",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Katy Perry”",
+"choices": [
+"Ocean Eyes",
+"7 rings",
+"Roar",
+"Just Give Me a Reason"
+],
+"correctIndex": 2,
+"keyedAnswer": "Roar"
+},
+{
+"id": "q-afcd8a0e8082a6df387e",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Party in the U.S.A.”",
+"choices": [
+"Whitney Houston",
+"Miley Cyrus",
+"Selena Gomez",
+"Billie Eilish"
+],
+"correctIndex": 1,
+"keyedAnswer": "Miley Cyrus"
+},
+{
+"id": "q-c44b89da9e8173899b62",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Miley Cyrus”",
+"choices": [
+"Party in the U.S.A.",
+"Roar",
+"New Rules",
+"On the Floor"
+],
+"correctIndex": 0,
+"keyedAnswer": "Party in the U.S.A."
+},
+{
+"id": "q-ad71f58691fd81bfe2f0",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „New Rules”",
+"choices": [
+"Lady Gaga",
+"Rihanna",
+"Dua Lipa",
+"Adele"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dua Lipa"
+},
+{
+"id": "q-225e72e60169efbcf563",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Dua Lipa”",
+"choices": [
+"Ocean Eyes",
+"New Rules",
+"Please Please Please",
+"good 4 u"
+],
+"correctIndex": 1,
+"keyedAnswer": "New Rules"
+},
+{
+"id": "q-f7bdf00ce131576f954c",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „7 rings”",
+"choices": [
+"Céline Dion",
+"Rihanna",
+"Olivia Rodrigo",
+"Ariana Grande"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ariana Grande"
+},
+{
+"id": "q-fc86505c2338c46ebf49",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Ariana Grande”",
+"choices": [
+"Halo",
+"7 rings",
+"Party in the U.S.A.",
+"On the Floor"
+],
+"correctIndex": 1,
+"keyedAnswer": "7 rings"
+},
+{
+"id": "q-c5eb8769dc3b129245c3",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Ocean Eyes”",
+"choices": [
+"Taylor Swift",
+"Ariana Grande",
+"Sia",
+"Billie Eilish"
+],
+"correctIndex": 3,
+"keyedAnswer": "Billie Eilish"
+},
+{
+"id": "q-9bae16040feebe68da60",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Billie Eilish”",
+"choices": [
+"Set Fire to the Rain",
+"good 4 u",
+"Ocean Eyes",
+"Please Please Please"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ocean Eyes"
+},
+{
+"id": "q-e5a6bb0f4d7dfd6c3aa7",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Summertime Sadness”",
+"choices": [
+"Lana Del Rey",
+"Britney Spears",
+"Miley Cyrus",
+"Rihanna"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lana Del Rey"
+},
+{
+"id": "q-aa698b28df432f8fe0ac",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Lana Del Rey”",
+"choices": [
+"Summertime Sadness",
+"Halo",
+"Because You Loved Me",
+"Just Give Me a Reason"
+],
+"correctIndex": 0,
+"keyedAnswer": "Summertime Sadness"
+},
+{
+"id": "q-4b514e6d300fbecb69be",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Elastic Heart”",
+"choices": [
+"Sabrina Carpenter",
+"Sia",
+"Selena Gomez",
+"Beyoncé"
+],
+"correctIndex": 1,
+"keyedAnswer": "Sia"
+},
+{
+"id": "q-0d5d5b33e55557777dd2",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Sia”",
+"choices": [
+"Elastic Heart",
+"Team",
+"Strong Enough",
+"Please Please Please"
+],
+"correctIndex": 0,
+"keyedAnswer": "Elastic Heart"
+},
+{
+"id": "q-5f725d099db65cec4cda",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Team”",
+"choices": [
+"Lorde",
+"Céline Dion",
+"Adele",
+"Lana Del Rey"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lorde"
+},
+{
+"id": "q-1ef29a1cf167def63b59",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Lorde”",
+"choices": [
+"Poker Face",
+"Ocean Eyes",
+"7 rings",
+"Team"
+],
+"correctIndex": 3,
+"keyedAnswer": "Team"
+},
+{
+"id": "q-eaffaa95849c67c9b6a3",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „good 4 u”",
+"choices": [
+"Olivia Rodrigo",
+"Britney Spears",
+"Jennifer Lopez",
+"Billie Eilish"
+],
+"correctIndex": 0,
+"keyedAnswer": "Olivia Rodrigo"
+},
+{
+"id": "q-091143758a3445e603f4",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Olivia Rodrigo”",
+"choices": [
+"Set Fire to the Rain",
+"good 4 u",
+"Vogue",
+"Summertime Sadness"
+],
+"correctIndex": 1,
+"keyedAnswer": "good 4 u"
+},
+{
+"id": "q-b8364eea60b9c7a327a3",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Please Please Please”",
+"choices": [
+"Selena Gomez",
+"Ariana Grande",
+"Sabrina Carpenter",
+"Céline Dion"
+],
+"correctIndex": 2,
+"keyedAnswer": "Sabrina Carpenter"
+},
+{
+"id": "q-bd9d61f1cca4764e513f",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Sabrina Carpenter”",
+"choices": [
+"Please Please Please",
+"Elastic Heart",
+"Vogue",
+"On the Floor"
+],
+"correctIndex": 0,
+"keyedAnswer": "Please Please Please"
+},
+{
+"id": "q-223b423afc317468f94a",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Lose You to Love Me”",
+"choices": [
+"Cher",
+"Sabrina Carpenter",
+"Selena Gomez",
+"Billie Eilish"
+],
+"correctIndex": 2,
+"keyedAnswer": "Selena Gomez"
+},
+{
+"id": "q-04403a6d4a3a9f960c02",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Selena Gomez”",
+"choices": [
+"Lose You to Love Me",
+"good 4 u",
+"I Wanna Dance with Somebody",
+"Strong Enough"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lose You to Love Me"
+},
+{
+"id": "q-290aaaf85108a96ceddc",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „On the Floor”",
+"choices": [
+"Whitney Houston",
+"P!nk",
+"Adele",
+"Jennifer Lopez"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jennifer Lopez"
+},
+{
+"id": "q-e69a5c4b7d47b85487ef",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Jennifer Lopez”",
+"choices": [
+"On the Floor",
+"good 4 u",
+"Blank Space",
+"Team"
+],
+"correctIndex": 0,
+"keyedAnswer": "On the Floor"
+},
+{
+"id": "q-4fc95b1c619ea54fbcbb",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Whenever, Wherever”",
+"choices": [
+"Lady Gaga",
+"Shakira",
+"Ariana Grande",
+"Selena Gomez"
+],
+"correctIndex": 1,
+"keyedAnswer": "Shakira"
+},
+{
+"id": "q-7a0e58a8e10c35bdc845",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Shakira”",
+"choices": [
+"Elastic Heart",
+"Whenever, Wherever",
+"7 rings",
+"Just Give Me a Reason"
+],
+"correctIndex": 1,
+"keyedAnswer": "Whenever, Wherever"
+},
+{
+"id": "q-7694e609970feb5a89ad",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Because You Loved Me”",
+"choices": [
+"P!nk",
+"Lady Gaga",
+"Céline Dion",
+"Britney Spears"
+],
+"correctIndex": 2,
+"keyedAnswer": "Céline Dion"
+},
+{
+"id": "q-a9dcb9ff7227ec084c2e",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Céline Dion”",
+"choices": [
+"Ocean Eyes",
+"Diamonds",
+"Because You Loved Me",
+"Strong Enough"
+],
+"correctIndex": 2,
+"keyedAnswer": "Because You Loved Me"
+},
+{
+"id": "q-1b266b67189ad1f403ea",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „I Wanna Dance with Somebody”",
+"choices": [
+"Lady Gaga",
+"Whitney Houston",
+"Olivia Rodrigo",
+"Rihanna"
+],
+"correctIndex": 1,
+"keyedAnswer": "Whitney Houston"
+},
+{
+"id": "q-bf46f93ce021cb8cdfb4",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Whitney Houston”",
+"choices": [
+"Set Fire to the Rain",
+"I Wanna Dance with Somebody",
+"Blank Space",
+"Party in the U.S.A."
+],
+"correctIndex": 1,
+"keyedAnswer": "I Wanna Dance with Somebody"
+},
+{
+"id": "q-7bb98e5b4f81079054d1",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „The Best”",
+"choices": [
+"Whitney Houston",
+"Katy Perry",
+"Taylor Swift",
+"Tina Turner"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tina Turner"
+},
+{
+"id": "q-800626ac6de41a309162",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Tina Turner”",
+"choices": [
+"Diamonds",
+"Just Give Me a Reason",
+"Team",
+"The Best"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Best"
+},
+{
+"id": "q-cde87b602e5a3a7bcfac",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Strong Enough”",
+"choices": [
+"Taylor Swift",
+"Cher",
+"Jennifer Lopez",
+"Céline Dion"
+],
+"correctIndex": 1,
+"keyedAnswer": "Cher"
+},
+{
+"id": "q-bfd60adf6587e568a38e",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „Cher”",
+"choices": [
+"I Wanna Dance with Somebody",
+"Strong Enough",
+"Poker Face",
+"Vogue"
+],
+"correctIndex": 1,
+"keyedAnswer": "Strong Enough"
+},
+{
+"id": "q-b32871d14c480d3df3e4",
+"category": "pop-0",
+"text": "Melyik előadóhoz kötődik ez a sláger? „Just Give Me a Reason”",
+"choices": [
+"Selena Gomez",
+"Sabrina Carpenter",
+"P!nk",
+"Adele"
+],
+"correctIndex": 2,
+"keyedAnswer": "P!nk"
+},
+{
+"id": "q-492e1d28d2127e1cb0d7",
+"category": "pop-0",
+"text": "Melyik slágerhez kötődik ez az előadó? „P!nk”",
+"choices": [
+"Just Give Me a Reason",
+"Please Please Please",
+"Whenever, Wherever",
+"Elastic Heart"
+],
+"correctIndex": 0,
+"keyedAnswer": "Just Give Me a Reason"
+},
+{
+"id": "q-e26d84dc0a4652bae2d9",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Radio Ga Ga”",
+"choices": [
+"Arctic Monkeys",
+"Queen",
+"Bee Gees",
+"Oasis"
+],
+"correctIndex": 1,
+"keyedAnswer": "Queen"
+},
+{
+"id": "q-fdcf6df538cacba7a8e6",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Queen”",
+"choices": [
+"Bye Bye Bye",
+"Radio Ga Ga",
+"I Gotta Feeling",
+"Fix You"
+],
+"correctIndex": 1,
+"keyedAnswer": "Radio Ga Ga"
+},
+{
+"id": "q-cb2c043b6ee90af4cc51",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Come Together”",
+"choices": [
+"Red Hot Chili Peppers",
+"Backstreet Boys",
+"The Beatles",
+"Maroon 5"
+],
+"correctIndex": 2,
+"keyedAnswer": "The Beatles"
+},
+{
+"id": "q-388ee7ae2b98a58ca78a",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „The Beatles”",
+"choices": [
+"Come Together",
+"Under the Bridge",
+"Radio Ga Ga",
+"Do I Wanna Know?"
+],
+"correctIndex": 0,
+"keyedAnswer": "Come Together"
+},
+{
+"id": "q-fedabc4bc4237ca2eadc",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Paint It Black”",
+"choices": [
+"Linkin Park",
+"Red Hot Chili Peppers",
+"Radiohead",
+"The Rolling Stones"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Rolling Stones"
+},
+{
+"id": "q-7f5503b31b80b1bbb938",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „The Rolling Stones”",
+"choices": [
+"Somebody Told Me",
+"Gimme! Gimme! Gimme!",
+"Paint It Black",
+"Do I Wanna Know?"
+],
+"correctIndex": 2,
+"keyedAnswer": "Paint It Black"
+},
+{
+"id": "q-45658040e3e2db50f99e",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Gimme! Gimme! Gimme!”",
+"choices": [
+"ABBA",
+"Linkin Park",
+"U2",
+"Coldplay"
+],
+"correctIndex": 0,
+"keyedAnswer": "ABBA"
+},
+{
+"id": "q-dc79260354091e42632e",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „ABBA”",
+"choices": [
+"With or Without You",
+"Song 2",
+"Gimme! Gimme! Gimme!",
+"Boulevard of Broken Dreams"
+],
+"correctIndex": 2,
+"keyedAnswer": "Gimme! Gimme! Gimme!"
+},
+{
+"id": "q-701609520776eb424d72",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Night Fever”",
+"choices": [
+"Linkin Park",
+"Metallica",
+"Bee Gees",
+"Radiohead"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bee Gees"
+},
+{
+"id": "q-5ba6e5bc61bd27036cb9",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Bee Gees”",
+"choices": [
+"Counting Stars",
+"Radio Ga Ga",
+"Feel Good Inc.",
+"Night Fever"
+],
+"correctIndex": 3,
+"keyedAnswer": "Night Fever"
+},
+{
+"id": "q-f5fb415a6b4cf352dbf7",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Come as You Are”",
+"choices": [
+"Nirvana",
+"Queen",
+"Bee Gees",
+"Green Day"
+],
+"correctIndex": 0,
+"keyedAnswer": "Nirvana"
+},
+{
+"id": "q-0f4296123d831fe43f14",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Nirvana”",
+"choices": [
+"Night Fever",
+"Come as You Are",
+"Do I Wanna Know?",
+"Fix You"
+],
+"correctIndex": 1,
+"keyedAnswer": "Come as You Are"
+},
+{
+"id": "q-1fb5642439d11c919b63",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Champagne Supernova”",
+"choices": [
+"Linkin Park",
+"The Beatles",
+"Oasis",
+"Bee Gees"
+],
+"correctIndex": 2,
+"keyedAnswer": "Oasis"
+},
+{
+"id": "q-ba4b5c4c007a64c5748c",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Oasis”",
+"choices": [
+"Counting Stars",
+"Champagne Supernova",
+"Night Fever",
+"Karma Police"
+],
+"correctIndex": 1,
+"keyedAnswer": "Champagne Supernova"
+},
+{
+"id": "q-b0d7d361433a94b31a28",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Song 2”",
+"choices": [
+"Blur",
+"Nirvana",
+"Bee Gees",
+"Imagine Dragons"
+],
+"correctIndex": 0,
+"keyedAnswer": "Blur"
+},
+{
+"id": "q-dc17debe7f823f46cadc",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Blur”",
+"choices": [
+"Song 2",
+"Do I Wanna Know?",
+"Champagne Supernova",
+"Believer"
+],
+"correctIndex": 0,
+"keyedAnswer": "Song 2"
+},
+{
+"id": "q-2fe1c4bb637def1604e6",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Fix You”",
+"choices": [
+"Maroon 5",
+"Coldplay",
+"U2",
+"Linkin Park"
+],
+"correctIndex": 1,
+"keyedAnswer": "Coldplay"
+},
+{
+"id": "q-5367ca292431b3e32c4d",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Coldplay”",
+"choices": [
+"Fix You",
+"Song 2",
+"Feel Good Inc.",
+"Boulevard of Broken Dreams"
+],
+"correctIndex": 0,
+"keyedAnswer": "Fix You"
+},
+{
+"id": "q-31a56fa88085a1cb5a5f",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Karma Police”",
+"choices": [
+"Black Eyed Peas",
+"Spice Girls",
+"Bee Gees",
+"Radiohead"
+],
+"correctIndex": 3,
+"keyedAnswer": "Radiohead"
+},
+{
+"id": "q-5cc1efd486b6b2181032",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Radiohead”",
+"choices": [
+"With or Without You",
+"Master of Puppets",
+"Karma Police",
+"Under the Bridge"
+],
+"correctIndex": 2,
+"keyedAnswer": "Karma Police"
+},
+{
+"id": "q-771fa2603465259c6f14",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „With or Without You”",
+"choices": [
+"Spice Girls",
+"Red Hot Chili Peppers",
+"U2",
+"The Rolling Stones"
+],
+"correctIndex": 2,
+"keyedAnswer": "U2"
+},
+{
+"id": "q-6aa459318b58c8551bc5",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „U2”",
+"choices": [
+"Karma Police",
+"Radio Ga Ga",
+"Paint It Black",
+"With or Without You"
+],
+"correctIndex": 3,
+"keyedAnswer": "With or Without You"
+},
+{
+"id": "q-73687147dd67853404b8",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Boulevard of Broken Dreams”",
+"choices": [
+"Spice Girls",
+"Oasis",
+"Green Day",
+"Black Eyed Peas"
+],
+"correctIndex": 2,
+"keyedAnswer": "Green Day"
+},
+{
+"id": "q-41c0df03802c11fdbd58",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Green Day”",
+"choices": [
+"Master of Puppets",
+"Boulevard of Broken Dreams",
+"With or Without You",
+"Champagne Supernova"
+],
+"correctIndex": 1,
+"keyedAnswer": "Boulevard of Broken Dreams"
+},
+{
+"id": "q-79915bf2c4e276f35444",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Numb”",
+"choices": [
+"Metallica",
+"Linkin Park",
+"Black Eyed Peas",
+"NSYNC"
+],
+"correctIndex": 1,
+"keyedAnswer": "Linkin Park"
+},
+{
+"id": "q-45cff47ce3cb95a656be",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Linkin Park”",
+"choices": [
+"With or Without You",
+"Numb",
+"Come Together",
+"Bye Bye Bye"
+],
+"correctIndex": 1,
+"keyedAnswer": "Numb"
+},
+{
+"id": "q-8de1fa74dc9ea82d5899",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Master of Puppets”",
+"choices": [
+"U2",
+"Metallica",
+"Green Day",
+"The Rolling Stones"
+],
+"correctIndex": 1,
+"keyedAnswer": "Metallica"
+},
+{
+"id": "q-06fdffdcb90307fd126b",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Metallica”",
+"choices": [
+"Master of Puppets",
+"I Gotta Feeling",
+"Song 2",
+"Gimme! Gimme! Gimme!"
+],
+"correctIndex": 0,
+"keyedAnswer": "Master of Puppets"
+},
+{
+"id": "q-9182cf646867ab19c14e",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Under the Bridge”",
+"choices": [
+"The Killers",
+"Oasis",
+"Radiohead",
+"Red Hot Chili Peppers"
+],
+"correctIndex": 3,
+"keyedAnswer": "Red Hot Chili Peppers"
+},
+{
+"id": "q-6f87525770c236159dc8",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Red Hot Chili Peppers”",
+"choices": [
+"Under the Bridge",
+"With or Without You",
+"Song 2",
+"Champagne Supernova"
+],
+"correctIndex": 0,
+"keyedAnswer": "Under the Bridge"
+},
+{
+"id": "q-e51216eee96f6ea8ebfa",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Believer”",
+"choices": [
+"Imagine Dragons",
+"The Killers",
+"Queen",
+"Coldplay"
+],
+"correctIndex": 0,
+"keyedAnswer": "Imagine Dragons"
+},
+{
+"id": "q-20b3ad7fe3aacc5d253f",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Imagine Dragons”",
+"choices": [
+"Gimme! Gimme! Gimme!",
+"Champagne Supernova",
+"I Want It That Way",
+"Believer"
+],
+"correctIndex": 3,
+"keyedAnswer": "Believer"
+},
+{
+"id": "q-6d366d94d2c999fb28ff",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Moves Like Jagger”",
+"choices": [
+"U2",
+"OneRepublic",
+"Backstreet Boys",
+"Maroon 5"
+],
+"correctIndex": 3,
+"keyedAnswer": "Maroon 5"
+},
+{
+"id": "q-5c649ff0d4c47e60d982",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Maroon 5”",
+"choices": [
+"Somebody Told Me",
+"Moves Like Jagger",
+"Night Fever",
+"Master of Puppets"
+],
+"correctIndex": 1,
+"keyedAnswer": "Moves Like Jagger"
+},
+{
+"id": "q-664ecc53b667bc5b00c5",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Counting Stars”",
+"choices": [
+"OneRepublic",
+"Red Hot Chili Peppers",
+"Coldplay",
+"Metallica"
+],
+"correctIndex": 0,
+"keyedAnswer": "OneRepublic"
+},
+{
+"id": "q-3fcb60a5a67708fd3ed0",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „OneRepublic”",
+"choices": [
+"Paint It Black",
+"Come Together",
+"Karma Police",
+"Counting Stars"
+],
+"correctIndex": 3,
+"keyedAnswer": "Counting Stars"
+},
+{
+"id": "q-49827d1d03985be3e3db",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Somebody Told Me”",
+"choices": [
+"Red Hot Chili Peppers",
+"The Killers",
+"NSYNC",
+"Oasis"
+],
+"correctIndex": 1,
+"keyedAnswer": "The Killers"
+},
+{
+"id": "q-13ee3850eafe35201efa",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „The Killers”",
+"choices": [
+"Somebody Told Me",
+"Under the Bridge",
+"Moves Like Jagger",
+"Come Together"
+],
+"correctIndex": 0,
+"keyedAnswer": "Somebody Told Me"
+},
+{
+"id": "q-2a436af67d8afc634b3a",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Do I Wanna Know?”",
+"choices": [
+"Queen",
+"Green Day",
+"Imagine Dragons",
+"Arctic Monkeys"
+],
+"correctIndex": 3,
+"keyedAnswer": "Arctic Monkeys"
+},
+{
+"id": "q-cf1a114c4738aea85e20",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Arctic Monkeys”",
+"choices": [
+"Fix You",
+"Do I Wanna Know?",
+"Paint It Black",
+"Boulevard of Broken Dreams"
+],
+"correctIndex": 1,
+"keyedAnswer": "Do I Wanna Know?"
+},
+{
+"id": "q-396cbd995eb0fc4f671e",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „I Want It That Way”",
+"choices": [
+"The Killers",
+"Backstreet Boys",
+"Linkin Park",
+"Bee Gees"
+],
+"correctIndex": 1,
+"keyedAnswer": "Backstreet Boys"
+},
+{
+"id": "q-30e501a76caae26ed8c3",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Backstreet Boys”",
+"choices": [
+"Moves Like Jagger",
+"I Want It That Way",
+"With or Without You",
+"Somebody Told Me"
+],
+"correctIndex": 1,
+"keyedAnswer": "I Want It That Way"
+},
+{
+"id": "q-b26091d237dd41a4051b",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Bye Bye Bye”",
+"choices": [
+"Backstreet Boys",
+"NSYNC",
+"Gorillaz",
+"Spice Girls"
+],
+"correctIndex": 1,
+"keyedAnswer": "NSYNC"
+},
+{
+"id": "q-8348a34de8bb6f1e4db7",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „NSYNC”",
+"choices": [
+"Bye Bye Bye",
+"Master of Puppets",
+"Do I Wanna Know?",
+"Numb"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bye Bye Bye"
+},
+{
+"id": "q-7fa6ea50b32fd7293163",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Spice Up Your Life”",
+"choices": [
+"Spice Girls",
+"NSYNC",
+"Metallica",
+"ABBA"
+],
+"correctIndex": 0,
+"keyedAnswer": "Spice Girls"
+},
+{
+"id": "q-84972ffe19cf95fe0ffd",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Spice Girls”",
+"choices": [
+"Spice Up Your Life",
+"I Gotta Feeling",
+"Paint It Black",
+"Numb"
+],
+"correctIndex": 0,
+"keyedAnswer": "Spice Up Your Life"
+},
+{
+"id": "q-9efa43db3980c55f6aab",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „I Gotta Feeling”",
+"choices": [
+"Black Eyed Peas",
+"Backstreet Boys",
+"Red Hot Chili Peppers",
+"OneRepublic"
+],
+"correctIndex": 0,
+"keyedAnswer": "Black Eyed Peas"
+},
+{
+"id": "q-4a719209b5e71c4f833e",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Black Eyed Peas”",
+"choices": [
+"Under the Bridge",
+"I Gotta Feeling",
+"Song 2",
+"Come Together"
+],
+"correctIndex": 1,
+"keyedAnswer": "I Gotta Feeling"
+},
+{
+"id": "q-1e2ae34ed0531d9df36e",
+"category": "pop-1",
+"text": "Melyik együttes slágere ez? „Feel Good Inc.”",
+"choices": [
+"Gorillaz",
+"Spice Girls",
+"Bee Gees",
+"Imagine Dragons"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gorillaz"
+},
+{
+"id": "q-8e3a10ba5ad50b9341ca",
+"category": "pop-1",
+"text": "Melyik sláger köthető ehhez az együtteshez? „Gorillaz”",
+"choices": [
+"Believer",
+"Champagne Supernova",
+"Feel Good Inc.",
+"I Want It That Way"
+],
+"correctIndex": 2,
+"keyedAnswer": "Feel Good Inc."
+},
+{
+"id": "q-f32b3c360df498a73be6",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Jack Sparrow”",
+"choices": [
+"Chris Hemsworth",
+"Chris Evans",
+"Johnny Depp",
+"Heath Ledger"
+],
+"correctIndex": 2,
+"keyedAnswer": "Johnny Depp"
+},
+{
+"id": "q-06d91b9df71729c555d1",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Johnny Depp”",
+"choices": [
+"Arthur Fleck",
+"Jack Sparrow",
+"Diana Prince",
+"Steve Rogers"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jack Sparrow"
+},
+{
+"id": "q-d497659c7dd281c3e843",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Tony Stark”",
+"choices": [
+"Elijah Wood",
+"Viggo Mortensen",
+"Gal Gadot",
+"Robert Downey Jr."
+],
+"correctIndex": 3,
+"keyedAnswer": "Robert Downey Jr."
+},
+{
+"id": "q-a9769d83cfd1493baf75",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Robert Downey Jr.”",
+"choices": [
+"Gandalf",
+"Neo",
+"Arthur Fleck",
+"Tony Stark"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tony Stark"
+},
+{
+"id": "q-1b9452e4cbdd13025e41",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Thor”",
+"choices": [
+"Chris Hemsworth",
+"Gal Gadot",
+"Daniel Radcliffe",
+"Christian Bale"
+],
+"correctIndex": 0,
+"keyedAnswer": "Chris Hemsworth"
+},
+{
+"id": "q-5e226785eb05ede34d8e",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Chris Hemsworth”",
+"choices": [
+"Tony Stark",
+"Diana Prince",
+"Thor",
+"Hermione Granger"
+],
+"correctIndex": 2,
+"keyedAnswer": "Thor"
+},
+{
+"id": "q-aaaa73a1f6314e338166",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Steve Rogers”",
+"choices": [
+"Harrison Ford",
+"Chris Evans",
+"Orlando Bloom",
+"Keanu Reeves"
+],
+"correctIndex": 1,
+"keyedAnswer": "Chris Evans"
+},
+{
+"id": "q-5217fd066a436b64d0b0",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Chris Evans”",
+"choices": [
+"T-800",
+"Steve Rogers",
+"Peter Parker",
+"Arthur Fleck"
+],
+"correctIndex": 1,
+"keyedAnswer": "Steve Rogers"
+},
+{
+"id": "q-0f12d2407b38873d7c52",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Peter Parker”",
+"choices": [
+"Orlando Bloom",
+"Tom Holland",
+"Ian McKellen",
+"Hugh Jackman"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tom Holland"
+},
+{
+"id": "q-e1449702c9e17f31c641",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Tom Holland”",
+"choices": [
+"Diana Prince",
+"Indiana Jones",
+"Harley Quinn",
+"Peter Parker"
+],
+"correctIndex": 3,
+"keyedAnswer": "Peter Parker"
+},
+{
+"id": "q-3edff3640465cf3a2023",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Logan (Rozsomák)”",
+"choices": [
+"Viggo Mortensen",
+"Elijah Wood",
+"Hugh Jackman",
+"Arnold Schwarzenegger"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hugh Jackman"
+},
+{
+"id": "q-27e3ba755e99a1a34088",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Hugh Jackman”",
+"choices": [
+"Jack Sparrow",
+"Diana Prince",
+"Tony Stark",
+"Logan (Rozsomák)"
+],
+"correctIndex": 3,
+"keyedAnswer": "Logan (Rozsomák)"
+},
+{
+"id": "q-0ce1498dd51e09a65a16",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Wade Wilson (Deadpool)”",
+"choices": [
+"Joaquin Phoenix",
+"Ryan Reynolds",
+"Chris Hemsworth",
+"Orlando Bloom"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ryan Reynolds"
+},
+{
+"id": "q-bf8e14d6ee12799628f0",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Ryan Reynolds”",
+"choices": [
+"T-800",
+"Wade Wilson (Deadpool)",
+"Arthur Fleck",
+"Ethan Hunt"
+],
+"correctIndex": 1,
+"keyedAnswer": "Wade Wilson (Deadpool)"
+},
+{
+"id": "q-deefc6294affd3286ce7",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Diana Prince”",
+"choices": [
+"Daniel Radcliffe",
+"Gal Gadot",
+"Keanu Reeves",
+"Ian McKellen"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gal Gadot"
+},
+{
+"id": "q-e7e24dd2776f2b40b6bf",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Gal Gadot”",
+"choices": [
+"Aragorn",
+"Diana Prince",
+"Bruce Wayne (Nolan-trilógia)",
+"Jason Bourne"
+],
+"correctIndex": 1,
+"keyedAnswer": "Diana Prince"
+},
+{
+"id": "q-5cddf7f292bbe693e32b",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Harley Quinn”",
+"choices": [
+"Tom Holland",
+"Joaquin Phoenix",
+"Rupert Grint",
+"Margot Robbie"
+],
+"correctIndex": 3,
+"keyedAnswer": "Margot Robbie"
+},
+{
+"id": "q-18094a2b848c8171f338",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Margot Robbie”",
+"choices": [
+"Hermione Granger",
+"Harley Quinn",
+"Rocky Balboa",
+"Ron Weasley"
+],
+"correctIndex": 1,
+"keyedAnswer": "Harley Quinn"
+},
+{
+"id": "q-3e51be10ea47d568ad67",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Arthur Fleck”",
+"choices": [
+"Johnny Depp",
+"Ryan Reynolds",
+"Robert Downey Jr.",
+"Joaquin Phoenix"
+],
+"correctIndex": 3,
+"keyedAnswer": "Joaquin Phoenix"
+},
+{
+"id": "q-2aa0d73de70c8d7f651b",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Joaquin Phoenix”",
+"choices": [
+"Arthur Fleck",
+"Peter Parker",
+"Harry Potter",
+"Thor"
+],
+"correctIndex": 0,
+"keyedAnswer": "Arthur Fleck"
+},
+{
+"id": "q-6330347e794cbf95780f",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Joker (A sötét lovag)”",
+"choices": [
+"Orlando Bloom",
+"Sylvester Stallone",
+"Heath Ledger",
+"Johnny Depp"
+],
+"correctIndex": 2,
+"keyedAnswer": "Heath Ledger"
+},
+{
+"id": "q-94e4fd7ca20e7bcb948f",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Heath Ledger”",
+"choices": [
+"Joker (A sötét lovag)",
+"Tony Stark",
+"Peter Parker",
+"Steve Rogers"
+],
+"correctIndex": 0,
+"keyedAnswer": "Joker (A sötét lovag)"
+},
+{
+"id": "q-43193ae4a7b04243921a",
+"category": "pop-2",
+"text": "Ki alakította ezt a karaktert a mozivásznon? „Bruce Wayne (Nolan-trilógia)”",
+"choices": [
+"Ian McKellen",
+"Christian Bale",
+"Sylvester Stallone",
+"Tom Holland"
+],
+"correctIndex": 1,
+"keyedAnswer": "Christian Bale"
+},
+{
+"id": "q-452dc51e727570be709b",
+"category": "pop-2",
+"text": "Melyik karakterhez kötődik ez a színész? „Christian Bale”",
+"choices": [
+"Hermione Granger",
+"Bruce Wayne (Nolan-trilógia)",
+"Joker (A sötét lovag)",
+"Gandalf"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bruce Wayne (Nolan-trilógia)"
+}
+]

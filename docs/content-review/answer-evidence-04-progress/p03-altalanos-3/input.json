@@ -1,0 +1,1328 @@
+[
+{
+"id": "q-dad80e92c6b5dd9355b1",
+"category": "altalanos",
+"text": "Melyik évszak követi a nyarat az északi féltekén?",
+"choices": [
+"Tél",
+"Tavasz",
+"Nyár",
+"Ősz"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ősz"
+},
+{
+"id": "q-c01f054c18d5fffd92bd",
+"category": "altalanos",
+"text": "Mi a neve annak a jelenségnek, amikor a fény megtörik a víz felszínén?",
+"choices": [
+"Visszaverődés",
+"Fénytörés",
+"Elhajlás",
+"Szóródás"
+],
+"correctIndex": 1,
+"keyedAnswer": "Fénytörés"
+},
+{
+"id": "q-8e74dc13f1f7af09a85f",
+"category": "altalanos",
+"text": "Melyik szervünk felelős a mozgás irányításáért?",
+"choices": [
+"Agy",
+"Máj",
+"Szív",
+"Vese"
+],
+"correctIndex": 0,
+"keyedAnswer": "Agy"
+},
+{
+"id": "q-70d6b4ab406ee57a1180",
+"category": "altalanos",
+"text": "Melyik betegséget okozza a HIV vírus?",
+"choices": [
+"AIDS",
+"Influenza",
+"Tuberkulózis",
+"Kanyaró"
+],
+"correctIndex": 0,
+"keyedAnswer": "AIDS"
+},
+{
+"id": "q-30a1f36efd095c920144",
+"category": "altalanos",
+"text": "Mi a neve a sejtek energiatermelő szervecskéjének?",
+"choices": [
+"Riboszóma",
+"Mitokondrium",
+"Lizoszóma",
+"Sejtmag"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mitokondrium"
+},
+{
+"id": "q-3db97a68a8bafa38b21b",
+"category": "altalanos",
+"text": "Melyik ásványi anyag fontos a csontok építéséhez?",
+"choices": [
+"Vas",
+"Jód",
+"Cink",
+"Kalcium"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kalcium"
+},
+{
+"id": "q-35eae02fb3579217950e",
+"category": "altalanos",
+"text": "Melyik vitamin hiánya okozza a skorbutot?",
+"choices": [
+"A-vitamin",
+"C-vitamin",
+"B1-vitamin",
+"D-vitamin"
+],
+"correctIndex": 1,
+"keyedAnswer": "C-vitamin"
+},
+{
+"id": "q-131164a224e7acc61774",
+"category": "altalanos",
+"text": "Mit mér a higrométer?",
+"choices": [
+"Szélsebességet",
+"Hőmérsékletet",
+"Páratartalmat",
+"Nyomást"
+],
+"correctIndex": 2,
+"keyedAnswer": "Páratartalmat"
+},
+{
+"id": "q-d2c3ca3bff4040a5ff93",
+"category": "altalanos",
+"text": "Mit mér a barométer?",
+"choices": [
+"Páratartalmat",
+"Hőmérsékletet",
+"Fényerőt",
+"Légnyomást"
+],
+"correctIndex": 3,
+"keyedAnswer": "Légnyomást"
+},
+{
+"id": "q-81a545d32a635afce566",
+"category": "altalanos",
+"text": "Melyik tudós fogalmazta meg a gravitáció törvényét?",
+"choices": [
+"Isaac Newton",
+"Johannes Kepler",
+"Galileo Galilei",
+"Nicolaus Copernicus"
+],
+"correctIndex": 0,
+"keyedAnswer": "Isaac Newton"
+},
+{
+"id": "q-b62ab3dd352c906fed01",
+"category": "altalanos",
+"text": "Melyik tudós nevéhez fűződik a heliocentrikus világkép újrafogalmazása a 16. században?",
+"choices": [
+"Ptolemaiosz",
+"Tycho Brahe",
+"Nicolaus Copernicus",
+"Arisztotelész"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nicolaus Copernicus"
+},
+{
+"id": "q-77bef0e7c12dd25ee5ea",
+"category": "altalanos",
+"text": "Melyik híres színész alakította Jack Dawsont a Titanic című filmben?",
+"choices": [
+"Leonardo DiCaprio",
+"Brad Pitt",
+"Johnny Depp",
+"Tom Hanks"
+],
+"correctIndex": 0,
+"keyedAnswer": "Leonardo DiCaprio"
+},
+{
+"id": "q-bcb4ee35dcf670454dea",
+"category": "altalanos",
+"text": "Melyik évben ért véget a Szovjetunió?",
+"choices": [
+"1989",
+"1985",
+"1991",
+"1993"
+],
+"correctIndex": 2,
+"keyedAnswer": "1991"
+},
+{
+"id": "q-3103f5c03d5afd33e3c0",
+"category": "altalanos",
+"text": "Mi a neve annak a nagy mesterséges szigetnek, amelyet Dubaiban építettek?",
+"choices": [
+"Pálmaolaj",
+"Palm Jumeirah",
+"Gyöngyszem",
+"Oázis"
+],
+"correctIndex": 1,
+"keyedAnswer": "Palm Jumeirah"
+},
+{
+"id": "q-bece29e876b7a2c7abdb",
+"category": "altalanos",
+"text": "Melyik nagy városon halad át a Szajna?",
+"choices": [
+"London",
+"Berlin",
+"Párizs",
+"Madrid"
+],
+"correctIndex": 2,
+"keyedAnswer": "Párizs"
+},
+{
+"id": "q-e508ac1a8aebcd304a7f",
+"category": "altalanos",
+"text": "Melyik városon halad át a Temze?",
+"choices": [
+"Róma",
+"London",
+"Dublin",
+"Párizs"
+],
+"correctIndex": 1,
+"keyedAnswer": "London"
+},
+{
+"id": "q-7a2110b422d36300adaa",
+"category": "altalanos",
+"text": "Melyik városon halad át a Tiber?",
+"choices": [
+"Milánó",
+"Nápoly",
+"Firenze",
+"Róma"
+],
+"correctIndex": 3,
+"keyedAnswer": "Róma"
+},
+{
+"id": "q-5a0f32af8014295b31d3",
+"category": "altalanos",
+"text": "Melyik hegység választja el Európát Ázsiától?",
+"choices": [
+"Ural-hegység",
+"Alpok",
+"Kárpátok",
+"Pireneusok"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ural-hegység"
+},
+{
+"id": "q-4abc5bc5e7d7d6cdc61c",
+"category": "altalanos",
+"text": "Melyik szervezet székhelye New York?",
+"choices": [
+"Európai Unió",
+"NATO",
+"ENSZ",
+"Vöröskereszt"
+],
+"correctIndex": 2,
+"keyedAnswer": "ENSZ"
+},
+{
+"id": "q-532a2ed3b3caa2c28597",
+"category": "altalanos",
+"text": "Melyik a legnagyobb afrikai ország területét tekintve?",
+"choices": [
+"Algéria",
+"Kongó",
+"Szudán",
+"Libia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Algéria"
+},
+{
+"id": "q-6830b904048771106a98",
+"category": "altalanos",
+"text": "Melyik a Föld legnagyobb szigete?",
+"choices": [
+"Grönland",
+"Új-Guinea",
+"Madagaszkár",
+"Borneó"
+],
+"correctIndex": 0,
+"keyedAnswer": "Grönland"
+},
+{
+"id": "q-a04edf7b310c64f7ec65",
+"category": "altalanos",
+"text": "Ki írta a Nyomorultakat?",
+"choices": [
+"Alexandre Dumas",
+"Émile Zola",
+"Victor Hugo",
+"Honoré de Balzac"
+],
+"correctIndex": 2,
+"keyedAnswer": "Victor Hugo"
+},
+{
+"id": "q-46636cd576295d6c111e",
+"category": "altalanos",
+"text": "Ki írta A három testőr című regényt?",
+"choices": [
+"Alexandre Dumas",
+"Victor Hugo",
+"Jules Verne",
+"Stendhal"
+],
+"correctIndex": 0,
+"keyedAnswer": "Alexandre Dumas"
+},
+{
+"id": "q-337941549458f3e21a69",
+"category": "altalanos",
+"text": "Ki írta A Gyűrűk Urát?",
+"choices": [
+"C. S. Lewis",
+"Terry Pratchett",
+"J. R. R. Tolkien",
+"George R. R. Martin"
+],
+"correctIndex": 2,
+"keyedAnswer": "J. R. R. Tolkien"
+},
+{
+"id": "q-f4fd149cc5664b66d86c",
+"category": "altalanos",
+"text": "Ki írta az 1984 című regényt?",
+"choices": [
+"Franz Kafka",
+"George Orwell",
+"Ray Bradbury",
+"Aldous Huxley"
+],
+"correctIndex": 1,
+"keyedAnswer": "George Orwell"
+},
+{
+"id": "q-b136aa579b4c6a4e343b",
+"category": "altalanos",
+"text": "Ki írta a Bolond Istók című regényt?",
+"choices": [
+"Jókai Mór",
+"Arany János",
+"Gárdonyi Géza",
+"Mikszáth Kálmán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Arany János"
+},
+{
+"id": "q-d794fe5424d5140fc1c4",
+"category": "altalanos",
+"text": "Ki írta A kőszívű ember fiai című regényt?",
+"choices": [
+"Jókai Mór",
+"Gárdonyi Géza",
+"Móricz Zsigmond",
+"Mikszáth Kálmán"
+],
+"correctIndex": 0,
+"keyedAnswer": "Jókai Mór"
+},
+{
+"id": "q-76ad777c345bf2479eb7",
+"category": "altalanos",
+"text": "Ki írta az Abigél című regényt?",
+"choices": [
+"Karinthy Frigyes",
+"Móricz Zsigmond",
+"Szabó Magda",
+"Németh László"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szabó Magda"
+},
+{
+"id": "q-436a6d038f4b17361c59",
+"category": "altalanos",
+"text": "Ki írta A Mester és Margaritát?",
+"choices": [
+"Vlagyimir Nabokov",
+"Anton Csehov",
+"Mihail Bulgakov",
+"Alekszandr Szolzsenyicin"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mihail Bulgakov"
+},
+{
+"id": "q-7e8a6db25a1ae5948b91",
+"category": "altalanos",
+"text": "Ki írta a Lolitát?",
+"choices": [
+"Vladimir Nabokov",
+"Jevgenyij Zamjatyin",
+"Mihail Bulgakov",
+"Ivan Bunyin"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vladimir Nabokov"
+},
+{
+"id": "q-4fa3238007569b7fb1e4",
+"category": "altalanos",
+"text": "Ki írta a Kisherceg című mesét?",
+"choices": [
+"Hans Christian Andersen",
+"Antoine de Saint-Exupéry",
+"Charles Perrault",
+"Jules Verne"
+],
+"correctIndex": 1,
+"keyedAnswer": "Antoine de Saint-Exupéry"
+},
+{
+"id": "q-e72930aa38740553af6f",
+"category": "altalanos",
+"text": "Ki írta A Hobbitot?",
+"choices": [
+"J. R. R. Tolkien",
+"Ursula K. Le Guin",
+"Douglas Adams",
+"C. S. Lewis"
+],
+"correctIndex": 0,
+"keyedAnswer": "J. R. R. Tolkien"
+},
+{
+"id": "q-7f5b9dedb7ab408693a1",
+"category": "altalanos",
+"text": "Ki írta a Csodaországban Alice-t?",
+"choices": [
+"Lewis Carroll",
+"Beatrix Potter",
+"Roald Dahl",
+"J. M. Barrie"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lewis Carroll"
+},
+{
+"id": "q-a6c337d5f98c7cb95a65",
+"category": "altalanos",
+"text": "Ki írta a Pinokkió történetét?",
+"choices": [
+"Italo Calvino",
+"Umberto Eco",
+"Gianni Rodari",
+"Carlo Collodi"
+],
+"correctIndex": 3,
+"keyedAnswer": "Carlo Collodi"
+},
+{
+"id": "q-889da7349535aaf61c69",
+"category": "altalanos",
+"text": "Ki írta az Anyegin című verses regényt?",
+"choices": [
+"Alekszandr Puskin",
+"Ivan Turgenyev",
+"Mihail Lermontov",
+"Nyikolaj Gogol"
+],
+"correctIndex": 0,
+"keyedAnswer": "Alekszandr Puskin"
+},
+{
+"id": "q-c041d78b3bcd7eae67b1",
+"category": "altalanos",
+"text": "Melyik évben született Petőfi Sándor?",
+"choices": [
+"1835",
+"1848",
+"1811",
+"1823"
+],
+"correctIndex": 3,
+"keyedAnswer": "1823"
+},
+{
+"id": "q-5309e3c85b2a9b5f418f",
+"category": "altalanos",
+"text": "Melyik évben született Arany János?",
+"choices": [
+"1801",
+"1817",
+"1823",
+"1840"
+],
+"correctIndex": 1,
+"keyedAnswer": "1817"
+},
+{
+"id": "q-1a88f935f73cdb3ef3e4",
+"category": "altalanos",
+"text": "Melyik évben halt meg Petőfi Sándor?",
+"choices": [
+"1849",
+"1867",
+"1850",
+"1848"
+],
+"correctIndex": 0,
+"keyedAnswer": "1849"
+},
+{
+"id": "q-0e45265d87f401efefa0",
+"category": "altalanos",
+"text": "Ki írta az Az ember tragédiáját?",
+"choices": [
+"Madách Imre",
+"Vörösmarty Mihály",
+"Katona József",
+"Csokonai Vitéz Mihály"
+],
+"correctIndex": 0,
+"keyedAnswer": "Madách Imre"
+},
+{
+"id": "q-7025e8d33b6f42970e53",
+"category": "altalanos",
+"text": "Ki írta a Bánk bán című drámát?",
+"choices": [
+"Vörösmarty Mihály",
+"Madách Imre",
+"Petőfi Sándor",
+"Katona József"
+],
+"correctIndex": 3,
+"keyedAnswer": "Katona József"
+},
+{
+"id": "q-4a5d2a848b5a733e7320",
+"category": "altalanos",
+"text": "Ki írta a Szózatot?",
+"choices": [
+"Vörösmarty Mihály",
+"Arany János",
+"Kölcsey Ferenc",
+"Petőfi Sándor"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vörösmarty Mihály"
+},
+{
+"id": "q-58cff5ae2beb7ebfedb5",
+"category": "altalanos",
+"text": "Ki írta a Himnuszt?",
+"choices": [
+"Vörösmarty Mihály",
+"Petőfi Sándor",
+"Kölcsey Ferenc",
+"Arany János"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kölcsey Ferenc"
+},
+{
+"id": "q-1135c8444d28d7c7b6ed",
+"category": "altalanos",
+"text": "Ki írta a Nemzeti dalt?",
+"choices": [
+"Arany János",
+"Petőfi Sándor",
+"Vörösmarty Mihály",
+"Kölcsey Ferenc"
+],
+"correctIndex": 1,
+"keyedAnswer": "Petőfi Sándor"
+},
+{
+"id": "q-9d30494013e987b425f5",
+"category": "altalanos",
+"text": "Ki írta a Toldi-trilógiát?",
+"choices": [
+"Petőfi Sándor",
+"Arany János",
+"Csokonai Vitéz Mihály",
+"Kölcsey Ferenc"
+],
+"correctIndex": 1,
+"keyedAnswer": "Arany János"
+},
+{
+"id": "q-abd8c9a1792c7d1e8c33",
+"category": "altalanos",
+"text": "Ki írta a Vízkereszt című drámát?",
+"choices": [
+"Moliere",
+"Ibsen",
+"Shakespeare",
+"Goldoni"
+],
+"correctIndex": 2,
+"keyedAnswer": "Shakespeare"
+},
+{
+"id": "q-fb058eb65e4e434ff855",
+"category": "altalanos",
+"text": "Ki írta a Hamletet?",
+"choices": [
+"Ben Jonson",
+"John Milton",
+"Christopher Marlowe",
+"William Shakespeare"
+],
+"correctIndex": 3,
+"keyedAnswer": "William Shakespeare"
+},
+{
+"id": "q-089f5bf6e71eebc3aa70",
+"category": "altalanos",
+"text": "Ki írta a Macbethet?",
+"choices": [
+"William Shakespeare",
+"Oscar Wilde",
+"Samuel Beckett",
+"Christopher Marlowe"
+],
+"correctIndex": 0,
+"keyedAnswer": "William Shakespeare"
+},
+{
+"id": "q-6d5ffaa6652070a72bbe",
+"category": "altalanos",
+"text": "Ki írta a Lear királyt?",
+"choices": [
+"William Shakespeare",
+"Samuel Beckett",
+"Christopher Marlowe",
+"Oscar Wilde"
+],
+"correctIndex": 0,
+"keyedAnswer": "William Shakespeare"
+},
+{
+"id": "q-a2e198b392a10ed2a118",
+"category": "altalanos",
+"text": "Ki írta a Tom Sawyer kalandjait?",
+"choices": [
+"Herman Melville",
+"Jack London",
+"Mark Twain",
+"Ernest Hemingway"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mark Twain"
+},
+{
+"id": "q-d015bd16f3544c9a204c",
+"category": "altalanos",
+"text": "Ki írta az Öreg halászt és a tengert?",
+"choices": [
+"John Steinbeck",
+"Ernest Hemingway",
+"F. Scott Fitzgerald",
+"William Faulkner"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ernest Hemingway"
+},
+{
+"id": "q-7b9d0f604e2c5794ac3c",
+"category": "altalanos",
+"text": "Ki írta a Nagy Gatsby-t?",
+"choices": [
+"John Steinbeck",
+"Truman Capote",
+"F. Scott Fitzgerald",
+"Ernest Hemingway"
+],
+"correctIndex": 2,
+"keyedAnswer": "F. Scott Fitzgerald"
+},
+{
+"id": "q-9f42ad8923a194fc8b76",
+"category": "altalanos",
+"text": "Ki írta A holló című verset?",
+"choices": [
+"Edgar Allan Poe",
+"Emily Dickinson",
+"Walt Whitman",
+"Robert Frost"
+],
+"correctIndex": 0,
+"keyedAnswer": "Edgar Allan Poe"
+},
+{
+"id": "q-07f5047f3e0507bab19d",
+"category": "altalanos",
+"text": "Ki írta a Sherlock Holmes-történeteket?",
+"choices": [
+"G. K. Chesterton",
+"Edgar Wallace",
+"Agatha Christie",
+"Arthur Conan Doyle"
+],
+"correctIndex": 3,
+"keyedAnswer": "Arthur Conan Doyle"
+},
+{
+"id": "q-6bf6038bfb5b2c5d48ad",
+"category": "altalanos",
+"text": "Ki volt Hercule Poirot megalkotója?",
+"choices": [
+"Dorothy Sayers",
+"Arthur Conan Doyle",
+"Agatha Christie",
+"Ngaio Marsh"
+],
+"correctIndex": 2,
+"keyedAnswer": "Agatha Christie"
+},
+{
+"id": "q-4979b6231001c6adc281",
+"category": "altalanos",
+"text": "Ki alkotta meg James Bond karakterét?",
+"choices": [
+"Ian Fleming",
+"John le Carré",
+"Graham Greene",
+"Len Deighton"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ian Fleming"
+},
+{
+"id": "q-775f8b889e839871f118",
+"category": "altalanos",
+"text": "Ki festette a Csillagos éjszaka című képet?",
+"choices": [
+"Vincent van Gogh",
+"Paul Gauguin",
+"Claude Monet",
+"Edvard Munch"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vincent van Gogh"
+},
+{
+"id": "q-a2ac8cb1cd907f221717",
+"category": "altalanos",
+"text": "Ki festette a Sikoly című képet?",
+"choices": [
+"Egon Schiele",
+"Edvard Munch",
+"Gustav Klimt",
+"Vincent van Gogh"
+],
+"correctIndex": 1,
+"keyedAnswer": "Edvard Munch"
+},
+{
+"id": "q-e48ca80e2a015b862839",
+"category": "altalanos",
+"text": "Ki festette a Napraforgók című képet?",
+"choices": [
+"Paul Cézanne",
+"Claude Monet",
+"Vincent van Gogh",
+"Pierre-Auguste Renoir"
+],
+"correctIndex": 2,
+"keyedAnswer": "Vincent van Gogh"
+},
+{
+"id": "q-8fa47f45d7be6c22f9e4",
+"category": "altalanos",
+"text": "Ki festette a Szerelmesek című képet?",
+"choices": [
+"Max Ernst",
+"Pablo Picasso",
+"Salvador Dalí",
+"René Magritte"
+],
+"correctIndex": 3,
+"keyedAnswer": "René Magritte"
+},
+{
+"id": "q-a53b83fc2d3357fa065d",
+"category": "altalanos",
+"text": "Ki festette az Éjszakai őrjáratot?",
+"choices": [
+"Frans Hals",
+"Rembrandt",
+"Johannes Vermeer",
+"Peter Paul Rubens"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rembrandt"
+},
+{
+"id": "q-48a57340bb819a70e7a6",
+"category": "altalanos",
+"text": "Ki festette a Gyöngy fülbevalós lányt?",
+"choices": [
+"Rembrandt",
+"Frans Hals",
+"Johannes Vermeer",
+"Diego Velázquez"
+],
+"correctIndex": 2,
+"keyedAnswer": "Johannes Vermeer"
+},
+{
+"id": "q-2e5cfdf32f47f7732454",
+"category": "altalanos",
+"text": "Ki festette a Születés Vénuszát?",
+"choices": [
+"Tiziano",
+"Raffaello",
+"Sandro Botticelli",
+"Michelangelo"
+],
+"correctIndex": 2,
+"keyedAnswer": "Sandro Botticelli"
+},
+{
+"id": "q-03e54af3e6a8d5b742aa",
+"category": "altalanos",
+"text": "Ki festette a Sixtus-kápolna mennyezetét?",
+"choices": [
+"Donatello",
+"Leonardo da Vinci",
+"Raffaello",
+"Michelangelo"
+],
+"correctIndex": 3,
+"keyedAnswer": "Michelangelo"
+},
+{
+"id": "q-2aaa0ff1bf40790a35f8",
+"category": "altalanos",
+"text": "Ki faragta a Dávid-szobrot?",
+"choices": [
+"Donatello",
+"Rodin",
+"Bernini",
+"Michelangelo"
+],
+"correctIndex": 3,
+"keyedAnswer": "Michelangelo"
+},
+{
+"id": "q-07f54615b740ff090639",
+"category": "altalanos",
+"text": "Ki alkotta a Gondolkodót?",
+"choices": [
+"Antonio Canova",
+"Auguste Rodin",
+"Donatello",
+"Bernini"
+],
+"correctIndex": 1,
+"keyedAnswer": "Auguste Rodin"
+},
+{
+"id": "q-93d3b44f54bd8b03cdab",
+"category": "altalanos",
+"text": "Melyik híres szobrászról nevezték el a párizsi Rodin-múzeumot?",
+"choices": [
+"Donatello",
+"Antonio Canova",
+"Michelangelo",
+"Auguste Rodin"
+],
+"correctIndex": 3,
+"keyedAnswer": "Auguste Rodin"
+},
+{
+"id": "q-9311fed2a0ab2958cf61",
+"category": "altalanos",
+"text": "Ki volt a Star Wars-ban Lukeot játszó színész?",
+"choices": [
+"Mark Hamill",
+"Harrison Ford",
+"Adam Driver",
+"Carrie Fisher"
+],
+"correctIndex": 0,
+"keyedAnswer": "Mark Hamill"
+},
+{
+"id": "q-7b2ac330da2ebec97505",
+"category": "altalanos",
+"text": "Melyik évben indult az első Star Wars-film?",
+"choices": [
+"1971",
+"1983",
+"1980",
+"1977"
+],
+"correctIndex": 3,
+"keyedAnswer": "1977"
+},
+{
+"id": "q-2ffea18a8b5c1f3b3a9f",
+"category": "altalanos",
+"text": "Melyik évben jelent meg az első Harry Potter-kötet?",
+"choices": [
+"1997",
+"1990",
+"2003",
+"2001"
+],
+"correctIndex": 0,
+"keyedAnswer": "1997"
+},
+{
+"id": "q-6c6bf6e31d66a7062ac3",
+"category": "altalanos",
+"text": "Mi a neve a Harry Potter-sorozat főhősének barátjának, aki vörös hajú?",
+"choices": [
+"Neville Longbottom",
+"Seamus Finnigan",
+"Draco Malfoy",
+"Ron Weasley"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ron Weasley"
+},
+{
+"id": "q-71963f413f5aa8663007",
+"category": "altalanos",
+"text": "Melyik iskolában tanul Harry Potter?",
+"choices": [
+"Roxfort",
+"Ilvermorny",
+"Beauxbatons",
+"Durmstrang"
+],
+"correctIndex": 0,
+"keyedAnswer": "Roxfort"
+},
+{
+"id": "q-6974935209cf3c6a4fd5",
+"category": "altalanos",
+"text": "Melyik házba került Harry a Roxfortban?",
+"choices": [
+"Mardekár",
+"Griffendél",
+"Hollóhát",
+"Hugrabug"
+],
+"correctIndex": 1,
+"keyedAnswer": "Griffendél"
+},
+{
+"id": "q-1a66d6f82df45aa717d2",
+"category": "altalanos",
+"text": "Ki a Harry Potter-sorozat legfőbb ellensége?",
+"choices": [
+"Lucius Malfoy",
+"Dumbledore",
+"Voldemort",
+"Sirius Black"
+],
+"correctIndex": 2,
+"keyedAnswer": "Voldemort"
+},
+{
+"id": "q-712f35a9928c10a26230",
+"category": "altalanos",
+"text": "Melyik évben jelent meg A Gyűrűk Ura: A Gyűrű Szövetsége film?",
+"choices": [
+"2003",
+"1999",
+"2001",
+"2005"
+],
+"correctIndex": 2,
+"keyedAnswer": "2001"
+},
+{
+"id": "q-36ae4eba74fc3b68ec9c",
+"category": "altalanos",
+"text": "Melyik a Gyűrűk Ura trilógia főhőse, aki a gyűrűt viszi?",
+"choices": [
+"Gandalf",
+"Aragorn",
+"Legolas",
+"Frodó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Frodó"
+},
+{
+"id": "q-567573d06d7f617a617f",
+"category": "altalanos",
+"text": "Melyik évben született Karinthy Frigyes?",
+"choices": [
+"1910",
+"1875",
+"1900",
+"1887"
+],
+"correctIndex": 3,
+"keyedAnswer": "1887"
+},
+{
+"id": "q-d19dfbdb77e1f9a79c30",
+"category": "altalanos",
+"text": "Melyik évben született Móricz Zsigmond?",
+"choices": [
+"1885",
+"1879",
+"1890",
+"1870"
+],
+"correctIndex": 1,
+"keyedAnswer": "1879"
+},
+{
+"id": "q-cbb7769fcf7b232dc49d",
+"category": "altalanos",
+"text": "Melyik magyar költő írta az Eszmélet című verset?",
+"choices": [
+"Weöres Sándor",
+"Radnóti Miklós",
+"József Attila",
+"Ady Endre"
+],
+"correctIndex": 2,
+"keyedAnswer": "József Attila"
+},
+{
+"id": "q-7a121636cc8ccea65f66",
+"category": "altalanos",
+"text": "Ki írta Az ember tragédiája című drámakölteményt?",
+"choices": [
+"Tamási Áron",
+"Katona József",
+"Csiky Gergely",
+"Madách Imre"
+],
+"correctIndex": 3,
+"keyedAnswer": "Madách Imre"
+},
+{
+"id": "q-963eecdb0c7e3232411d",
+"category": "altalanos",
+"text": "Melyik évben született Ady Endre?",
+"choices": [
+"1865",
+"1877",
+"1900",
+"1890"
+],
+"correctIndex": 1,
+"keyedAnswer": "1877"
+},
+{
+"id": "q-c54f7006bb0240b6e82c",
+"category": "altalanos",
+"text": "Melyik évben született József Attila?",
+"choices": [
+"1905",
+"1915",
+"1920",
+"1895"
+],
+"correctIndex": 0,
+"keyedAnswer": "1905"
+},
+{
+"id": "q-d30388f0414708bbf7e8",
+"category": "altalanos",
+"text": "Melyik magyar írónak a Tüskevár a legismertebb műve?",
+"choices": [
+"Illyés Gyula",
+"Fekete István",
+"Tamási Áron",
+"Szabó Lőrinc"
+],
+"correctIndex": 1,
+"keyedAnswer": "Fekete István"
+},
+{
+"id": "q-3c823f7e06bda044fe29",
+"category": "altalanos",
+"text": "Melyik híres magyar ember írta a Pál utcai fiúkat?",
+"choices": [
+"Karinthy Frigyes",
+"Molnár Ferenc",
+"Móra Ferenc",
+"Kosztolányi Dezső"
+],
+"correctIndex": 1,
+"keyedAnswer": "Molnár Ferenc"
+},
+{
+"id": "q-cd0db1e528e54aeb3b29",
+"category": "altalanos",
+"text": "Melyik évben nyert Oscar-díjat a Mephisto?",
+"choices": [
+"1982",
+"1975",
+"1968",
+"1990"
+],
+"correctIndex": 0,
+"keyedAnswer": "1982"
+},
+{
+"id": "q-e28c40a0afcbc6c1849c",
+"category": "altalanos",
+"text": "Melyik országban forgatták a Spirited Away-t?",
+"choices": [
+"Japán",
+"Thaiföld",
+"Kína",
+"Dél-Korea"
+],
+"correctIndex": 0,
+"keyedAnswer": "Japán"
+},
+{
+"id": "q-3279e761dedc8a48b96c",
+"category": "altalanos",
+"text": "Melyik japán stúdió készítette a Spirited Away című filmet?",
+"choices": [
+"Studio Ghibli",
+"Madhouse",
+"Production I.G",
+"Toei Animation"
+],
+"correctIndex": 0,
+"keyedAnswer": "Studio Ghibli"
+},
+{
+"id": "q-e9694b4f963acdddb9dc",
+"category": "altalanos",
+"text": "Melyik színész alakította a Forrest Gumpot?",
+"choices": [
+"Jim Carrey",
+"Robin Williams",
+"Kevin Costner",
+"Tom Hanks"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tom Hanks"
+},
+{
+"id": "q-bf3fd34f6eb59fbd15ed",
+"category": "altalanos",
+"text": "Melyik évben nyert Oscar-díjat a Forrest Gump?",
+"choices": [
+"1995",
+"1994",
+"1998",
+"1996"
+],
+"correctIndex": 0,
+"keyedAnswer": "1995"
+},
+{
+"id": "q-c785991ecb154023bd10",
+"category": "altalanos",
+"text": "Melyik filmben hangzik el a mondat: „Életünk egy doboz csokoládé”?",
+"choices": [
+"Ragyogás",
+"Titanic",
+"Forrest Gump",
+"Casablanca"
+],
+"correctIndex": 2,
+"keyedAnswer": "Forrest Gump"
+},
+{
+"id": "q-b9312e2f2f391b4d3e88",
+"category": "altalanos",
+"text": "Melyik film rendezője Stanley Kubrick volt?",
+"choices": [
+"Psycho",
+"Szép Amerika",
+"Ragyogás",
+"A Hetedik Pecsét"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ragyogás"
+},
+{
+"id": "q-bc30e549d4ee9380ec18",
+"category": "altalanos",
+"text": "Melyik filmben szerepel a Hal nevű számítógép?",
+"choices": [
+"Terminator",
+"2001: Űrodüsszeia",
+"Blade Runner",
+"Star Wars"
+],
+"correctIndex": 1,
+"keyedAnswer": "2001: Űrodüsszeia"
+},
+{
+"id": "q-c6f61969b9bbbd94106c",
+"category": "altalanos",
+"text": "Melyik évben jelent meg a Pulp Fiction film?",
+"choices": [
+"1990",
+"2001",
+"1994",
+"1998"
+],
+"correctIndex": 2,
+"keyedAnswer": "1994"
+},
+{
+"id": "q-b37ea57e9996fbd2e6eb",
+"category": "altalanos",
+"text": "Ki rendezte a Pulp Fictiont?",
+"choices": [
+"Martin Scorsese",
+"Quentin Tarantino",
+"Francis Ford Coppola",
+"Steven Spielberg"
+],
+"correctIndex": 1,
+"keyedAnswer": "Quentin Tarantino"
+},
+{
+"id": "q-ca409edd586c3191dbf4",
+"category": "altalanos",
+"text": "Ki rendezte a Csillagok háborúját?",
+"choices": [
+"Steven Spielberg",
+"Ridley Scott",
+"James Cameron",
+"George Lucas"
+],
+"correctIndex": 3,
+"keyedAnswer": "George Lucas"
+},
+{
+"id": "q-7d58f96e966c664daec0",
+"category": "altalanos",
+"text": "Ki rendezte a Cápát?",
+"choices": [
+"Robert Zemeckis",
+"Steven Spielberg",
+"George Lucas",
+"Ron Howard"
+],
+"correctIndex": 1,
+"keyedAnswer": "Steven Spielberg"
+},
+{
+"id": "q-917004a29d27f68de40c",
+"category": "altalanos",
+"text": "Ki rendezte a Jurassic Parkot?",
+"choices": [
+"James Cameron",
+"Steven Spielberg",
+"Ridley Scott",
+"Peter Jackson"
+],
+"correctIndex": 1,
+"keyedAnswer": "Steven Spielberg"
+},
+{
+"id": "q-3bbdd734c03116ed485d",
+"category": "altalanos",
+"text": "Ki rendezte a Titanicot?",
+"choices": [
+"Peter Jackson",
+"Ridley Scott",
+"Steven Spielberg",
+"James Cameron"
+],
+"correctIndex": 3,
+"keyedAnswer": "James Cameron"
+},
+{
+"id": "q-3669bc683b9aaec0732e",
+"category": "altalanos",
+"text": "Ki rendezte a Vissza a jövőbe-filmeket?",
+"choices": [
+"Robert Zemeckis",
+"Tim Burton",
+"Ron Howard",
+"Steven Spielberg"
+],
+"correctIndex": 0,
+"keyedAnswer": "Robert Zemeckis"
+},
+{
+"id": "q-36a1355bb1eeeb1f099b",
+"category": "altalanos",
+"text": "Melyik néma filmkomikus volt a Csavargó figurájának megalkotója?",
+"choices": [
+"Laurel és Hardy",
+"Buster Keaton",
+"Charlie Chaplin",
+"Harold Lloyd"
+],
+"correctIndex": 2,
+"keyedAnswer": "Charlie Chaplin"
+},
+{
+"id": "q-d48f7ea5b38d95674b39",
+"category": "altalanos",
+"text": "Melyik évben jelent meg az első teljes hosszúságú animációs film, a Hófehérke?",
+"choices": [
+"1937",
+"1941",
+"1929",
+"1950"
+],
+"correctIndex": 0,
+"keyedAnswer": "1937"
+},
+{
+"id": "q-d766d178db695cf9059b",
+"category": "altalanos",
+"text": "Melyik a Disney első teljes hosszúságú animációs filmje?",
+"choices": [
+"Fantázia",
+"Dumbó",
+"Pinokkió",
+"Hófehérke és a hét törpe"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hófehérke és a hét törpe"
+},
+{
+"id": "q-28cb2784c507d299709c",
+"category": "altalanos",
+"text": "Melyik Disney-film főszereplője Simba?",
+"choices": [
+"Tarzan",
+"A szépség és a szörnyeteg",
+"Az oroszlánkirály",
+"Aladdin"
+],
+"correctIndex": 2,
+"keyedAnswer": "Az oroszlánkirály"
+}
+]
