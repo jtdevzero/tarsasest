@@ -1,0 +1,1328 @@
+[
+{
+"id": "q-07a8e3348280e9a6d1b4",
+"category": "altalanos",
+"text": "Melyik világhírű regény hőse Robinson Crusoe?",
+"choices": [
+"Jonathan Swift műve",
+"Jules Verne műve",
+"Daniel Defoe regénye",
+"Mark Twain műve"
+],
+"correctIndex": 2,
+"keyedAnswer": "Daniel Defoe regénye"
+},
+{
+"id": "q-b75a07cceef02ff1246e",
+"category": "altalanos",
+"text": "Ki írta a Don Quijotét?",
+"choices": [
+"Federico García Lorca",
+"Lope de Vega",
+"Miguel de Cervantes",
+"Pablo Neruda"
+],
+"correctIndex": 2,
+"keyedAnswer": "Miguel de Cervantes"
+},
+{
+"id": "q-364f6e6ba450266188d1",
+"category": "altalanos",
+"text": "Ki írta az Odüsszeiát?",
+"choices": [
+"Ovidius",
+"Hésziodosz",
+"Homérosz",
+"Vergilius"
+],
+"correctIndex": 2,
+"keyedAnswer": "Homérosz"
+},
+{
+"id": "q-2643a8d14a3736597efc",
+"category": "altalanos",
+"text": "Ki írta az Iliász című eposzt?",
+"choices": [
+"Vergilius",
+"Homérosz",
+"Dante",
+"Milton"
+],
+"correctIndex": 1,
+"keyedAnswer": "Homérosz"
+},
+{
+"id": "q-8d21cf77aa2d872023c6",
+"category": "altalanos",
+"text": "Melyik évben tartották az első modern olimpiai játékokat?",
+"choices": [
+"1924",
+"1912",
+"1896",
+"1900"
+],
+"correctIndex": 2,
+"keyedAnswer": "1896"
+},
+{
+"id": "q-2d6bd3bd8e08e28f8def",
+"category": "altalanos",
+"text": "Melyik városban született Mozart?",
+"choices": [
+"Salzburg",
+"Prága",
+"Bécs",
+"München"
+],
+"correctIndex": 0,
+"keyedAnswer": "Salzburg"
+},
+{
+"id": "q-96b69d033e9b80e0e3d6",
+"category": "altalanos",
+"text": "Melyik évben nyerte meg a Deep Blue sakkszámítógép Garri Kaszparov elleni mérkőzést?",
+"choices": [
+"1990",
+"2001",
+"1985",
+"1997"
+],
+"correctIndex": 3,
+"keyedAnswer": "1997"
+},
+{
+"id": "q-08475ffde03568fb447b",
+"category": "altalanos",
+"text": "Mi a neve a római számok rendszerében az ötvenes számnak?",
+"choices": [
+"L",
+"C",
+"D",
+"M"
+],
+"correctIndex": 0,
+"keyedAnswer": "L"
+},
+{
+"id": "q-79537ca9ff625d02f950",
+"category": "altalanos",
+"text": "Melyik betű jelöli a római számrendszerben az ezres számot?",
+"choices": [
+"C",
+"D",
+"X",
+"M"
+],
+"correctIndex": 3,
+"keyedAnswer": "M"
+},
+{
+"id": "q-629006fe3e68d02fb7db",
+"category": "altalanos",
+"text": "Melyik a legnagyobb közös osztó 12 és 18 esetében?",
+"choices": [
+"2",
+"3",
+"9",
+"6"
+],
+"correctIndex": 3,
+"keyedAnswer": "6"
+},
+{
+"id": "q-d6fceea78729db22a1d7",
+"category": "altalanos",
+"text": "Melyik évben született Albert Einstein?",
+"choices": [
+"1889",
+"1899",
+"1869",
+"1879"
+],
+"correctIndex": 3,
+"keyedAnswer": "1879"
+},
+{
+"id": "q-4dbb33cb9bafaa3b7104",
+"category": "altalanos",
+"text": "Melyik híres fizikai törvény szól arról, hogy erő egyenlő tömeg és gyorsulás szorzatával?",
+"choices": [
+"Hooke törvénye",
+"Newton második törvénye",
+"Newton első törvénye",
+"Ohm törvénye"
+],
+"correctIndex": 1,
+"keyedAnswer": "Newton második törvénye"
+},
+{
+"id": "q-46414b660cd5cd9e7b42",
+"category": "altalanos",
+"text": "Ki fogalmazta meg az általános relativitáselméletet?",
+"choices": [
+"Albert Einstein",
+"Niels Bohr",
+"Werner Heisenberg",
+"Max Planck"
+],
+"correctIndex": 0,
+"keyedAnswer": "Albert Einstein"
+},
+{
+"id": "q-b16effaeef29dd4059ed",
+"category": "altalanos",
+"text": "Melyik a víz forráspontja tengerszinten Celsius-fokban?",
+"choices": [
+"100",
+"90",
+"110",
+"80"
+],
+"correctIndex": 0,
+"keyedAnswer": "100"
+},
+{
+"id": "q-6c3765d1f1777788375d",
+"category": "altalanos",
+"text": "Melyik a víz fagyáspontja Celsius-fokban?",
+"choices": [
+"0",
+"10",
+"4",
+"-10"
+],
+"correctIndex": 0,
+"keyedAnswer": "0"
+},
+{
+"id": "q-bfa65597edb4589caa37",
+"category": "altalanos",
+"text": "Melyik magyar orvos vezette be a kézmosást a gyermekágyi láz megelőzésére?",
+"choices": [
+"Bugát Pál",
+"Semmelweis Ignác",
+"Hőgyes Endre",
+"Korányi Frigyes"
+],
+"correctIndex": 1,
+"keyedAnswer": "Semmelweis Ignác"
+},
+{
+"id": "q-35989cce6b9273c3c6aa",
+"category": "altalanos",
+"text": "Melyik magyar származású tudós kapott Nobel-díjat a C-vitamin felfedezéséért?",
+"choices": [
+"Hevesy György",
+"Szent-Györgyi Albert",
+"Krebs Hans",
+"Bay Zoltán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szent-Györgyi Albert"
+},
+{
+"id": "q-dc9dbc5f30d293d7c269",
+"category": "altalanos",
+"text": "Ki találta fel a Rubik-kockát?",
+"choices": [
+"Kármán Tódor",
+"Rubik Ernő",
+"Bolyai János",
+"Teller Ede"
+],
+"correctIndex": 1,
+"keyedAnswer": "Rubik Ernő"
+},
+{
+"id": "q-708b73d4c0d4034a3c21",
+"category": "altalanos",
+"text": "Melyik magyar ételnek fő fűszere a pirospaprika?",
+"choices": [
+"Gulyásleves",
+"Halászlé",
+"Tokány",
+"Pörkölt"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gulyásleves"
+},
+{
+"id": "q-3328b003542584dc1ff2",
+"category": "altalanos",
+"text": "Melyik a hagyományos magyar édesség, amelyet kakaóval vagy mákkal készítenek?",
+"choices": [
+"Beigli",
+"Rétes",
+"Kürtőskalács",
+"Lángos"
+],
+"correctIndex": 0,
+"keyedAnswer": "Beigli"
+},
+{
+"id": "q-208ea55cc76f401ba635",
+"category": "altalanos",
+"text": "Melyik ország nemzeti étele a sushi?",
+"choices": [
+"Japán",
+"Thaiföld",
+"Korea",
+"Kína"
+],
+"correctIndex": 0,
+"keyedAnswer": "Japán"
+},
+{
+"id": "q-aa7692940eb6b11b8ae2",
+"category": "altalanos",
+"text": "Melyik ország nemzeti étele a paella?",
+"choices": [
+"Portugália",
+"Spanyolország",
+"Görögország",
+"Olaszország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Spanyolország"
+},
+{
+"id": "q-4c77adbaeb41461adc53",
+"category": "altalanos",
+"text": "Melyik ország nemzeti étele a pizza?",
+"choices": [
+"Olaszország",
+"Görögország",
+"Franciaország",
+"Spanyolország"
+],
+"correctIndex": 0,
+"keyedAnswer": "Olaszország"
+},
+{
+"id": "q-7c02488e81cda8a70d16",
+"category": "altalanos",
+"text": "Melyik gyümölcs a világ legnépszerűbb tropikus gyümölcse?",
+"choices": [
+"Papaja",
+"Mangó",
+"Guava",
+"Banán"
+],
+"correctIndex": 3,
+"keyedAnswer": "Banán"
+},
+{
+"id": "q-9ca4989a6cd9c29dc353",
+"category": "altalanos",
+"text": "Melyik ital alapanyaga a kakaóbab?",
+"choices": [
+"Kávé",
+"Tea",
+"Bor",
+"Csokoládé"
+],
+"correctIndex": 3,
+"keyedAnswer": "Csokoládé"
+},
+{
+"id": "q-5e4303f830054cb711cf",
+"category": "altalanos",
+"text": "Melyik fűszer a világ legdrágább fűszere súly szerint?",
+"choices": [
+"Vanília",
+"Sáfrány",
+"Kardamom",
+"Szegfűszeg"
+],
+"correctIndex": 1,
+"keyedAnswer": "Sáfrány"
+},
+{
+"id": "q-6db725210bda2a59036f",
+"category": "altalanos",
+"text": "Melyik gyümölcs magjából készül a mandulaolaj?",
+"choices": [
+"Mogyoró",
+"Mandula",
+"Dió",
+"Pisztácia"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mandula"
+},
+{
+"id": "q-ea4b4e43cf3922d6db02",
+"category": "altalanos",
+"text": "Melyik ország a világ legnagyobb kávétermelője?",
+"choices": [
+"Brazília",
+"Vietnam",
+"Kolumbia",
+"Etiópia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Brazília"
+},
+{
+"id": "q-96991613645a2e41f13a",
+"category": "altalanos",
+"text": "Melyik ital alapanyaga a szőlő?",
+"choices": [
+"Whisky",
+"Pálinka",
+"Bor",
+"Sör"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bor"
+},
+{
+"id": "q-83cb3ad832ebe75c9030",
+"category": "altalanos",
+"text": "Melyik ország híres a tequilájáról?",
+"choices": [
+"Kolumbia",
+"Chile",
+"Peru",
+"Mexikó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mexikó"
+},
+{
+"id": "q-5a014dd5540f40c9078e",
+"category": "altalanos",
+"text": "Melyik ország híres a vodkájáról?",
+"choices": [
+"Lengyelország",
+"Spanyolország",
+"Németország",
+"Olaszország"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lengyelország"
+},
+{
+"id": "q-74af673d912d51b52d35",
+"category": "altalanos",
+"text": "Melyik ország híres a Pilsner sörstílusáról?",
+"choices": [
+"Belgium",
+"Írország",
+"Németország",
+"Csehország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Csehország"
+},
+{
+"id": "q-882df35946d7e014cf29",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Nairobi?",
+"choices": [
+"Kenya",
+"Uganda",
+"Etiópia",
+"Tanzánia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kenya"
+},
+{
+"id": "q-12d4a29422b44747541c",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Kairó?",
+"choices": [
+"Szudán",
+"Líbia",
+"Egyiptom",
+"Marokkó"
+],
+"correctIndex": 2,
+"keyedAnswer": "Egyiptom"
+},
+{
+"id": "q-7608a4fd32dbdd64db80",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Bangkok?",
+"choices": [
+"Kambodzsa",
+"Thaiföld",
+"Vietnam",
+"Laosz"
+],
+"correctIndex": 1,
+"keyedAnswer": "Thaiföld"
+},
+{
+"id": "q-3106f54c60b281f97c48",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Hanoi?",
+"choices": [
+"Vietnam",
+"Thaiföld",
+"Mianmar",
+"Kambodzsa"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vietnam"
+},
+{
+"id": "q-622db61de91ee2009358",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Ulánbátor?",
+"choices": [
+"Mongólia",
+"Kirgizisztán",
+"Üzbegisztán",
+"Kazahsztán"
+],
+"correctIndex": 0,
+"keyedAnswer": "Mongólia"
+},
+{
+"id": "q-c136e93574974b5c287b",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Reykjavík?",
+"choices": [
+"Svédország",
+"Norvégia",
+"Finnország",
+"Izland"
+],
+"correctIndex": 3,
+"keyedAnswer": "Izland"
+},
+{
+"id": "q-e0216c12e462bcd2cf25",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Wellington?",
+"choices": [
+"Új-Zéland",
+"Fidzsi-szigetek",
+"Papua Új-Guinea",
+"Ausztrália"
+],
+"correctIndex": 0,
+"keyedAnswer": "Új-Zéland"
+},
+{
+"id": "q-853666872eee1788b61c",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Lima?",
+"choices": [
+"Ecuador",
+"Peru",
+"Chile",
+"Bolívia"
+],
+"correctIndex": 1,
+"keyedAnswer": "Peru"
+},
+{
+"id": "q-555c37c837a2f11f69ec",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Quito?",
+"choices": [
+"Venezuela",
+"Kolumbia",
+"Ecuador",
+"Peru"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ecuador"
+},
+{
+"id": "q-50fecaef88ed1f10f1dd",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Bogotá?",
+"choices": [
+"Venezuela",
+"Kolumbia",
+"Peru",
+"Ecuador"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kolumbia"
+},
+{
+"id": "q-6ee8e0952389f93afe5f",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Caracas?",
+"choices": [
+"Brazília",
+"Argentína",
+"Venezuela",
+"Kolumbia"
+],
+"correctIndex": 2,
+"keyedAnswer": "Venezuela"
+},
+{
+"id": "q-572ce65c5fb74d4764e8",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Montevideo?",
+"choices": [
+"Uruguay",
+"Argentína",
+"Paraguay",
+"Chile"
+],
+"correctIndex": 0,
+"keyedAnswer": "Uruguay"
+},
+{
+"id": "q-ed02d45a9c3eaef9a9d1",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Asunción?",
+"choices": [
+"Uruguay",
+"Bolívia",
+"Paraguay",
+"Ecuador"
+],
+"correctIndex": 2,
+"keyedAnswer": "Paraguay"
+},
+{
+"id": "q-1daeeffa670290f907f1",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Havanna?",
+"choices": [
+"Dominikai Köztársaság",
+"Kuba",
+"Haiti",
+"Jamaica"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kuba"
+},
+{
+"id": "q-53a38885864e2c555124",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Port-au-Prince?",
+"choices": [
+"Jamaica",
+"Haiti",
+"Kuba",
+"Puerto Rico"
+],
+"correctIndex": 1,
+"keyedAnswer": "Haiti"
+},
+{
+"id": "q-7081303dab4890d8deaf",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Zágráb?",
+"choices": [
+"Szlovénia",
+"Horvátország",
+"Szerbia",
+"Montenegró"
+],
+"correctIndex": 1,
+"keyedAnswer": "Horvátország"
+},
+{
+"id": "q-5f126045a6253bcfa6d4",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Bern?",
+"choices": [
+"Németország",
+"Svájc",
+"Ausztria",
+"Belgium"
+],
+"correctIndex": 1,
+"keyedAnswer": "Svájc"
+},
+{
+"id": "q-307c3c5c739cc1bbd7e4",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Koppenhága?",
+"choices": [
+"Dánia",
+"Svédország",
+"Norvégia",
+"Finnország"
+],
+"correctIndex": 0,
+"keyedAnswer": "Dánia"
+},
+{
+"id": "q-a367594b137c95d8e409",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Tallinn?",
+"choices": [
+"Litvánia",
+"Észtország",
+"Finnország",
+"Lettország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Észtország"
+},
+{
+"id": "q-26183808a237e3d21f2d",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Riga?",
+"choices": [
+"Lengyelország",
+"Észtország",
+"Litvánia",
+"Lettország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lettország"
+},
+{
+"id": "q-a56135bba4a6fb41bd49",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Vilnius?",
+"choices": [
+"Fehéroroszország",
+"Lettország",
+"Litvánia",
+"Lengyelország"
+],
+"correctIndex": 2,
+"keyedAnswer": "Litvánia"
+},
+{
+"id": "q-0fe6954fd416e36c59bf",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Minszk?",
+"choices": [
+"Fehéroroszország",
+"Litvánia",
+"Ukrajna",
+"Moldova"
+],
+"correctIndex": 0,
+"keyedAnswer": "Fehéroroszország"
+},
+{
+"id": "q-26567abeb51bdc79df6a",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Kijev?",
+"choices": [
+"Ukrajna",
+"Moldova",
+"Oroszország",
+"Fehéroroszország"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ukrajna"
+},
+{
+"id": "q-d8bee33e43172d631284",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Bukarest?",
+"choices": [
+"Szerbia",
+"Moldova",
+"Bulgária",
+"Románia"
+],
+"correctIndex": 3,
+"keyedAnswer": "Románia"
+},
+{
+"id": "q-a08961d20e7afbf1d246",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Szófia?",
+"choices": [
+"Görögország",
+"Szerbia",
+"Románia",
+"Bulgária"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bulgária"
+},
+{
+"id": "q-463b22062a7daf659887",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Athén?",
+"choices": [
+"Ciprus",
+"Albánia",
+"Törökország",
+"Görögország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Görögország"
+},
+{
+"id": "q-5afd3e8cf1a4f0b27c05",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Róma?",
+"choices": [
+"Spanyolország",
+"Horvátország",
+"Olaszország",
+"Görögország"
+],
+"correctIndex": 2,
+"keyedAnswer": "Olaszország"
+},
+{
+"id": "q-a1c38fea57bad6cdc58c",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Brüsszel?",
+"choices": [
+"Hollandia",
+"Franciaország",
+"Belgium",
+"Luxemburg"
+],
+"correctIndex": 2,
+"keyedAnswer": "Belgium"
+},
+{
+"id": "q-8cfad2f16fa990350b92",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Amszterdam?",
+"choices": [
+"Németország",
+"Hollandia",
+"Dánia",
+"Belgium"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hollandia"
+},
+{
+"id": "q-4abc77cd9a5bed858775",
+"category": "altalanos",
+"text": "Melyik ország fővárosa London?",
+"choices": [
+"Írország",
+"Egyesült Királyság",
+"Skócia",
+"Ausztrália"
+],
+"correctIndex": 1,
+"keyedAnswer": "Egyesült Királyság"
+},
+{
+"id": "q-ed1d1570c46cb4391767",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Bécs?",
+"choices": [
+"Svájc",
+"Csehország",
+"Szlovákia",
+"Ausztria"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ausztria"
+},
+{
+"id": "q-5ca6a013d3d34c54dbf2",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Ankara?",
+"choices": [
+"Irán",
+"Szíria",
+"Irak",
+"Törökország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Törökország"
+},
+{
+"id": "q-282c94740e70e009375d",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Teherán?",
+"choices": [
+"Irán",
+"Irak",
+"Pakisztán",
+"Afganisztán"
+],
+"correctIndex": 0,
+"keyedAnswer": "Irán"
+},
+{
+"id": "q-6a874bb11772e2e28a90",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Bagdad?",
+"choices": [
+"Jordánia",
+"Szíria",
+"Irak",
+"Irán"
+],
+"correctIndex": 2,
+"keyedAnswer": "Irak"
+},
+{
+"id": "q-6bd0913e77aba4659684",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Damaszkusz?",
+"choices": [
+"Irak",
+"Jordánia",
+"Libanon",
+"Szíria"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szíria"
+},
+{
+"id": "q-6bb6d0425e9721f4226a",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Bejrút?",
+"choices": [
+"Jordánia",
+"Izrael",
+"Szíria",
+"Libanon"
+],
+"correctIndex": 3,
+"keyedAnswer": "Libanon"
+},
+{
+"id": "q-c38c0a8704f108136a13",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Ammán?",
+"choices": [
+"Libanon",
+"Jordánia",
+"Irak",
+"Izrael"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jordánia"
+},
+{
+"id": "q-e52e795b5540098316ab",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Rijád?",
+"choices": [
+"Kuvait",
+"Egyesült Arab Emírségek",
+"Szaúd-Arábia",
+"Katar"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szaúd-Arábia"
+},
+{
+"id": "q-a5efa9e77b1b16bc63f6",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Abu-Dzabi?",
+"choices": [
+"Egyesült Arab Emírségek",
+"Bahrein",
+"Katar",
+"Omán"
+],
+"correctIndex": 0,
+"keyedAnswer": "Egyesült Arab Emírségek"
+},
+{
+"id": "q-500d9f804273145c51b6",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Doha?",
+"choices": [
+"Omán",
+"Katar",
+"Bahrein",
+"Kuvait"
+],
+"correctIndex": 1,
+"keyedAnswer": "Katar"
+},
+{
+"id": "q-0a8e6a687e686ded8de2",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Kabul?",
+"choices": [
+"Tádzsikisztán",
+"Irán",
+"Pakisztán",
+"Afganisztán"
+],
+"correctIndex": 3,
+"keyedAnswer": "Afganisztán"
+},
+{
+"id": "q-6519fee197ebb39f4a7e",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Iszlámábád?",
+"choices": [
+"Pakisztán",
+"India",
+"Banglades",
+"Afganisztán"
+],
+"correctIndex": 0,
+"keyedAnswer": "Pakisztán"
+},
+{
+"id": "q-2d237165295775204ebc",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Újdelhi?",
+"choices": [
+"Nepál",
+"Pakisztán",
+"India",
+"Banglades"
+],
+"correctIndex": 2,
+"keyedAnswer": "India"
+},
+{
+"id": "q-4cfc3c1a0deda7fdca60",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Katmandu?",
+"choices": [
+"Banglades",
+"Bhután",
+"Nepál",
+"India"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nepál"
+},
+{
+"id": "q-9e9c90889933dd6287c5",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Thimphu?",
+"choices": [
+"Bhután",
+"Mianmar",
+"Srí Lanka",
+"Nepál"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bhután"
+},
+{
+"id": "q-7a3784a8a49054b9c82f",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Malé?",
+"choices": [
+"Srí Lanka",
+"Mauritius",
+"Seychelle-szigetek",
+"Maldív-szigetek"
+],
+"correctIndex": 3,
+"keyedAnswer": "Maldív-szigetek"
+},
+{
+"id": "q-19b19bacbd6e514a6297",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Peking?",
+"choices": [
+"Korea",
+"Japán",
+"Mongólia",
+"Kína"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kína"
+},
+{
+"id": "q-3810c04e4433bd78de58",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Tokió?",
+"choices": [
+"Kína",
+"Japán",
+"Korea",
+"Thaiföld"
+],
+"correctIndex": 1,
+"keyedAnswer": "Japán"
+},
+{
+"id": "q-a68a33e671bc0175c7ea",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Szöul?",
+"choices": [
+"Dél-Korea",
+"Japán",
+"Kína",
+"Mongólia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Dél-Korea"
+},
+{
+"id": "q-867ed83fda1695827180",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Manila?",
+"choices": [
+"Indonézia",
+"Malajzia",
+"Fülöp-szigetek",
+"Thaiföld"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fülöp-szigetek"
+},
+{
+"id": "q-79cd52ebf5c9b4415113",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Jakarta?",
+"choices": [
+"Thaiföld",
+"Malajzia",
+"Indonézia",
+"Fülöp-szigetek"
+],
+"correctIndex": 2,
+"keyedAnswer": "Indonézia"
+},
+{
+"id": "q-cd6bea3aeecf8b443abb",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Kuala Lumpur?",
+"choices": [
+"Malajzia",
+"Indonézia",
+"Brunei",
+"Szingapúr"
+],
+"correctIndex": 0,
+"keyedAnswer": "Malajzia"
+},
+{
+"id": "q-321e4f3237c4014c54b3",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Szingapúr?",
+"choices": [
+"Szingapúr",
+"Malajzia",
+"Indonézia",
+"Brunei"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szingapúr"
+},
+{
+"id": "q-5deb0b9c765cd7e6bea7",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Kingston?",
+"choices": [
+"Jamaica",
+"Trinidad és Tobago",
+"Bahama-szigetek",
+"Barbados"
+],
+"correctIndex": 0,
+"keyedAnswer": "Jamaica"
+},
+{
+"id": "q-f8c967df9ac79d057a86",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Mexikóváros?",
+"choices": [
+"Mexikó",
+"Kuba",
+"Guatemala",
+"Honduras"
+],
+"correctIndex": 0,
+"keyedAnswer": "Mexikó"
+},
+{
+"id": "q-342b8813ae5b617a00f0",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Guatemalaváros?",
+"choices": [
+"Nicaragua",
+"Salvador",
+"Guatemala",
+"Honduras"
+],
+"correctIndex": 2,
+"keyedAnswer": "Guatemala"
+},
+{
+"id": "q-bb5c434f8eade77d9ec8",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Tegucigalpa?",
+"choices": [
+"Guatemala",
+"Nicaragua",
+"Honduras",
+"Salvador"
+],
+"correctIndex": 2,
+"keyedAnswer": "Honduras"
+},
+{
+"id": "q-0ab12de771629e0a9f48",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Managua?",
+"choices": [
+"Costa Rica",
+"Panama",
+"Nicaragua",
+"Honduras"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nicaragua"
+},
+{
+"id": "q-02cfd663c7f09238bafb",
+"category": "altalanos",
+"text": "Melyik ország fővárosa San José?",
+"choices": [
+"Costa Rica",
+"Panama",
+"Honduras",
+"Nicaragua"
+],
+"correctIndex": 0,
+"keyedAnswer": "Costa Rica"
+},
+{
+"id": "q-171fa550b66f70872db8",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Panama-város?",
+"choices": [
+"Kolumbia",
+"Costa Rica",
+"Ecuador",
+"Panama"
+],
+"correctIndex": 3,
+"keyedAnswer": "Panama"
+},
+{
+"id": "q-5427de4e7fad2f03fbf4",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Washington?",
+"choices": [
+"Mexikó",
+"USA",
+"Brazília",
+"Kanada"
+],
+"correctIndex": 1,
+"keyedAnswer": "USA"
+},
+{
+"id": "q-12fe30443b057a743008",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Brasília?",
+"choices": [
+"Argentína",
+"Kolumbia",
+"Brazília",
+"Chile"
+],
+"correctIndex": 2,
+"keyedAnswer": "Brazília"
+},
+{
+"id": "q-3758581b2b46227c4249",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Santiago?",
+"choices": [
+"Argentína",
+"Bolívia",
+"Chile",
+"Peru"
+],
+"correctIndex": 2,
+"keyedAnswer": "Chile"
+},
+{
+"id": "q-9b90df55983330616670",
+"category": "altalanos",
+"text": "Melyik ország fővárosa La Paz?",
+"choices": [
+"Peru",
+"Bolívia",
+"Ecuador",
+"Paraguay"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bolívia"
+},
+{
+"id": "q-36ddbcb9bc6c07ea5c3a",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Ulan-Bator?",
+"choices": [
+"Kazahsztán",
+"Kirgizisztán",
+"Mongólia",
+"Üzbegisztán"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mongólia"
+},
+{
+"id": "q-c2f3dc8a7ac91ea5cf1b",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Taskent?",
+"choices": [
+"Üzbegisztán",
+"Tádzsikisztán",
+"Kazahsztán",
+"Türkmenisztán"
+],
+"correctIndex": 0,
+"keyedAnswer": "Üzbegisztán"
+},
+{
+"id": "q-0487aa6a889f5cbfb0ed",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Astana?",
+"choices": [
+"Kirgizisztán",
+"Kazahsztán",
+"Üzbegisztán",
+"Türkmenisztán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kazahsztán"
+},
+{
+"id": "q-f563b846c44a78868df6",
+"category": "altalanos",
+"text": "Melyik fém folyékony szobahőmérsékleten?",
+"choices": [
+"Ólom",
+"Vas",
+"Cink",
+"Higany"
+],
+"correctIndex": 3,
+"keyedAnswer": "Higany"
+},
+{
+"id": "q-1d200d37a0cf8716d491",
+"category": "altalanos",
+"text": "Mi a neve a Nap körüli bolygók pályájának alakjának?",
+"choices": [
+"Kör",
+"Parabola",
+"Ellipszis",
+"Háromszög"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ellipszis"
+},
+{
+"id": "q-d55292a9773cdf7f5b74",
+"category": "altalanos",
+"text": "Hány színe van a szivárványnak a hagyományos felosztás szerint?",
+"choices": [
+"Hat",
+"Kilenc",
+"Hét",
+"Öt"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hét"
+}
+]

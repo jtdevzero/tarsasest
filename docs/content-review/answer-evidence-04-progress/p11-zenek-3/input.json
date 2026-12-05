@@ -1,0 +1,1224 @@
+[
+{
+"id": "q-ba4c11ee4074c83a2360",
+"category": "zenek",
+"text": "Mi volt a Daft Punk tagjainak jellegzetes színpadi viselete?",
+"choices": [
+"Bohócsmink",
+"Kalap",
+"Álarc",
+"Robotsisak"
+],
+"correctIndex": 3,
+"keyedAnswer": "Robotsisak"
+},
+{
+"id": "q-f49f84a3dfa56d94a1d7",
+"category": "zenek",
+"text": "Melyik ország zenekara a Rammstein?",
+"choices": [
+"Németország",
+"Svédország",
+"Ausztria",
+"Norvégia"
+],
+"correctIndex": 0,
+"keyedAnswer": "Németország"
+},
+{
+"id": "q-2f852e59533fc9d156fd",
+"category": "zenek",
+"text": "Melyik német együttes dala a Wind of Change?",
+"choices": [
+"Kraftwerk",
+"Modern Talking",
+"Scorpions",
+"Rammstein"
+],
+"correctIndex": 2,
+"keyedAnswer": "Scorpions"
+},
+{
+"id": "q-64bdea884c39b984ec79",
+"category": "zenek",
+"text": "Melyik norvég együttes dala a Take On Me?",
+"choices": [
+"Europe",
+"Roxette",
+"a-ha",
+"ABBA"
+],
+"correctIndex": 2,
+"keyedAnswer": "a-ha"
+},
+{
+"id": "q-f22e9451c2c5d17fcc19",
+"category": "zenek",
+"text": "Melyik svéd zenekar dala a The Final Countdown?",
+"choices": [
+"Roxette",
+"Europe",
+"a-ha",
+"ABBA"
+],
+"correctIndex": 1,
+"keyedAnswer": "Europe"
+},
+{
+"id": "q-1261ab785cdee1dee1b5",
+"category": "zenek",
+"text": "Melyik ország színeiben nyerte meg Céline Dion az 1988-as Eurovíziót?",
+"choices": [
+"Franciaország",
+"Kanada",
+"Svájc",
+"Belgium"
+],
+"correctIndex": 2,
+"keyedAnswer": "Svájc"
+},
+{
+"id": "q-1ccb487988e1fac6dad5",
+"category": "zenek",
+"text": "Melyik svéd énekesnő nyerte meg kétszer az Eurovíziót, 2012-ben és 2023-ban?",
+"choices": [
+"Robyn",
+"Zara Larsson",
+"Loreen",
+"Carola"
+],
+"correctIndex": 2,
+"keyedAnswer": "Loreen"
+},
+{
+"id": "q-0440b78af0edd4b9024b",
+"category": "zenek",
+"text": "Melyik finn hard rock zenekar nyert szörnyjelmezekben 2006-ban az Eurovízión?",
+"choices": [
+"Lordi",
+"HIM",
+"Nightwish",
+"Apocalyptica"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lordi"
+},
+{
+"id": "q-eef44032211d7bdde2e9",
+"category": "zenek",
+"text": "Melyik angliai városban rendezték az 1974-es Eurovíziót, amelyet az ABBA nyert?",
+"choices": [
+"London",
+"Liverpool",
+"Birmingham",
+"Brighton"
+],
+"correctIndex": 3,
+"keyedAnswer": "Brighton"
+},
+{
+"id": "q-9831facce499110c1f76",
+"category": "zenek",
+"text": "Melyik női előadó nyerte el a legtöbb Grammy-díjat?",
+"choices": [
+"Aretha Franklin",
+"Beyoncé",
+"Adele",
+"Taylor Swift"
+],
+"correctIndex": 1,
+"keyedAnswer": "Beyoncé"
+},
+{
+"id": "q-c7c9cf32369ea9fefe0c",
+"category": "zenek",
+"text": "Melyik a világ legkelendőbb albuma?",
+"choices": [
+"Abbey Road",
+"Thriller",
+"The Dark Side of the Moon",
+"Back in Black"
+],
+"correctIndex": 1,
+"keyedAnswer": "Thriller"
+},
+{
+"id": "q-62fbd9eef7eee4b1fd8f",
+"category": "zenek",
+"text": "Ki volt a Guns N' Roses híres cilinderes gitárosa?",
+"choices": [
+"Slash",
+"Axl Rose",
+"Duff McKagan",
+"Izzy Stradlin"
+],
+"correctIndex": 0,
+"keyedAnswer": "Slash"
+},
+{
+"id": "q-57381bfb846b5a8e083a",
+"category": "zenek",
+"text": "Melyik zenekar dala a Californication?",
+"choices": [
+"Red Hot Chili Peppers",
+"Foo Fighters",
+"Green Day",
+"The Offspring"
+],
+"correctIndex": 0,
+"keyedAnswer": "Red Hot Chili Peppers"
+},
+{
+"id": "q-6b912b6af527e76464fe",
+"category": "zenek",
+"text": "Ki volt a Linkin Park énekese 2017-es haláláig?",
+"choices": [
+"Mike Shinoda",
+"Scott Weiland",
+"Chester Bennington",
+"Chris Cornell"
+],
+"correctIndex": 2,
+"keyedAnswer": "Chester Bennington"
+},
+{
+"id": "q-69b0a1cca6a51dfdfdee",
+"category": "zenek",
+"text": "Melyik zenekar albuma az American Idiot?",
+"choices": [
+"Green Day",
+"Blink-182",
+"Sum 41",
+"The Offspring"
+],
+"correctIndex": 0,
+"keyedAnswer": "Green Day"
+},
+{
+"id": "q-e259e967cd5ac71bb6cc",
+"category": "zenek",
+"text": "Melyik virtuális, rajzfilmfigurákból álló zenekart alapította Damon Albarn?",
+"choices": [
+"Gorillaz",
+"Daft Punk",
+"Blur",
+"The Archies"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gorillaz"
+},
+{
+"id": "q-bad7715fa28252b388ca",
+"category": "zenek",
+"text": "Melyik angol városból származik az Arctic Monkeys?",
+"choices": [
+"Manchester",
+"Leeds",
+"Liverpool",
+"Sheffield"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sheffield"
+},
+{
+"id": "q-6572ee02d46dbf4fbe81",
+"category": "zenek",
+"text": "Melyik Coldplay-dal kezdődik az „I used to rule the world” sorral?",
+"choices": [
+"Clocks",
+"Yellow",
+"Viva la Vida",
+"Fix You"
+],
+"correctIndex": 2,
+"keyedAnswer": "Viva la Vida"
+},
+{
+"id": "q-55f2829356af1eaddd97",
+"category": "zenek",
+"text": "Melyik város zenekara a U2?",
+"choices": [
+"London",
+"Glasgow",
+"Belfast",
+"Dublin"
+],
+"correctIndex": 3,
+"keyedAnswer": "Dublin"
+},
+{
+"id": "q-96649194fa26bcfcaf99",
+"category": "zenek",
+"text": "Melyik ír zenekar dala a Zombie?",
+"choices": [
+"Westlife",
+"U2",
+"The Corrs",
+"The Cranberries"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Cranberries"
+},
+{
+"id": "q-e4f92583c74812564777",
+"category": "zenek",
+"text": "Melyik angol városból származik az Oasis?",
+"choices": [
+"London",
+"Sheffield",
+"Liverpool",
+"Manchester"
+],
+"correctIndex": 3,
+"keyedAnswer": "Manchester"
+},
+{
+"id": "q-89cd807d1c1d9e026beb",
+"category": "zenek",
+"text": "Melyik énekesnő albuma a Back to Black?",
+"choices": [
+"Amy Winehouse",
+"Duffy",
+"Lily Allen",
+"Adele"
+],
+"correctIndex": 0,
+"keyedAnswer": "Amy Winehouse"
+},
+{
+"id": "q-c3fd6d85bbfd7ea2eac0",
+"category": "zenek",
+"text": "Melyik Amy Winehouse-dal szól egy elvonókúra elutasításáról?",
+"choices": [
+"Rehab",
+"Valerie",
+"Tears Dry on Their Own",
+"Back to Black"
+],
+"correctIndex": 0,
+"keyedAnswer": "Rehab"
+},
+{
+"id": "q-5880f19a2d9605da32b7",
+"category": "zenek",
+"text": "Melyik életkorban halt meg Jimi Hendrix, Janis Joplin, Jim Morrison, Kurt Cobain és Amy Winehouse is?",
+"choices": [
+"27",
+"25",
+"33",
+"30"
+],
+"correctIndex": 0,
+"keyedAnswer": "27"
+},
+{
+"id": "q-e02eda1071aedd973b36",
+"category": "zenek",
+"text": "Melyik évben rendezték a legendás Woodstocki Fesztivált?",
+"choices": [
+"1975",
+"1969",
+"1972",
+"1967"
+],
+"correctIndex": 1,
+"keyedAnswer": "1969"
+},
+{
+"id": "q-6a28b50093ea32509d87",
+"category": "zenek",
+"text": "Melyik rappernek a felesége Beyoncé?",
+"choices": [
+"Kanye West",
+"Drake",
+"Jay-Z",
+"Eminem"
+],
+"correctIndex": 2,
+"keyedAnswer": "Jay-Z"
+},
+{
+"id": "q-32ab9bbfbd5fe33fb680",
+"category": "zenek",
+"text": "Melyik kanadai városból származik Drake?",
+"choices": [
+"Toronto",
+"Montreal",
+"Vancouver",
+"Ottawa"
+],
+"correctIndex": 0,
+"keyedAnswer": "Toronto"
+},
+{
+"id": "q-192ddf0f9c6254169f55",
+"category": "zenek",
+"text": "Melyik rapper kapott Pulitzer-díjat 2018-ban?",
+"choices": [
+"Kanye West",
+"Kendrick Lamar",
+"Eminem",
+"Jay-Z"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kendrick Lamar"
+},
+{
+"id": "q-70c638e8c024a82a449b",
+"category": "zenek",
+"text": "Melyik rapper volt Eminem mentora és producere?",
+"choices": [
+"50 Cent",
+"Snoop Dogg",
+"Dr. Dre",
+"Jay-Z"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dr. Dre"
+},
+{
+"id": "q-f5ee7306bc972f495aa1",
+"category": "zenek",
+"text": "Mi Eminem alteregójának neve?",
+"choices": [
+"Sasha Fierce",
+"Ziggy Stardust",
+"Marshall Lee",
+"Slim Shady"
+],
+"correctIndex": 3,
+"keyedAnswer": "Slim Shady"
+},
+{
+"id": "q-e1ce50374f78db394d8b",
+"category": "zenek",
+"text": "Melyik koreai fiúbanda dala a Butter?",
+"choices": [
+"EXO",
+"Big Bang",
+"BTS",
+"Stray Kids"
+],
+"correctIndex": 2,
+"keyedAnswer": "BTS"
+},
+{
+"id": "q-4e2c02ca8e24f0b68fa8",
+"category": "zenek",
+"text": "Melyik koreai lánybanda tagja Lisa és Jennie?",
+"choices": [
+"Blackpink",
+"aespa",
+"Red Velvet",
+"Twice"
+],
+"correctIndex": 0,
+"keyedAnswer": "Blackpink"
+},
+{
+"id": "q-19c80918b219caabe9b0",
+"category": "zenek",
+"text": "Melyik énekes dala a Perfect?",
+"choices": [
+"Ed Sheeran",
+"Sam Smith",
+"Shawn Mendes",
+"Lewis Capaldi"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ed Sheeran"
+},
+{
+"id": "q-4ee70e10dfef40b34325",
+"category": "zenek",
+"text": "Melyik énekes dala a Someone You Loved?",
+"choices": [
+"Lewis Capaldi",
+"Sam Smith",
+"James Arthur",
+"Ed Sheeran"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lewis Capaldi"
+},
+{
+"id": "q-f49767399583d40bba28",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Flowers 2023-ból?",
+"choices": [
+"Miley Cyrus",
+"Dua Lipa",
+"Taylor Swift",
+"Selena Gomez"
+],
+"correctIndex": 0,
+"keyedAnswer": "Miley Cyrus"
+},
+{
+"id": "q-3a529e78363fd77f13f7",
+"category": "zenek",
+"text": "Melyik énekesnő dala az Easy on Me?",
+"choices": [
+"Lana Del Rey",
+"Billie Eilish",
+"Adele",
+"Sia"
+],
+"correctIndex": 2,
+"keyedAnswer": "Adele"
+},
+{
+"id": "q-fda8d34f0e8bae8f7eef",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Chandelier?",
+"choices": [
+"Lorde",
+"Adele",
+"Rihanna",
+"Sia"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sia"
+},
+{
+"id": "q-606a81c8abedb47bd92d",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Royals?",
+"choices": [
+"Lorde",
+"Sia",
+"Halsey",
+"Lana Del Rey"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lorde"
+},
+{
+"id": "q-26e76d9b48191f1a9079",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Drivers License?",
+"choices": [
+"Olivia Rodrigo",
+"Billie Eilish",
+"Taylor Swift",
+"Sabrina Carpenter"
+],
+"correctIndex": 0,
+"keyedAnswer": "Olivia Rodrigo"
+},
+{
+"id": "q-a1f106db0454742b03bb",
+"category": "zenek",
+"text": "Melyik énekesnő dala az Espresso?",
+"choices": [
+"Dua Lipa",
+"Olivia Rodrigo",
+"Ariana Grande",
+"Sabrina Carpenter"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sabrina Carpenter"
+},
+{
+"id": "q-21f022305899681c2f6f",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Thank U, Next?",
+"choices": [
+"Demi Lovato",
+"Selena Gomez",
+"Ariana Grande",
+"Camila Cabello"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ariana Grande"
+},
+{
+"id": "q-d906ef6252077c75f33f",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Toxic?",
+"choices": [
+"Jessica Simpson",
+"Christina Aguilera",
+"Mandy Moore",
+"Britney Spears"
+],
+"correctIndex": 3,
+"keyedAnswer": "Britney Spears"
+},
+{
+"id": "q-5507cd79f7b5589ae21a",
+"category": "zenek",
+"text": "Melyik énekesnő első slágere volt a ...Baby One More Time?",
+"choices": [
+"Christina Aguilera",
+"Britney Spears",
+"Jennifer Lopez",
+"Shakira"
+],
+"correctIndex": 1,
+"keyedAnswer": "Britney Spears"
+},
+{
+"id": "q-2af54cf6d72dac1da3c6",
+"category": "zenek",
+"text": "Melyik kolumbiai énekesnő dala a Hips Don't Lie?",
+"choices": [
+"Karol G",
+"Jennifer Lopez",
+"Thalía",
+"Shakira"
+],
+"correctIndex": 3,
+"keyedAnswer": "Shakira"
+},
+{
+"id": "q-539e2e51c8b58df15d4a",
+"category": "zenek",
+"text": "Melyik Puerto Ricó-i énekes dala a Livin' la Vida Loca?",
+"choices": [
+"Luis Fonsi",
+"Enrique Iglesias",
+"Marc Anthony",
+"Ricky Martin"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ricky Martin"
+},
+{
+"id": "q-585b8d6bc835055c8b22",
+"category": "zenek",
+"text": "Melyik spanyol énekes dala a Bailando?",
+"choices": [
+"Alejandro Sanz",
+"Pitbull",
+"Ricky Martin",
+"Enrique Iglesias"
+],
+"correctIndex": 3,
+"keyedAnswer": "Enrique Iglesias"
+},
+{
+"id": "q-36c6a3825882bbfa36f4",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Believe 1998-ból?",
+"choices": [
+"Cher",
+"Kylie Minogue",
+"Madonna",
+"Celine Dion"
+],
+"correctIndex": 0,
+"keyedAnswer": "Cher"
+},
+{
+"id": "q-7a61474ae4114a2f33ce",
+"category": "zenek",
+"text": "Melyik ausztrál énekesnő dala a Can't Get You Out of My Head?",
+"choices": [
+"Kylie Minogue",
+"Natalie Imbruglia",
+"Sia",
+"Dannii Minogue"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kylie Minogue"
+},
+{
+"id": "q-dde7e8da5467b4e8ff8a",
+"category": "zenek",
+"text": "Melyik énekesnő dala a Hung Up, amely ABBA-mintát használ?",
+"choices": [
+"Lady Gaga",
+"Madonna",
+"Kylie Minogue",
+"Cher"
+],
+"correctIndex": 1,
+"keyedAnswer": "Madonna"
+},
+{
+"id": "q-537d1490c85afa53ef2b",
+"category": "zenek",
+"text": "Melyik zenekar dala a Mamma Mia?",
+"choices": [
+"Roxette",
+"Boney M.",
+"Bee Gees",
+"ABBA"
+],
+"correctIndex": 3,
+"keyedAnswer": "ABBA"
+},
+{
+"id": "q-e4f3f6f607acbf8b70d1",
+"category": "zenek",
+"text": "Melyik diszkózenekar dala a Rasputin?",
+"choices": [
+"Village People",
+"ABBA",
+"Boney M.",
+"Bee Gees"
+],
+"correctIndex": 2,
+"keyedAnswer": "Boney M."
+},
+{
+"id": "q-16bfc376d4490cd386c7",
+"category": "zenek",
+"text": "Melyik együttes dala a Y.M.C.A.?",
+"choices": [
+"KC and the Sunshine Band",
+"Village People",
+"Boney M.",
+"Bee Gees"
+],
+"correctIndex": 1,
+"keyedAnswer": "Village People"
+},
+{
+"id": "q-6aa31098fea82a0b82ac",
+"category": "zenek",
+"text": "Melyik énekesnő dala az I Will Survive?",
+"choices": [
+"Donna Summer",
+"Gloria Gaynor",
+"Tina Turner",
+"Diana Ross"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gloria Gaynor"
+},
+{
+"id": "q-d9a27e51f8ef842f450b",
+"category": "zenek",
+"text": "Kit neveztek a diszkó királynőjének?",
+"choices": [
+"Cher",
+"Donna Summer",
+"Gloria Gaynor",
+"Diana Ross"
+],
+"correctIndex": 1,
+"keyedAnswer": "Donna Summer"
+},
+{
+"id": "q-b6bd665822b7a7eecf6f",
+"category": "zenek",
+"text": "Melyik Motown-együttes énekesnője volt Diana Ross?",
+"choices": [
+"Destiny's Child",
+"The Supremes",
+"The Shirelles",
+"The Ronettes"
+],
+"correctIndex": 1,
+"keyedAnswer": "The Supremes"
+},
+{
+"id": "q-3a727f15b8cfbfdcbc72",
+"category": "zenek",
+"text": "Melyik vak zongorista-énekes dala a Superstition?",
+"choices": [
+"Marvin Gaye",
+"Stevie Wonder",
+"Ray Charles",
+"Lionel Richie"
+],
+"correctIndex": 1,
+"keyedAnswer": "Stevie Wonder"
+},
+{
+"id": "q-121e3cc1d3c75c57e499",
+"category": "zenek",
+"text": "Melyik énekes dala a What's Going On?",
+"choices": [
+"Marvin Gaye",
+"Al Green",
+"Stevie Wonder",
+"Otis Redding"
+],
+"correctIndex": 0,
+"keyedAnswer": "Marvin Gaye"
+},
+{
+"id": "q-49e3c0f9898fc3a490e1",
+"category": "zenek",
+"text": "Melyik énekes dala a Hello és az All Night Long?",
+"choices": [
+"Stevie Wonder",
+"Prince",
+"Michael Jackson",
+"Lionel Richie"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lionel Richie"
+},
+{
+"id": "q-2cbf3f7263d29258f9ef",
+"category": "zenek",
+"text": "Melyik jótékonysági dalt énekelte együtt sok amerikai sztár 1985-ben?",
+"choices": [
+"Imagine",
+"We Are the World",
+"Heal the World",
+"Do They Know It's Christmas?"
+],
+"correctIndex": 1,
+"keyedAnswer": "We Are the World"
+},
+{
+"id": "q-42237cb8a6c9e9dd9a3c",
+"category": "zenek",
+"text": "Melyik híres karácsonyi dalt énekli Mariah Carey?",
+"choices": [
+"Jingle Bell Rock",
+"All I Want for Christmas Is You",
+"Last Christmas",
+"Feliz Navidad"
+],
+"correctIndex": 1,
+"keyedAnswer": "All I Want for Christmas Is You"
+},
+{
+"id": "q-492f619f6904ad91e2f2",
+"category": "zenek",
+"text": "Melyik duó karácsonyi dala a Last Christmas?",
+"choices": [
+"Pet Shop Boys",
+"Wham!",
+"Erasure",
+"Eurythmics"
+],
+"correctIndex": 1,
+"keyedAnswer": "Wham!"
+},
+{
+"id": "q-5ca0db3e81b76fab4124",
+"category": "zenek",
+"text": "Ki volt a Wham! énekese?",
+"choices": [
+"Andrew Ridgeley",
+"Boy George",
+"George Michael",
+"Simon Le Bon"
+],
+"correctIndex": 2,
+"keyedAnswer": "George Michael"
+},
+{
+"id": "q-7eb6ff9f7c17363bf19f",
+"category": "zenek",
+"text": "Melyik hangszer Jimi Hendrix fő hangszere?",
+"choices": [
+"Dob",
+"Basszusgitár",
+"Elektromos gitár",
+"Zongora"
+],
+"correctIndex": 2,
+"keyedAnswer": "Elektromos gitár"
+},
+{
+"id": "q-c2ed4bccdb7a958efa82",
+"category": "zenek",
+"text": "Melyik hangszeren játszott Louis Armstrong?",
+"choices": [
+"Trombita",
+"Zongora",
+"Klarinét",
+"Szaxofon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Trombita"
+},
+{
+"id": "q-c987dbbd85c037957d64",
+"category": "zenek",
+"text": "Melyik zenei műfaj alakult ki New Orleansban a 20. század elején?",
+"choices": [
+"Hip-hop",
+"Rock and roll",
+"Jazz",
+"Country"
+],
+"correctIndex": 2,
+"keyedAnswer": "Jazz"
+},
+{
+"id": "q-0906626b3b7911600cb5",
+"category": "zenek",
+"text": "Melyik zenei műfaj született a Bronxban az 1970-es években?",
+"choices": [
+"Disco",
+"Grunge",
+"Hip-hop",
+"Punk"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hip-hop"
+},
+{
+"id": "q-c8fc0aecfd63fbe0343e",
+"category": "zenek",
+"text": "Melyik zenei műfaj kötődik leginkább Seattle-hez az 1990-es években?",
+"choices": [
+"Disco",
+"Punk",
+"Britpop",
+"Grunge"
+],
+"correctIndex": 3,
+"keyedAnswer": "Grunge"
+},
+{
+"id": "q-77a92423584e0368e0fb",
+"category": "zenek",
+"text": "Melyik zenei műfaj kötődik leginkább az Oasishoz és a Blurhöz?",
+"choices": [
+"Grunge",
+"Punk",
+"Metal",
+"Britpop"
+],
+"correctIndex": 3,
+"keyedAnswer": "Britpop"
+},
+{
+"id": "q-6034303161bf5d441148",
+"category": "zenek",
+"text": "Melyik zenei műfaj hazája Argentína, és egyben tánc is?",
+"choices": [
+"Tangó",
+"Flamenco",
+"Salsa",
+"Szamba"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tangó"
+},
+{
+"id": "q-d0e223d431b86e765c69",
+"category": "zenek",
+"text": "Melyik spanyol zenei és táncstílus kötődik Andalúziához?",
+"choices": [
+"Fado",
+"Flamenco",
+"Tangó",
+"Szamba"
+],
+"correctIndex": 1,
+"keyedAnswer": "Flamenco"
+},
+{
+"id": "q-90ff0a8037df727fa417",
+"category": "zenek",
+"text": "Melyik ország népzenei műfaja a fado?",
+"choices": [
+"Portugália",
+"Spanyolország",
+"Brazília",
+"Olaszország"
+],
+"correctIndex": 0,
+"keyedAnswer": "Portugália"
+},
+{
+"id": "q-b490444da44da1bfca4f",
+"category": "zenek",
+"text": "Melyik brazil táncstílus a karnevál jelképe?",
+"choices": [
+"Salsa",
+"Szamba",
+"Tangó",
+"Flamenco"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szamba"
+},
+{
+"id": "q-48e2d439786335aa0148",
+"category": "zenek",
+"text": "Hány vonalból áll a kottában használt vonalrendszer?",
+"choices": [
+"Hat",
+"Négy",
+"Öt",
+"Hét"
+],
+"correctIndex": 2,
+"keyedAnswer": "Öt"
+},
+{
+"id": "q-1150fccef63ae7913b84",
+"category": "zenek",
+"text": "Mit jelöl a „forte” zenei előadási utasítás?",
+"choices": [
+"Hangosan",
+"Gyorsan",
+"Halkan",
+"Lassan"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hangosan"
+},
+{
+"id": "q-64ef0e6e9e5cdd1b243f",
+"category": "zenek",
+"text": "Mit jelöl a „piano” zenei előadási utasítás?",
+"choices": [
+"Gyorsan",
+"Hangosan",
+"Lassan",
+"Halkan"
+],
+"correctIndex": 3,
+"keyedAnswer": "Halkan"
+},
+{
+"id": "q-a4f037ec25a71109d9d9",
+"category": "zenek",
+"text": "Hány tagú zenekar a kvartett?",
+"choices": [
+"Négy",
+"Három",
+"Öt",
+"Hat"
+],
+"correctIndex": 0,
+"keyedAnswer": "Négy"
+},
+{
+"id": "q-d04f5dec30f135634d43",
+"category": "zenek",
+"text": "Hány tagú a trió?",
+"choices": [
+"Három",
+"Öt",
+"Kettő",
+"Négy"
+],
+"correctIndex": 0,
+"keyedAnswer": "Három"
+},
+{
+"id": "q-900e3b2fd381e6201f6d",
+"category": "zenek",
+"text": "Mi a neve a zenekar vezetőjének a komolyzenében?",
+"choices": [
+"Korrepetítor",
+"Szólista",
+"Koncertmester",
+"Karmester"
+],
+"correctIndex": 3,
+"keyedAnswer": "Karmester"
+},
+{
+"id": "q-e64be659b2d4ec4b4720",
+"category": "zenek",
+"text": "Mi a neve a több tételes, nagyzenekari komolyzenei műnek?",
+"choices": [
+"Ária",
+"Szimfónia",
+"Etűd",
+"Prelúdium"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szimfónia"
+},
+{
+"id": "q-4b46d1997075ecd26fa4",
+"category": "zenek",
+"text": "Mi a neve az operában a szólóénekes által előadott dalnak?",
+"choices": [
+"Ária",
+"Recitativo",
+"Nyitány",
+"Kórus"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ária"
+},
+{
+"id": "q-b42efedd84dc1882d4ee",
+"category": "zenek",
+"text": "Mi a neve az opera vagy balett zenekari bevezetőjének?",
+"choices": [
+"Finálé",
+"Nyitány",
+"Kóda",
+"Ária"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nyitány"
+},
+{
+"id": "q-0b80d4e07b73d47967c0",
+"category": "zenek",
+"text": "Melyik hangszercsoportba tartozik a szaxofon a hangképzése alapján?",
+"choices": [
+"Rézfúvós",
+"Vonós",
+"Ütős",
+"Fafúvós"
+],
+"correctIndex": 3,
+"keyedAnswer": "Fafúvós"
+},
+{
+"id": "q-646f3d5029a05b852d25",
+"category": "zenek",
+"text": "Melyik hangszer a legmélyebb hangú a vonós négyesben?",
+"choices": [
+"Hegedű",
+"Brácsa",
+"Cselló",
+"Nagybőgő"
+],
+"correctIndex": 2,
+"keyedAnswer": "Cselló"
+},
+{
+"id": "q-3da8d9a36822d8b4d3c9",
+"category": "zenek",
+"text": "Melyik ütőhangszer magyar népi hangszer, amelyet ütőkkel szólaltatnak meg húrokon?",
+"choices": [
+"Citera",
+"Cimbalom",
+"Tekerőlant",
+"Duda"
+],
+"correctIndex": 1,
+"keyedAnswer": "Cimbalom"
+},
+{
+"id": "q-bc8a89bd8cf2820ff4c4",
+"category": "zenek",
+"text": "Melyik magyar népi hangszer húrjait kerékkel szólaltatják meg?",
+"choices": [
+"Tárogató",
+"Tekerőlant",
+"Cimbalom",
+"Citera"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tekerőlant"
+},
+{
+"id": "q-f4bfe52295072ddf0292",
+"category": "zenek",
+"text": "Melyik népi fúvós hangszert kötik a Rákóczi-szabadságharchoz?",
+"choices": [
+"Duda",
+"Furulya",
+"Kürt",
+"Tárogató"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tárogató"
+},
+{
+"id": "q-fb39c30f515431066b65",
+"category": "zenek",
+"text": "Melyik hangszer skót jelképe?",
+"choices": [
+"Hárfa",
+"Hegedű",
+"Furulya",
+"Duda"
+],
+"correctIndex": 3,
+"keyedAnswer": "Duda"
+},
+{
+"id": "q-332135a01f085c2a3169",
+"category": "zenek",
+"text": "Melyik ausztrál őslakos fúvós hangszer?",
+"choices": [
+"Ukulele",
+"Sitár",
+"Kalimba",
+"Didgeridoo"
+],
+"correctIndex": 3,
+"keyedAnswer": "Didgeridoo"
+},
+{
+"id": "q-91f80500bfbf9bbbbe9d",
+"category": "zenek",
+"text": "Melyik indiai húros hangszeren játszott Ravi Shankar?",
+"choices": [
+"Tabla",
+"Sarod",
+"Veena",
+"Szitár"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szitár"
+},
+{
+"id": "q-0feef7f6811f3bca3c1b",
+"category": "zenek",
+"text": "Melyik hawaii kis húros hangszer négyhúros?",
+"choices": [
+"Banjo",
+"Ukulele",
+"Mandolin",
+"Balalajka"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ukulele"
+},
+{
+"id": "q-489719f405aa64c541fe",
+"category": "zenek",
+"text": "Melyik orosz népi hangszer háromszög alakú?",
+"choices": [
+"Domra",
+"Bajan",
+"Gusli",
+"Balalajka"
+],
+"correctIndex": 3,
+"keyedAnswer": "Balalajka"
+},
+{
+"id": "q-1e83c65005397020ced2",
+"category": "zenek",
+"text": "Melyik híres hegedűkészítő neve vált a legértékesebb hegedűk szinonimájává?",
+"choices": [
+"Stradivari",
+"Steinway",
+"Guarneri",
+"Amati"
+],
+"correctIndex": 0,
+"keyedAnswer": "Stradivari"
+},
+{
+"id": "q-53a35e3203aee23492cf",
+"category": "zenek",
+"text": "Melyik gitármárka legismertebb modellje a Stratocaster?",
+"choices": [
+"Gretsch",
+"Gibson",
+"Ibanez",
+"Fender"
+],
+"correctIndex": 3,
+"keyedAnswer": "Fender"
+},
+{
+"id": "q-528c85694481f1fb899c",
+"category": "zenek",
+"text": "Melyik gitármárka legismertebb modellje a Les Paul?",
+"choices": [
+"Gibson",
+"Martin",
+"Fender",
+"Ibanez"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gibson"
+}
+]

@@ -1,0 +1,1328 @@
+[
+{
+"id": "q-04202f5b6a66f122444a",
+"category": "altalanos",
+"text": "Melyik a világ legnagyobb óceánja?",
+"choices": [
+"Indiai-óceán",
+"Atlanti-óceán",
+"Jeges-tenger",
+"Csendes-óceán"
+],
+"correctIndex": 3,
+"keyedAnswer": "Csendes-óceán"
+},
+{
+"id": "q-18529457e9ae7fa69d90",
+"category": "altalanos",
+"text": "Mi Magyarország fővárosa?",
+"choices": [
+"Pécs",
+"Szeged",
+"Budapest",
+"Debrecen"
+],
+"correctIndex": 2,
+"keyedAnswer": "Budapest"
+},
+{
+"id": "q-47f975b7f27d89d86d30",
+"category": "altalanos",
+"text": "Melyik folyó torkollik a Fekete-tengerbe?",
+"choices": [
+"Tisza",
+"Visztula",
+"Rajna",
+"Duna"
+],
+"correctIndex": 3,
+"keyedAnswer": "Duna"
+},
+{
+"id": "q-2856bd50e5959a4bc619",
+"category": "altalanos",
+"text": "Melyik a világ legmagasabb hegycsúcsa a tengerszint felett?",
+"choices": [
+"K2",
+"Kancsendzönga",
+"Lhotse",
+"Mount Everest"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mount Everest"
+},
+{
+"id": "q-2ea6d8453981c35ecf35",
+"category": "altalanos",
+"text": "Mi Ausztrália fővárosa?",
+"choices": [
+"Sydney",
+"Perth",
+"Melbourne",
+"Canberra"
+],
+"correctIndex": 3,
+"keyedAnswer": "Canberra"
+},
+{
+"id": "q-ce4d6865c5e18b239eb8",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Ottawa?",
+"choices": [
+"Új-Zéland",
+"Ausztrália",
+"Kanada",
+"Svájc"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kanada"
+},
+{
+"id": "q-564ea50fa53c14aa89c5",
+"category": "altalanos",
+"text": "Melyik a világ legnagyobb területű országa?",
+"choices": [
+"Kanada",
+"Egyesült Államok",
+"Oroszország",
+"Kína"
+],
+"correctIndex": 2,
+"keyedAnswer": "Oroszország"
+},
+{
+"id": "q-551ec3589e6932ed7ebf",
+"category": "altalanos",
+"text": "Melyik a legnagyobb sivatag a Földön hideg- és melegövi területeket is beleszámítva?",
+"choices": [
+"Antarktisz",
+"Gobi",
+"Szahara",
+"Kalahári"
+],
+"correctIndex": 0,
+"keyedAnswer": "Antarktisz"
+},
+{
+"id": "q-b22a2031c7b05b25b4e6",
+"category": "altalanos",
+"text": "Melyik tenger veszi körül Szaúd-Arábiát keleten?",
+"choices": [
+"Földközi-tenger",
+"Kaszpi-tenger",
+"Perzsa-öböl",
+"Vörös-tenger"
+],
+"correctIndex": 2,
+"keyedAnswer": "Perzsa-öböl"
+},
+{
+"id": "q-84db535dadbccd4ffaa7",
+"category": "altalanos",
+"text": "Mi a víz kémiai képlete?",
+"choices": [
+"NaCl",
+"CO2",
+"O3",
+"H2O"
+],
+"correctIndex": 3,
+"keyedAnswer": "H2O"
+},
+{
+"id": "q-348f1b5bcad93624ce12",
+"category": "altalanos",
+"text": "Ki fedezte fel a penicillint?",
+"choices": [
+"Robert Koch",
+"Louis Pasteur",
+"Marie Curie",
+"Alexander Fleming"
+],
+"correctIndex": 3,
+"keyedAnswer": "Alexander Fleming"
+},
+{
+"id": "q-11815bbd72c7322406c0",
+"category": "altalanos",
+"text": "Hány csontja van egy felnőtt embernek körülbelül?",
+"choices": [
+"300",
+"180",
+"206",
+"240"
+],
+"correctIndex": 2,
+"keyedAnswer": "206"
+},
+{
+"id": "q-854e1edc49322db3c68c",
+"category": "altalanos",
+"text": "Melyik bolygó van a Naphoz legközelebb?",
+"choices": [
+"Mars",
+"Föld",
+"Vénusz",
+"Merkúr"
+],
+"correctIndex": 3,
+"keyedAnswer": "Merkúr"
+},
+{
+"id": "q-b9564c482fd17f0622ef",
+"category": "altalanos",
+"text": "Melyik a Naprendszer legnagyobb bolygója?",
+"choices": [
+"Jupiter",
+"Szaturnusz",
+"Uránusz",
+"Neptunusz"
+],
+"correctIndex": 0,
+"keyedAnswer": "Jupiter"
+},
+{
+"id": "q-9a00cf44c4e5c526eb08",
+"category": "altalanos",
+"text": "Melyik gáz van a legnagyobb arányban a Föld légkörében?",
+"choices": [
+"Oxigén",
+"Argon",
+"Szén-dioxid",
+"Nitrogén"
+],
+"correctIndex": 3,
+"keyedAnswer": "Nitrogén"
+},
+{
+"id": "q-70bb8a353a23db69a2b0",
+"category": "altalanos",
+"text": "Melyik szervünk termeli az inzulint?",
+"choices": [
+"Hasnyálmirigy",
+"Vese",
+"Pajzsmirigy",
+"Máj"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hasnyálmirigy"
+},
+{
+"id": "q-96c8424ba932ab86a5ed",
+"category": "altalanos",
+"text": "Mi a fény sebessége vákuumban nagyságrendileg?",
+"choices": [
+"300 000 km/s",
+"3 millió km/s",
+"3000 km/s",
+"30 000 km/s"
+],
+"correctIndex": 0,
+"keyedAnswer": "300 000 km/s"
+},
+{
+"id": "q-a29bf3d3ccaca697c5b7",
+"category": "altalanos",
+"text": "Melyik vitamint termeli a bőr napfény hatására?",
+"choices": [
+"C-vitamin",
+"B12-vitamin",
+"K-vitamin",
+"D-vitamin"
+],
+"correctIndex": 3,
+"keyedAnswer": "D-vitamin"
+},
+{
+"id": "q-40d309acc383d14bde37",
+"category": "altalanos",
+"text": "Mikor volt a mohácsi csata?",
+"choices": [
+"1514",
+"1552",
+"1526",
+"1456"
+],
+"correctIndex": 2,
+"keyedAnswer": "1526"
+},
+{
+"id": "q-542d7b29c01cd5d3b72b",
+"category": "altalanos",
+"text": "Ki volt Magyarország első királya?",
+"choices": [
+"Mátyás",
+"Szent István",
+"Könyves Kálmán",
+"Nagy Lajos"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szent István"
+},
+{
+"id": "q-0b37918277bb0adbe1be",
+"category": "altalanos",
+"text": "Ki írta az Egri csillagokat?",
+"choices": [
+"Jókai Mór",
+"Móricz Zsigmond",
+"Gárdonyi Géza",
+"Mikszáth Kálmán"
+],
+"correctIndex": 2,
+"keyedAnswer": "Gárdonyi Géza"
+},
+{
+"id": "q-630f4f23a2154edcc24c",
+"category": "altalanos",
+"text": "Ki írta a Rómeó és Júlia című drámát?",
+"choices": [
+"Tolsztoj",
+"Dante",
+"Goethe",
+"William Shakespeare"
+],
+"correctIndex": 3,
+"keyedAnswer": "William Shakespeare"
+},
+{
+"id": "q-15c0b725bd3ea60925f6",
+"category": "altalanos",
+"text": "Hány játékos van egy labdarúgócsapat pályán lévő tagjainak száma?",
+"choices": [
+"10",
+"9",
+"11",
+"12"
+],
+"correctIndex": 2,
+"keyedAnswer": "11"
+},
+{
+"id": "q-0c65b39f4c997830baaf",
+"category": "altalanos",
+"text": "Melyik városban rendezték a 2012-es nyári olimpiát?",
+"choices": [
+"Athén",
+"Peking",
+"London",
+"Rio de Janeiro"
+],
+"correctIndex": 2,
+"keyedAnswer": "London"
+},
+{
+"id": "q-363a45edaf6b6537116a",
+"category": "altalanos",
+"text": "Melyik évben omlott össze a Berlini fal?",
+"choices": [
+"1989",
+"1968",
+"1991",
+"1975"
+],
+"correctIndex": 0,
+"keyedAnswer": "1989"
+},
+{
+"id": "q-fbd4c4fb36f5ad0585fd",
+"category": "altalanos",
+"text": "Ki volt a Szovjetunió vezetője a rendszerváltás előtti reformkísérletek idején?",
+"choices": [
+"Borisz Jelcin",
+"Mihail Gorbacsov",
+"Nyikita Hruscsov",
+"Leonyid Brezsnyev"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mihail Gorbacsov"
+},
+{
+"id": "q-da4e4d0c45b2f11ea629",
+"category": "altalanos",
+"text": "Melyik évben ért véget a második világháború?",
+"choices": [
+"1945",
+"1950",
+"1941",
+"1939"
+],
+"correctIndex": 0,
+"keyedAnswer": "1945"
+},
+{
+"id": "q-e8e69e03755d5ed57ee3",
+"category": "altalanos",
+"text": "Ki volt a Napóleon-korszak legismertebb francia uralkodója?",
+"choices": [
+"Napóleon Bonaparte",
+"XIV. Lajos",
+"Robespierre",
+"Talleyrand"
+],
+"correctIndex": 0,
+"keyedAnswer": "Napóleon Bonaparte"
+},
+{
+"id": "q-765ee80567d0d5f146c8",
+"category": "altalanos",
+"text": "Melyik ősi civilizáció építette a piramisokat Gízában?",
+"choices": [
+"Maják",
+"Rómaiak",
+"Egyiptomiak",
+"Inkák"
+],
+"correctIndex": 2,
+"keyedAnswer": "Egyiptomiak"
+},
+{
+"id": "q-797580ab8d969008173e",
+"category": "altalanos",
+"text": "Melyik nyelven íródott a Biblia Újszövetsége eredetileg?",
+"choices": [
+"Latin",
+"Héber",
+"Görög",
+"Arámi"
+],
+"correctIndex": 2,
+"keyedAnswer": "Görög"
+},
+{
+"id": "q-a4d07b011c7125f0f253",
+"category": "altalanos",
+"text": "Melyik híres festmény készítője Leonardo da Vinci?",
+"choices": [
+"Születése Vénusz",
+"Az éjszakai őrjárat",
+"Guernica",
+"Mona Lisa"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mona Lisa"
+},
+{
+"id": "q-e9c35cab4233801af0b8",
+"category": "altalanos",
+"text": "Ki festette a Guernicát?",
+"choices": [
+"Salvador Dalí",
+"Pablo Picasso",
+"Claude Monet",
+"Vincent van Gogh"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pablo Picasso"
+},
+{
+"id": "q-4b19e04a950954b5086d",
+"category": "altalanos",
+"text": "Melyik ország zászlóját látjuk fehér-zöld-piros színekkel?",
+"choices": [
+"Mexikó",
+"Olaszország",
+"Bulgária",
+"Írország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Olaszország"
+},
+{
+"id": "q-c8db416513030f400903",
+"category": "altalanos",
+"text": "Melyik ország nemzeti állata a kenguru?",
+"choices": [
+"Brazília",
+"Új-Zéland",
+"Dél-Afrika",
+"Ausztrália"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ausztrália"
+},
+{
+"id": "q-3a646c8a6c4f9ca13552",
+"category": "altalanos",
+"text": "Melyik állat a leggyorsabb szárazföldi emlős?",
+"choices": [
+"Strucc",
+"Oroszlán",
+"Gepárd",
+"Antilop"
+],
+"correctIndex": 2,
+"keyedAnswer": "Gepárd"
+},
+{
+"id": "q-889ebe6773cdd46bf8d3",
+"category": "altalanos",
+"text": "Melyik fém a legjobb hővezető?",
+"choices": [
+"Alumínium",
+"Ezüst",
+"Vas",
+"Réz"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ezüst"
+},
+{
+"id": "q-b02096a3d38d7a298da7",
+"category": "altalanos",
+"text": "Mi a neve a szívizom-összehúzódások gyakoriságának?",
+"choices": [
+"Vérnyomás",
+"Pulzus",
+"Ritmus",
+"Légzésszám"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pulzus"
+},
+{
+"id": "q-95e16370c37898cbee67",
+"category": "altalanos",
+"text": "Melyik évben indult a Google keresőmotorja?",
+"choices": [
+"1995",
+"1998",
+"2001",
+"2004"
+],
+"correctIndex": 1,
+"keyedAnswer": "1998"
+},
+{
+"id": "q-882d8f68bd92479e08bd",
+"category": "altalanos",
+"text": "Ki alapította a Microsoftot?",
+"choices": [
+"Mark Zuckerberg",
+"Steve Jobs és Steve Wozniak",
+"Larry Page és Sergey Brin",
+"Bill Gates és Paul Allen"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bill Gates és Paul Allen"
+},
+{
+"id": "q-0ac4228cbe8ec2a10063",
+"category": "altalanos",
+"text": "Melyik céghez tartozik az iPhone?",
+"choices": [
+"Samsung",
+"Nokia",
+"Apple",
+"Huawei"
+],
+"correctIndex": 2,
+"keyedAnswer": "Apple"
+},
+{
+"id": "q-4cdeee51dffb8e44d196",
+"category": "altalanos",
+"text": "Mi a neve a Harry Potter írójának?",
+"choices": [
+"Roald Dahl",
+"J. K. Rowling",
+"Agatha Christie",
+"Stephen King"
+],
+"correctIndex": 1,
+"keyedAnswer": "J. K. Rowling"
+},
+{
+"id": "q-4608367bdb956b90d2a0",
+"category": "altalanos",
+"text": "Melyik vegyület a konyhasó?",
+"choices": [
+"Kálium-jodid",
+"Kalcium-karbonát",
+"Magnézium-szulfát",
+"Nátrium-klorid"
+],
+"correctIndex": 3,
+"keyedAnswer": "Nátrium-klorid"
+},
+{
+"id": "q-ece22470102c31db45ed",
+"category": "altalanos",
+"text": "Melyik az a kémiai elem, amelynek vegyjele He?",
+"choices": [
+"Hafnium",
+"Hidrogén",
+"Higany",
+"Hélium"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hélium"
+},
+{
+"id": "q-576ce6e252b56f3b3353",
+"category": "altalanos",
+"text": "Melyik a legkönnyebb nemesgáz?",
+"choices": [
+"Neon",
+"Kripton",
+"Argon",
+"Hélium"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hélium"
+},
+{
+"id": "q-fcdfdf8bada85d9fb44b",
+"category": "altalanos",
+"text": "Mennyi a kör területének képlete?",
+"choices": [
+"r²·2",
+"π·r²",
+"π·d",
+"2·π·r"
+],
+"correctIndex": 1,
+"keyedAnswer": "π·r²"
+},
+{
+"id": "q-f071b80ceb05ca710f05",
+"category": "altalanos",
+"text": "Melyik bolygón lehet a legerősebb szél a Naprendszerben?",
+"choices": [
+"Neptunusz",
+"Jupiter",
+"Szaturnusz",
+"Uránusz"
+],
+"correctIndex": 0,
+"keyedAnswer": "Neptunusz"
+},
+{
+"id": "q-34d54df6fca631edaac7",
+"category": "altalanos",
+"text": "Melyik évben történt az első emberes Holdra szállás?",
+"choices": [
+"1957",
+"1961",
+"1972",
+"1969"
+],
+"correctIndex": 3,
+"keyedAnswer": "1969"
+},
+{
+"id": "q-63609c8a4596c294c1e1",
+"category": "altalanos",
+"text": "Ki volt az első ember a Holdon?",
+"choices": [
+"Jurij Gagarin",
+"Michael Collins",
+"Buzz Aldrin",
+"Neil Armstrong"
+],
+"correctIndex": 3,
+"keyedAnswer": "Neil Armstrong"
+},
+{
+"id": "q-dc8e731a770ab7b4e18c",
+"category": "altalanos",
+"text": "Ki volt az első ember az űrben?",
+"choices": [
+"Alan Shepard",
+"Jurij Gagarin",
+"Neil Armstrong",
+"Valentyina Tyereskova"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jurij Gagarin"
+},
+{
+"id": "q-64ff2412a764de3c71a3",
+"category": "altalanos",
+"text": "Melyik magyar űrhajós járt először az űrben?",
+"choices": [
+"Kovács Béla",
+"Kiss Ferenc",
+"Szalay Zoltán",
+"Farkas Bertalan"
+],
+"correctIndex": 3,
+"keyedAnswer": "Farkas Bertalan"
+},
+{
+"id": "q-39c8560a4e4f90abd1d8",
+"category": "altalanos",
+"text": "Hány hónapnak van harminc napja?",
+"choices": [
+"Öt",
+"Három",
+"Négy",
+"Hat"
+],
+"correctIndex": 2,
+"keyedAnswer": "Négy"
+},
+{
+"id": "q-5afdd6a772e44399559d",
+"category": "altalanos",
+"text": "Melyik hónap az év kilencedik hónapja?",
+"choices": [
+"November",
+"Szeptember",
+"Október",
+"Augusztus"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szeptember"
+},
+{
+"id": "q-ce07d5af3b129d6467f0",
+"category": "altalanos",
+"text": "Melyik évben született Mozart?",
+"choices": [
+"1770",
+"1720",
+"1756",
+"1801"
+],
+"correctIndex": 2,
+"keyedAnswer": "1756"
+},
+{
+"id": "q-70cb72f87bf841b78ce0",
+"category": "altalanos",
+"text": "Melyik zeneszerző írta a Holdfény szonátát?",
+"choices": [
+"Wolfgang Amadeus Mozart",
+"Johann Sebastian Bach",
+"Ludwig van Beethoven",
+"Frédéric Chopin"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ludwig van Beethoven"
+},
+{
+"id": "q-ff05076e9d8bfe5d56d7",
+"category": "altalanos",
+"text": "Melyik hangszeren játszik a zongorista?",
+"choices": [
+"Ütős",
+"Vonós",
+"Fúvós",
+"Billentyűs"
+],
+"correctIndex": 3,
+"keyedAnswer": "Billentyűs"
+},
+{
+"id": "q-da6859fb5f4313c7c4c1",
+"category": "altalanos",
+"text": "Hány húrja van a hagyományos hegedűnek?",
+"choices": [
+"Négy",
+"Három",
+"Öt",
+"Hat"
+],
+"correctIndex": 0,
+"keyedAnswer": "Négy"
+},
+{
+"id": "q-9d04bd6ba59fe3df47f2",
+"category": "altalanos",
+"text": "Melyik nap az 1848-as forradalom nemzeti ünnepe Magyarországon?",
+"choices": [
+"Augusztus 20.",
+"Október 23.",
+"Június 4.",
+"Március 15."
+],
+"correctIndex": 3,
+"keyedAnswer": "Március 15."
+},
+{
+"id": "q-cd5ff79dbaa35330981e",
+"category": "altalanos",
+"text": "Melyik a Magyarországon található legnagyobb tó?",
+"choices": [
+"Velencei-tó",
+"Tisza-tó",
+"Balaton",
+"Fertő"
+],
+"correctIndex": 2,
+"keyedAnswer": "Balaton"
+},
+{
+"id": "q-4b0cf5c2b8e39e385eff",
+"category": "altalanos",
+"text": "Melyik Magyarország legmagasabb hegycsúcsa?",
+"choices": [
+"Börzsöny",
+"Bükk",
+"Kékes",
+"Mátra"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kékes"
+},
+{
+"id": "q-efb39bbc6bd674af49ab",
+"category": "altalanos",
+"text": "Mi a neve a magyar pénznemnek?",
+"choices": [
+"Koruna",
+"Forint",
+"Lej",
+"Zloty"
+],
+"correctIndex": 1,
+"keyedAnswer": "Forint"
+},
+{
+"id": "q-9bf4ada03d5860ee06d4",
+"category": "altalanos",
+"text": "Melyik évben vezették be a forintot?",
+"choices": [
+"2000",
+"1946",
+"1920",
+"1989"
+],
+"correctIndex": 1,
+"keyedAnswer": "1946"
+},
+{
+"id": "q-ed6e1b1038662613dcbe",
+"category": "altalanos",
+"text": "Melyik nyelvcsaládba tartozik a magyar nyelv?",
+"choices": [
+"Szláv",
+"Török",
+"Indoeurópai",
+"Uráli"
+],
+"correctIndex": 3,
+"keyedAnswer": "Uráli"
+},
+{
+"id": "q-cff6ce6ccd594bffd10f",
+"category": "altalanos",
+"text": "Melyik mesterséges nyelv készült 1887-ben?",
+"choices": [
+"Volapük",
+"Ido",
+"Interlingua",
+"Eszperantó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Eszperantó"
+},
+{
+"id": "q-78c10c43d7fb299672c7",
+"category": "altalanos",
+"text": "Melyik szó a fénykép angol megfelelője?",
+"choices": [
+"Picture",
+"Image",
+"Film",
+"Photo"
+],
+"correctIndex": 3,
+"keyedAnswer": "Photo"
+},
+{
+"id": "q-4d692c495ce5b3a9dc74",
+"category": "altalanos",
+"text": "Melyik sportágat játsszák a Wimbledonban?",
+"choices": [
+"Tenisz",
+"Krikett",
+"Golf",
+"Lovaglás"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tenisz"
+},
+{
+"id": "q-a78c05339de833654904",
+"category": "altalanos",
+"text": "Hány gólt szerzett Puskás Ferenc a válogatottban?",
+"choices": [
+"100",
+"84",
+"60",
+"50"
+],
+"correctIndex": 1,
+"keyedAnswer": "84"
+},
+{
+"id": "q-bb9a26b407678103a0f7",
+"category": "altalanos",
+"text": "Melyik évben rendezték a labdarúgó-világbajnokságot először?",
+"choices": [
+"1930",
+"1958",
+"1950",
+"1962"
+],
+"correctIndex": 0,
+"keyedAnswer": "1930"
+},
+{
+"id": "q-109913f0f4e3fedd8803",
+"category": "altalanos",
+"text": "Melyik ország nyerte az 1954-es labdarúgó-világbajnokságot?",
+"choices": [
+"Brazília",
+"Olaszország",
+"Nyugat-Németország",
+"Magyarország"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nyugat-Németország"
+},
+{
+"id": "q-decd56e951e42d120b2a",
+"category": "altalanos",
+"text": "Melyik a sakkban az egyetlen figura, amely átugorhatja a többi figurát?",
+"choices": [
+"Vezér",
+"Futó",
+"Huszár",
+"Bástya"
+],
+"correctIndex": 2,
+"keyedAnswer": "Huszár"
+},
+{
+"id": "q-4c0fc302d3585eb44cc0",
+"category": "altalanos",
+"text": "Melyik házi állat tartozik a macskafélék családjába?",
+"choices": [
+"Kutya",
+"Tengerimalac",
+"Macska",
+"Nyúl"
+],
+"correctIndex": 2,
+"keyedAnswer": "Macska"
+},
+{
+"id": "q-8c8394293f9be8bd09ab",
+"category": "altalanos",
+"text": "Melyik szerv szűri a vért a szervezetben?",
+"choices": [
+"Gyomor",
+"Lép",
+"Tüdő",
+"Vese"
+],
+"correctIndex": 3,
+"keyedAnswer": "Vese"
+},
+{
+"id": "q-1b2cb6c6f434d3f008ea",
+"category": "altalanos",
+"text": "Mi a neve a vérsejteknek, amelyek oxigént szállítanak?",
+"choices": [
+"Limfocita",
+"Vérlemez",
+"Vörösvérsejt",
+"Fehérvérsejt"
+],
+"correctIndex": 2,
+"keyedAnswer": "Vörösvérsejt"
+},
+{
+"id": "q-10cf25211f07d0284203",
+"category": "altalanos",
+"text": "Melyik orvosi eszköz méri a vérnyomást?",
+"choices": [
+"Mérleg",
+"Vérnyomásmérő",
+"Stetoszkóp",
+"Hőmérő"
+],
+"correctIndex": 1,
+"keyedAnswer": "Vérnyomásmérő"
+},
+{
+"id": "q-77e3602595bad6b774db",
+"category": "altalanos",
+"text": "Mi a neve a leggyakoribb emberi vércsoportnak Európában?",
+"choices": [
+"0",
+"A",
+"B",
+"AB"
+],
+"correctIndex": 1,
+"keyedAnswer": "A"
+},
+{
+"id": "q-07795c88f5694e636084",
+"category": "altalanos",
+"text": "Hány fogunk van egy felnőtt embernek általában?",
+"choices": [
+"36",
+"24",
+"28",
+"32"
+],
+"correctIndex": 3,
+"keyedAnswer": "32"
+},
+{
+"id": "q-13a9991789684bdb2af1",
+"category": "altalanos",
+"text": "Melyik szervünk a legnagyobb a testünkben?",
+"choices": [
+"Tüdő",
+"Máj",
+"Bőr",
+"Agy"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bőr"
+},
+{
+"id": "q-bda9b821d55e0bf29803",
+"category": "altalanos",
+"text": "Melyik gáz hiányában nem tudunk lélegezni, és amelyet növények termelnek?",
+"choices": [
+"Oxigén",
+"Nitrogén",
+"Klór",
+"Hidrogén"
+],
+"correctIndex": 0,
+"keyedAnswer": "Oxigén"
+},
+{
+"id": "q-71f9cfedf86dc30b0ff9",
+"category": "altalanos",
+"text": "Melyik ásvány a legkeményebb a Mohs-skálán?",
+"choices": [
+"Gyémánt",
+"Korund",
+"Topáz",
+"Kvarc"
+],
+"correctIndex": 0,
+"keyedAnswer": "Gyémánt"
+},
+{
+"id": "q-a1a0b7254d0ec93fcf9b",
+"category": "altalanos",
+"text": "Mi a neve a levegő gázelegyének legnagyobb részét kitevő gáznak?",
+"choices": [
+"Szén-dioxid",
+"Nitrogén",
+"Oxigén",
+"Hélium"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nitrogén"
+},
+{
+"id": "q-5ee80ebc76fe34ffcfa4",
+"category": "altalanos",
+"text": "Melyik a legnagyobb emlős a világon?",
+"choices": [
+"Zsiráf",
+"Bálna cápa",
+"Elefánt",
+"Kék bálna"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kék bálna"
+},
+{
+"id": "q-8bb96e52103f47ff5733",
+"category": "altalanos",
+"text": "Melyik a legmagasabb termetű szárazföldi állat?",
+"choices": [
+"Elefánt",
+"Gorilla",
+"Teve",
+"Zsiráf"
+],
+"correctIndex": 3,
+"keyedAnswer": "Zsiráf"
+},
+{
+"id": "q-5d47c2ba1b014496054e",
+"category": "altalanos",
+"text": "Melyik cápafaj a legnagyobb a világon?",
+"choices": [
+"Tigriscápa",
+"Fehér cápa",
+"Bálnacápa",
+"Kalapácsfejű cápa"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bálnacápa"
+},
+{
+"id": "q-6c96d4fdd9c032e063c6",
+"category": "altalanos",
+"text": "Mi a neve a mézet gyűjtő rovarnak?",
+"choices": [
+"Hangya",
+"Darázs",
+"Legyek",
+"Méh"
+],
+"correctIndex": 3,
+"keyedAnswer": "Méh"
+},
+{
+"id": "q-fe318ab9fbb1cbef0b87",
+"category": "altalanos",
+"text": "Melyik kontinens a legnagyobb népességű?",
+"choices": [
+"Amerika",
+"Afrika",
+"Ázsia",
+"Európa"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ázsia"
+},
+{
+"id": "q-cd8e0c1c3bf13faf8df2",
+"category": "altalanos",
+"text": "Melyik a legmélyebb óceáni árok?",
+"choices": [
+"Puerto Rico-árok",
+"Mariana-árok",
+"Kurili-árok",
+"Java-árok"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mariana-árok"
+},
+{
+"id": "q-2eb766faea2d614804ef",
+"category": "altalanos",
+"text": "Melyik a Föld legnagyobb tavasa a felszíni területét tekintve?",
+"choices": [
+"Felső-tó",
+"Kaszpi-tenger",
+"Bajkál-tó",
+"Viktória-tó"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kaszpi-tenger"
+},
+{
+"id": "q-bd47e356035debdbbb2c",
+"category": "altalanos",
+"text": "Melyik ország fővárosa Buenos Aires?",
+"choices": [
+"Chile",
+"Peru",
+"Uruguay",
+"Argentína"
+],
+"correctIndex": 3,
+"keyedAnswer": "Argentína"
+},
+{
+"id": "q-c0478b3ec02311ec3a40",
+"category": "altalanos",
+"text": "Melyik nyelvet beszélik legtöbben anyanyelvként a világon?",
+"choices": [
+"Hindi",
+"Mandarin kínai",
+"Angol",
+"Spanyol"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mandarin kínai"
+},
+{
+"id": "q-2ae37cf046568c6492de",
+"category": "altalanos",
+"text": "Melyik ország nemzeti jelképe a juhar levél?",
+"choices": [
+"Mexikó",
+"Norvégia",
+"Ausztrália",
+"Kanada"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kanada"
+},
+{
+"id": "q-cce553ae1dfb11e13d47",
+"category": "altalanos",
+"text": "Melyik ország nemzeti jelképe a tulipán?",
+"choices": [
+"Svájc",
+"Dánia",
+"Hollandia",
+"Belgium"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hollandia"
+},
+{
+"id": "q-08857799c1a486cc3fd3",
+"category": "altalanos",
+"text": "Melyik tengeri állat képes a színét gyorsan változtatni?",
+"choices": [
+"Teknős",
+"Csillagtengeri csillag",
+"Polip",
+"Medúza"
+],
+"correctIndex": 2,
+"keyedAnswer": "Polip"
+},
+{
+"id": "q-253427eba98f9dc3b294",
+"category": "altalanos",
+"text": "Mi a neve a madarak tollazatának cseréjének?",
+"choices": [
+"Vedlés",
+"Költés",
+"Rajzás",
+"Kikelés"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vedlés"
+},
+{
+"id": "q-25d06f80b7480b164d79",
+"category": "altalanos",
+"text": "Melyik szín keletkezik kék és sárga festék keverésével?",
+"choices": [
+"Lila",
+"Zöld",
+"Narancs",
+"Barna"
+],
+"correctIndex": 1,
+"keyedAnswer": "Zöld"
+},
+{
+"id": "q-512da4aaad09acfb1a1a",
+"category": "altalanos",
+"text": "Melyik szín keletkezik piros és kék keverésével?",
+"choices": [
+"Zöld",
+"Narancs",
+"Sárga",
+"Lila"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lila"
+},
+{
+"id": "q-1eb80fc9696c3dc000ce",
+"category": "altalanos",
+"text": "Melyik a zenei hangjegy, amely négy ütemen át tart?",
+"choices": [
+"Nyolcados",
+"Fél kottaérték",
+"Negyedes",
+"Egész kottaérték"
+],
+"correctIndex": 3,
+"keyedAnswer": "Egész kottaérték"
+},
+{
+"id": "q-9a81a2bbd7a9e6902344",
+"category": "altalanos",
+"text": "Hány vonalból áll a kottában az ötvonalas rendszer?",
+"choices": [
+"Négy",
+"Hat",
+"Öt",
+"Három"
+],
+"correctIndex": 2,
+"keyedAnswer": "Öt"
+},
+{
+"id": "q-27c5c9d2e15d2ba6d570",
+"category": "altalanos",
+"text": "Melyik hangjegy a C-dúr hangsor első hangja?",
+"choices": [
+"Fa",
+"Dó",
+"Ré",
+"Mi"
+],
+"correctIndex": 1,
+"keyedAnswer": "Dó"
+},
+{
+"id": "q-5d4011702d4bbe3d0c3a",
+"category": "altalanos",
+"text": "Melyik magyar költő írta a Szeptember végén című verset?",
+"choices": [
+"Ady Endre",
+"Arany János",
+"Petőfi Sándor",
+"József Attila"
+],
+"correctIndex": 2,
+"keyedAnswer": "Petőfi Sándor"
+},
+{
+"id": "q-81a285ea7976f0a45158",
+"category": "altalanos",
+"text": "Ki írta a Pál utcai fiúkat?",
+"choices": [
+"Jókai Mór",
+"Mikszáth Kálmán",
+"Molnár Ferenc",
+"Móra Ferenc"
+],
+"correctIndex": 2,
+"keyedAnswer": "Molnár Ferenc"
+},
+{
+"id": "q-9ed1d742fe76e0a07246",
+"category": "altalanos",
+"text": "Ki írta az Anna Karenina című regényt?",
+"choices": [
+"Anton Csehov",
+"Lev Tolsztoj",
+"Alekszandr Puskin",
+"Fjodor Dosztojevszkij"
+],
+"correctIndex": 1,
+"keyedAnswer": "Lev Tolsztoj"
+},
+{
+"id": "q-e6b5d765b08f388127c8",
+"category": "altalanos",
+"text": "Ki írta a Háború és békét?",
+"choices": [
+"Lev Tolsztoj",
+"Mihail Bulgakov",
+"Ivan Turgenyev",
+"Fjodor Dosztojevszkij"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lev Tolsztoj"
+},
+{
+"id": "q-4be218c4c185d9146f9e",
+"category": "altalanos",
+"text": "Melyik regény főhőse Ahab kapitány?",
+"choices": [
+"Robinson Crusoe",
+"Moby Dick",
+"Gulliver utazásai",
+"Kincses sziget"
+],
+"correctIndex": 1,
+"keyedAnswer": "Moby Dick"
+}
+]

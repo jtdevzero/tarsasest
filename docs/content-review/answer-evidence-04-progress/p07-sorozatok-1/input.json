@@ -1,0 +1,1640 @@
+[
+{
+"id": "q-17966cd5a59c8436d368",
+"category": "sorozatok",
+"text": "Melyik sorozatban dolgozik Walter White kémiatanárként?",
+"choices": [
+"Dexter",
+"Sopranos",
+"Mad Men",
+"Breaking Bad"
+],
+"correctIndex": 3,
+"keyedAnswer": "Breaking Bad"
+},
+{
+"id": "q-06caa4ce6ea932b848bb",
+"category": "sorozatok",
+"text": "Ki alakította Walter Whitet?",
+"choices": [
+"Aaron Paul",
+"Giancarlo Esposito",
+"Dean Norris",
+"Bryan Cranston"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bryan Cranston"
+},
+{
+"id": "q-820b2531bd7835aaf3e6",
+"category": "sorozatok",
+"text": "Melyik sorozat főszereplőjének álneve Heisenberg?",
+"choices": [
+"Breaking Bad",
+"Ozark",
+"Peaky Blinders",
+"Narcos"
+],
+"correctIndex": 0,
+"keyedAnswer": "Breaking Bad"
+},
+{
+"id": "q-576f630a748a36bdac33",
+"category": "sorozatok",
+"text": "Melyik sorozat alapja George R. R. Martin könyvsorozata, az A jég és tűz dala?",
+"choices": [
+"The Witcher",
+"Gyűrűk Ura",
+"Trónok harca",
+"Vikingek"
+],
+"correctIndex": 2,
+"keyedAnswer": "Trónok harca"
+},
+{
+"id": "q-ef97fcbe0bd1174a2b0a",
+"category": "sorozatok",
+"text": "Hány évadot élt meg a Trónok harca?",
+"choices": [
+"Nyolc",
+"Hat",
+"Öt",
+"Tíz"
+],
+"correctIndex": 0,
+"keyedAnswer": "Nyolc"
+},
+{
+"id": "q-fc3d161a1798cff09b8e",
+"category": "sorozatok",
+"text": "Melyik évben jelent meg a Friends első része?",
+"choices": [
+"1989",
+"2000",
+"1999",
+"1994"
+],
+"correctIndex": 3,
+"keyedAnswer": "1994"
+},
+{
+"id": "q-22281701c1fb3756943b",
+"category": "sorozatok",
+"text": "Hogyan hívják a Friends-ben a barátok kedvenc kávézóját?",
+"choices": [
+"Luke's Diner",
+"Central Perk",
+"Cheers",
+"Monk's Café"
+],
+"correctIndex": 1,
+"keyedAnswer": "Central Perk"
+},
+{
+"id": "q-9a0ea08cfd391c873e8e",
+"category": "sorozatok",
+"text": "Ki alakította Rachel Greent a Friends-ben?",
+"choices": [
+"Matt LeBlanc",
+"Lisa Kudrow",
+"Courteney Cox",
+"Jennifer Aniston"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jennifer Aniston"
+},
+{
+"id": "q-578c01a756518f326572",
+"category": "sorozatok",
+"text": "Melyik városban játszódik a Friends?",
+"choices": [
+"New York",
+"Chicago",
+"Los Angeles",
+"Boston"
+],
+"correctIndex": 0,
+"keyedAnswer": "New York"
+},
+{
+"id": "q-9b794d60577053705b84",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel Sheldon Cooper?",
+"choices": [
+"Barátok",
+"Nagy bumm elmélet",
+"Frasier",
+"Szomszédok"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nagy bumm elmélet"
+},
+{
+"id": "q-ac149f646df174b5d4e2",
+"category": "sorozatok",
+"text": "Ki alakította Sheldon Coopert?",
+"choices": [
+"Kunal Nayyar",
+"Simon Helberg",
+"Johnny Galecki",
+"Jim Parsons"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jim Parsons"
+},
+{
+"id": "q-257eda9a284c6fe6a37a",
+"category": "sorozatok",
+"text": "Melyik évben indult A Simpson család?",
+"choices": [
+"1998",
+"1985",
+"1993",
+"1989"
+],
+"correctIndex": 3,
+"keyedAnswer": "1989"
+},
+{
+"id": "q-4e3ccca988e9a0398a97",
+"category": "sorozatok",
+"text": "Hogy hívják a Simpson család kisebbik gyermekét?",
+"choices": [
+"Lisa",
+"Homer",
+"Maggie",
+"Bart"
+],
+"correctIndex": 2,
+"keyedAnswer": "Maggie"
+},
+{
+"id": "q-3d31d4927d2ec639ce6c",
+"category": "sorozatok",
+"text": "Melyik sorozatban van a Springfield-i Atomerőmű?",
+"choices": [
+"Futurama",
+"A Simpson család",
+"Family Guy",
+"Dél Park"
+],
+"correctIndex": 1,
+"keyedAnswer": "A Simpson család"
+},
+{
+"id": "q-268ac2044f42040c07df",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel Michael Scott, a papírkereskedelmi vállalat vezetője?",
+"choices": [
+"Parks and Recreation",
+"Mentalista",
+"Arrested Development",
+"Az iroda"
+],
+"correctIndex": 3,
+"keyedAnswer": "Az iroda"
+},
+{
+"id": "q-7dd3da44a1be4353686e",
+"category": "sorozatok",
+"text": "Melyik városban van a Dunder Mifflin vállalat az amerikai Irodában?",
+"choices": [
+"Pittsburgh",
+"Philadelphia",
+"Scranton",
+"Newark"
+],
+"correctIndex": 2,
+"keyedAnswer": "Scranton"
+},
+{
+"id": "q-e46b1d4e0a5629d903c1",
+"category": "sorozatok",
+"text": "Ki alakította Michael Scottot az amerikai Irodában?",
+"choices": [
+"John Krasinski",
+"Steve Carell",
+"Ricky Gervais",
+"Rainn Wilson"
+],
+"correctIndex": 1,
+"keyedAnswer": "Steve Carell"
+},
+{
+"id": "q-739975c374dcaa91e95a",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel Gregory House doktor?",
+"choices": [
+"Csillagkapu",
+"ER",
+"Grey's Anatomy",
+"Dr. House"
+],
+"correctIndex": 3,
+"keyedAnswer": "Dr. House"
+},
+{
+"id": "q-18961d1e069c9034b244",
+"category": "sorozatok",
+"text": "Ki alakította Dr. Housát?",
+"choices": [
+"Benedict Cumberbatch",
+"Martin Freeman",
+"Hugh Laurie",
+"Ian Somerhalder"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hugh Laurie"
+},
+{
+"id": "q-1ae6871e94197a27250f",
+"category": "sorozatok",
+"text": "Melyik sorozat főszereplője Sherlock Holmes modern verziójában?",
+"choices": [
+"Sherlock",
+"Columbo",
+"Bones",
+"Hannibal"
+],
+"correctIndex": 0,
+"keyedAnswer": "Sherlock"
+},
+{
+"id": "q-713cec3225f47cdeb5f4",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel Eleven, egy telekinetikus kislány?",
+"choices": [
+"Ragyogás",
+"Narcos",
+"Sötét",
+"Stranger Things"
+],
+"correctIndex": 3,
+"keyedAnswer": "Stranger Things"
+},
+{
+"id": "q-3517e64098c1df558b08",
+"category": "sorozatok",
+"text": "Melyik amerikai város az alapja a Stranger Things sorozatnak?",
+"choices": [
+"Detroit, Michigan",
+"Chicago, Illinois",
+"Hawkins, Indiana",
+"Houston, Texas"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hawkins, Indiana"
+},
+{
+"id": "q-2fd584155d656f5a54a9",
+"category": "sorozatok",
+"text": "Melyik dél-koreai sorozat készítője Hwang Dong-hyuk?",
+"choices": [
+"Crash Landing on You",
+"Itaewon Class",
+"Kingdom",
+"Squid Game"
+],
+"correctIndex": 3,
+"keyedAnswer": "Squid Game"
+},
+{
+"id": "q-97e3743e75787172c9a0",
+"category": "sorozatok",
+"text": "Melyik sorozat színes műanyag jelmezeiről és zöld tornaruhájáról híres?",
+"choices": [
+"Squid Game",
+"Csak egy szám",
+"Lost",
+"Ozark"
+],
+"correctIndex": 0,
+"keyedAnswer": "Squid Game"
+},
+{
+"id": "q-3bc004caf8a15e8ccc3a",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel a TARDIS?",
+"choices": [
+"Lost",
+"Star Trek",
+"Doctor Who",
+"Battlestar Galactica"
+],
+"correctIndex": 2,
+"keyedAnswer": "Doctor Who"
+},
+{
+"id": "q-00a5eaeee3acdddb012f",
+"category": "sorozatok",
+"text": "Melyik országban játszódik a Peaky Blinders?",
+"choices": [
+"Skócia",
+"Kanada",
+"Írország",
+"Egyesült Királyság"
+],
+"correctIndex": 3,
+"keyedAnswer": "Egyesült Királyság"
+},
+{
+"id": "q-5207ecd98e36e81377c9",
+"category": "sorozatok",
+"text": "Melyik sorozat főszereplője Thomas Shelby?",
+"choices": [
+"Peaky Blinders",
+"Taxi",
+"Dallas",
+"Dynasty"
+],
+"correctIndex": 0,
+"keyedAnswer": "Peaky Blinders"
+},
+{
+"id": "q-96010c82da8bb667b303",
+"category": "sorozatok",
+"text": "Ki alakította Thomas Shelbyt?",
+"choices": [
+"Jason Statham",
+"Tom Hiddleston",
+"Tom Hardy",
+"Cillian Murphy"
+],
+"correctIndex": 3,
+"keyedAnswer": "Cillian Murphy"
+},
+{
+"id": "q-184e3f8dc3f4b7bce456",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Jenna Ortega?",
+"choices": [
+"Wednesday",
+"Bridgerton",
+"The Crown",
+"Stranger Things"
+],
+"correctIndex": 0,
+"keyedAnswer": "Wednesday"
+},
+{
+"id": "q-c9ae96065564c1ea1a91",
+"category": "sorozatok",
+"text": "Melyik sorozat központi családja a Crawley család?",
+"choices": [
+"Peaky Blinders",
+"The Crown",
+"Bridgerton",
+"Downton Abbey"
+],
+"correctIndex": 3,
+"keyedAnswer": "Downton Abbey"
+},
+{
+"id": "q-9e2675babf40fefa1e91",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel Mr. Bean?",
+"choices": [
+"Hyacinth Bucket",
+"Fawlty Towers",
+"Mr. Bean",
+"Black Books"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mr. Bean"
+},
+{
+"id": "q-503ae684e0b86ef9831f",
+"category": "sorozatok",
+"text": "Ki alakította Mr. Beant?",
+"choices": [
+"Stephen Fry",
+"Ricky Gervais",
+"Rowan Atkinson",
+"John Cleese"
+],
+"correctIndex": 2,
+"keyedAnswer": "Rowan Atkinson"
+},
+{
+"id": "q-b0f6cb8bff1a1fb93b35",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszott John Cleese?",
+"choices": [
+"Fawlty Towers",
+"Black Books",
+"Blackadder",
+"Mr. Bean"
+],
+"correctIndex": 0,
+"keyedAnswer": "Fawlty Towers"
+},
+{
+"id": "q-0ec6d2f2dd347b918d52",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel Jon Snow?",
+"choices": [
+"Spartacus",
+"The Witcher",
+"Trónok harca",
+"Vikingek"
+],
+"correctIndex": 2,
+"keyedAnswer": "Trónok harca"
+},
+{
+"id": "q-e1efa90096745c007a62",
+"category": "sorozatok",
+"text": "Hány évadot élt meg a Jóbarátok (Friends)?",
+"choices": [
+"Tíz",
+"Tizenkettő",
+"Hat",
+"Nyolc"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tíz"
+},
+{
+"id": "q-4666d673fe131022d57c",
+"category": "sorozatok",
+"text": "Melyik évben ért véget a Jóbarátok?",
+"choices": [
+"2008",
+"2001",
+"1999",
+"2004"
+],
+"correctIndex": 3,
+"keyedAnswer": "2004"
+},
+{
+"id": "q-01aaad14837f2f029957",
+"category": "sorozatok",
+"text": "Hány főszereplője van a Jóbarátoknak?",
+"choices": [
+"Öt",
+"Nyolc",
+"Négy",
+"Hat"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hat"
+},
+{
+"id": "q-f65f9655a222911b9629",
+"category": "sorozatok",
+"text": "Ki alakította Monica Gellert a Jóbarátokban?",
+"choices": [
+"Jennifer Aniston",
+"Lisa Kudrow",
+"Courteney Cox",
+"Matt LeBlanc"
+],
+"correctIndex": 2,
+"keyedAnswer": "Courteney Cox"
+},
+{
+"id": "q-43f0f68c0f06331e5458",
+"category": "sorozatok",
+"text": "Ki alakította Joey Tribbiani-t a Jóbarátokban?",
+"choices": [
+"Matthew Perry",
+"David Schwimmer",
+"Matt LeBlanc",
+"Matt Damon"
+],
+"correctIndex": 2,
+"keyedAnswer": "Matt LeBlanc"
+},
+{
+"id": "q-15f97a35c34a956fbc80",
+"category": "sorozatok",
+"text": "Ki alakította Chandler Binget a Jóbarátokban?",
+"choices": [
+"Matt Damon",
+"David Schwimmer",
+"Matt LeBlanc",
+"Matthew Perry"
+],
+"correctIndex": 3,
+"keyedAnswer": "Matthew Perry"
+},
+{
+"id": "q-8647baa0173d0c383e64",
+"category": "sorozatok",
+"text": "Ki alakította Phoebe Buffayt a Jóbarátokban?",
+"choices": [
+"Kaley Cuoco",
+"Courteney Cox",
+"Lisa Kudrow",
+"Jennifer Aniston"
+],
+"correctIndex": 2,
+"keyedAnswer": "Lisa Kudrow"
+},
+{
+"id": "q-16674ce72549ea2c4b37",
+"category": "sorozatok",
+"text": "Ki alakította Ross Gellert a Jóbarátokban?",
+"choices": [
+"Ben Stiller",
+"David Schwimmer",
+"Matt LeBlanc",
+"Matthew Perry"
+],
+"correctIndex": 1,
+"keyedAnswer": "David Schwimmer"
+},
+{
+"id": "q-33e973527aabb6c59624",
+"category": "sorozatok",
+"text": "Ki a Simpson család kutyája?",
+"choices": [
+"Snowball",
+"Bullet",
+"Laddie",
+"Santa's Little Helper"
+],
+"correctIndex": 3,
+"keyedAnswer": "Santa's Little Helper"
+},
+{
+"id": "q-311a1a61de2c55662cd4",
+"category": "sorozatok",
+"text": "Ki a Simpson család családfője?",
+"choices": [
+"Homer",
+"Abe",
+"Ned",
+"Bart"
+],
+"correctIndex": 0,
+"keyedAnswer": "Homer"
+},
+{
+"id": "q-1023aea719fd3f20ab99",
+"category": "sorozatok",
+"text": "Ki a Simpson család anyja?",
+"choices": [
+"Edna",
+"Marge",
+"Maggie",
+"Lisa"
+],
+"correctIndex": 1,
+"keyedAnswer": "Marge"
+},
+{
+"id": "q-e5fe6b4d143e034032c0",
+"category": "sorozatok",
+"text": "Ki a Simpson család legidősebb gyermeke?",
+"choices": [
+"Bart",
+"Lisa",
+"Maggie",
+"Ned"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bart"
+},
+{
+"id": "q-fbb57d827e5a8279dec5",
+"category": "sorozatok",
+"text": "Melyik évben indult a Trónok harca?",
+"choices": [
+"2014",
+"2008",
+"2011",
+"2005"
+],
+"correctIndex": 2,
+"keyedAnswer": "2011"
+},
+{
+"id": "q-57452256f0d00b0f0f23",
+"category": "sorozatok",
+"text": "Ki alakította Tyrion Lannistert a Trónok harcában?",
+"choices": [
+"Emilia Clarke",
+"Nikolaj Coster-Waldau",
+"Peter Dinklage",
+"Kit Harington"
+],
+"correctIndex": 2,
+"keyedAnswer": "Peter Dinklage"
+},
+{
+"id": "q-8eca1cfe6632e366f845",
+"category": "sorozatok",
+"text": "Ki alakította Daenerys Targaryent a Trónok harcában?",
+"choices": [
+"Emilia Clarke",
+"Maisie Williams",
+"Sophie Turner",
+"Lena Headey"
+],
+"correctIndex": 0,
+"keyedAnswer": "Emilia Clarke"
+},
+{
+"id": "q-854a5a78125a7b2a999a",
+"category": "sorozatok",
+"text": "Ki alakította Jon Snow-t a Trónok harcában?",
+"choices": [
+"Richard Madden",
+"Iain Glen",
+"Kit Harington",
+"Peter Dinklage"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kit Harington"
+},
+{
+"id": "q-5a551bbbe802112e6a71",
+"category": "sorozatok",
+"text": "Melyik házhoz tartozik Ned Stark?",
+"choices": [
+"Targaryen",
+"Lannister",
+"Baratheon",
+"Stark"
+],
+"correctIndex": 3,
+"keyedAnswer": "Stark"
+},
+{
+"id": "q-dd8c7810cb0c5d6fa2ba",
+"category": "sorozatok",
+"text": "Mi a Stark-ház jelmondata?",
+"choices": [
+"Az erős mindent visel",
+"Sárkányok vagyunk",
+"Mi szirtünk",
+"Tél közeleg"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tél közeleg"
+},
+{
+"id": "q-bd979da00f62c11297a4",
+"category": "sorozatok",
+"text": "Melyik évben indult a Breaking Bad?",
+"choices": [
+"2013",
+"2008",
+"2011",
+"2005"
+],
+"correctIndex": 1,
+"keyedAnswer": "2008"
+},
+{
+"id": "q-a793d6d9f370d016f949",
+"category": "sorozatok",
+"text": "Hány évadot élt meg a Breaking Bad?",
+"choices": [
+"Hat",
+"Öt",
+"Négy",
+"Három"
+],
+"correctIndex": 1,
+"keyedAnswer": "Öt"
+},
+{
+"id": "q-575eb254e7044485370b",
+"category": "sorozatok",
+"text": "Ki alakította Jesse Pinkmant a Breaking Badben?",
+"choices": [
+"Aaron Paul",
+"Dean Norris",
+"Giancarlo Esposito",
+"Bryan Cranston"
+],
+"correctIndex": 0,
+"keyedAnswer": "Aaron Paul"
+},
+{
+"id": "q-30d3f5fee73ff91000c5",
+"category": "sorozatok",
+"text": "Melyik városban játszódik a Breaking Bad?",
+"choices": [
+"Phoenix",
+"Las Vegas",
+"Denver",
+"Albuquerque"
+],
+"correctIndex": 3,
+"keyedAnswer": "Albuquerque"
+},
+{
+"id": "q-a3bd76ce8cd40b2e9880",
+"category": "sorozatok",
+"text": "Melyik sorozat központi alakja Don Draper?",
+"choices": [
+"Sopranos",
+"Szappanopera",
+"Dexter",
+"Mad Men"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mad Men"
+},
+{
+"id": "q-3d0a29348aede98e4c11",
+"category": "sorozatok",
+"text": "Ki alakította Don Drapert a Mad Menben?",
+"choices": [
+"Michael C. Hall",
+"Jon Hamm",
+"Bryan Cranston",
+"Hugh Laurie"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jon Hamm"
+},
+{
+"id": "q-b6fd1fd0efeb0bde459d",
+"category": "sorozatok",
+"text": "Ki volt Carrie Bradshaw alakítója a Szex és New Yorkban?",
+"choices": [
+"Sarah Jessica Parker",
+"Kim Cattrall",
+"Kristin Davis",
+"Cynthia Nixon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Sarah Jessica Parker"
+},
+{
+"id": "q-9610feb8fbf3d3dd0d76",
+"category": "sorozatok",
+"text": "Melyik évben indult a Csillagok háborúja-sorozat Mandalorian?",
+"choices": [
+"2015",
+"2019",
+"2010",
+"2021"
+],
+"correctIndex": 1,
+"keyedAnswer": "2019"
+},
+{
+"id": "q-2cce37c9898d4000e0ef",
+"category": "sorozatok",
+"text": "Ki készítette a Dr. Who-t 2005 után, újraindítva?",
+"choices": [
+"Steven Moffat",
+"Chris Chibnall",
+"Russell T Davies",
+"Peter Capaldi"
+],
+"correctIndex": 2,
+"keyedAnswer": "Russell T Davies"
+},
+{
+"id": "q-1939e17ca828ca375126",
+"category": "sorozatok",
+"text": "Melyik évben indult a Doctor Who?",
+"choices": [
+"1990",
+"1975",
+"2005",
+"1963"
+],
+"correctIndex": 3,
+"keyedAnswer": "1963"
+},
+{
+"id": "q-77f9126870136718029e",
+"category": "sorozatok",
+"text": "Melyik sorozat főszereplője a TARDIS nevű időgép utasa?",
+"choices": [
+"Lost",
+"Battlestar Galactica",
+"Doctor Who",
+"Star Trek"
+],
+"correctIndex": 2,
+"keyedAnswer": "Doctor Who"
+},
+{
+"id": "q-1cedbed122f98ca61404",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Steve Carell?",
+"choices": [
+"Az iroda",
+"Frasier",
+"Fawlty Towers",
+"Mentalista"
+],
+"correctIndex": 0,
+"keyedAnswer": "Az iroda"
+},
+{
+"id": "q-d5db3e1d19859b470ead",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Jim Parsons?",
+"choices": [
+"Nagy bumm elmélet",
+"Szomszédok",
+"Frasier",
+"Barátok"
+],
+"correctIndex": 0,
+"keyedAnswer": "Nagy bumm elmélet"
+},
+{
+"id": "q-93a9d617cb2dc184bc94",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Hugh Laurie?",
+"choices": [
+"Frasier",
+"Ragyogó napok",
+"Szappanopera",
+"Dr. House"
+],
+"correctIndex": 3,
+"keyedAnswer": "Dr. House"
+},
+{
+"id": "q-9a5e1e5c3651cc35c6ad",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Bryan Cranston?",
+"choices": [
+"Sopranos",
+"Dexter",
+"Breaking Bad",
+"Lost"
+],
+"correctIndex": 2,
+"keyedAnswer": "Breaking Bad"
+},
+{
+"id": "q-d40d61f158f729970dfd",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Michael C. Hall?",
+"choices": [
+"Breaking Bad",
+"Sopranos",
+"Lost",
+"Dexter"
+],
+"correctIndex": 3,
+"keyedAnswer": "Dexter"
+},
+{
+"id": "q-48737d54f935aed9728e",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Gillian Anderson?",
+"choices": [
+"X-akták",
+"Frasier",
+"Gilmore Girls",
+"Lost"
+],
+"correctIndex": 0,
+"keyedAnswer": "X-akták"
+},
+{
+"id": "q-f481ae08fbfb4330f5a3",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Kiefer Sutherland?",
+"choices": [
+"Lost",
+"24",
+"Dexter",
+"Sopranos"
+],
+"correctIndex": 1,
+"keyedAnswer": "24"
+},
+{
+"id": "q-e7c638af31da04cb6d1a",
+"category": "sorozatok",
+"text": "Melyik sorozat főszereplője Jack Bauer?",
+"choices": [
+"24",
+"Lost",
+"Breaking Bad",
+"Dexter"
+],
+"correctIndex": 0,
+"keyedAnswer": "24"
+},
+{
+"id": "q-f2f85d14bfcdc6543584",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel Mr. Spock?",
+"choices": [
+"Battlestar Galactica",
+"Doctor Who",
+"Star Trek",
+"Csillagkapu"
+],
+"correctIndex": 2,
+"keyedAnswer": "Star Trek"
+},
+{
+"id": "q-f04326db28f235a85f86",
+"category": "sorozatok",
+"text": "Melyik sorozatban szerepel Kirk kapitány?",
+"choices": [
+"Csillagkapu",
+"Doctor Who",
+"Battlestar Galactica",
+"Star Trek"
+],
+"correctIndex": 3,
+"keyedAnswer": "Star Trek"
+},
+{
+"id": "q-c0bc30029a67636f62a5",
+"category": "sorozatok",
+"text": "Ki játszotta Kirk kapitányt az eredeti Star Trekben?",
+"choices": [
+"Patrick Stewart",
+"William Shatner",
+"Leonard Nimoy",
+"Avery Brooks"
+],
+"correctIndex": 1,
+"keyedAnswer": "William Shatner"
+},
+{
+"id": "q-94cd89abab15472702b6",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Sean Bean?",
+"choices": [
+"Breaking Bad",
+"Trónok harca",
+"Frasier",
+"Friends"
+],
+"correctIndex": 1,
+"keyedAnswer": "Trónok harca"
+},
+{
+"id": "q-b25ce74d6be598436830",
+"category": "sorozatok",
+"text": "Melyik sorozat központi helyszíne a Lost-szigetek?",
+"choices": [
+"Csillagkapu",
+"Dexter",
+"Sopranos",
+"Lost"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lost"
+},
+{
+"id": "q-3d64d82607c8d16cc049",
+"category": "sorozatok",
+"text": "Melyik sorozatban van Oceanic 815-ös járat?",
+"choices": [
+"Dexter",
+"Csillagkapu",
+"Sopranos",
+"Lost"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lost"
+},
+{
+"id": "q-048c9fbdd22f5e79ba00",
+"category": "sorozatok",
+"text": "Melyik sorozat központi alakja Tony Soprano?",
+"choices": [
+"Sopranos",
+"Dexter",
+"Lost",
+"Breaking Bad"
+],
+"correctIndex": 0,
+"keyedAnswer": "Sopranos"
+},
+{
+"id": "q-1c4b6679e50b6b0fae41",
+"category": "sorozatok",
+"text": "Melyik sorozat főszereplője Frasier Crane?",
+"choices": [
+"Friends",
+"Frasier",
+"Szomszédok",
+"Cheers"
+],
+"correctIndex": 1,
+"keyedAnswer": "Frasier"
+},
+{
+"id": "q-9b736e2f0f881f9ebc5f",
+"category": "sorozatok",
+"text": "Ki alakította Sam Malone-t a Cheersben?",
+"choices": [
+"Kelsey Grammer",
+"Ted Danson",
+"Bill Cosby",
+"Woody Harrelson"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ted Danson"
+},
+{
+"id": "q-fe44dd69ed831c6ca4f0",
+"category": "sorozatok",
+"text": "Melyik sorozatban játszik Ted Danson?",
+"choices": [
+"Szomszédok",
+"Friends",
+"Frasier",
+"Cheers"
+],
+"correctIndex": 3,
+"keyedAnswer": "Cheers"
+},
+{
+"id": "q-81036248b0ee4e1f2737",
+"category": "sorozatok",
+"text": "Melyik évben ért véget a Trónok harca?",
+"choices": [
+"2017",
+"2019",
+"2015",
+"2021"
+],
+"correctIndex": 1,
+"keyedAnswer": "2019"
+},
+{
+"id": "q-1de79f53dbd9132330c1",
+"category": "sorozatok",
+"text": "Melyik sorozat a Breaking Bad előzménysorozata Saul Goodman ügyvédről?",
+"choices": [
+"El Camino",
+"Ozark",
+"Narcos",
+"Better Call Saul"
+],
+"correctIndex": 3,
+"keyedAnswer": "Better Call Saul"
+},
+{
+"id": "q-ffebf7e15a0e267c7402",
+"category": "sorozatok",
+"text": "Ki alakította Saul Goodmant?",
+"choices": [
+"Bryan Cranston",
+"Aaron Paul",
+"Bob Odenkirk",
+"Jonathan Banks"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bob Odenkirk"
+},
+{
+"id": "q-a8f09c05d1ef9269a52d",
+"category": "sorozatok",
+"text": "Melyik sorozat szól II. Erzsébet királynő uralkodásáról?",
+"choices": [
+"Bridgerton",
+"Downton Abbey",
+"Victoria",
+"The Crown"
+],
+"correctIndex": 3,
+"keyedAnswer": "The Crown"
+},
+{
+"id": "q-f45f1f2c469aadbdd816",
+"category": "sorozatok",
+"text": "Ki alakította a fiatal Erzsébet királynőt a The Crown első két évadában?",
+"choices": [
+"Claire Foy",
+"Olivia Colman",
+"Imelda Staunton",
+"Emma Corrin"
+],
+"correctIndex": 0,
+"keyedAnswer": "Claire Foy"
+},
+{
+"id": "q-b01d23fe7daa9e6a11bb",
+"category": "sorozatok",
+"text": "Melyik sorozatban ír pletykalapot a titokzatos Lady Whistledown?",
+"choices": [
+"The Crown",
+"Downton Abbey",
+"Gossip Girl",
+"Bridgerton"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bridgerton"
+},
+{
+"id": "q-1f84cd9c260f4d5667e9",
+"category": "sorozatok",
+"text": "Hogy hívják a Vaják (The Witcher) főhősét?",
+"choices": [
+"Kaer Morhen",
+"Kökörcsin",
+"Ciri",
+"Ríviai Geralt"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ríviai Geralt"
+},
+{
+"id": "q-7f785e68278d18633b91",
+"category": "sorozatok",
+"text": "Ki alakította Geraltot a Vaják első három évadában?",
+"choices": [
+"Chris Hemsworth",
+"Liam Hemsworth",
+"Henry Cavill",
+"Tom Hardy"
+],
+"correctIndex": 2,
+"keyedAnswer": "Henry Cavill"
+},
+{
+"id": "q-0d93a59d76e074de16ba",
+"category": "sorozatok",
+"text": "Melyik ország írója Andrzej Sapkowski, a Vaják-könyvek szerzője?",
+"choices": [
+"Ukrajna",
+"Oroszország",
+"Csehország",
+"Lengyelország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lengyelország"
+},
+{
+"id": "q-eaeda6161d9e5006fc61",
+"category": "sorozatok",
+"text": "Melyik ország sorozata A nagy pénzrablás (La casa de papel)?",
+"choices": [
+"Mexikó",
+"Spanyolország",
+"Argentína",
+"Olaszország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Spanyolország"
+},
+{
+"id": "q-9c41d916bf7c7ce18244",
+"category": "sorozatok",
+"text": "Kinek a maszkját viselik a rablók A nagy pénzrablásban?",
+"choices": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Che Guevara",
+"Guy Fawkes"
+],
+"correctIndex": 1,
+"keyedAnswer": "Salvador Dalí"
+},
+{
+"id": "q-6349738ec053853a9f4b",
+"category": "sorozatok",
+"text": "Melyik olasz partizándal vált A nagy pénzrablás jelképévé?",
+"choices": [
+"O sole mio",
+"Funiculì funiculà",
+"Volare",
+"Bella ciao"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bella ciao"
+},
+{
+"id": "q-29002ab134fc94d6fdc2",
+"category": "sorozatok",
+"text": "Hogyan hívják a rablások kitervelőjét A nagy pénzrablásban?",
+"choices": [
+"Tanár",
+"Professzor",
+"Mester",
+"Doktor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Professzor"
+},
+{
+"id": "q-7652854cbe701ce5b178",
+"category": "sorozatok",
+"text": "Melyik ország sorozata a Dark?",
+"choices": [
+"Dánia",
+"Norvégia",
+"Svédország",
+"Németország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Németország"
+},
+{
+"id": "q-fcacb3722e1159b4b255",
+"category": "sorozatok",
+"text": "Melyik kitalált kisvárosban játszódik a Dark?",
+"choices": [
+"Hawkins",
+"Twin Peaks",
+"Winden",
+"Riverdale"
+],
+"correctIndex": 2,
+"keyedAnswer": "Winden"
+},
+{
+"id": "q-8a91903f1872590ae120",
+"category": "sorozatok",
+"text": "Melyik drogbáró életét dolgozza fel a Narcos első két évada?",
+"choices": [
+"Félix Gallardo",
+"Pablo Escobar",
+"Al Capone",
+"El Chapo"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pablo Escobar"
+},
+{
+"id": "q-6a696cc9e890957b3361",
+"category": "sorozatok",
+"text": "Ki alakította Marty Byrde-ot az Ozarkban?",
+"choices": [
+"Jason Sudeikis",
+"Jason Bateman",
+"Bryan Cranston",
+"Jon Hamm"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jason Bateman"
+},
+{
+"id": "q-a392289a034e5c87721f",
+"category": "sorozatok",
+"text": "Melyik videójáték alapján készült az HBO The Last of Us című sorozata?",
+"choices": [
+"The Last of Us",
+"Resident Evil",
+"Halo",
+"Fallout"
+],
+"correctIndex": 0,
+"keyedAnswer": "The Last of Us"
+},
+{
+"id": "q-2fb1d9b50a77a9391e19",
+"category": "sorozatok",
+"text": "Ki alakította Joelt a The Last of Us sorozatban?",
+"choices": [
+"Oscar Isaac",
+"Nikolaj Coster-Waldau",
+"Pedro Pascal",
+"Pablo Schreiber"
+],
+"correctIndex": 2,
+"keyedAnswer": "Pedro Pascal"
+},
+{
+"id": "q-5d1cf611b58c002164ba",
+"category": "sorozatok",
+"text": "Ki alakította Ellie-t a The Last of Us sorozat első évadában?",
+"choices": [
+"Bella Ramsey",
+"Jenna Ortega",
+"Maisie Williams",
+"Millie Bobby Brown"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bella Ramsey"
+},
+{
+"id": "q-f4729767d33d70c2cde7",
+"category": "sorozatok",
+"text": "Ki alakította a Mandalóri főszerepét?",
+"choices": [
+"Oscar Isaac",
+"Pedro Pascal",
+"Ewan McGregor",
+"Diego Luna"
+],
+"correctIndex": 1,
+"keyedAnswer": "Pedro Pascal"
+},
+{
+"id": "q-bbc5815a0f17a6085ca4",
+"category": "sorozatok",
+"text": "Mi a neve a Mandalóriban szereplő kis zöld lénynek, akit Baby Yodának is hívnak?",
+"choices": [
+"Grogu",
+"Ewok",
+"Yaddle",
+"Jawa"
+],
+"correctIndex": 0,
+"keyedAnswer": "Grogu"
+},
+{
+"id": "q-2528b655db1a44495a35",
+"category": "sorozatok",
+"text": "Melyik család áll A Sárkányok Háza középpontjában?",
+"choices": [
+"Targaryen",
+"Baratheon",
+"Stark",
+"Lannister"
+],
+"correctIndex": 0,
+"keyedAnswer": "Targaryen"
+},
+{
+"id": "q-7363f03fe35cd7c02907",
+"category": "sorozatok",
+"text": "Ki alakította Sherlock Holmest a BBC Sherlock című sorozatában?",
+"choices": [
+"Benedict Cumberbatch",
+"Martin Freeman",
+"Tom Hiddleston",
+"Robert Downey Jr."
+],
+"correctIndex": 0,
+"keyedAnswer": "Benedict Cumberbatch"
+},
+{
+"id": "q-57c23db2e61fa1c76b3a",
+"category": "sorozatok",
+"text": "Ki alakította Dr. Watsont a BBC Sherlock című sorozatában?",
+"choices": [
+"Jude Law",
+"Martin Freeman",
+"Andrew Scott",
+"Benedict Cumberbatch"
+],
+"correctIndex": 1,
+"keyedAnswer": "Martin Freeman"
+},
+{
+"id": "q-4cbaa4e13b26910cbc62",
+"category": "sorozatok",
+"text": "Melyik sorozat főhőse szökési tervet tetováltat a testére?",
+"choices": [
+"A szökés",
+"A számolás",
+"Lost",
+"24"
+],
+"correctIndex": 0,
+"keyedAnswer": "A szökés"
+},
+{
+"id": "q-820f51e371303fadf4e0",
+"category": "sorozatok",
+"text": "Ki alakította Michael Scofieldet A szökésben?",
+"choices": [
+"Wentworth Miller",
+"Matthew Fox",
+"Dominic Purcell",
+"Josh Holloway"
+],
+"correctIndex": 0,
+"keyedAnswer": "Wentworth Miller"
+},
+{
+"id": "q-05014524cd96f339b264",
+"category": "sorozatok",
+"text": "Melyik városban játszódik a Grace klinika?",
+"choices": [
+"Boston",
+"Chicago",
+"Seattle",
+"Portland"
+],
+"correctIndex": 2,
+"keyedAnswer": "Seattle"
+},
+{
+"id": "q-599e11b19f1e9e5ee0d3",
+"category": "sorozatok",
+"text": "Ki alakította Meredith Greyt a Grace klinikában?",
+"choices": [
+"Sandra Oh",
+"Ellen Pompeo",
+"Chandra Wilson",
+"Katherine Heigl"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ellen Pompeo"
+},
+{
+"id": "q-1002f3cc9aef65174216",
+"category": "sorozatok",
+"text": "Mi az Így jártam anyátokkal eredeti címe?",
+"choices": [
+"New Girl",
+"How I Met Your Mother",
+"Modern Family",
+"Friends"
+],
+"correctIndex": 1,
+"keyedAnswer": "How I Met Your Mother"
+},
+{
+"id": "q-0e5f89fe2089dc9d33db",
+"category": "sorozatok",
+"text": "Ki meséli a gyerekeinek az Így jártam anyátokkal történetét?",
+"choices": [
+"Barney Stinson",
+"Ross Geller",
+"Ted Mosby",
+"Marshall Eriksen"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ted Mosby"
+},
+{
+"id": "q-bec4804df63deac50a12",
+"category": "sorozatok",
+"text": "Ki alakította Barney Stinsont az Így jártam anyátokkal című sorozatban?",
+"choices": [
+"Matthew Perry",
+"Jason Segel",
+"Neil Patrick Harris",
+"Josh Radnor"
+],
+"correctIndex": 2,
+"keyedAnswer": "Neil Patrick Harris"
+},
+{
+"id": "q-656ff096400a6fb2035a",
+"category": "sorozatok",
+"text": "Ki volt a Két pasi meg egy kicsi eredeti főszereplője, aki Charlie Harpert alakította?",
+"choices": [
+"Matt LeBlanc",
+"Jon Cryer",
+"Charlie Sheen",
+"Ashton Kutcher"
+],
+"correctIndex": 2,
+"keyedAnswer": "Charlie Sheen"
+},
+{
+"id": "q-b0138a2ae7196bfb5ab6",
+"category": "sorozatok",
+"text": "Melyik sorozat szól egy humoristáról és barátairól New Yorkban, a „semmiről szóló” show?",
+"choices": [
+"Frasier",
+"Seinfeld",
+"Friends",
+"Cheers"
+],
+"correctIndex": 1,
+"keyedAnswer": "Seinfeld"
+},
+{
+"id": "q-240e23d0ccb5981d2162",
+"category": "sorozatok",
+"text": "Ki készítette a Twin Peaks című sorozatot Mark Frosttal?",
+"choices": [
+"David Lynch",
+"Steven Spielberg",
+"Tim Burton",
+"David Fincher"
+],
+"correctIndex": 0,
+"keyedAnswer": "David Lynch"
+},
+{
+"id": "q-b00afb6f880211cb3df0",
+"category": "sorozatok",
+"text": "Kinek a meggyilkolása körül forog a Twin Peaks?",
+"choices": [
+"Audrey Horne",
+"Shelly Johnson",
+"Laura Palmer",
+"Dale Cooper"
+],
+"correctIndex": 2,
+"keyedAnswer": "Laura Palmer"
+},
+{
+"id": "q-9884f15679ea5263e889",
+"category": "sorozatok",
+"text": "Hogy hívják az X-akták két FBI-ügynökét?",
+"choices": [
+"Starsky és Hutch",
+"Holmes és Watson",
+"Mulder és Scully",
+"Crockett és Tubbs"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mulder és Scully"
+},
+{
+"id": "q-5aab76ec2e6787b39562",
+"category": "sorozatok",
+"text": "Ki alakította Fox Muldert az X-aktákban?",
+"choices": [
+"Matthew Perry",
+"David Duchovny",
+"Kiefer Sutherland",
+"Gillian Anderson"
+],
+"correctIndex": 1,
+"keyedAnswer": "David Duchovny"
+},
+{
+"id": "q-d227a6364126be20b565",
+"category": "sorozatok",
+"text": "Melyik kitalált városban játszódik a Vámpírnaplók?",
+"choices": [
+"Riverdale",
+"Mystic Falls",
+"Forks",
+"Sunnydale"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mystic Falls"
+},
+{
+"id": "q-f4531680d7f576a7537c",
+"category": "sorozatok",
+"text": "Hogy hívják a Vámpírnaplók vámpírtestvéreit?",
+"choices": [
+"Edward és Jacob",
+"Stefan és Damon",
+"Sam és Dean",
+"Angel és Spike"
+],
+"correctIndex": 1,
+"keyedAnswer": "Stefan és Damon"
+},
+{
+"id": "q-0c87b2aa844d520951bd",
+"category": "sorozatok",
+"text": "Melyik kisvárosban játszódik a Szívek szállodája (Gilmore Girls)?",
+"choices": [
+"Hawkins",
+"Riverdale",
+"Stars Hollow",
+"Mystic Falls"
+],
+"correctIndex": 2,
+"keyedAnswer": "Stars Hollow"
+},
+{
+"id": "q-28bbfc8cd92bd41d0908",
+"category": "sorozatok",
+"text": "Melyik utcában laknak a Született feleségek szereplői?",
+"choices": [
+"Baker Street",
+"Elm Street",
+"Sunset Boulevard",
+"Wisteria Lane"
+],
+"correctIndex": 3,
+"keyedAnswer": "Wisteria Lane"
+},
+{
+"id": "q-e6026ad94ef0e7485d7b",
+"category": "sorozatok",
+"text": "Melyik New York-i negyed elitjéről szól a Gossip Girl - A pletykafészek?",
+"choices": [
+"Upper East Side",
+"Bronx",
+"Brooklyn",
+"Harlem"
+],
+"correctIndex": 0,
+"keyedAnswer": "Upper East Side"
+},
+{
+"id": "q-2a56abc97f42755bd785",
+"category": "sorozatok",
+"text": "Mi Dexter Morgan munkája a rendőrségen a Dexter című sorozatban?",
+"choices": [
+"Nyomozó",
+"Patológus",
+"Rendőrfőnök",
+"Vérnyomszakértő"
+],
+"correctIndex": 3,
+"keyedAnswer": "Vérnyomszakértő"
+},
+{
+"id": "q-5dccb2623042f248c74a",
+"category": "sorozatok",
+"text": "Melyik városban játszódik a Dexter?",
+"choices": [
+"New York",
+"Los Angeles",
+"Miami",
+"Chicago"
+],
+"correctIndex": 2,
+"keyedAnswer": "Miami"
+}
+]

@@ -1,0 +1,1380 @@
+[
+{
+"id": "q-3d782a9f13c7d0977d80",
+"category": "erettsegi-tortenelem",
+"text": "Melyik napon kezdődött a normandiai partraszállás?",
+"choices": [
+"1944. június 6.",
+"1943. július 10.",
+"1945. május 8.",
+"1944. augusztus 25."
+],
+"correctIndex": 0,
+"keyedAnswer": "1944. június 6."
+},
+{
+"id": "q-ac6fa53067950e8bf751",
+"category": "erettsegi-tortenelem",
+"text": "Melyik japán városra dobták le az első atombombát?",
+"choices": [
+"Tokió",
+"Nagaszaki",
+"Oszaka",
+"Hirosima"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hirosima"
+},
+{
+"id": "q-4f53afc48d2ceab36194",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben építették fel a berlini falat?",
+"choices": [
+"1968",
+"1961",
+"1949",
+"1953"
+],
+"correctIndex": 1,
+"keyedAnswer": "1961"
+},
+{
+"id": "q-a17ed8fac531e21295a3",
+"category": "erettsegi-tortenelem",
+"text": "Melyik városban gyilkolták meg John F. Kennedyt 1963-ban?",
+"choices": [
+"New York",
+"Washington",
+"Dallas",
+"Chicago"
+],
+"correctIndex": 2,
+"keyedAnswer": "Dallas"
+},
+{
+"id": "q-3f44e4a89b246851edba",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben történt a csernobili atomkatasztrófa?",
+"choices": [
+"1986",
+"1979",
+"1983",
+"1991"
+],
+"correctIndex": 0,
+"keyedAnswer": "1986"
+},
+{
+"id": "q-31b03e4c0a255242ba70",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évre teszik a Nyugatrómai Birodalom bukását?",
+"choices": [
+"476",
+"800",
+"395",
+"1453"
+],
+"correctIndex": 0,
+"keyedAnswer": "476"
+},
+{
+"id": "q-9b2ca6aaacede83a51f9",
+"category": "erettsegi-tortenelem",
+"text": "Melyik évben foglalták el a törökök Konstantinápolyt?",
+"choices": [
+"1204",
+"1389",
+"1453",
+"1526"
+],
+"correctIndex": 2,
+"keyedAnswer": "1453"
+},
+{
+"id": "q-d5a062444b18ee7d4e52",
+"category": "erettsegi-tortenelem",
+"text": "Mely napon gyilkolták meg Julius Caesart?",
+"choices": [
+"December nónáján",
+"Január kalendáján",
+"Augusztus idusán",
+"Március idusán"
+],
+"correctIndex": 3,
+"keyedAnswer": "Március idusán"
+},
+{
+"id": "q-a9f2052d61a597addf1a",
+"category": "erettsegi-tortenelem",
+"text": "Melyik angol oklevél korlátozta 1215-ben a király hatalmát?",
+"choices": [
+"Bill of Rights",
+"Magna Charta",
+"Aranybulla",
+"Habeas Corpus"
+],
+"correctIndex": 1,
+"keyedAnswer": "Magna Charta"
+},
+{
+"id": "q-85309fb7227c26eae145",
+"category": "erettsegi-tortenelem",
+"text": "Melyik francia parasztlány harcolt a százéves háborúban, és máglyán halt meg?",
+"choices": [
+"Eleonóra",
+"Marie Antoinette",
+"Katalin",
+"Jeanne d'Arc"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jeanne d'Arc"
+},
+{
+"id": "q-d513c62dffe40814a693",
+"category": "erettsegi-tortenelem",
+"text": "Melyik makedón uralkodó hódított meg birodalmat Indiáig?",
+"choices": [
+"Nagy Sándor",
+"Hannibál",
+"II. Fülöp",
+"Dareiosz"
+],
+"correctIndex": 0,
+"keyedAnswer": "Nagy Sándor"
+},
+{
+"id": "q-80702b8ca2eb6b3fd8c6",
+"category": "erettsegi-tortenelem",
+"text": "Melyik karthágói hadvezér kelt át elefántokkal az Alpokon?",
+"choices": [
+"Scipio",
+"Hannibál",
+"Hamilkár",
+"Spartacus"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hannibál"
+},
+{
+"id": "q-6c7a48c1f408a11e620f",
+"category": "erettsegi-tortenelem",
+"text": "Melyik egyiptomi fáraó sírját találta meg Howard Carter 1922-ben?",
+"choices": [
+"Kheopsz",
+"Tutanhamon",
+"Ehnaton",
+"II. Ramszesz"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tutanhamon"
+},
+{
+"id": "q-b2015b22e2fdc2746938",
+"category": "erettsegi-fizika",
+"text": "Melyik törvény mondja ki, hogy a folyadékba merülő testre a kiszorított folyadék súlyával egyenlő felhajtóerő hat?",
+"choices": [
+"Newton III. törvénye",
+"Hooke törvénye",
+"Arkhimédész törvénye",
+"Pascal törvénye"
+],
+"correctIndex": 2,
+"keyedAnswer": "Arkhimédész törvénye"
+},
+{
+"id": "q-2228e4824f6a05f6d97a",
+"category": "erettsegi-fizika",
+"text": "Mit mond ki Newton I. törvénye?",
+"choices": [
+"Az erő és gyorsulás arányosságát",
+"A hatás-ellenhatás törvényét",
+"Az energia megmaradását",
+"A tehetetlenség törvényét"
+],
+"correctIndex": 3,
+"keyedAnswer": "A tehetetlenség törvényét"
+},
+{
+"id": "q-ee7a38d22bf466b68823",
+"category": "erettsegi-fizika",
+"text": "Mit mond ki Newton III. törvénye?",
+"choices": [
+"Az energia nem vész el",
+"F = m·a",
+"Minden hatásnak van vele egyenlő nagyságú, ellentétes ellenhatása",
+"A testek megtartják mozgásállapotukat"
+],
+"correctIndex": 2,
+"keyedAnswer": "Minden hatásnak van vele egyenlő nagyságú, ellentétes ellenhatása"
+},
+{
+"id": "q-61512eccda0a1a6eb41d",
+"category": "erettsegi-fizika",
+"text": "Mekkora a nehézségi gyorsulás a Föld felszínén megközelítőleg?",
+"choices": [
+"98,1 m/s²",
+"3,7 m/s²",
+"9,81 m/s²",
+"1,62 m/s²"
+],
+"correctIndex": 2,
+"keyedAnswer": "9,81 m/s²"
+},
+{
+"id": "q-0e886b67b3866c49c0ad",
+"category": "erettsegi-fizika",
+"text": "Mekkora a hang terjedési sebessége levegőben szobahőmérsékleten megközelítőleg?",
+"choices": [
+"300 000 km/s",
+"3400 m/s",
+"34 m/s",
+"340 m/s"
+],
+"correctIndex": 3,
+"keyedAnswer": "340 m/s"
+},
+{
+"id": "q-c5ed77c98a3e01b20a95",
+"category": "erettsegi-fizika",
+"text": "Melyik híres képlet fejezi ki a tömeg és az energia egyenértékűségét?",
+"choices": [
+"F = m·a",
+"p = m·v",
+"U = R·I",
+"E = m·c²"
+],
+"correctIndex": 3,
+"keyedAnswer": "E = m·c²"
+},
+{
+"id": "q-29c769a85b660753d1c5",
+"category": "erettsegi-fizika",
+"text": "Mi a frekvencia mértékegysége?",
+"choices": [
+"Watt",
+"Coulomb",
+"Tesla",
+"Hertz"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hertz"
+},
+{
+"id": "q-97d9eafff75ea9297d88",
+"category": "erettsegi-fizika",
+"text": "Mi az elektromos töltés mértékegysége?",
+"choices": [
+"Amper",
+"Farad",
+"Volt",
+"Coulomb"
+],
+"correctIndex": 3,
+"keyedAnswer": "Coulomb"
+},
+{
+"id": "q-dc0abf9f22673751850c",
+"category": "erettsegi-fizika",
+"text": "Hány Celsius-fok az abszolút nulla fok?",
+"choices": [
+"−459,67 °C",
+"−100 °C",
+"0 °C",
+"−273,15 °C"
+],
+"correctIndex": 3,
+"keyedAnswer": "−273,15 °C"
+},
+{
+"id": "q-df60bda0fca5c338326a",
+"category": "erettsegi-fizika",
+"text": "Mi a neve annak a jelenségnek, amikor a közeledő mentőautó szirénája magasabbnak hallatszik?",
+"choices": [
+"Interferencia",
+"Doppler-effektus",
+"Rezonancia",
+"Diffrakció"
+],
+"correctIndex": 1,
+"keyedAnswer": "Doppler-effektus"
+},
+{
+"id": "q-9896d172bc7339457e76",
+"category": "erettsegi-fizika",
+"text": "Milyen töltésű az elektron?",
+"choices": [
+"Pozitív",
+"Negatív",
+"Változó",
+"Semleges"
+],
+"correctIndex": 1,
+"keyedAnswer": "Negatív"
+},
+{
+"id": "q-c13e21c0febd9cf8fdce",
+"category": "erettsegi-fizika",
+"text": "Ki alkotta meg az atom „bolygómodelljét” az aranyfüst-kísérlet alapján?",
+"choices": [
+"J. J. Thomson",
+"Niels Bohr",
+"Ernest Rutherford",
+"John Dalton"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ernest Rutherford"
+},
+{
+"id": "q-872ddb7b81f4015a28e9",
+"category": "erettsegi-fizika",
+"text": "Mi a lendület képlete?",
+"choices": [
+"p = m·a",
+"p = m/v",
+"p = m·v",
+"p = F·t²"
+],
+"correctIndex": 2,
+"keyedAnswer": "p = m·v"
+},
+{
+"id": "q-e0679315043f303f4524",
+"category": "erettsegi-fizika",
+"text": "Mi a mozgási energia képlete?",
+"choices": [
+"m·g·h",
+"m·v",
+"½·m·v²",
+"F·s²"
+],
+"correctIndex": 2,
+"keyedAnswer": "½·m·v²"
+},
+{
+"id": "q-17aa059e5930978459c8",
+"category": "erettsegi-fizika",
+"text": "Mi a teljesítmény képlete?",
+"choices": [
+"P = W/t",
+"P = F·m",
+"P = m·g",
+"P = U/I"
+],
+"correctIndex": 0,
+"keyedAnswer": "P = W/t"
+},
+{
+"id": "q-b5fff79ffdbadd631653",
+"category": "erettsegi-fizika",
+"text": "Milyen színekre bontja a prizma a fehér fényt?",
+"choices": [
+"Csak vörösre és kékre",
+"Csak zöldre",
+"A szivárvány színeire",
+"Feketére és fehérre"
+],
+"correctIndex": 2,
+"keyedAnswer": "A szivárvány színeire"
+},
+{
+"id": "q-dbed947db9d59472bcee",
+"category": "erettsegi-fizika",
+"text": "Melyik színnek a legnagyobb a hullámhossza a látható fényben?",
+"choices": [
+"Zöld",
+"Ibolya",
+"Vörös",
+"Kék"
+],
+"correctIndex": 2,
+"keyedAnswer": "Vörös"
+},
+{
+"id": "q-a8f3dfa52b37a8e34ebb",
+"category": "erettsegi-fizika",
+"text": "Mit alakít át az elektromos motor?",
+"choices": [
+"Mechanikai energiát elektromossá",
+"Fényt elektromossá",
+"Elektromos energiát mechanikai energiává",
+"Hőt fénnyé"
+],
+"correctIndex": 2,
+"keyedAnswer": "Elektromos energiát mechanikai energiává"
+},
+{
+"id": "q-57f4207a33a4a422b445",
+"category": "erettsegi-fizika",
+"text": "Mit alakít át a generátor?",
+"choices": [
+"Elektromos energiát hővé",
+"Hangot fénnyé",
+"Fényt hővé",
+"Mechanikai energiát elektromos energiává"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mechanikai energiát elektromos energiává"
+},
+{
+"id": "q-12b5f5dbe71fd39526ad",
+"category": "erettsegi-fizika",
+"text": "Melyik halmazállapot-változás neve a szilárdból közvetlenül gázzá alakulás?",
+"choices": [
+"Lecsapódás",
+"Párolgás",
+"Olvadás",
+"Szublimáció"
+],
+"correctIndex": 3,
+"keyedAnswer": "Szublimáció"
+},
+{
+"id": "q-51542d40f938b831d9dd",
+"category": "erettsegi-biologia",
+"text": "Kik írták le a DNS kettős spirál szerkezetét 1953-ban?",
+"choices": [
+"Pasteur és Koch",
+"Mendel és Morgan",
+"Darwin és Wallace",
+"Watson és Crick"
+],
+"correctIndex": 3,
+"keyedAnswer": "Watson és Crick"
+},
+{
+"id": "q-ae04db4ad988fbd754c5",
+"category": "erettsegi-biologia",
+"text": "Mi keletkezik a fotoszintézis során a szén-dioxidból és a vízből?",
+"choices": [
+"Szőlőcukor és oxigén",
+"Fehérje és oxigén",
+"Víz és szén-dioxid",
+"Keményítő és nitrogén"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szőlőcukor és oxigén"
+},
+{
+"id": "q-3369ba991502469519c8",
+"category": "erettsegi-biologia",
+"text": "Mi a neve a növények zöld színanyagának?",
+"choices": [
+"Karotin",
+"Hemoglobin",
+"Melanin",
+"Klorofill"
+],
+"correctIndex": 3,
+"keyedAnswer": "Klorofill"
+},
+{
+"id": "q-1b63f41ee90c7ecb94b6",
+"category": "erettsegi-biologia",
+"text": "Ki fedezte fel az AB0 vércsoportrendszert?",
+"choices": [
+"Robert Koch",
+"Karl Landsteiner",
+"Louis Pasteur",
+"Edward Jenner"
+],
+"correctIndex": 1,
+"keyedAnswer": "Karl Landsteiner"
+},
+{
+"id": "q-450f1751e392275a3d01",
+"category": "erettsegi-biologia",
+"text": "Melyik fémet tartalmazza a hemoglobin?",
+"choices": [
+"Magnéziumot",
+"Cinket",
+"Rezet",
+"Vasat"
+],
+"correctIndex": 3,
+"keyedAnswer": "Vasat"
+},
+{
+"id": "q-acf25775cc209bb501f7",
+"category": "erettsegi-biologia",
+"text": "Melyik hormon csökkenti a vércukorszintet?",
+"choices": [
+"Glukagon",
+"Adrenalin",
+"Inzulin",
+"Tiroxin"
+],
+"correctIndex": 2,
+"keyedAnswer": "Inzulin"
+},
+{
+"id": "q-61b8de215e0f51862714",
+"category": "erettsegi-biologia",
+"text": "Melyik sejtosztódás eredményez ivarsejteket?",
+"choices": [
+"Kettéosztódás",
+"Meiózis",
+"Mitózis",
+"Bimbózás"
+],
+"correctIndex": 1,
+"keyedAnswer": "Meiózis"
+},
+{
+"id": "q-3c7f9ef8e93446b1418f",
+"category": "erettsegi-biologia",
+"text": "Hány kromoszómája van egy egészséges emberi testi sejtnek?",
+"choices": [
+"23",
+"46",
+"44",
+"48"
+],
+"correctIndex": 1,
+"keyedAnswer": "46"
+},
+{
+"id": "q-49d79f785703be92e096",
+"category": "erettsegi-biologia",
+"text": "Milyen nemi kromoszómái vannak egy férfinak?",
+"choices": [
+"X0",
+"YY",
+"XX",
+"XY"
+],
+"correctIndex": 3,
+"keyedAnswer": "XY"
+},
+{
+"id": "q-b067b049b3c039355130",
+"category": "erettsegi-biologia",
+"text": "Milyen növényen végezte öröklődési kísérleteit Gregor Mendel?",
+"choices": [
+"Babon",
+"Kukoricán",
+"Búzán",
+"Borsón"
+],
+"correctIndex": 3,
+"keyedAnswer": "Borsón"
+},
+{
+"id": "q-e0975e67bf02d7b0c9e2",
+"category": "erettsegi-biologia",
+"text": "Mi a neve a vese működési egységének?",
+"choices": [
+"Villus",
+"Neuron",
+"Alveolus",
+"Nefron"
+],
+"correctIndex": 3,
+"keyedAnswer": "Nefron"
+},
+{
+"id": "q-89f4d2ba7ba34c9d7e2a",
+"category": "erettsegi-biologia",
+"text": "Mi a neve a tüdő apró léghólyagocskáinak?",
+"choices": [
+"Léghólyagocskák (alveolusok)",
+"Hörgők",
+"Nefronok",
+"Bélbolyhok"
+],
+"correctIndex": 0,
+"keyedAnswer": "Léghólyagocskák (alveolusok)"
+},
+{
+"id": "q-b984d9f56e40caa2550d",
+"category": "erettsegi-biologia",
+"text": "Mi a neve az idegsejtnek?",
+"choices": [
+"Erythrocyta",
+"Neuron",
+"Nefron",
+"Leukocita"
+],
+"correctIndex": 1,
+"keyedAnswer": "Neuron"
+},
+{
+"id": "q-2d3e7595037d92ed633f",
+"category": "erettsegi-biologia",
+"text": "Melyik az emberi test legnagyobb artériája?",
+"choices": [
+"Aorta",
+"Nyaki verőér",
+"Combartéria",
+"Tüdőartéria"
+],
+"correctIndex": 0,
+"keyedAnswer": "Aorta"
+},
+{
+"id": "q-fa7c48a42d180856b915",
+"category": "erettsegi-biologia",
+"text": "Hová pumpálja a vért a szív jobb kamrája?",
+"choices": [
+"A tüdőbe",
+"Az agyba",
+"A testbe az aortán át",
+"A májba"
+],
+"correctIndex": 0,
+"keyedAnswer": "A tüdőbe"
+},
+{
+"id": "q-25cd2a0b9c46de166de9",
+"category": "erettsegi-biologia",
+"text": "Milyen anyagok többnyire az enzimek?",
+"choices": [
+"Zsírok",
+"Szénhidrátok",
+"Fehérjék",
+"Ásványi sók"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fehérjék"
+},
+{
+"id": "q-5e2ab711d8b32c354d75",
+"category": "erettsegi-biologia",
+"text": "Miért nem tekintik a vírusokat sejtes élőlényeknek?",
+"choices": [
+"Csak növényekben élnek",
+"Fotoszintetizálnak",
+"Nincs saját anyagcseréjük és sejtszerkezetük",
+"Túl nagyok"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nincs saját anyagcseréjük és sejtszerkezetük"
+},
+{
+"id": "q-604b8607a396aa8b4bcc",
+"category": "erettsegi-biologia",
+"text": "Mi a termelő szerepe a táplálékláncban?",
+"choices": [
+"Szerves anyagot állít elő szervetlenből",
+"Más állatokat fogyaszt",
+"Ragadozókat táplál",
+"Elhalt anyagokat bont le"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szerves anyagot állít elő szervetlenből"
+},
+{
+"id": "q-602e7b6226c7f19fc013",
+"category": "erettsegi-biologia",
+"text": "Hol történik a tápanyagok felszívódásának nagy része?",
+"choices": [
+"A gyomorban",
+"A vékonybélben",
+"A nyelőcsőben",
+"A vastagbélben"
+],
+"correctIndex": 1,
+"keyedAnswer": "A vékonybélben"
+},
+{
+"id": "q-97fa6db63ea6be755615",
+"category": "erettsegi-biologia",
+"text": "Melyik vitamint nevezik aszkorbinsavnak?",
+"choices": [
+"D-vitamin",
+"A-vitamin",
+"B12-vitamin",
+"C-vitamin"
+],
+"correctIndex": 3,
+"keyedAnswer": "C-vitamin"
+},
+{
+"id": "q-e26d3816771ab9f683fc",
+"category": "erettsegi-biologia",
+"text": "Melyik szervben termelődik a vörösvérsejtek többsége felnőttkorban?",
+"choices": [
+"Vörös csontvelőben",
+"Vesében",
+"Lépben",
+"Májban"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vörös csontvelőben"
+},
+{
+"id": "q-c2a1e705a5fd88a280f2",
+"category": "erettsegi-biologia",
+"text": "Milyen típusú élőlény a baktérium?",
+"choices": [
+"Vírus",
+"Gomba",
+"Eukarióta",
+"Prokarióta"
+],
+"correctIndex": 3,
+"keyedAnswer": "Prokarióta"
+},
+{
+"id": "q-efd114ff7187089768a4",
+"category": "erettsegi-biologia",
+"text": "Mi a neve azoknak a növényeknek, amelyek magja termésben fejlődik?",
+"choices": [
+"Harasztok",
+"Mohák",
+"Zárvatermők",
+"Nyitvatermők"
+],
+"correctIndex": 2,
+"keyedAnswer": "Zárvatermők"
+},
+{
+"id": "q-d815ae0c5ea0f688a622",
+"category": "erettsegi-biologia",
+"text": "Ki fejlesztette ki a himlő elleni első védőoltást?",
+"choices": [
+"Alexander Fleming",
+"Edward Jenner",
+"Robert Koch",
+"Louis Pasteur"
+],
+"correctIndex": 1,
+"keyedAnswer": "Edward Jenner"
+},
+{
+"id": "q-b5aaf3ce6100ef3f60b9",
+"category": "erettsegi-foldrajz",
+"text": "Mekkora Magyarország területe megközelítőleg?",
+"choices": [
+"193 000 km²",
+"53 000 km²",
+"93 000 km²",
+"133 000 km²"
+],
+"correctIndex": 2,
+"keyedAnswer": "93 000 km²"
+},
+{
+"id": "q-e17d13024171dd09f839",
+"category": "erettsegi-foldrajz",
+"text": "Hány országgal határos Magyarország?",
+"choices": [
+"Öt",
+"Nyolc",
+"Hat",
+"Hét"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hét"
+},
+{
+"id": "q-9e5d09050e49e2343806",
+"category": "erettsegi-foldrajz",
+"text": "Milyen magas a Kékes?",
+"choices": [
+"1214 m",
+"1014 m",
+"914 m",
+"1514 m"
+],
+"correctIndex": 1,
+"keyedAnswer": "1014 m"
+},
+{
+"id": "q-2a8299ac39027bddd6b5",
+"category": "erettsegi-foldrajz",
+"text": "Melyik volt Magyarország első nemzeti parkja?",
+"choices": [
+"Kiskunsági Nemzeti Park",
+"Aggteleki Nemzeti Park",
+"Hortobágyi Nemzeti Park",
+"Bükki Nemzeti Park"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hortobágyi Nemzeti Park"
+},
+{
+"id": "q-066658c9ed89d01b2833",
+"category": "erettsegi-foldrajz",
+"text": "Mi a neve az Aggteleki-karszt leghíresebb cseppkőbarlangjának?",
+"choices": [
+"Baradla",
+"Pál-völgyi",
+"Szemlő-hegyi",
+"Anna-barlang"
+],
+"correctIndex": 0,
+"keyedAnswer": "Baradla"
+},
+{
+"id": "q-9cdab26483d1780eb633",
+"category": "erettsegi-foldrajz",
+"text": "Melyik a világ legnagyobb biológiailag aktív termálvizű tava?",
+"choices": [
+"Fertő",
+"Hévízi-tó",
+"Velencei-tó",
+"Balaton"
+],
+"correctIndex": 1,
+"keyedAnswer": "Hévízi-tó"
+},
+{
+"id": "q-8db57fabaa350313f9c0",
+"category": "erettsegi-foldrajz",
+"text": "Melyik országgal közös a Fertő tó?",
+"choices": [
+"Szlovénia",
+"Horvátország",
+"Ausztria",
+"Szlovákia"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ausztria"
+},
+{
+"id": "q-2762c6c2c286f4871bb7",
+"category": "erettsegi-foldrajz",
+"text": "Mekkora a Föld forgástengelyének dőlése megközelítőleg?",
+"choices": [
+"23,5°",
+"10°",
+"90°",
+"45°"
+],
+"correctIndex": 0,
+"keyedAnswer": "23,5°"
+},
+{
+"id": "q-3140f205d31388e07e19",
+"category": "erettsegi-foldrajz",
+"text": "Melyik londoni városrészen halad át a kezdő hosszúsági kör?",
+"choices": [
+"Westminster",
+"Greenwich",
+"Camden",
+"Soho"
+],
+"correctIndex": 1,
+"keyedAnswer": "Greenwich"
+},
+{
+"id": "q-24b0a48cbe34c6982eac",
+"category": "erettsegi-foldrajz",
+"text": "Melyik folyónak a legnagyobb a vízhozama a világon?",
+"choices": [
+"Amazonas",
+"Jangce",
+"Nílus",
+"Kongó"
+],
+"correctIndex": 0,
+"keyedAnswer": "Amazonas"
+},
+{
+"id": "q-86ad06c29d30499f68dc",
+"category": "erettsegi-foldrajz",
+"text": "Melyik a világ legmélyebb tava?",
+"choices": [
+"Felső-tó",
+"Bajkál-tó",
+"Tanganyika-tó",
+"Kaszpi-tenger"
+],
+"correctIndex": 1,
+"keyedAnswer": "Bajkál-tó"
+},
+{
+"id": "q-be9df3198d8b0840e155",
+"category": "erettsegi-foldrajz",
+"text": "Melyik a világ legnagyobb forró sivataga?",
+"choices": [
+"Szahara",
+"Góbi",
+"Kalahári",
+"Arab-sivatag"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szahara"
+},
+{
+"id": "q-96f92b3e5a7371c019cf",
+"category": "erettsegi-foldrajz",
+"text": "Melyik a legkisebb kontinens?",
+"choices": [
+"Európa",
+"Ausztrália",
+"Dél-Amerika",
+"Antarktisz"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ausztrália"
+},
+{
+"id": "q-5cd07f7bacc52a653ded",
+"category": "erettsegi-foldrajz",
+"text": "Melyik Afrika legmagasabb hegye?",
+"choices": [
+"Atlasz",
+"Ruwenzori",
+"Kilimandzsáró",
+"Mount Kenya"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kilimandzsáró"
+},
+{
+"id": "q-72c525097e6d5160daf4",
+"category": "erettsegi-foldrajz",
+"text": "Melyik Dél-Amerika legmagasabb hegye?",
+"choices": [
+"Chimborazo",
+"Aconcagua",
+"Cotopaxi",
+"Huascarán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Aconcagua"
+},
+{
+"id": "q-206f7abbfcc93b00b744",
+"category": "erettsegi-foldrajz",
+"text": "Melyik az Alpok legmagasabb csúcsa?",
+"choices": [
+"Mont Blanc",
+"Zugspitze",
+"Großglockner",
+"Matterhorn"
+],
+"correctIndex": 0,
+"keyedAnswer": "Mont Blanc"
+},
+{
+"id": "q-9e870b4bc692957b27ac",
+"category": "erettsegi-foldrajz",
+"text": "Mi a neve a Csendes-óceánt körülölelő aktív vulkáni övezetnek?",
+"choices": [
+"Hamuöv",
+"Lávaív",
+"Vulkánöv",
+"Tűzgyűrű"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tűzgyűrű"
+},
+{
+"id": "q-8076146ccd27ac24631e",
+"category": "erettsegi-foldrajz",
+"text": "Melyik meleg tengeráramlás teszi enyhébbé Nyugat-Európa éghajlatát?",
+"choices": [
+"Golf-áramlat",
+"Humboldt-áramlat",
+"Labrador-áramlat",
+"Kanári-áramlat"
+],
+"correctIndex": 0,
+"keyedAnswer": "Golf-áramlat"
+},
+{
+"id": "q-7dccb7bdbcfe2423902f",
+"category": "erettsegi-foldrajz",
+"text": "Mi a neve a jég vájta, tenger által elöntött keskeny öblöknek Norvégiában?",
+"choices": [
+"Atoll",
+"Delta",
+"Fjord",
+"Lagúna"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fjord"
+},
+{
+"id": "q-22796f599384095a211e",
+"category": "erettsegi-foldrajz",
+"text": "Mi a neve az évszakosan irányt váltó dél-ázsiai szélrendszernek?",
+"choices": [
+"Főn",
+"Bóra",
+"Passzát",
+"Monszun"
+],
+"correctIndex": 3,
+"keyedAnswer": "Monszun"
+},
+{
+"id": "q-bcd7f1d799ed6f9b2119",
+"category": "erettsegi-foldrajz",
+"text": "Hol található a szárazföld legmélyebb pontja?",
+"choices": [
+"A Kaszpi-tenger partján",
+"A Szaharában",
+"A Halál-völgyben",
+"A Holt-tenger partján"
+],
+"correctIndex": 3,
+"keyedAnswer": "A Holt-tenger partján"
+},
+{
+"id": "q-fb856bcd6a61bbe266ec",
+"category": "erettsegi-foldrajz",
+"text": "Melyik szélességi kör a Ráktérítő?",
+"choices": [
+"0°",
+"Kb. 23,5° északi",
+"66,5° északi",
+"Kb. 23,5° déli"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kb. 23,5° északi"
+},
+{
+"id": "q-c2fa9bc75741a0ff7237",
+"category": "erettsegi-foldrajz",
+"text": "Hány időzóna van Oroszországban?",
+"choices": [
+"11",
+"7",
+"13",
+"9"
+],
+"correctIndex": 0,
+"keyedAnswer": "11"
+},
+{
+"id": "q-13c479497dadc95affc2",
+"category": "erettsegi-foldrajz",
+"text": "Melyik ország rendelkezik a legtöbb tóval a világon?",
+"choices": [
+"Oroszország",
+"Svédország",
+"Kanada",
+"Finnország"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kanada"
+},
+{
+"id": "q-4b827d5b93f1d33e4568",
+"category": "erettsegi-foldrajz",
+"text": "Melyik kontinensen van a legtöbb ország?",
+"choices": [
+"Dél-Amerika",
+"Afrika",
+"Európa",
+"Ázsia"
+],
+"correctIndex": 1,
+"keyedAnswer": "Afrika"
+},
+{
+"id": "q-47a40f0208d6d08abb16",
+"category": "erettsegi-angol",
+"text": "Mi a „take” ige múlt ideje?",
+"choices": [
+"Tooked",
+"Took",
+"Taked",
+"Taken"
+],
+"correctIndex": 1,
+"keyedAnswer": "Took"
+},
+{
+"id": "q-3e20c94187b3eba24568",
+"category": "erettsegi-angol",
+"text": "Mi a „see” ige múlt ideje?",
+"choices": [
+"Saw",
+"Sow",
+"Seen",
+"Seed"
+],
+"correctIndex": 0,
+"keyedAnswer": "Saw"
+},
+{
+"id": "q-1893a9066cc001229fe2",
+"category": "erettsegi-angol",
+"text": "Mi a „buy” ige múlt ideje?",
+"choices": [
+"Bought",
+"Boughted",
+"Brought",
+"Buyed"
+],
+"correctIndex": 0,
+"keyedAnswer": "Bought"
+},
+{
+"id": "q-a4775e4c41057ddd2d16",
+"category": "erettsegi-angol",
+"text": "Mi a „write” ige harmadik alakja?",
+"choices": [
+"Writing",
+"Writed",
+"Wrote",
+"Written"
+],
+"correctIndex": 3,
+"keyedAnswer": "Written"
+},
+{
+"id": "q-a3ac0af3f21fea72960f",
+"category": "erettsegi-angol",
+"text": "Mi a „child” szó többes száma?",
+"choices": [
+"Children",
+"Childs",
+"Childes",
+"Childrens"
+],
+"correctIndex": 0,
+"keyedAnswer": "Children"
+},
+{
+"id": "q-96d5f7e30d40875b61e6",
+"category": "erettsegi-angol",
+"text": "Mi a „mouse” szó többes száma?",
+"choices": [
+"Meese",
+"Mouses",
+"Mices",
+"Mice"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mice"
+},
+{
+"id": "q-7de4514f4a22692974d2",
+"category": "erettsegi-angol",
+"text": "Mit jelent angolul a „könyvtár” szó?",
+"choices": [
+"Library",
+"Booking",
+"Librarian",
+"Bookstore"
+],
+"correctIndex": 0,
+"keyedAnswer": "Library"
+},
+{
+"id": "q-48f542c5d1c2c9f0c9ab",
+"category": "erettsegi-angol",
+"text": "Mit jelent magyarul a „Wednesday” szó?",
+"choices": [
+"Szerda",
+"Péntek",
+"Csütörtök",
+"Kedd"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szerda"
+},
+{
+"id": "q-646cbb4717da169661aa",
+"category": "erettsegi-angol",
+"text": "Mit jelent magyarul a „cheap” szó?",
+"choices": [
+"Csendes",
+"Olcsó",
+"Gyors",
+"Drága"
+],
+"correctIndex": 1,
+"keyedAnswer": "Olcsó"
+},
+{
+"id": "q-631568f67b0749bac0f2",
+"category": "erettsegi-angol",
+"text": "Mi a „good” melléknév középfoka?",
+"choices": [
+"Best",
+"Better",
+"Gooder",
+"More good"
+],
+"correctIndex": 1,
+"keyedAnswer": "Better"
+},
+{
+"id": "q-536dc46e29a513cb2e5a",
+"category": "erettsegi-angol",
+"text": "Mi a „bad” melléknév felsőfoka?",
+"choices": [
+"Baddest",
+"Worse",
+"Most bad",
+"Worst"
+],
+"correctIndex": 3,
+"keyedAnswer": "Worst"
+},
+{
+"id": "q-1e6e0465d973e76decf9",
+"category": "erettsegi-angol",
+"text": "Melyik a helyes: „She ___ to school every day.”",
+"choices": [
+"going",
+"gone",
+"go",
+"goes"
+],
+"correctIndex": 3,
+"keyedAnswer": "goes"
+},
+{
+"id": "q-98e6d66aa5b689ebf65d",
+"category": "erettsegi-angol",
+"text": "Mit jelent magyarul a „Thank you very much” kifejezés?",
+"choices": [
+"Nagyon köszönöm",
+"Elnézést",
+"Szívesen",
+"Viszontlátásra"
+],
+"correctIndex": 0,
+"keyedAnswer": "Nagyon köszönöm"
+},
+{
+"id": "q-9e15490567107be14ac7",
+"category": "erettsegi-angol",
+"text": "Mit jelent magyarul az „although” kötőszó?",
+"choices": [
+"Ezért",
+"Ha",
+"Bár, habár",
+"Mert"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bár, habár"
+},
+{
+"id": "q-9879d3b0b9ef6642911e",
+"category": "erettsegi-angol",
+"text": "Mi a „ninety” szó számjeggyel?",
+"choices": [
+"900",
+"9",
+"19",
+"90"
+],
+"correctIndex": 3,
+"keyedAnswer": "90"
+},
+{
+"id": "q-a098f0d66bb19d7ca90e",
+"category": "erettsegi-informatika",
+"text": "Hány bitből áll egy bájt?",
+"choices": [
+"10",
+"16",
+"8",
+"4"
+],
+"correctIndex": 2,
+"keyedAnswer": "8"
+},
+{
+"id": "q-f0b29dd4f2f1b78b1fa6",
+"category": "erettsegi-informatika",
+"text": "Mit jelent a HTML rövidítés?",
+"choices": [
+"HyperText Markup Language",
+"Home Tool Markup Language",
+"High Tech Modern Language",
+"Hyperlink Text Mode Line"
+],
+"correctIndex": 0,
+"keyedAnswer": "HyperText Markup Language"
+},
+{
+"id": "q-e6d5095627cceed17956",
+"category": "erettsegi-informatika",
+"text": "Mi az algoritmus?",
+"choices": [
+"Egy fájlformátum",
+"Egy számítógép-alkatrész",
+"Egy programozási nyelv",
+"Egy probléma megoldásának lépéssorozata"
+],
+"correctIndex": 3,
+"keyedAnswer": "Egy probléma megoldásának lépéssorozata"
+},
+{
+"id": "q-34b188b5faa172375dfa",
+"category": "erettsegi-informatika",
+"text": "Mire szolgál az SQL nyelv?",
+"choices": [
+"Hálózati kábelezésre",
+"Képszerkesztésre",
+"Adatbázisok lekérdezésére",
+"Weboldalak formázására"
+],
+"correctIndex": 2,
+"keyedAnswer": "Adatbázisok lekérdezésére"
+},
+{
+"id": "q-6e745407cd8edf8f3c26",
+"category": "erettsegi-informatika",
+"text": "Mit jelent a „https” címben az „s” betű?",
+"choices": [
+"Biztonságos (secure) kapcsolatot",
+"Szervert",
+"Szöveget",
+"Gyors (speed) kapcsolatot"
+],
+"correctIndex": 0,
+"keyedAnswer": "Biztonságos (secure) kapcsolatot"
+},
+{
+"id": "q-d0783bf64eb664e44dfe",
+"category": "erettsegi-informatika",
+"text": "Mi az adathalászat (phishing)?",
+"choices": [
+"Biztonsági mentés készítése",
+"Vírusirtó szoftver",
+"Adatok tömörítése",
+"Személyes adatok kicsalása megtévesztő üzenetekkel"
+],
+"correctIndex": 3,
+"keyedAnswer": "Személyes adatok kicsalása megtévesztő üzenetekkel"
+},
+{
+"id": "q-76710f096c66753dce0e",
+"category": "erettsegi-informatika",
+"text": "Mi a neve a táblázatkezelőben egy oszlop és egy sor metszéspontjának?",
+"choices": [
+"Cella",
+"Rekord",
+"Lap",
+"Mező"
+],
+"correctIndex": 0,
+"keyedAnswer": "Cella"
+},
+{
+"id": "q-f390fdee4979d85a8025",
+"category": "erettsegi-informatika",
+"text": "Melyik a legnagyobb a felsoroltak közül?",
+"choices": [
+"1 terabájt",
+"1 kilobájt",
+"1 gigabájt",
+"1 megabájt"
+],
+"correctIndex": 0,
+"keyedAnswer": "1 terabájt"
+},
+{
+"id": "q-3fce5470ed90ebf88b03",
+"category": "erettsegi-informatika",
+"text": "Mi az operációs rendszer feladata?",
+"choices": [
+"A számítógép erőforrásainak kezelése",
+"Csak a nyomtatás",
+"Csak az internetezés",
+"Csak a szövegszerkesztés"
+],
+"correctIndex": 0,
+"keyedAnswer": "A számítógép erőforrásainak kezelése"
+}
+]
