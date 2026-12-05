@@ -11,6 +11,7 @@ const publicImage = path => PICTURE_ALIASES[path] || path;
 // Időzített körben a határidő után ennyivel a szerver maga fedi fel a választ.
 // Időzített körben a határidő után ennyivel a szerver maga fedi fel a választ.
 const AUTO_REVEAL_GRACE = 1000;
+const AUTO_NEXT_DELAY = 3000;
 const ROOM_LIFETIME = 24 * 60 * 60 * 1000;
 const STALE_ROOM_AGE = ROOM_LIFETIME + 60 * 60 * 1000;
 const json = (body, status = 200, headers = {}) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers } });
@@ -242,6 +243,10 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if (method !== 'POST') return fail('A művelethez POST szükséges.', 405);
       if (action === 'answer') {
         if(displayId===player.id)return fail('A közös kijelző nem válaszoló játékos.',403);
+        // Az automatikus felfedés után megismételt (újraküldött) válasz ne hibának látsszon: akinek már van rögzített válasza, az állapotot kapja vissza.
+        const settled = modern && room.status === 'reveal' && payload.round === room.round
+          && !!(await env.DB.prepare('SELECT 1 AS ok FROM answers WHERE room_code=? AND player_id=? AND round=? AND round_started=?').bind(roomCode, player.id, room.round, room.round_started).first());
+        if (!settled) {
         if (room.status !== 'question' || expired) return fail('Ez a kör már lezárult.', 409);
         if((modern||env.REQUIRE_ROUND_MATCH||payload.round!==undefined)&&payload.round!==room.round)return fail('Ez már egy másik kérdés. Frissítsd a kört!',409);
         const choice=isVote&&payload.choice===null?-1:payload.choice;
@@ -260,12 +265,13 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
           if (current.status !== 'question' || current.round !== room.round || current.round_started !== room.round_started || (duration>0&&now >= current.round_started + duration))
             return fail('Ez a kör már lezárult.', 409);
         }
+        }
       } else {
         if (!host) return fail('Csak a házigazda vezérelheti a játékot.', 403);
         if(action!=='start'&&(modern||env.REQUIRE_ROUND_MATCH||payload.round!==undefined)&&payload.round!==room.round)return fail('A kör közben megváltozott. Frissítsd a játékot!',409);
         if(action==='start'&&displayId){const count=await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).first();if(!count.n)return fail('Várjatok legalább egy válaszoló játékosra.',409);}
         if (action === 'start' && room.status === 'lobby') await env.DB.prepare("UPDATE rooms SET status='question',round_started=? WHERE code=? AND status='lobby' AND question_order=?").bind(now, roomCode,room.question_order).run();
-        else if (action === 'reveal' && autoRevealed) { /* a szerver már felfedte; a kérés ismételhető */ }
+        else if (action === 'reveal' && (autoRevealed || (modern && room.status === 'reveal'))) { /* a szerver már felfedte; a kérés ismételhető */ }
         else if (action === 'reveal' && room.status === 'question') {
           // A delayed reveal must never close a newer question that started
           // while this request was waiting for the database.
@@ -278,6 +284,30 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
         else return fail('Ez a művelet most nem végezhető el.', 409);
       }
     } else if (method !== 'GET') return fail('A művelet nem támogatott.', 405);
+    // Tudáskérdésnél a kör magától halad: ha mindenki válaszolt (vagy lejárt az idő), felfedés, majd 3 mp múlva a következő kérdés.
+    let autoNextAt = 0;
+    if (modern) {
+      const live = await env.DB.prepare('SELECT status,round,round_started,question_order FROM rooms WHERE code=?').bind(roomCode).first();
+      const liveQuestion = resolve(order[Math.min(live.round, order.length - 1)]);
+      if (live.question_order === room.question_order && !liveQuestion?.adult && (live.status === 'question' || live.status === 'reveal')) {
+        const tally = await env.DB.prepare(`SELECT (SELECT COUNT(*) FROM players WHERE room_code=? AND id<>?) AS n, COUNT(*) AS m, MAX(answered_at) AS last
+          FROM answers WHERE room_code=? AND round=? AND round_started=? AND player_id IN (SELECT id FROM players WHERE room_code=? AND id<>?)`)
+          .bind(roomCode, displayId || '', roomCode, live.round, live.round_started, roomCode, displayId || '').first();
+        const all = tally.n > 0 && tally.m >= tally.n;
+        if (all && live.status === 'question') {
+          await env.DB.prepare("UPDATE rooms SET status='reveal' WHERE code=? AND status='question' AND round=? AND round_started=? AND question_order=?")
+            .bind(roomCode, live.round, live.round_started, live.question_order).run();
+          live.status = 'reveal';
+        }
+        const timeout = timed && duration > 0 ? live.round_started + duration + AUTO_REVEAL_GRACE : 0;
+        const revealAt = all ? tally.last : timeout && now >= timeout ? timeout : 0;
+        if (revealAt && live.status === 'reveal') {
+          if (now >= revealAt + AUTO_NEXT_DELAY) await env.DB.prepare("UPDATE rooms SET round=round+1,status=?,round_started=? WHERE code=? AND status='reveal' AND round=? AND round_started=? AND question_order=?")
+            .bind(live.round + 1 >= order.length ? 'finished' : 'question', now, roomCode, live.round, live.round_started, live.question_order).run();
+          else autoNextAt = revealAt + AUTO_NEXT_DELAY;
+        }
+      }
+    }
     const updated = await env.DB.prepare('SELECT status,round,round_started,mode,question_order FROM rooms WHERE code=?').bind(roomCode).first();
     if(updated.question_order!==room.question_order)return handle(new Request(new URL('/api/rooms/'+roomCode,request.url),{headers:request.headers}),env,now,catalog);
     if(Object.hasOwn(JSON.parse(updated.question_order),'closedAt'))return fail('A házigazda lezárta ezt a szobát.',410);
@@ -306,7 +336,8 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       pack: modern?spec.title:PACKS[room.pack]?.title || PACKS[0].title,
       players: leaderboard.map(({ name, avatar, score, id }) => ({ name, avatar, score, ...(spec.owner?{id,eveningScore:score+(spec.totals?.[id]||0)}:{}), isYou: id === player.id })),
       answered: answers.some(a => a.player_id === player.id && a.round === updated.round),
-      countAnswered: answers.filter(a => a.round === updated.round).length };
+      countAnswered: answers.filter(a => a.round === updated.round).length,
+      ...(updated.status === 'reveal' && autoNextAt ? { autoNextAt } : {}) };
     if (updated.status !== 'lobby') result.question = { category: current.category, text: current.q, options: current.a, ...(current.image?{image:publicImage(current.image)}:{}),...(revealed&&!current.adult ? { correct: current.correct } : {}) };
     if(revealed&&current.adult){result.votes=current.a.map((_,i)=>answers.filter(a=>a.round===updated.round&&a.choice===i).length);result.passCount=answers.filter(a=>a.round===updated.round&&a.choice===-1).length;}
     return json(result);

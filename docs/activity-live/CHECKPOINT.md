@@ -8,6 +8,7 @@
 - Kvízaréna: azonos szobás est (várólista, helyettes, átadás, átvétel, visszavágó, QR), lejárat utáni automatikus felfedés,
   semleges portrénevek, lejárt szobák takarítása, memóriás GET-korlát.
 - Javítás: a menüből indított átadás/átvétel után a felület nem frissült (`closeDialog()` a `shared/runtime/online-quiz.mjs`-ben).
+- Kvízaréna, tudáskérdés: ha mindenki válaszolt (vagy lejárt az idő), a szerver felfed, majd 3 mp múlva magától a következő kérdés jön; nincs kézi léptetés.
 - Felület: középre igazított válaszszöveg, háromfokú dobogó ugráló figurákkal, 12 új klubfigura (`tarsas/images/club-avatars-v3.webp`).
 
 ## Helyi kipróbálás
@@ -30,6 +31,6 @@ Mind böngészős emuláció helyi teszt-adatbázissal; nem fizikai eszközprób
 ## Ismert, nyitott pontok
 
 - Activity Live: ha a soron lévő bemutató kiesik, a TV nem tudja átugrani a kört.
-- Kvízaréna: az automatikus felfedés után a továbblépéshez házigazda vagy helyettes kell.
+- Kvízaréna: szavazásnál (18+) és ha valaki időkorlát nélküli módban nem válaszol, továbbra is a házigazda léptet.
 - A `worker.js` szerveroldali változásai (köztük az új figurák elfogadása) csak külön backend-kiadás után élnek; addig az éles szerver az ismeretlen figurát rókára cseréli.
 - Kérdésbank: a tételes ellenőrzés a nyitott audit-PR-okban folyik, ezek az ágon érintetlenek.
