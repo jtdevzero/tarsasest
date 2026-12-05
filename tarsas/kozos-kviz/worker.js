@@ -1,6 +1,7 @@
 import {timeLimitMs,timePoints} from './scoring.mjs';
 import { QUESTIONS, PACKS, questionsForPack } from './questions.js';
 import {bankQuestion,bankRound,bankCatalog} from './room-bank.mjs';
+import {partySpec,partyRoom,PARTY_GAMES} from './party.mjs';
 const DEFAULT_CATALOG={questions:QUESTIONS,packs:PACKS,questionsForPack};
 
 const ORIGINS = new Set(['https://jtdevzero.github.io', 'http://localhost:3000', 'http://127.0.0.1:3000']);
@@ -53,7 +54,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       return json({ status: 'ok', storage: 'ready' });
     } catch { return fail('Az adatbázis nem érhető el.', 503); }
   }
-  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
+  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
   if (!['GET', 'POST'].includes(method)) return fail('Nem támogatott kérés.', 405);
   if (method === 'POST' && Number(request.headers.get('content-length') || 0) > 4096)
     return fail('A kérés túl nagy.', 413);
@@ -74,10 +75,10 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if (!name) return fail('Add meg a neved.');
       const hostToken = token(), playerToken = token(), playerId = token();
       const pack = Number.isInteger(payload.pack) && PACKS[payload.pack] ? payload.pack : 0;
-      let order;try{order=payload.source==='bank'?bankRound(payload):questionsForPack(pack);}catch(error){return fail(error.message);}
+      let order;try{order=payload.party!==undefined?partySpec(String(payload.party)):payload.source==='bank'?bankRound(payload):questionsForPack(pack);}catch(error){return fail(error.message);}
       if(payload.source!=='bank'&&payload.timeLimit!==undefined){try{order={version:2,source:'legacy',scoring:'time1000',durationMs:timeLimitMs(payload.timeLimit),kind:PACKS[pack]?.adult?'poll':'quiz',refs:order,title:PACKS[pack].title};}catch(error){return fail(error.message);}}
       if(payload.twists===true && payload.source==='bank' && !Array.isArray(order) && order.scoring==='time1000' && order.kind!=='poll' && payload.cafe!==true) order.twists=true;
-      if(payload.evening===true && payload.source==='bank'){
+      if(payload.evening===true && payload.source==='bank' && payload.party===undefined){
         try{Object.assign(order, eveningSettings(payload,playerId));}catch(e){return fail(e.message);}
       }
       if(payload.hostRole!==undefined&&!['player','display'].includes(payload.hostRole))return fail('Érvénytelen házigazdai szerep.');
@@ -177,6 +178,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     }
     if(Object.hasOwn(spec,'closedAt'))return fail('A házigazda lezárta ezt a szobát.',410);
     const displayId=modern?spec.displayHostId||'':'';
+    if(modern&&spec.source==='party')return partyRoom({env,now,roomCode,room,spec,player,host,displayId,action,payload,method,json,fail});
 
     if(['deputy','transfer','takeover','rematch','again'].includes(action)){
       if(method!=='POST'||!spec.owner)return fail('Ez a szobaművelet nem érhető el.',400);
