@@ -9,6 +9,9 @@
   semleges portrénevek, lejárt szobák takarítása, memóriás GET-korlát.
 - Javítás: a menüből indított átadás/átvétel után a felület nem frissült (`closeDialog()` a `shared/runtime/online-quiz.mjs`-ben).
 - Kvízaréna, tudáskérdés: ha mindenki válaszolt (vagy lejárt az idő), a szerver felfed, majd 3 mp múlva magától a következő kérdés jön; nincs kézi léptetés.
+- Kvízaréna, csavarok (választható): egyszeri duplázó joker, lopós kör, dupla finálé; állás minden kör után.
+- Társasjáték-szobák a kvízszoba kódjával és figuráival (`tarsas/kozos-kviz/party.mjs`, `shared/runtime/party-view.mjs`):
+  Ki a legvalószínűbb?, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki. Séma nélkül, a meglévő táblákon.
 - Felület: középre igazított válaszszöveg, háromfokú dobogó ugráló figurákkal, 12 új klubfigura (`tarsas/images/club-avatars-v3.webp`).
 
 ## Helyi kipróbálás
@@ -26,6 +29,8 @@ Statikus kiszolgálóval (`npm run build && python3 -m http.server 3000 --bind 1
 
 Futó `npm run preview:club` mellett: `test:activity-live`, `test:activity-board`, `test:activity-extra`.
 
+Futó `npm run preview:club` mellett a társasjátékok is: `test:party` (TV + 3 telefon, mind a négy játék végig).
+
 Mind böngészős emuláció helyi teszt-adatbázissal; nem fizikai eszközpróba és nem éles backend.
 
 ## Ismert, nyitott pontok
@@ -33,4 +38,6 @@ Mind böngészős emuláció helyi teszt-adatbázissal; nem fizikai eszközprób
 - Activity Live: ha a soron lévő bemutató kiesik, a TV nem tudja átugrani a kört.
 - Kvízaréna: szavazásnál (18+) és ha valaki időkorlát nélküli módban nem válaszol, továbbra is a házigazda léptet.
 - A `worker.js` szerveroldali változásai (köztük az új figurák elfogadása) csak külön backend-kiadás után élnek; addig az éles szerver az ismeretlen figurát rókára cseréli.
+- A Licit-kvíz 26 becsléses tétele és a 30 „Ki a legvalószínűbb” kérdés új tartalom (`tarsas/kozos-kviz/party-content.mjs`); a számértékek külön tényellenőrzésre várnak.
+- A társasjáték-szobákban nincs visszavágó és várólista; új parti új szobával indul.
 - Kérdésbank: a tételes ellenőrzés a nyitott audit-PR-okban folyik, ezek az ágon érintetlenek.
