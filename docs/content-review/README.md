@@ -32,3 +32,23 @@ A [tételes napló](answer-evidence-02.json) 21 fizika tudáskérdés jelenlegi 
 ## 03. válaszellenőrzési csomag
 
 A [tételes napló](answer-evidence-03.json) 10 csillagászati és két irodalmi választ igazol. Négy kérdés megfogalmazását pontosítottuk; a válaszlehetőségek, a válaszkulcsok és az ID-k változatlanok. A három szemantikai ismétléspár későbbi példányát nem számoltuk lezártnak. A csomag után 2682 tudáskérdés marad nyitva.
+
+## 04. válaszellenőrzési csomag (teljes maradék)
+
+A [tételes napló](answer-evidence-04.json) a 03. csomag után nyitva maradt mind a 2682 tudáskérdést tartalmazza; a szavazások nincsenek benne. A kiinduló darabszámot a feltöltött upstream ledgerből (sha256 egyezik) számoltuk újra: 3012 függő tételből 297 korábban lezárt (130 visszaszámolt, 7 + 8 forrásolt, 60 kicserélt, 92 az 01-ből), és a ledger óta egyetlen már igazolt tétel szövege sem változott.
+
+| | darab |
+|---|---|
+| igazolt (verified) | 2518 |
+| javított (corrected) | 77 |
+| nyitott (open) | 87 |
+| – ebből levezetés (deterministic) | 75 |
+| – ebből forrás (source) | 2520 |
+
+Minden rekord az aktuális kérdésszöveghez, a négy opcióhoz és a kulcshoz kötött (`tarsas/kozos-kviz/answer-evidence-04.test.mjs`). A javítások 77 rekordot érintenek: többségük kétértelmű kérdés pontosítása változatlan kulccsal (pl. az Oscar-gála éve, a Star Wars „első” része), három esetben kulcs- vagy opciócsere (Nemo-film, zászló, Grimm-mese), öt esetben az „Edward Ollókezű” hibás cím javítása „Ollókezű Edward”-ra. Az ID-k, a sorrend és a kategóriák változatlanok; az offline gyorsítótár v79.
+
+**Forrásminőség, őszintén.** A bizonyítékok jelentős része Wikipédia-szintű forrás: angol Wikipédia (ügynöki WebFetch), a magyar Wikipédia helyi mentése (`scripts/wp.py`, dumps.wikimedia.org, letöltve 2026-12-04) és Wikidata-állítás (`scripts/wikidata_evidence.py`, `scripts/wd.py`). Ahol elérhető volt, hivatalos vagy elsődleges forrást használtunk (Britannica, Nobelprize.org, oscars.org, MEK, intézményi oldalak). A Wikidata- és huwiki-rekordok `method` mezője jelöli a módszert, és az eszközökkel újrafuttathatók. A zöld teszt a technikai épséget igazolja, nem a válaszok helyességét.
+
+**Nyitott tételek (87).** Egy utókörben mind a 30 kétértelmű, hibás feltevésű vagy időfüggő tételt bizonyítható átírással vagy opciócserével lezártuk (pl. Fábry/Friderikusz – Legyen Ön is milliomos!, spanyol–portugál, Merkúr–Vénusz, Dumaszínház/Showder Klub, Élősködők, Gollam). A maradék 87 nyitott tételnél nem találtunk hibát, csak a helyi magyar Wikipédia-mentés és a Wikidata nem igazolja az állítást (főleg logóleírások, angol szójelentések, egyes „furcsa tények”); okuk tételenként a `missing` mezőben. A teljes válaszellenőrzés tehát **nem** kész: 87 tudáskérdés maradt nyitva.
+
+A munkacsomagok (átfedésmentes ID-listák, tételenkénti eredmény, ügynöki útmutató, validátor) az [`answer-evidence-04-progress/`](answer-evidence-04-progress/) mappában vannak (az ügynöki útmutató és a csomagnevek a munka közbeni „02” munkanevet viselik); a `scripts/merge-answer-evidence.py` ezekből állítja elő a naplót és vezeti át a javításokat.

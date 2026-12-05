@@ -1,0 +1,782 @@
+[
+{
+"id": "q-b29e601656338eb3ff61",
+"category": "agycsavaro-beugratos",
+"text": "Egy versenyen megelőzöd a második helyezettet. Hányadik vagy?",
+"choices": [
+"Második",
+"Harmadik",
+"Első",
+"Negyedik"
+],
+"correctIndex": 0,
+"keyedAnswer": "Második"
+},
+{
+"id": "q-c83676feefb93c9fef9e",
+"category": "agycsavaro-beugratos",
+"text": "Hány hónapban van legalább 28 nap?",
+"choices": [
+"Tizenegyben",
+"Csak februárban",
+"Mind a tizenkettőben",
+"Kettőben"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mind a tizenkettőben"
+},
+{
+"id": "q-2321307f8e4201e68170",
+"category": "agycsavaro-beugratos",
+"text": "Mit gyújtasz meg először, ha egyetlen gyufád van a sötét szobában?",
+"choices": [
+"A lámpát",
+"A kandallót",
+"A gyertyát",
+"A gyufát"
+],
+"correctIndex": 3,
+"keyedAnswer": "A gyufát"
+},
+{
+"id": "q-57ef2978f114d7c39a26",
+"category": "agycsavaro-beugratos",
+"text": "Hol temetik el egy határon lezuhant gép túlélőit?",
+"choices": [
+"Sehol",
+"A határon",
+"Az egyik országban",
+"A másik országban"
+],
+"correctIndex": 0,
+"keyedAnswer": "Sehol"
+},
+{
+"id": "q-ccebdb10481302775341",
+"category": "agycsavaro-beugratos",
+"text": "Két apa és két fiú három halat fog, fejenként egyet. Hányan horgásztak?",
+"choices": [
+"Hárman",
+"Négyen",
+"Ketten",
+"Öten"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hárman"
+},
+{
+"id": "q-ca54a93cfd24abe99dec",
+"category": "agycsavaro-beugratos",
+"text": "Melyik nehezebb: egy kilogramm toll vagy egy kilogramm vas?",
+"choices": [
+"A toll",
+"A vas",
+"Egyforma nehéz",
+"Nem összehasonlítható"
+],
+"correctIndex": 2,
+"keyedAnswer": "Egyforma nehéz"
+},
+{
+"id": "q-cacd138cadd847c4ff2c",
+"category": "agycsavaro-beugratos",
+"text": "Hány születésnapja van egy átlagos embernek?",
+"choices": [
+"Egy",
+"Minden évben kettő",
+"Tizenkettő",
+"Annyi, ahány éves"
+],
+"correctIndex": 0,
+"keyedAnswer": "Egy"
+},
+{
+"id": "q-86bef6919a25f22cd6cd",
+"category": "agycsavaro-beugratos",
+"text": "Melyik kérdésre nem felelhetsz őszintén igennel, miközben ébren vagy?",
+"choices": [
+"Éhes vagy?",
+"Alszol?",
+"Nevetsz?",
+"Ülsz?"
+],
+"correctIndex": 1,
+"keyedAnswer": "Alszol?"
+},
+{
+"id": "q-321c48a095dc8dd912c3",
+"category": "agycsavaro-beugratos",
+"text": "Mi lesz egyre nedvesebb, miközben szárít?",
+"choices": [
+"A napsugár",
+"A törölköző",
+"A hajszárító",
+"A radiátor"
+],
+"correctIndex": 1,
+"keyedAnswer": "A törölköző"
+},
+{
+"id": "q-2cf799043ae0c450493e",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, amit ha kimondasz, megtöröd?",
+"choices": [
+"A jeget",
+"A titkosírás",
+"Az üveg",
+"A csend"
+],
+"correctIndex": 3,
+"keyedAnswer": "A csend"
+},
+{
+"id": "q-191bb825b954470c33ba",
+"category": "agycsavaro-beugratos",
+"text": "Mi van mindig előtted, de nem láthatod?",
+"choices": [
+"A hátad",
+"A cipőd",
+"Az árnyékod",
+"A jövő"
+],
+"correctIndex": 3,
+"keyedAnswer": "A jövő"
+},
+{
+"id": "q-867cc7831b457b685501",
+"category": "agycsavaro-beugratos",
+"text": "Melyik szót írjuk mindig hibásan, ha azt kérdezzük, melyik szó van hibásan írva a szótárban?",
+"choices": [
+"Betű",
+"Szótár",
+"Mindig",
+"Hibásan"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hibásan"
+},
+{
+"id": "q-8639decec009a7595de6",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, amiből minél többet veszel el, annál nagyobb lesz?",
+"choices": [
+"Egy pénztárca",
+"Egy gödör",
+"Egy pohár víz",
+"Egy torta"
+],
+"correctIndex": 1,
+"keyedAnswer": "Egy gödör"
+},
+{
+"id": "q-581d1ff51b188cc6f3c8",
+"category": "agycsavaro-beugratos",
+"text": "Hány másodperc van egy percben, ha az órán a másodpercmutató teljes kört tesz?",
+"choices": [
+"24",
+"30",
+"60",
+"100"
+],
+"correctIndex": 2,
+"keyedAnswer": "60"
+},
+{
+"id": "q-de8cee5c71e2ddde3829",
+"category": "agycsavaro-beugratos",
+"text": "Ha éjfélkor esik az eső, biztosan süt-e a nap pontosan 72 óra múlva ugyanott?",
+"choices": [
+"Nem",
+"Csak nyáron",
+"Igen",
+"Csak télen"
+],
+"correctIndex": 0,
+"keyedAnswer": "Nem"
+},
+{
+"id": "q-5e4f0694965625bb93d8",
+"category": "agycsavaro-beugratos",
+"text": "Melyik kézben jobb tartani az evőkanalat, ha valójában evéshez használod?",
+"choices": [
+"Egyikben sem kötelező",
+"Mindig a jobb kézben",
+"Mindig a bal kézben",
+"Két kézben egyszerre"
+],
+"correctIndex": 0,
+"keyedAnswer": "Egyikben sem kötelező"
+},
+{
+"id": "q-c6bc70736b27eaaa625c",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, aminek van nyaka, de nincs feje?",
+"choices": [
+"Egy teknős",
+"Egy szobor",
+"Egy macska",
+"Egy palack"
+],
+"correctIndex": 3,
+"keyedAnswer": "Egy palack"
+},
+{
+"id": "q-2770f071ccb3c5d85dd2",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, aminek vannak fogai, mégsem harap?",
+"choices": [
+"A krokodil",
+"A fésű",
+"A farkas",
+"A cápa"
+],
+"correctIndex": 1,
+"keyedAnswer": "A fésű"
+},
+{
+"id": "q-5003365cdd869f5e02fe",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, aminek vannak billentyűi, de nem nyit ajtót?",
+"choices": [
+"A lakat",
+"A kulcscsomó",
+"A zongora",
+"A kilincs"
+],
+"correctIndex": 2,
+"keyedAnswer": "A zongora"
+},
+{
+"id": "q-919148c7d09c9f05cba6",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, aminek szeme van, de nem lát?",
+"choices": [
+"A szemüveg",
+"A bagoly",
+"A macska",
+"A tű"
+],
+"correctIndex": 3,
+"keyedAnswer": "A tű"
+},
+{
+"id": "q-040ccb1398ec1e7ff25d",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, ami tele van lyukakkal, mégis megtartja a vizet?",
+"choices": [
+"A háló",
+"A szita",
+"A gereblye",
+"A szivacs"
+],
+"correctIndex": 3,
+"keyedAnswer": "A szivacs"
+},
+{
+"id": "q-fe4c50df389d232a6457",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, amit meg lehet fogni, de eldobni nem, a hagyományos szóvicc szerint?",
+"choices": [
+"A kulcsot",
+"A megfázást",
+"A labdát",
+"A követ"
+],
+"correctIndex": 1,
+"keyedAnswer": "A megfázást"
+},
+{
+"id": "q-5e454af7a3ae8e4c6403",
+"category": "agycsavaro-beugratos",
+"text": "Mit lehet eltörni anélkül, hogy hozzáérnél?",
+"choices": [
+"Egy poharat",
+"Egy ígéretet",
+"Egy ceruzát",
+"Egy tányért"
+],
+"correctIndex": 1,
+"keyedAnswer": "Egy ígéretet"
+},
+{
+"id": "q-037e3870080f11bf6354",
+"category": "agycsavaro-beugratos",
+"text": "Mi halad felfelé és lefelé, mégis egy helyben marad?",
+"choices": [
+"A lift",
+"A lépcső",
+"A vonat",
+"A bicikli"
+],
+"correctIndex": 1,
+"keyedAnswer": "A lépcső"
+},
+{
+"id": "q-ae517859cb0dcc7d325f",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, ami sok várost bejárhat anélkül, hogy elmozdulna a boríték sarkából?",
+"choices": [
+"A postaautó",
+"A levélíró",
+"A térkép",
+"A bélyeg"
+],
+"correctIndex": 3,
+"keyedAnswer": "A bélyeg"
+},
+{
+"id": "q-4e29c6fb901b0424cfc1",
+"category": "agycsavaro-beugratos",
+"text": "Mi az, amiből minél több van, annál kevesebbet látsz?",
+"choices": [
+"A fényből",
+"A vízből",
+"A levegőből",
+"A sötétségből"
+],
+"correctIndex": 3,
+"keyedAnswer": "A sötétségből"
+},
+{
+"id": "q-416fc90f9d191c02c46d",
+"category": "agycsavaro-beugratos",
+"text": "Ha három alma közül elveszel kettőt, hány almád van?",
+"choices": [
+"Nulla",
+"Kettő",
+"Egy",
+"Három"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kettő"
+},
+{
+"id": "q-58c8c5fe437084458ade",
+"category": "agycsavaro-beugratos",
+"text": "Egy elektromos vonat északra megy. Merre száll a füstje?",
+"choices": [
+"Keletre",
+"Északra",
+"Délre",
+"Sehova"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sehova"
+},
+{
+"id": "q-545dfdd8e34a4f8b740e",
+"category": "agycsavaro-beugratos",
+"text": "Melyik évszakban van 28 nap?",
+"choices": [
+"Csak ősszel",
+"Csak télen",
+"Mindegyikben",
+"Csak tavasszal"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mindegyikben"
+},
+{
+"id": "q-ec33c306e532708a326c",
+"category": "agycsavaro-beugratos",
+"text": "Ha egy kakas a tető gerincén áll, melyik irányba gurul a tojása?",
+"choices": [
+"Jobbra",
+"Lefelé",
+"Balra",
+"Semerre"
+],
+"correctIndex": 3,
+"keyedAnswer": "Semerre"
+},
+{
+"id": "q-bbf6b12caed2d538b539",
+"category": "agycsavaro-beugratos",
+"text": "Egy orvos három tablettát ad: félóránként egyet kell bevenni. Mennyi idő múlva fogynak el?",
+"choices": [
+"Egy óra",
+"Két óra",
+"Másfél óra",
+"Fél óra"
+],
+"correctIndex": 0,
+"keyedAnswer": "Egy óra"
+},
+{
+"id": "q-968abfb986a6b902755e",
+"category": "agycsavaro-beugratos",
+"text": "Ha két ember öt perc alatt öt pogácsát készít, kié lesz a hatodik?",
+"choices": [
+"A második emberé",
+"Az első emberé",
+"A sütőé",
+"Nem tudható"
+],
+"correctIndex": 3,
+"keyedAnswer": "Nem tudható"
+},
+{
+"id": "q-ebd19a377af13d04e810",
+"category": "agycsavaro-beugratos",
+"text": "Melyik szám következik a sorban: 1, 2, 4, 8, ...?",
+"choices": [
+"10",
+"14",
+"12",
+"16"
+],
+"correctIndex": 3,
+"keyedAnswer": "16"
+},
+{
+"id": "q-527390ad2b21e1c52aeb",
+"category": "agycsavaro-beugratos",
+"text": "Melyik nap következik holnapután után egy nappal, ha ma hétfő van?",
+"choices": [
+"Péntek",
+"Csütörtök",
+"Szerda",
+"Kedd"
+],
+"correctIndex": 1,
+"keyedAnswer": "Csütörtök"
+},
+{
+"id": "q-3c174e3ad99a3bca1500",
+"category": "agycsavaro-beugratos",
+"text": "A naptárban melyik hónap után jön közvetlenül július?",
+"choices": [
+"Szeptember",
+"Augusztus",
+"Május",
+"Június"
+],
+"correctIndex": 3,
+"keyedAnswer": "Június"
+},
+{
+"id": "q-2c515762f540a91755ae",
+"category": "agycsavaro-vicces",
+"text": "Miért nem tud a bicikli magától megállni a szóvicc szerint?",
+"choices": [
+"Mert piros",
+"Mert kétkerekű",
+"Mert nincs lába",
+"Mert elromlott a csengő"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mert kétkerekű"
+},
+{
+"id": "q-5489cdb7bbfc402dde87",
+"category": "agycsavaro-vicces",
+"text": "Mit csinál egy matematikus a strandon a szóvicc szerint?",
+"choices": [
+"Főzi a tengert",
+"Árulja a napszemüveget",
+"Számolja a hullámokat",
+"Festi a homokot"
+],
+"correctIndex": 2,
+"keyedAnswer": "Számolja a hullámokat"
+},
+{
+"id": "q-02c99f34d940d4863db6",
+"category": "agycsavaro-vicces",
+"text": "Mi az: reggel négy lábon, délben kettőn, este három lábon jár?",
+"choices": [
+"Egy robot",
+"Az ember",
+"Egy szék",
+"Egy kutya"
+],
+"correctIndex": 1,
+"keyedAnswer": "Az ember"
+},
+{
+"id": "q-3271d40949e8ec699558",
+"category": "agycsavaro-vicces",
+"text": "Melyik állat hordja a házát a hátán?",
+"choices": [
+"Macska",
+"Csiga",
+"Kutya",
+"Veréb"
+],
+"correctIndex": 1,
+"keyedAnswer": "Csiga"
+},
+{
+"id": "q-df53dee8dd33dc9971db",
+"category": "agycsavaro-vicces",
+"text": "Mi az, amit a kertben ültetnek, és nem jár iskolába?",
+"choices": [
+"A postás",
+"A tanár",
+"A szomszéd",
+"A palánta"
+],
+"correctIndex": 3,
+"keyedAnswer": "A palánta"
+},
+{
+"id": "q-5beb9b76b36f78d4bb48",
+"category": "agycsavaro-vicces",
+"text": "Melyik tárgyból lehet könyvet nyitni, de ajtót nem?",
+"choices": [
+"Egy lakatból",
+"Egy kilincsből",
+"Egy regényből",
+"Egy kulcsból"
+],
+"correctIndex": 2,
+"keyedAnswer": "Egy regényből"
+},
+{
+"id": "q-c35ff5ce44d6e0919c8d",
+"category": "agycsavaro-vicces",
+"text": "Mi lesz a hóból, ha meleg szobába teszik?",
+"choices": [
+"Homok",
+"Víz",
+"Por",
+"Köd kizárólag"
+],
+"correctIndex": 1,
+"keyedAnswer": "Víz"
+},
+{
+"id": "q-f5d51d87be9efc3c6766",
+"category": "agycsavaro-vicces",
+"text": "Mitől lesz világosabb egy szoba, ha lekapcsolják a lámpát?",
+"choices": [
+"A napfénytől",
+"A faliórától",
+"A szőnyegtől",
+"A kilincstől"
+],
+"correctIndex": 0,
+"keyedAnswer": "A napfénytől"
+},
+{
+"id": "q-9af7cd74fc467f726f2d",
+"category": "agycsavaro-vicces",
+"text": "Melyik a legrövidebb út két pont között síkban?",
+"choices": [
+"Az egyenes szakasz",
+"Egy spirál",
+"Egy cikcakk",
+"Egy félkör"
+],
+"correctIndex": 0,
+"keyedAnswer": "Az egyenes szakasz"
+},
+{
+"id": "q-ec054ffd5ce4256f7268",
+"category": "agycsavaro-vicces",
+"text": "Mi az: van szája, de nem beszél, és folyik?",
+"choices": [
+"Macska",
+"Párna",
+"Kabát",
+"Folyó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Folyó"
+},
+{
+"id": "q-9dbb117bbad1e171dca6",
+"category": "agycsavaro-vicces",
+"text": "Mi az: van koronája, de nem király?",
+"choices": [
+"Fa",
+"Esőkabát",
+"Kanál",
+"Papucs"
+],
+"correctIndex": 0,
+"keyedAnswer": "Fa"
+},
+{
+"id": "q-2dc33d61fadd94ce7ce0",
+"category": "agycsavaro-vicces",
+"text": "Mi az: jár, de nincsen lába?",
+"choices": [
+"Lámpa",
+"Bögre",
+"Óra",
+"Szék"
+],
+"correctIndex": 2,
+"keyedAnswer": "Óra"
+},
+{
+"id": "q-742d39529166da4fe2db",
+"category": "agycsavaro-vicces",
+"text": "Mi az: repül, mégsem madár, és papírból is lehet?",
+"choices": [
+"Repülő",
+"Kavics",
+"Hal",
+"Csiga"
+],
+"correctIndex": 0,
+"keyedAnswer": "Repülő"
+},
+{
+"id": "q-51b5eb247fd5f131366c",
+"category": "agycsavaro-vicces",
+"text": "Mi az: farka van, de nem állat; feldobod, és fej is lehet?",
+"choices": [
+"Palack",
+"Ceruza",
+"Szék",
+"Pénzérme"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pénzérme"
+},
+{
+"id": "q-cab4eda696193de30f2f",
+"category": "agycsavaro-vicces",
+"text": "Mi az: nyelve van, de nem beszél?",
+"choices": [
+"Cipő",
+"Bagoly",
+"Egér",
+"Gólya"
+],
+"correctIndex": 0,
+"keyedAnswer": "Cipő"
+},
+{
+"id": "q-1a51bcc540e14c853186",
+"category": "agycsavaro-vicces",
+"text": "Mi az: levelei vannak, de nem fa?",
+"choices": [
+"Labda",
+"Folyó",
+"Könyv",
+"Macska"
+],
+"correctIndex": 2,
+"keyedAnswer": "Könyv"
+},
+{
+"id": "q-0a0465f0e1059a7796b3",
+"category": "agycsavaro-vicces",
+"text": "Mi az: füle van, de nem hall?",
+"choices": [
+"Asztal",
+"Kilincs",
+"Bögre",
+"Gyertya"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bögre"
+},
+{
+"id": "q-1c644b4872142c1916bc",
+"category": "agycsavaro-vicces",
+"text": "Mi az: lába van, de nem jár?",
+"choices": [
+"Hangya",
+"Légy",
+"Kutya",
+"Asztal"
+],
+"correctIndex": 3,
+"keyedAnswer": "Asztal"
+},
+{
+"id": "q-201e08b051cb7f47c25e",
+"category": "agycsavaro-vicces",
+"text": "Mi az: feje és farka van, mégsem élőlény?",
+"choices": [
+"Zebra",
+"Kutyus",
+"Papagáj",
+"Érme"
+],
+"correctIndex": 3,
+"keyedAnswer": "Érme"
+},
+{
+"id": "q-754ecba88d637c2293bf",
+"category": "agycsavaro-vicces",
+"text": "Mi az: mindent megmutat, de semmit nem jegyez meg?",
+"choices": [
+"Füzet",
+"Telefon",
+"Napló",
+"Tükör"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tükör"
+},
+{
+"id": "q-a41934394d4babf79a31",
+"category": "agycsavaro-vicces",
+"text": "Mit dobj el ahhoz, hogy a horgony felfogja a hajót?",
+"choices": [
+"A térképet",
+"A sapkát",
+"A horgonyt",
+"A kabátot"
+],
+"correctIndex": 2,
+"keyedAnswer": "A horgonyt"
+},
+{
+"id": "q-a65ba463e02a8666d44b",
+"category": "agycsavaro-vicces",
+"text": "Mi az: a földön van, mégsem tudod megemelni?",
+"choices": [
+"Egy kavics",
+"Az árnyékod",
+"Egy cipő",
+"Egy könyv"
+],
+"correctIndex": 1,
+"keyedAnswer": "Az árnyékod"
+},
+{
+"id": "q-5e0056296191bdc925c3",
+"category": "agycsavaro-vicces",
+"text": "Mi az: ha túl sokat mondasz belőle, kevesebb marad?",
+"choices": [
+"Titok",
+"Homok",
+"Kavics",
+"Torta"
+],
+"correctIndex": 0,
+"keyedAnswer": "Titok"
+},
+{
+"id": "q-0de8e7ac4e250358bc51",
+"category": "agycsavaro-vicces",
+"text": "Melyik ajtó nem nyílik kulccsal?",
+"choices": [
+"A zárt ajtó",
+"A postaláda ajtaja",
+"A nyitott ajtó",
+"A páncélszekrény ajtaja"
+],
+"correctIndex": 2,
+"keyedAnswer": "A nyitott ajtó"
+},
+{
+"id": "q-2655d9eb948b576a75fe",
+"category": "agycsavaro-vicces",
+"text": "Melyik órának nincs mutatója?",
+"choices": [
+"Zsebórának",
+"Analóg faliórának",
+"Kakukkos órának",
+"Digitális órának"
+],
+"correctIndex": 3,
+"keyedAnswer": "Digitális órának"
+}
+]

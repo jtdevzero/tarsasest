@@ -1,0 +1,1484 @@
+[
+{
+"id": "q-a5c966d7554016e4031a",
+"category": "Világűr",
+"text": "Melyik bolygó a legközelebbi a Naphoz?",
+"choices": [
+"Vénusz",
+"Merkúr",
+"Mars",
+"Föld"
+],
+"correctIndex": 1,
+"keyedAnswer": "Merkúr"
+},
+{
+"id": "q-67b86758ecee1d46aa83",
+"category": "Természet",
+"text": "Melyik állat emlős?",
+"choices": [
+"Pingvin",
+"Delfin",
+"Ponty",
+"Krokodil"
+],
+"correctIndex": 1,
+"keyedAnswer": "Delfin"
+},
+{
+"id": "q-efc4ff3b4b85d251ecee",
+"category": "Kultúra",
+"text": "Melyik hangszeren vannak billentyűk?",
+"choices": [
+"Hegedű",
+"Fuvola",
+"Zongora",
+"Dob"
+],
+"correctIndex": 2,
+"keyedAnswer": "Zongora"
+},
+{
+"id": "q-11f751af135cef9138c8",
+"category": "Földrajz",
+"text": "Melyik város Magyarország fővárosa?",
+"choices": [
+"Pécs",
+"Debrecen",
+"Szeged",
+"Budapest"
+],
+"correctIndex": 3,
+"keyedAnswer": "Budapest"
+},
+{
+"id": "q-4eaa46f2cce0b86ac85f",
+"category": "Kreatív",
+"text": "Melyik szín keletkezik a kék és sárga festék keverésével?",
+"choices": [
+"Zöld",
+"Lila",
+"Narancs",
+"Piros"
+],
+"correctIndex": 0,
+"keyedAnswer": "Zöld"
+},
+{
+"id": "q-bfa8de6640def8d4c1b8",
+"category": "Villámkérdés",
+"text": "Melyik évszak követi a tavaszt?",
+"choices": [
+"Ősz",
+"Tél",
+"Nyár",
+"Tavasz"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nyár"
+},
+{
+"id": "q-3fa947eb5c8a3945e66f",
+"category": "Természet",
+"text": "Hány lába van egy póknak?",
+"choices": [
+"6",
+"8",
+"10",
+"12"
+],
+"correctIndex": 1,
+"keyedAnswer": "8"
+},
+{
+"id": "q-6dd6fbff15d433494f5e",
+"category": "Földrajz",
+"text": "Melyik országban található Róma?",
+"choices": [
+"Spanyolország",
+"Görögország",
+"Olaszország",
+"Franciaország"
+],
+"correctIndex": 2,
+"keyedAnswer": "Olaszország"
+},
+{
+"id": "q-0e161fb3354499a8b03b",
+"category": "Tudomány",
+"text": "Melyik a víz kémiai képlete?",
+"choices": [
+"CO₂",
+"O₂",
+"H₂O",
+"NaCl"
+],
+"correctIndex": 2,
+"keyedAnswer": "H₂O"
+},
+{
+"id": "q-2d017644e5d9742a6628",
+"category": "Állatvilág",
+"text": "Melyik állat rak tojást?",
+"choices": [
+"Tyúk",
+"Kutya",
+"Macska",
+"Ló"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tyúk"
+},
+{
+"id": "q-9137e6586df8c85607d4",
+"category": "Állatvilág",
+"text": "Melyik állatnak van ormánya?",
+"choices": [
+"Oroszlán",
+"Elefánt",
+"Zebra",
+"Zsiráf"
+],
+"correctIndex": 1,
+"keyedAnswer": "Elefánt"
+},
+{
+"id": "q-3317d8d2114d68b82fd1",
+"category": "Állatvilág",
+"text": "Melyik madár nem tud repülni?",
+"choices": [
+"Veréb",
+"Galamb",
+"Strucc",
+"Sas"
+],
+"correctIndex": 2,
+"keyedAnswer": "Strucc"
+},
+{
+"id": "q-4d9bc00f3002103bf159",
+"category": "Állatvilág",
+"text": "Melyik állat kétéltű?",
+"choices": [
+"Gyík",
+"Macska",
+"Róka",
+"Béka"
+],
+"correctIndex": 3,
+"keyedAnswer": "Béka"
+},
+{
+"id": "q-7a1a6117ae8627e572e3",
+"category": "Állatvilág",
+"text": "Melyik állatnak vannak fekete-fehér csíkjai?",
+"choices": [
+"Zebra",
+"Láma",
+"Fóka",
+"Vidra"
+],
+"correctIndex": 0,
+"keyedAnswer": "Zebra"
+},
+{
+"id": "q-13fbc267ae2670c91a47",
+"category": "Állatvilág",
+"text": "Melyik rovar készít mézet?",
+"choices": [
+"Szitakötő",
+"Méh",
+"Szúnyog",
+"Hangya"
+],
+"correctIndex": 1,
+"keyedAnswer": "Méh"
+},
+{
+"id": "q-9ec742af5e17cbd66ab2",
+"category": "Állatvilág",
+"text": "Melyik állat erszényes?",
+"choices": [
+"Medve",
+"Teve",
+"Kenguru",
+"Tigris"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kenguru"
+},
+{
+"id": "q-c975f429e1a79179e329",
+"category": "Állatvilág",
+"text": "Melyik állat él elsősorban a vízben?",
+"choices": [
+"Sün",
+"Róka",
+"Teve",
+"Polip"
+],
+"correctIndex": 3,
+"keyedAnswer": "Polip"
+},
+{
+"id": "q-0c0504e304cde70954da",
+"category": "Világjáró",
+"text": "Melyik városban található az Eiffel-torony?",
+"choices": [
+"Párizs",
+"Berlin",
+"Bécs",
+"London"
+],
+"correctIndex": 0,
+"keyedAnswer": "Párizs"
+},
+{
+"id": "q-2f781472a0985330de80",
+"category": "Világjáró",
+"text": "Melyik ország fővárosa Berlin?",
+"choices": [
+"Svédország",
+"Németország",
+"Ausztria",
+"Olaszország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Németország"
+},
+{
+"id": "q-6a8d5ddf3b1166787050",
+"category": "Világjáró",
+"text": "Melyik folyó folyik át Budapesten?",
+"choices": [
+"Tisza",
+"Rába",
+"Dráva",
+"Duna"
+],
+"correctIndex": 3,
+"keyedAnswer": "Duna"
+},
+{
+"id": "q-0a9390fabe4eabfdbdc3",
+"category": "Világjáró",
+"text": "Melyik országban van a Fuji-hegy?",
+"choices": [
+"Japán",
+"Kína",
+"India",
+"Dél-Korea"
+],
+"correctIndex": 0,
+"keyedAnswer": "Japán"
+},
+{
+"id": "q-ce4998417465e520af66",
+"category": "Világjáró",
+"text": "Melyik óceán van Európa és Amerika között?",
+"choices": [
+"Jeges-tenger",
+"Atlanti-óceán",
+"Indiai-óceán",
+"Csendes-óceán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Atlanti-óceán"
+},
+{
+"id": "q-bd6852ef62872afce2e8",
+"category": "Világjáró",
+"text": "Melyik ország zászlajában szerepel vörös juharlevél?",
+"choices": [
+"Svájc",
+"Ausztria",
+"Kanada",
+"Norvégia"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kanada"
+},
+{
+"id": "q-f32babd1b6626e95a8e0",
+"category": "Világjáró",
+"text": "Melyik ország fővárosa Párizs?",
+"choices": [
+"Spanyolország",
+"Portugália",
+"Belgium",
+"Franciaország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Franciaország"
+},
+{
+"id": "q-e53bee30ed5c5013831b",
+"category": "Tudomány",
+"text": "Melyik szerv pumpálja a vért?",
+"choices": [
+"Szív",
+"Máj",
+"Tüdő",
+"Vese"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szív"
+},
+{
+"id": "q-6bd119af53acc77e5c08",
+"category": "Tudomány",
+"text": "Mi a Nap?",
+"choices": [
+"Üstökös",
+"Csillag",
+"Bolygó",
+"Hold"
+],
+"correctIndex": 1,
+"keyedAnswer": "Csillag"
+},
+{
+"id": "q-55e985fe2fe182f67cfd",
+"category": "Tudomány",
+"text": "Melyik gázra van szükségünk a légzéshez?",
+"choices": [
+"Neon",
+"Argon",
+"Oxigén",
+"Hélium"
+],
+"correctIndex": 2,
+"keyedAnswer": "Oxigén"
+},
+{
+"id": "q-e0f8b59f5b30bf1a2de1",
+"category": "Tudomány",
+"text": "Melyik a Föld természetes kísérője?",
+"choices": [
+"Mars",
+"Vénusz",
+"Nap",
+"Hold"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hold"
+},
+{
+"id": "q-cee28a548fd18215eb35",
+"category": "Tudomány",
+"text": "Hány Celsius-fokon fagy meg a tiszta víz normál légnyomáson?",
+"choices": [
+"0",
+"10",
+"25",
+"100"
+],
+"correctIndex": 0,
+"keyedAnswer": "0"
+},
+{
+"id": "q-c80754c922040c3eddff",
+"category": "Tudomány",
+"text": "Mi vonzza a vasat?",
+"choices": [
+"Papírlap",
+"Mágnes",
+"Fapálca",
+"Üvegpohár"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mágnes"
+},
+{
+"id": "q-892cbca191ccd41a8609",
+"category": "Sport",
+"text": "Melyik sportágban dobnak kosárra?",
+"choices": [
+"Kézilabda",
+"Tenisz",
+"Röplabda",
+"Kosárlabda"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kosárlabda"
+},
+{
+"id": "q-17b32124dd36994e7afc",
+"category": "Sport",
+"text": "Melyik sportban használnak tollaslabdát?",
+"choices": [
+"Tollaslabda",
+"Birkózás",
+"Vízilabda",
+"Kerékpár"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tollaslabda"
+},
+{
+"id": "q-3f95ba920845cc658d29",
+"category": "Sport",
+"text": "Hány karika látható az olimpiai jelképen?",
+"choices": [
+"6",
+"5",
+"3",
+"4"
+],
+"correctIndex": 1,
+"keyedAnswer": "5"
+},
+{
+"id": "q-746cdd853a0e572c26ff",
+"category": "Sport",
+"text": "Melyik sportban használnak korongot a jégen?",
+"choices": [
+"Röplabda",
+"Rögbi",
+"Jégkorong",
+"Vívás"
+],
+"correctIndex": 2,
+"keyedAnswer": "Jégkorong"
+},
+{
+"id": "q-542013a9c314fec9695e",
+"category": "Sport",
+"text": "Melyik sportban használnak íjat?",
+"choices": [
+"Úszás",
+"Evezés",
+"Tenisz",
+"Íjászat"
+],
+"correctIndex": 3,
+"keyedAnswer": "Íjászat"
+},
+{
+"id": "q-c8425216ce33316f89e3",
+"category": "Gasztro",
+"text": "Melyik étel olasz eredetű?",
+"choices": [
+"Pizza",
+"Gulyás",
+"Lángos",
+"Pörkölt"
+],
+"correctIndex": 0,
+"keyedAnswer": "Pizza"
+},
+{
+"id": "q-8e6d9b54f447412fb3f9",
+"category": "Gasztro",
+"text": "Mi a popcorn alapanyaga?",
+"choices": [
+"Burgonya",
+"Kukorica",
+"Rizs",
+"Borsó"
+],
+"correctIndex": 1,
+"keyedAnswer": "Kukorica"
+},
+{
+"id": "q-ca801bc8b8f70a294299",
+"category": "Gasztro",
+"text": "Melyik gyümölcs citrusféle?",
+"choices": [
+"Alma",
+"Szilva",
+"Citrom",
+"Körte"
+],
+"correctIndex": 2,
+"keyedAnswer": "Citrom"
+},
+{
+"id": "q-eaa665256df577695548",
+"category": "Gasztro",
+"text": "Mi a krumplipüré alapja?",
+"choices": [
+"Zab",
+"Búza",
+"Borsó",
+"Burgonya"
+],
+"correctIndex": 3,
+"keyedAnswer": "Burgonya"
+},
+{
+"id": "q-8be4bc2a4a27d4e1b00e",
+"category": "Gasztro",
+"text": "Melyik ételhez használnak tésztalapokat?",
+"choices": [
+"Lasagne",
+"Rántotta",
+"Saláta",
+"Pörkölt"
+],
+"correctIndex": 0,
+"keyedAnswer": "Lasagne"
+},
+{
+"id": "q-b6e2871a0051e90d003b",
+"category": "Gasztro",
+"text": "Melyik édesség készül kakaóbabból?",
+"choices": [
+"Marcipán",
+"Csokoládé",
+"Méz",
+"Lekvár"
+],
+"correctIndex": 1,
+"keyedAnswer": "Csokoládé"
+},
+{
+"id": "q-c28cf69a2451b4bcd4b8",
+"category": "Mesés világ",
+"text": "Mit veszít el Hamupipőke a bál után?",
+"choices": [
+"Kesztyűt",
+"Nyakláncot",
+"Üvegcipellőt",
+"Kalapot"
+],
+"correctIndex": 2,
+"keyedAnswer": "Üvegcipellőt"
+},
+{
+"id": "q-4079fb070fb1cf35d723",
+"category": "Mesés világ",
+"text": "Milyen gyümölcsöt kap Hófehérke?",
+"choices": [
+"Körtét",
+"Barackot",
+"Banánt",
+"Almát"
+],
+"correctIndex": 3,
+"keyedAnswer": "Almát"
+},
+{
+"id": "q-ca759b35b84a8aab7fff",
+"category": "Mesés világ",
+"text": "Melyik mesében szerepel hosszú orrú fabábu?",
+"choices": [
+"Pinokkió",
+"Piroska",
+"Hamupipőke",
+"Csipkerózsika"
+],
+"correctIndex": 0,
+"keyedAnswer": "Pinokkió"
+},
+{
+"id": "q-f3197e9825cb8cc43571",
+"category": "Mesés világ",
+"text": "Hány kismalac szerepel a klasszikus mesében?",
+"choices": [
+"5",
+"3",
+"2",
+"4"
+],
+"correctIndex": 1,
+"keyedAnswer": "3"
+},
+{
+"id": "q-41235506c96c86237759",
+"category": "Mesés világ",
+"text": "Mi a varázsló jellegzetes mesebeli eszköze?",
+"choices": [
+"Horgászbot",
+"Kalapács",
+"Varázspálca",
+"Teniszütő"
+],
+"correctIndex": 2,
+"keyedAnswer": "Varázspálca"
+},
+{
+"id": "q-3ae46954d4507fbca192",
+"category": "Mesés világ",
+"text": "Milyen állat a hét kecskegida?",
+"choices": [
+"Juh",
+"Ló",
+"Sertés",
+"Kecske"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kecske"
+},
+{
+"id": "q-89af79c86877c0afb31b",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Madrid?",
+"choices": [
+"Görögország",
+"Spanyolország",
+"Portugália",
+"Olaszország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Spanyolország"
+},
+{
+"id": "q-620b8371986bce30dcfb",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Lisszabon?",
+"choices": [
+"Portugália",
+"Spanyolország",
+"Franciaország",
+"Belgium"
+],
+"correctIndex": 0,
+"keyedAnswer": "Portugália"
+},
+{
+"id": "q-2e042d9c8a8b0d05c5a9",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Oslo?",
+"choices": [
+"Svédország",
+"Finnország",
+"Dánia",
+"Norvégia"
+],
+"correctIndex": 3,
+"keyedAnswer": "Norvégia"
+},
+{
+"id": "q-cda97b4f167ffce3c557",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Helsinki?",
+"choices": [
+"Észtország",
+"Izland",
+"Finnország",
+"Norvégia"
+],
+"correctIndex": 2,
+"keyedAnswer": "Finnország"
+},
+{
+"id": "q-f40573c7d2ad1e5aba65",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Stockholm?",
+"choices": [
+"Svájc",
+"Svédország",
+"Dánia",
+"Hollandia"
+],
+"correctIndex": 1,
+"keyedAnswer": "Svédország"
+},
+{
+"id": "q-336dd1049d30f535fd19",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Dublin?",
+"choices": [
+"Írország",
+"Skócia",
+"Wales",
+"Izland"
+],
+"correctIndex": 0,
+"keyedAnswer": "Írország"
+},
+{
+"id": "q-d4cfc0a7c86789113610",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Varsó?",
+"choices": [
+"Csehország",
+"Szlovákia",
+"Ukrajna",
+"Lengyelország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Lengyelország"
+},
+{
+"id": "q-b85d693d6fdaf171233d",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Prága?",
+"choices": [
+"Ausztria",
+"Lengyelország",
+"Csehország",
+"Szlovákia"
+],
+"correctIndex": 2,
+"keyedAnswer": "Csehország"
+},
+{
+"id": "q-940f5547de501c4fcbf1",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Pozsony?",
+"choices": [
+"Szerbia",
+"Szlovákia",
+"Szlovénia",
+"Horvátország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Szlovákia"
+},
+{
+"id": "q-be618e1f1a1187a89c93",
+"category": "Földrajz",
+"text": "Melyik ország fővárosa Ljubljana?",
+"choices": [
+"Szlovénia",
+"Szlovákia",
+"Horvátország",
+"Ausztria"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szlovénia"
+},
+{
+"id": "q-c5b14f86a293c0c809a3",
+"category": "Általános műveltség",
+"text": "Melyik eszközzel mérjük a légnyomást?",
+"choices": [
+"Hőmérő",
+"Iránytű",
+"Stopper",
+"Barométer"
+],
+"correctIndex": 3,
+"keyedAnswer": "Barométer"
+},
+{
+"id": "q-c2bc724a6e5f2a64eba6",
+"category": "Általános műveltség",
+"text": "Hány lapból áll a hagyományos francia kártyapakli jokerek nélkül?",
+"choices": [
+"40",
+"54",
+"52",
+"32"
+],
+"correctIndex": 2,
+"keyedAnswer": "52"
+},
+{
+"id": "q-60a3917fe5ec11230aae",
+"category": "Általános műveltség",
+"text": "Melyik nyelven jelent a „bonjour” jó napot?",
+"choices": [
+"Német",
+"Francia",
+"Olasz",
+"Spanyol"
+],
+"correctIndex": 1,
+"keyedAnswer": "Francia"
+},
+{
+"id": "q-f0a38af06415c16994fc",
+"category": "Általános műveltség",
+"text": "Melyik növény terméséből készül az olívaolaj?",
+"choices": [
+"Olajbogyó",
+"Napraforgó",
+"Szőlő",
+"Kókuszdió"
+],
+"correctIndex": 0,
+"keyedAnswer": "Olajbogyó"
+},
+{
+"id": "q-0b83cc0427d25aa1095b",
+"category": "Általános műveltség",
+"text": "Melyik eszköz mutatja az égtájakat?",
+"choices": [
+"Barométer",
+"Szeizmográf",
+"Higrométer",
+"Iránytű"
+],
+"correctIndex": 3,
+"keyedAnswer": "Iránytű"
+},
+{
+"id": "q-b65ef778e90600f32613",
+"category": "Filmek és sorozatok",
+"text": "Melyik filmben szerepel Darth Vader?",
+"choices": [
+"Titanic",
+"Avatar",
+"Csillagok háborúja",
+"Jurassic Park"
+],
+"correctIndex": 2,
+"keyedAnswer": "Csillagok háborúja"
+},
+{
+"id": "q-c4700fc3b1879cf4822b",
+"category": "Filmek és sorozatok",
+"text": "Ki rendezte a Titanic (1997) című filmet?",
+"choices": [
+"Peter Jackson",
+"James Cameron",
+"Steven Spielberg",
+"Christopher Nolan"
+],
+"correctIndex": 1,
+"keyedAnswer": "James Cameron"
+},
+{
+"id": "q-b51682b9ea641d190799",
+"category": "Filmek és sorozatok",
+"text": "Melyik filmtrilógiában szerepel Frodo?",
+"choices": [
+"A Gyűrűk Ura",
+"Mátrix",
+"Vissza a jövőbe",
+"A keresztapa"
+],
+"correctIndex": 0,
+"keyedAnswer": "A Gyűrűk Ura"
+},
+{
+"id": "q-73a42ab797fc5ed8e4fa",
+"category": "Filmek és sorozatok",
+"text": "Melyik sorozat főszereplője Walter White?",
+"choices": [
+"Sherlock",
+"Lost",
+"The Office",
+"Breaking Bad"
+],
+"correctIndex": 3,
+"keyedAnswer": "Breaking Bad"
+},
+{
+"id": "q-88c97bf9e306c448b9c2",
+"category": "Filmek és sorozatok",
+"text": "Melyik animációs filmben szerepel Woody és Buzz?",
+"choices": [
+"Jégkorszak",
+"Némó nyomában",
+"Toy Story",
+"Shrek"
+],
+"correctIndex": 2,
+"keyedAnswer": "Toy Story"
+},
+{
+"id": "q-680f7935d6340133c793",
+"category": "Zene",
+"text": "Hány húrja van egy szokványos gitárnak?",
+"choices": [
+"8",
+"6",
+"4",
+"5"
+],
+"correctIndex": 1,
+"keyedAnswer": "6"
+},
+{
+"id": "q-9988d79ca096fd132dd7",
+"category": "Zene",
+"text": "Melyik zenekar énekese volt Freddie Mercury?",
+"choices": [
+"Queen",
+"ABBA",
+"U2",
+"Coldplay"
+],
+"correctIndex": 0,
+"keyedAnswer": "Queen"
+},
+{
+"id": "q-6aa641b65017ca1d652b",
+"category": "Zene",
+"text": "Melyik hangszer tartozik a vonós hangszerek közé?",
+"choices": [
+"Trombita",
+"Fuvola",
+"Dob",
+"Cselló"
+],
+"correctIndex": 3,
+"keyedAnswer": "Cselló"
+},
+{
+"id": "q-ef01f18150130a742b3f",
+"category": "Zene",
+"text": "Melyik zenekarhoz köthető a „Dancing Queen” című dal?",
+"choices": [
+"The Beatles",
+"Bee Gees",
+"ABBA",
+"Queen"
+],
+"correctIndex": 2,
+"keyedAnswer": "ABBA"
+},
+{
+"id": "q-c3788a9d02ea94e9f683",
+"category": "Zene",
+"text": "Hány billentyűje van egy szabványos koncertzongorának?",
+"choices": [
+"61",
+"88",
+"76",
+"96"
+],
+"correctIndex": 1,
+"keyedAnswer": "88"
+},
+{
+"id": "q-a6c068e9cc302e598c91",
+"category": "Történelem",
+"text": "Melyik évben ért véget a második világháború Európában?",
+"choices": [
+"1945",
+"1918",
+"1939",
+"1956"
+],
+"correctIndex": 0,
+"keyedAnswer": "1945"
+},
+{
+"id": "q-fc3e46dea5ee2acdd6cf",
+"category": "Történelem",
+"text": "Melyik évben kezdődött az első világháború?",
+"choices": [
+"1905",
+"1918",
+"1939",
+"1914"
+],
+"correctIndex": 3,
+"keyedAnswer": "1914"
+},
+{
+"id": "q-10a1f9a7cbc6f8c5d6e9",
+"category": "Történelem",
+"text": "Melyik ókori civilizáció építette a gízai piramisokat?",
+"choices": [
+"Inka",
+"Görög",
+"Egyiptomi",
+"Római"
+],
+"correctIndex": 2,
+"keyedAnswer": "Egyiptomi"
+},
+{
+"id": "q-bd913963a8f86c0e9d88",
+"category": "Történelem",
+"text": "Melyik városban állt a Colosseum?",
+"choices": [
+"Isztambul",
+"Róma",
+"Athén",
+"Párizs"
+],
+"correctIndex": 1,
+"keyedAnswer": "Róma"
+},
+{
+"id": "q-ea62a7e03adea0efae07",
+"category": "Történelem",
+"text": "Melyik évben esett le a berlini fal?",
+"choices": [
+"1989",
+"1961",
+"1999",
+"1975"
+],
+"correctIndex": 0,
+"keyedAnswer": "1989"
+},
+{
+"id": "q-945ff6d3d55ef7e70705",
+"category": "Tudomány",
+"text": "Mi a vas vegyjele?",
+"choices": [
+"Va",
+"V",
+"Ir",
+"Fe"
+],
+"correctIndex": 3,
+"keyedAnswer": "Fe"
+},
+{
+"id": "q-ba5e08973c60cb1aaf61",
+"category": "Tudomány",
+"text": "Mi az arany vegyjele?",
+"choices": [
+"Ar",
+"Al",
+"Au",
+"Ag"
+],
+"correctIndex": 2,
+"keyedAnswer": "Au"
+},
+{
+"id": "q-9e81edf743a75c8ba661",
+"category": "Tudomány",
+"text": "Melyik bolygót nevezik vörös bolygónak?",
+"choices": [
+"Szaturnusz",
+"Mars",
+"Jupiter",
+"Vénusz"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mars"
+},
+{
+"id": "q-fb029b8dd4e8c3f672fd",
+"category": "Tudomány",
+"text": "Hány kromoszómája van általában egy emberi testi sejtnek?",
+"choices": [
+"46",
+"23",
+"44",
+"48"
+],
+"correctIndex": 0,
+"keyedAnswer": "46"
+},
+{
+"id": "q-1f65026bce08462a67ae",
+"category": "Tudomány",
+"text": "Melyik szerv termeli az inzulint?",
+"choices": [
+"Máj",
+"Vese",
+"Lép",
+"Hasnyálmirigy"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hasnyálmirigy"
+},
+{
+"id": "q-67d9f74b90cc363c1357",
+"category": "Sport",
+"text": "Melyik sportban használják a „love” kifejezést a nulla pontra?",
+"choices": [
+"Kosárlabda",
+"Tenisz",
+"Foci",
+"Vívás"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tenisz"
+},
+{
+"id": "q-e6cbb6c5ea52e454670e",
+"category": "Sport",
+"text": "Melyik sportág eszköze a puck, azaz korong?",
+"choices": [
+"Baseball",
+"Tenisz",
+"Rögbi",
+"Jégkorong"
+],
+"correctIndex": 3,
+"keyedAnswer": "Jégkorong"
+},
+{
+"id": "q-a20481c53179c1582171",
+"category": "Sport",
+"text": "Melyik sportban van „strike” és „spare”?",
+"choices": [
+"Biliárd",
+"Golf",
+"Bowling",
+"Darts"
+],
+"correctIndex": 2,
+"keyedAnswer": "Bowling"
+},
+{
+"id": "q-a94495440a1cb7263926",
+"category": "Magyarország",
+"text": "Melyik városban található a Déri Múzeum?",
+"choices": [
+"Miskolc",
+"Debrecen",
+"Pécs",
+"Szeged"
+],
+"correctIndex": 1,
+"keyedAnswer": "Debrecen"
+},
+{
+"id": "q-e31d78e9994c45c3f304",
+"category": "Magyarország",
+"text": "Melyik magyar költő írta a Nemzeti dalt?",
+"choices": [
+"Petőfi Sándor",
+"Arany János",
+"Ady Endre",
+"József Attila"
+],
+"correctIndex": 0,
+"keyedAnswer": "Petőfi Sándor"
+},
+{
+"id": "q-fce10ba22ee514e0ae43",
+"category": "Magyarország",
+"text": "Melyik tó partján fekszik Siófok?",
+"choices": [
+"Velencei-tó",
+"Fertő tó",
+"Tisza-tó",
+"Balaton"
+],
+"correctIndex": 3,
+"keyedAnswer": "Balaton"
+},
+{
+"id": "q-bbd656f5cefb88d404c9",
+"category": "Magyarország",
+"text": "Melyik magyar város híres a paprikájáról?",
+"choices": [
+"Esztergom",
+"Vác",
+"Kalocsa",
+"Sopron"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kalocsa"
+},
+{
+"id": "q-6564dcd3ec828a80688e",
+"category": "Magyarország",
+"text": "Melyik folyó választja ketté Budapestet?",
+"choices": [
+"Maros",
+"Duna",
+"Tisza",
+"Dráva"
+],
+"correctIndex": 1,
+"keyedAnswer": "Duna"
+},
+{
+"id": "q-6bb93528b2aec5c11d22",
+"category": "Gaming és popkultúra",
+"text": "Melyik videojátékban szerepel Creeper?",
+"choices": [
+"Minecraft",
+"Tetris",
+"Pac-Man",
+"Portal"
+],
+"correctIndex": 0,
+"keyedAnswer": "Minecraft"
+},
+{
+"id": "q-a9e7e130a5edd1437c95",
+"category": "Gaming és popkultúra",
+"text": "Melyik játékban gyűjt aranygyűrűket Sonic?",
+"choices": [
+"Mario Kart",
+"Minecraft",
+"Tetris",
+"Sonic the Hedgehog"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sonic the Hedgehog"
+},
+{
+"id": "q-ca06a5eeb3775d1c7692",
+"category": "Gaming és popkultúra",
+"text": "Melyik karakter testvére Luigi?",
+"choices": [
+"Kirby",
+"Link",
+"Mario",
+"Sonic"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mario"
+},
+{
+"id": "q-8f73c36a5960237a3b3b",
+"category": "Gaming és popkultúra",
+"text": "Melyik konzolt készíti a Nintendo?",
+"choices": [
+"Dreamcast",
+"Switch",
+"PlayStation 5",
+"Xbox Series X"
+],
+"correctIndex": 1,
+"keyedAnswer": "Switch"
+},
+{
+"id": "q-03c4e12c52007599f1fe",
+"category": "Gaming és popkultúra",
+"text": "Melyik videojáték legismertebb elemei a leeső tetrominók?",
+"choices": [
+"Tetris",
+"Pac-Man",
+"Doom",
+"The Sims"
+],
+"correctIndex": 0,
+"keyedAnswer": "Tetris"
+},
+{
+"id": "q-3fe572c4126fb3651327",
+"category": "Vicces tények",
+"text": "Melyik állat képes a saját bőrének színét megváltoztatni?",
+"choices": [
+"Pingvin",
+"Ló",
+"Sün",
+"Kaméleon"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kaméleon"
+},
+{
+"id": "q-7722d785b53033771dfe",
+"category": "Vicces tények",
+"text": "Melyik állat alszik gyakran fejjel lefelé lógva?",
+"choices": [
+"Elefánt",
+"Strucc",
+"Denevér",
+"Zsiráf"
+],
+"correctIndex": 2,
+"keyedAnswer": "Denevér"
+},
+{
+"id": "q-4295bcf2b8c633485328",
+"category": "Vicces tények",
+"text": "Melyik madár híres arról, hogy képes emberi hangot utánozni?",
+"choices": [
+"Sas",
+"Papagáj",
+"Pingvin",
+"Gólya"
+],
+"correctIndex": 1,
+"keyedAnswer": "Papagáj"
+},
+{
+"id": "q-9add2d6fba9addda0ead",
+"category": "Vicces tények",
+"text": "Melyik állatnak van három szíve?",
+"choices": [
+"Polip",
+"Kacsa",
+"Delfin",
+"Zebra"
+],
+"correctIndex": 0,
+"keyedAnswer": "Polip"
+},
+{
+"id": "q-93a06d30d21d207fd21a",
+"category": "Vicces tények",
+"text": "Melyik állat nyelvéről ismert a rendkívül hosszú, ragadós vadászat?",
+"choices": [
+"Zebra",
+"Vidra",
+"Fóka",
+"Hangyász"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hangyász"
+},
+{
+"id": "q-357a1e2967e919fc0006",
+"category": "Technológia",
+"text": "Mit jelent a WWW rövidítés?",
+"choices": [
+"Web Wide World",
+"Wide World Wire",
+"World Wide Web",
+"World Wireless Window"
+],
+"correctIndex": 2,
+"keyedAnswer": "World Wide Web"
+},
+{
+"id": "q-dad6613e46ef8a791bcd",
+"category": "Technológia",
+"text": "Melyik eszköz tárol adatot forgó mágneses lemezeken?",
+"choices": [
+"CPU",
+"HDD",
+"SSD",
+"RAM"
+],
+"correctIndex": 1,
+"keyedAnswer": "HDD"
+},
+{
+"id": "q-d06267cd0fbb9cde65c7",
+"category": "Technológia",
+"text": "Melyik billentyűkombinációval szokás másolni Windows alatt?",
+"choices": [
+"Ctrl+C",
+"Ctrl+V",
+"Ctrl+X",
+"Ctrl+Z"
+],
+"correctIndex": 0,
+"keyedAnswer": "Ctrl+C"
+},
+{
+"id": "q-93b5a9797b4a2f3596f5",
+"category": "Technológia",
+"text": "Mit jelent a GPS betűszó?",
+"choices": [
+"General Public Signal",
+"Graphic Position Software",
+"Global Phone Service",
+"Global Positioning System"
+],
+"correctIndex": 3,
+"keyedAnswer": "Global Positioning System"
+},
+{
+"id": "q-3cef58120992c573002a",
+"category": "Technológia",
+"text": "Melyik számrendszert használja alapvetően a digitális elektronika?",
+"choices": [
+"Tizenkettes",
+"Húszas",
+"Kettes",
+"Tízes"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kettes"
+},
+{
+"id": "q-cbe93e7f121b3448eec9",
+"category": "Gasztronómia",
+"text": "Melyik ország konyhájához kötődik a sushi?",
+"choices": [
+"Görögország",
+"Japán",
+"Mexikó",
+"Olaszország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Japán"
+},
+{
+"id": "q-a26f6b8e4d1b42fe0e03",
+"category": "Gasztronómia",
+"text": "Melyik fűszer adja a curry sok változatának sárga színét?",
+"choices": [
+"Kurkuma",
+"Fahéj",
+"Bors",
+"Köménymag"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kurkuma"
+},
+{
+"id": "q-6046fc12b9e33fca0eae",
+"category": "Gasztronómia",
+"text": "Melyik tejtermékből készül hagyományosan a vaj?",
+"choices": [
+"Savó",
+"Író",
+"Joghurt",
+"Tejszín"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tejszín"
+},
+{
+"id": "q-4e0c4d3f99d7585baf38",
+"category": "Gasztronómia",
+"text": "Mi a guacamole fő alapanyaga?",
+"choices": [
+"Paradicsom",
+"Burgonya",
+"Avokádó",
+"Uborka"
+],
+"correctIndex": 2,
+"keyedAnswer": "Avokádó"
+},
+{
+"id": "q-8e149b678f0e5a4fe2bd",
+"category": "Gasztronómia",
+"text": "Melyik édesség alapja a mascarpone a klasszikus receptben?",
+"choices": [
+"Rétes",
+"Tiramisu",
+"Baklava",
+"Macaron"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tiramisu"
+},
+{
+"id": "q-a1c692de95ab3068af2e",
+"category": "Gasztro",
+"text": "Melyik magból készül a tahini?",
+"choices": [
+"Szezámmag",
+"Napraforgómag",
+"Tökmag",
+"Lenmag"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szezámmag"
+},
+{
+"id": "q-2cd6cd9b38aedc071966",
+"category": "Gasztro",
+"text": "Mi a hummusz fő alapanyaga?",
+"choices": [
+"Burgonya",
+"Lencse",
+"Bab",
+"Csicseriborsó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Csicseriborsó"
+},
+{
+"id": "q-eea4d4ac08898a66cad7",
+"category": "Mesés világ",
+"text": "Melyik mesében szerepel a gonosz mostoha és a hét törpe?",
+"choices": [
+"Pinokkió",
+"Piroska",
+"Hófehérke",
+"Hamupipőke"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hófehérke"
+},
+{
+"id": "q-18da65207f31de59fb6d",
+"category": "Mesés világ",
+"text": "Melyik mese hőse mászik fel egy óriási paszulyszáron?",
+"choices": [
+"A kis hableány",
+"Az égig érő paszuly",
+"A három kismalac",
+"A rút kiskacsa"
+],
+"correctIndex": 1,
+"keyedAnswer": "Az égig érő paszuly"
+}
+]

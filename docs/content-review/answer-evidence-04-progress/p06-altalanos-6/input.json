@@ -1,0 +1,1328 @@
+[
+{
+"id": "q-8128e1e9ea73219274a5",
+"category": "altalanos",
+"text": "Melyik magyar származású matematikus nevéhez fűződik a modern számítógépek architektúrája?",
+"choices": [
+"Szilárd Leó",
+"Neumann János",
+"Teller Ede",
+"Kármán Tódor"
+],
+"correctIndex": 1,
+"keyedAnswer": "Neumann János"
+},
+{
+"id": "q-14dd5d377737128ed190",
+"category": "altalanos",
+"text": "Kit neveznek a hidrogénbomba atyjának?",
+"choices": [
+"Szilárd Leó",
+"Neumann János",
+"Teller Ede",
+"Wigner Jenő"
+],
+"correctIndex": 2,
+"keyedAnswer": "Teller Ede"
+},
+{
+"id": "q-1a35c746ef35a529f29c",
+"category": "altalanos",
+"text": "Melyik magyar kutató kapott orvosi Nobel-díjat 2023-ban az mRNS-technológiáért?",
+"choices": [
+"Lovász László",
+"Karikó Katalin",
+"Szent-Györgyi Albert",
+"Krausz Ferenc"
+],
+"correctIndex": 1,
+"keyedAnswer": "Karikó Katalin"
+},
+{
+"id": "q-d43a51cf7d7aed234004",
+"category": "altalanos",
+"text": "Melyik magyar fizikus kapott Nobel-díjat 2023-ban az attoszekundumos fényimpulzusokért?",
+"choices": [
+"Krausz Ferenc",
+"Wigner Jenő",
+"Gábor Dénes",
+"Karikó Katalin"
+],
+"correctIndex": 0,
+"keyedAnswer": "Krausz Ferenc"
+},
+{
+"id": "q-148483896f8c6d9c1877",
+"category": "altalanos",
+"text": "Melyik évben egyesült Buda, Pest és Óbuda?",
+"choices": [
+"1873",
+"1848",
+"1867",
+"1896"
+],
+"correctIndex": 0,
+"keyedAnswer": "1873"
+},
+{
+"id": "q-06fe9a7bedca3f7f61e5",
+"category": "altalanos",
+"text": "Ki tervezte az Országházat?",
+"choices": [
+"Hauszmann Alajos",
+"Lechner Ödön",
+"Ybl Miklós",
+"Steindl Imre"
+],
+"correctIndex": 3,
+"keyedAnswer": "Steindl Imre"
+},
+{
+"id": "q-4b78d9b9cd319840aa1d",
+"category": "altalanos",
+"text": "Milyen magas az Országház és a Szent István-bazilika is?",
+"choices": [
+"69 méter",
+"96 méter",
+"100 méter",
+"120 méter"
+],
+"correctIndex": 1,
+"keyedAnswer": "96 méter"
+},
+{
+"id": "q-84312fb97f731d63a066",
+"category": "altalanos",
+"text": "Hány tornya van a Halászbástyának, a hét honfoglaló törzsre utalva?",
+"choices": [
+"Hét",
+"Négy",
+"Kilenc",
+"Öt"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hét"
+},
+{
+"id": "q-0391f9263d06f198aef3",
+"category": "altalanos",
+"text": "Melyik budapesti földalatti vasútvonal a kontinentális Európa legrégebbi földalattija?",
+"choices": [
+"M1-es (Kisföldalatti)",
+"M2-es",
+"M3-as",
+"M4-es"
+],
+"correctIndex": 0,
+"keyedAnswer": "M1-es (Kisföldalatti)"
+},
+{
+"id": "q-fcf6ef976f0c20ce8697",
+"category": "altalanos",
+"text": "Melyik budapesti hegyen áll a Citadella?",
+"choices": [
+"Várhegy",
+"Sas-hegy",
+"János-hegy",
+"Gellért-hegy"
+],
+"correctIndex": 3,
+"keyedAnswer": "Gellért-hegy"
+},
+{
+"id": "q-5f516654aa080801df8e",
+"category": "altalanos",
+"text": "Melyik budapesti szigeten található a zenélő szökőkút?",
+"choices": [
+"Népsziget",
+"Óbudai-sziget",
+"Margit-sziget",
+"Csepel-sziget"
+],
+"correctIndex": 2,
+"keyedAnswer": "Margit-sziget"
+},
+{
+"id": "q-395b648bab3546e152a0",
+"category": "altalanos",
+"text": "Melyik budapesti gyógyfürdő található a Városligetben?",
+"choices": [
+"Széchenyi fürdő",
+"Gellért fürdő",
+"Lukács fürdő",
+"Rudas fürdő"
+],
+"correctIndex": 0,
+"keyedAnswer": "Széchenyi fürdő"
+},
+{
+"id": "q-d2060a391b0d775f921c",
+"category": "altalanos",
+"text": "Melyik tér szoborcsoportja a honfoglaló vezérekkel és a Millenniumi emlékművel?",
+"choices": [
+"Hősök tere",
+"Kossuth tér",
+"Deák tér",
+"Szabadság tér"
+],
+"correctIndex": 0,
+"keyedAnswer": "Hősök tere"
+},
+{
+"id": "q-8307b33f8876a5860257",
+"category": "altalanos",
+"text": "Melyik budapesti sugárút a világörökség része?",
+"choices": [
+"Andrássy út",
+"Üllői út",
+"Rákóczi út",
+"Váci út"
+],
+"correctIndex": 0,
+"keyedAnswer": "Andrássy út"
+},
+{
+"id": "q-2fce44f9a8afebe9bd81",
+"category": "altalanos",
+"text": "Melyik ünnepi szokás része a Mohácsi busójárás?",
+"choices": [
+"Karácsony",
+"Télbúcsúztatás",
+"Szüreti mulatság",
+"Pünkösd"
+],
+"correctIndex": 1,
+"keyedAnswer": "Télbúcsúztatás"
+},
+{
+"id": "q-fe2ffee392dde7882959",
+"category": "altalanos",
+"text": "Melyik napon jön a Mikulás Magyarországon?",
+"choices": [
+"December 13.",
+"December 1.",
+"December 6.",
+"December 24."
+],
+"correctIndex": 2,
+"keyedAnswer": "December 6."
+},
+{
+"id": "q-9878d76f9c978527c50d",
+"category": "altalanos",
+"text": "Melyik napon van Valentin-nap?",
+"choices": [
+"Február 14.",
+"Február 28.",
+"Január 14.",
+"Március 14."
+],
+"correctIndex": 0,
+"keyedAnswer": "Február 14."
+},
+{
+"id": "q-5366614c0d394936cf39",
+"category": "altalanos",
+"text": "Melyik napon van a nemzetközi nőnap?",
+"choices": [
+"Május 1.",
+"Február 14.",
+"Április 8.",
+"Március 8."
+],
+"correctIndex": 3,
+"keyedAnswer": "Március 8."
+},
+{
+"id": "q-d3b56e56ff5b75720f28",
+"category": "altalanos",
+"text": "Melyik napon van Mindenszentek?",
+"choices": [
+"November 2.",
+"Október 31.",
+"November 1.",
+"December 1."
+],
+"correctIndex": 2,
+"keyedAnswer": "November 1."
+},
+{
+"id": "q-7a57229b02317fcb1bdc",
+"category": "altalanos",
+"text": "Ki a görög mitológia főistene?",
+"choices": [
+"Hádész",
+"Apollón",
+"Poszeidón",
+"Zeusz"
+],
+"correctIndex": 3,
+"keyedAnswer": "Zeusz"
+},
+{
+"id": "q-a4032ee255827ef6975a",
+"category": "altalanos",
+"text": "Ki a tenger istene a görög mitológiában?",
+"choices": [
+"Hádész",
+"Héphaisztosz",
+"Zeusz",
+"Poszeidón"
+],
+"correctIndex": 3,
+"keyedAnswer": "Poszeidón"
+},
+{
+"id": "q-f6c8fc0da2f10fe9cfdd",
+"category": "altalanos",
+"text": "Ki az alvilág ura a görög mitológiában?",
+"choices": [
+"Kronosz",
+"Hermész",
+"Arész",
+"Hádész"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hádész"
+},
+{
+"id": "q-135eb3565584aa279eb5",
+"category": "altalanos",
+"text": "Ki a bölcsesség istennője a görög mitológiában?",
+"choices": [
+"Artemisz",
+"Héra",
+"Aphrodité",
+"Pallasz Athéné"
+],
+"correctIndex": 3,
+"keyedAnswer": "Pallasz Athéné"
+},
+{
+"id": "q-67c064d5456b5ac04b65",
+"category": "altalanos",
+"text": "Ki a szerelem istennője a görög mitológiában?",
+"choices": [
+"Athéné",
+"Démétér",
+"Aphrodité",
+"Héra"
+],
+"correctIndex": 2,
+"keyedAnswer": "Aphrodité"
+},
+{
+"id": "q-789e4b3dc6d850878c12",
+"category": "altalanos",
+"text": "Mi Zeusz római megfelelőjének neve?",
+"choices": [
+"Szaturnusz",
+"Jupiter",
+"Mars",
+"Neptunus"
+],
+"correctIndex": 1,
+"keyedAnswer": "Jupiter"
+},
+{
+"id": "q-593d9c1c71220975844b",
+"category": "altalanos",
+"text": "Mi a háború istenének római neve?",
+"choices": [
+"Vulcanus",
+"Mars",
+"Merkúr",
+"Jupiter"
+],
+"correctIndex": 1,
+"keyedAnswer": "Mars"
+},
+{
+"id": "q-6bf5b94fb3205a5e3c3e",
+"category": "altalanos",
+"text": "Mi Thor kalapácsának neve az északi mitológiában?",
+"choices": [
+"Excalibur",
+"Gungnir",
+"Durendal",
+"Mjölnir"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mjölnir"
+},
+{
+"id": "q-5fe3fd25a2a65145726d",
+"category": "altalanos",
+"text": "Ki az északi mitológia főistene?",
+"choices": [
+"Odin",
+"Freyr",
+"Thor",
+"Loki"
+],
+"correctIndex": 0,
+"keyedAnswer": "Odin"
+},
+{
+"id": "q-ba73225dc3abaea70b04",
+"category": "altalanos",
+"text": "Melyik görög hős volt sebezhetetlen a sarka kivételével?",
+"choices": [
+"Akhilleusz",
+"Héraklész",
+"Perszeusz",
+"Odüsszeusz"
+],
+"correctIndex": 0,
+"keyedAnswer": "Akhilleusz"
+},
+{
+"id": "q-2ea0bbb253620984a685",
+"category": "altalanos",
+"text": "Hány munkát kellett elvégeznie Héraklésznek?",
+"choices": [
+"Kilencet",
+"Tizenkettőt",
+"Tízet",
+"Hetet"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tizenkettőt"
+},
+{
+"id": "q-ba11763c6510eea72a10",
+"category": "altalanos",
+"text": "Mit tilos volt kinyitni Pandórának?",
+"choices": [
+"Szelencét",
+"Ajtót",
+"Könyvet",
+"Ládát a tengerben"
+],
+"correctIndex": 0,
+"keyedAnswer": "Szelencét"
+},
+{
+"id": "q-4ff355f72c8105e15ea2",
+"category": "altalanos",
+"text": "Ki ölte meg a Medúzát a görög mondákban?",
+"choices": [
+"Perszeusz",
+"Akhilleusz",
+"Thészeusz",
+"Iaszón"
+],
+"correctIndex": 0,
+"keyedAnswer": "Perszeusz"
+},
+{
+"id": "q-bbe8fd29cb2fb2b2b78f",
+"category": "altalanos",
+"text": "Melyik szörny lakott a krétai labirintusban?",
+"choices": [
+"Hidra",
+"Kentaur",
+"Minótaurosz",
+"Küklopsz"
+],
+"correctIndex": 2,
+"keyedAnswer": "Minótaurosz"
+},
+{
+"id": "q-6b384115f12f7f0b067c",
+"category": "altalanos",
+"text": "Ki győzte le Góliátot a Bibliában?",
+"choices": [
+"Dávid",
+"Mózes",
+"Sámson",
+"Salamon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Dávid"
+},
+{
+"id": "q-72db0f21fbf06c59ba74",
+"category": "altalanos",
+"text": "Ki építette a bárkát a vízözön előtt a Bibliában?",
+"choices": [
+"Jónás",
+"Mózes",
+"Noé",
+"Ábrahám"
+],
+"correctIndex": 2,
+"keyedAnswer": "Noé"
+},
+{
+"id": "q-39782b87d37d0b505e8d",
+"category": "altalanos",
+"text": "Hány apostola volt Jézusnak?",
+"choices": [
+"Hét",
+"Tíz",
+"Tizenhárom",
+"Tizenkettő"
+],
+"correctIndex": 3,
+"keyedAnswer": "Tizenkettő"
+},
+{
+"id": "q-ce34f0ed53fbcf87faec",
+"category": "altalanos",
+"text": "Hány ezüstpénzért árulta el Júdás Jézust?",
+"choices": [
+"Harminc",
+"Tíz",
+"Húsz",
+"Negyven"
+],
+"correctIndex": 0,
+"keyedAnswer": "Harminc"
+},
+{
+"id": "q-e0278891889f570b21ba",
+"category": "altalanos",
+"text": "Ki kapta meg a Tízparancsolatot a Sínai-hegyen?",
+"choices": [
+"Dávid",
+"Noé",
+"Ábrahám",
+"Mózes"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mózes"
+},
+{
+"id": "q-976d5dc65bfb54ee9ec2",
+"category": "altalanos",
+"text": "Melyik országé az ötszörös labdarúgó-világbajnoki cím?",
+"choices": [
+"Olaszország",
+"Brazília",
+"Németország",
+"Argentína"
+],
+"correctIndex": 1,
+"keyedAnswer": "Brazília"
+},
+{
+"id": "q-a3b8b15ebeaf726a1ce8",
+"category": "altalanos",
+"text": "Melyik ország nyerte a 2022-es labdarúgó-világbajnokságot?",
+"choices": [
+"Brazília",
+"Argentína",
+"Franciaország",
+"Horvátország"
+],
+"correctIndex": 1,
+"keyedAnswer": "Argentína"
+},
+{
+"id": "q-7a8e9b721e690cdd7931",
+"category": "altalanos",
+"text": "Melyik ország rendezte a 2022-es labdarúgó-világbajnokságot?",
+"choices": [
+"Egyesült Arab Emírségek",
+"Oroszország",
+"Szaúd-Arábia",
+"Katar"
+],
+"correctIndex": 3,
+"keyedAnswer": "Katar"
+},
+{
+"id": "q-674a5bf45b86ecead49e",
+"category": "altalanos",
+"text": "Melyik ország nyerte a 2018-as labdarúgó-világbajnokságot?",
+"choices": [
+"Franciaország",
+"Németország",
+"Brazília",
+"Horvátország"
+],
+"correctIndex": 0,
+"keyedAnswer": "Franciaország"
+},
+{
+"id": "q-0dce9ce7166e72b3601d",
+"category": "altalanos",
+"text": "Melyik ország nyerte a 2010-es labdarúgó-világbajnokságot?",
+"choices": [
+"Hollandia",
+"Németország",
+"Spanyolország",
+"Olaszország"
+],
+"correctIndex": 2,
+"keyedAnswer": "Spanyolország"
+},
+{
+"id": "q-d89f4e4e3b0558b2d98c",
+"category": "altalanos",
+"text": "Milyen eredménnyel győzött a magyar Aranycsapat Angliában a Wembleyben 1953-ban?",
+"choices": [
+"4:2",
+"6:3",
+"7:1",
+"3:2"
+],
+"correctIndex": 1,
+"keyedAnswer": "6:3"
+},
+{
+"id": "q-92879b24755a9b063f4a",
+"category": "altalanos",
+"text": "Hány férfi Aranylabdát nyert Lionel Messi 2023 végéig?",
+"choices": [
+"Hetet",
+"Ötöt",
+"Nyolcat",
+"Hatot"
+],
+"correctIndex": 2,
+"keyedAnswer": "Nyolcat"
+},
+{
+"id": "q-a4c12e34ef0d9129419d",
+"category": "altalanos",
+"text": "Mennyi Usain Bolt 100 méteres síkfutó világcsúcsa?",
+"choices": [
+"9,58 s",
+"9,49 s",
+"9,72 s",
+"9,69 s"
+],
+"correctIndex": 0,
+"keyedAnswer": "9,58 s"
+},
+{
+"id": "q-5fb0aca38508767eb635",
+"category": "altalanos",
+"text": "Melyik NBA-csapatban játszott Michael Jordan a legtöbb bajnoki címét nyerve?",
+"choices": [
+"Chicago Bulls",
+"Los Angeles Lakers",
+"Miami Heat",
+"Boston Celtics"
+],
+"correctIndex": 0,
+"keyedAnswer": "Chicago Bulls"
+},
+{
+"id": "q-256c30593711c316e53e",
+"category": "altalanos",
+"text": "Melyik férfi teniszező nyerte a legtöbb Grand Slam-tornát?",
+"choices": [
+"Rafael Nadal",
+"Roger Federer",
+"Novak Djokovic",
+"Pete Sampras"
+],
+"correctIndex": 2,
+"keyedAnswer": "Novak Djokovic"
+},
+{
+"id": "q-d40bad03b37ace449cbc",
+"category": "altalanos",
+"text": "Hány Forma–1-es világbajnoki címet szerzett Michael Schumacher?",
+"choices": [
+"Hat",
+"Négy",
+"Hét",
+"Öt"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hét"
+},
+{
+"id": "q-daa0a0bef3ba9f0dc31e",
+"category": "altalanos",
+"text": "Melyik településen található a Hungaroring?",
+"choices": [
+"Kerepes",
+"Fót",
+"Gödöllő",
+"Mogyoród"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mogyoród"
+},
+{
+"id": "q-e5edbadfd4371e83651d",
+"category": "altalanos",
+"text": "Hány karika szerepel az olimpiai zászlón?",
+"choices": [
+"Öt",
+"Hat",
+"Négy",
+"Hét"
+],
+"correctIndex": 0,
+"keyedAnswer": "Öt"
+},
+{
+"id": "q-36af76b42a44f124ec7c",
+"category": "altalanos",
+"text": "Melyik város rendezte a 2024-es nyári olimpiát?",
+"choices": [
+"Los Angeles",
+"Párizs",
+"London",
+"Tokió"
+],
+"correctIndex": 1,
+"keyedAnswer": "Párizs"
+},
+{
+"id": "q-2f4312c8b14ce6685ca1",
+"category": "altalanos",
+"text": "Melyik város rendezi a 2028-as nyári olimpiát?",
+"choices": [
+"Róma",
+"Párizs",
+"Los Angeles",
+"Brisbane"
+],
+"correctIndex": 2,
+"keyedAnswer": "Los Angeles"
+},
+{
+"id": "q-16c7e5a415937606f953",
+"category": "altalanos",
+"text": "Hány olimpiai aranyérmet nyert Papp László ökölvívóként?",
+"choices": [
+"Négyet",
+"Egyet",
+"Hármat",
+"Kettőt"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hármat"
+},
+{
+"id": "q-e2f31964f26592db69cd",
+"category": "altalanos",
+"text": "Hány olimpiai aranyérmet nyert Egerszegi Krisztina?",
+"choices": [
+"Hatot",
+"Hármat",
+"Ötöt",
+"Négyet"
+],
+"correctIndex": 2,
+"keyedAnswer": "Ötöt"
+},
+{
+"id": "q-ee8c4750c5f5ec891326",
+"category": "altalanos",
+"text": "Melyik sportágban nyert hat olimpiai aranyérmet Kozák Danuta?",
+"choices": [
+"Úszás",
+"Vívás",
+"Kenu",
+"Kajak"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kajak"
+},
+{
+"id": "q-a9da87e6eec4099503f7",
+"category": "altalanos",
+"text": "Melyik sportágban nyert hét olimpiai aranyérmet Gerevich Aladár?",
+"choices": [
+"Vízilabda",
+"Kajak-kenu",
+"Vívás",
+"Úszás"
+],
+"correctIndex": 2,
+"keyedAnswer": "Vívás"
+},
+{
+"id": "q-4f32df06cc983a5fa247",
+"category": "altalanos",
+"text": "Mi a beceneve Hosszú Katinkának?",
+"choices": [
+"Iron Lady",
+"Queen of Water",
+"Magyar Rakéta",
+"Golden Girl"
+],
+"correctIndex": 0,
+"keyedAnswer": "Iron Lady"
+},
+{
+"id": "q-d6e153b4a05cf705b9d4",
+"category": "altalanos",
+"text": "Melyik csapatsport egyik magyar sikersportága, amelyben a legtöbb olimpiai aranyat nyertük?",
+"choices": [
+"Vízilabda",
+"Kosárlabda",
+"Kézilabda",
+"Labdarúgás"
+],
+"correctIndex": 0,
+"keyedAnswer": "Vízilabda"
+},
+{
+"id": "q-18e5a84538f68fbc1a32",
+"category": "altalanos",
+"text": "Miért rózsaszínűek a flamingók?",
+"choices": [
+"Mert így születnek",
+"A táplálékukban lévő karotinoidok miatt",
+"A napfény miatt",
+"A víz sótartalma miatt"
+],
+"correctIndex": 1,
+"keyedAnswer": "A táplálékukban lévő karotinoidok miatt"
+},
+{
+"id": "q-d242beed3dd1661fa23f",
+"category": "altalanos",
+"text": "Melyik állat ujjlenyomata hasonlít meglepően az emberéhez?",
+"choices": [
+"Panda",
+"Mosómedve",
+"Csimpánz",
+"Koala"
+],
+"correctIndex": 3,
+"keyedAnswer": "Koala"
+},
+{
+"id": "q-0010ba79c96dddecd478",
+"category": "altalanos",
+"text": "Milyen színű a zsiráf nyelve?",
+"choices": [
+"Zöldes",
+"Rózsaszín",
+"Vörös",
+"Sötét, kékes-fekete"
+],
+"correctIndex": 3,
+"keyedAnswer": "Sötét, kékes-fekete"
+},
+{
+"id": "q-50c1a634f2b4935e6cfb",
+"category": "altalanos",
+"text": "Hány nyakcsigolyája van a zsiráfnak?",
+"choices": [
+"Tizennégy",
+"Harminc",
+"Hét",
+"Huszonegy"
+],
+"correctIndex": 2,
+"keyedAnswer": "Hét"
+},
+{
+"id": "q-6e4df73dc28bed5a3c10",
+"category": "altalanos",
+"text": "Mivel ízlelnek a pillangók?",
+"choices": [
+"A csápjukkal",
+"A szárnyukkal",
+"A lábukkal",
+"A szemükkel"
+],
+"correctIndex": 2,
+"keyedAnswer": "A lábukkal"
+},
+{
+"id": "q-9ad1668a00999e6a1cc8",
+"category": "altalanos",
+"text": "Miből áll a cápák váza csont helyett?",
+"choices": [
+"Porcból",
+"Mészből",
+"Keratinból",
+"Kitinből"
+],
+"correctIndex": 0,
+"keyedAnswer": "Porcból"
+},
+{
+"id": "q-284582bd9f472940e4ec",
+"category": "altalanos",
+"text": "Melyik állatnak nincs agya, szíve és csontja sem?",
+"choices": [
+"Polip",
+"Medúza",
+"Giliszta",
+"Csiga"
+],
+"correctIndex": 1,
+"keyedAnswer": "Medúza"
+},
+{
+"id": "q-1cd02b702221668a030a",
+"category": "altalanos",
+"text": "Hogyan közlik a méhek társaikkal a táplálékforrás helyét?",
+"choices": [
+"Színváltozással",
+"Tánccal",
+"Illatnyommal kizárólag",
+"Hangokkal"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tánccal"
+},
+{
+"id": "q-42372c665a7fad2d20b1",
+"category": "altalanos",
+"text": "Miért radioaktív kis mértékben a banán?",
+"choices": [
+"Kálium-40 tartalma miatt",
+"A permetszerek miatt",
+"A szállítás miatt",
+"Urántartalma miatt"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kálium-40 tartalma miatt"
+},
+{
+"id": "q-939694fe52df67bde091",
+"category": "altalanos",
+"text": "Botanikailag minek számít a paradicsom?",
+"choices": [
+"Levélnek",
+"Gyümölcsnek",
+"Zöldségnek",
+"Gyökérnek"
+],
+"correctIndex": 1,
+"keyedAnswer": "Gyümölcsnek"
+},
+{
+"id": "q-d0707814df658fbc61a0",
+"category": "altalanos",
+"text": "Botanikailag milyen növény a földimogyoró?",
+"choices": [
+"Csonthéjas",
+"Gabonaféle",
+"Diófaféle",
+"Hüvelyes"
+],
+"correctIndex": 3,
+"keyedAnswer": "Hüvelyes"
+},
+{
+"id": "q-61464a0d8c91a0514080",
+"category": "altalanos",
+"text": "Miért mérgező a csokoládé a kutyák számára?",
+"choices": [
+"A teobromin miatt",
+"A koffein hiánya miatt",
+"A cukor miatt",
+"A tej miatt"
+],
+"correctIndex": 0,
+"keyedAnswer": "A teobromin miatt"
+},
+{
+"id": "q-9cd9d47dcae51e339085",
+"category": "altalanos",
+"text": "Melyik bolygón hosszabb egy nap, mint egy év?",
+"choices": [
+"Jupiter",
+"Vénusz",
+"Merkúr",
+"Mars"
+],
+"correctIndex": 1,
+"keyedAnswer": "Vénusz"
+},
+{
+"id": "q-e07b35d6dbe97fea06db",
+"category": "altalanos",
+"text": "Melyik bolygó sűrűsége kisebb, mint a vízé?",
+"choices": [
+"Mars",
+"Neptunusz",
+"Szaturnusz",
+"Jupiter"
+],
+"correctIndex": 2,
+"keyedAnswer": "Szaturnusz"
+},
+{
+"id": "q-8d587ae92e8474046d48",
+"category": "altalanos",
+"text": "Látható-e szabad szemmel a Kínai Nagy Fal a Holdról?",
+"choices": [
+"Csak éjjel",
+"Nem",
+"Csak telihold idején",
+"Igen"
+],
+"correctIndex": 1,
+"keyedAnswer": "Nem"
+},
+{
+"id": "q-c7acc249e6078f5aac8c",
+"category": "altalanos",
+"text": "Mi a legkeményebb anyag az emberi testben?",
+"choices": [
+"Combcsont",
+"Köröm",
+"Fogzománc",
+"Koponyacsont"
+],
+"correctIndex": 2,
+"keyedAnswer": "Fogzománc"
+},
+{
+"id": "q-c1a17736eb26b8c3a9b3",
+"category": "altalanos",
+"text": "Az agy a testtömeg kb. 2%-a. Az energia mekkora részét használja fel?",
+"choices": [
+"Kb. 5%-át",
+"Kb. 2%-át",
+"Kb. 50%-át",
+"Kb. 20%-át"
+],
+"correctIndex": 3,
+"keyedAnswer": "Kb. 20%-át"
+},
+{
+"id": "q-84d5d13d4eb48907d46a",
+"category": "altalanos",
+"text": "Kleopátra időben közelebb élt a Holdra szálláshoz vagy a gízai Nagy Piramis építéséhez?",
+"choices": [
+"Pontosan félúton",
+"A Holdra szálláshoz",
+"Egy időben a piramissal",
+"A piramis építéséhez"
+],
+"correctIndex": 1,
+"keyedAnswer": "A Holdra szálláshoz"
+},
+{
+"id": "q-5942f5e6cf15e22d8022",
+"category": "altalanos",
+"text": "Milyen termékek gyártásával kezdte a Nintendo 1889-ben?",
+"choices": [
+"Rádiókkal",
+"Kerékpárokkal",
+"Kártyajátékokkal",
+"Játékautókkal"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kártyajátékokkal"
+},
+{
+"id": "q-142196019e1e5ff5aa65",
+"category": "altalanos",
+"text": "Mi Skócia nemzeti állata?",
+"choices": [
+"Szarvas",
+"Oroszlán",
+"Sas",
+"Egyszarvú"
+],
+"correctIndex": 3,
+"keyedAnswer": "Egyszarvú"
+},
+{
+"id": "q-f6c508c955c6dda4c4bc",
+"category": "altalanos",
+"text": "Melyik ország rendelkezik a legtöbb időzónával a tengerentúli területeivel együtt?",
+"choices": [
+"Egyesült Államok",
+"Oroszország",
+"Egyesült Királyság",
+"Franciaország"
+],
+"correctIndex": 3,
+"keyedAnswer": "Franciaország"
+},
+{
+"id": "q-ee58d3f377226ac00832",
+"category": "altalanos",
+"text": "Ki küldte az első e-mailt és vezette be benne a @ jelet?",
+"choices": [
+"Bill Gates",
+"Ray Tomlinson",
+"Vint Cerf",
+"Tim Berners-Lee"
+],
+"correctIndex": 1,
+"keyedAnswer": "Ray Tomlinson"
+},
+{
+"id": "q-c2548517d6038f32c216",
+"category": "altalanos",
+"text": "Hol készült el a világ első weboldala 1991-ben?",
+"choices": [
+"Az MIT-n",
+"A CERN-ben",
+"A Microsoftnál",
+"A NASA-nál"
+],
+"correctIndex": 1,
+"keyedAnswer": "A CERN-ben"
+},
+{
+"id": "q-23993d00eb1ae0ff1585",
+"category": "altalanos",
+"text": "Melyik évben mutatták be az első iPhone-t?",
+"choices": [
+"2007",
+"2004",
+"2001",
+"2010"
+],
+"correctIndex": 0,
+"keyedAnswer": "2007"
+},
+{
+"id": "q-21ce8cf10ea8704abe63",
+"category": "altalanos",
+"text": "Melyik évben indult a YouTube?",
+"choices": [
+"2001",
+"2005",
+"2008",
+"2010"
+],
+"correctIndex": 1,
+"keyedAnswer": "2005"
+},
+{
+"id": "q-a7ca514104556850184b",
+"category": "altalanos",
+"text": "Melyik évben indult a Facebook?",
+"choices": [
+"2010",
+"2000",
+"2007",
+"2004"
+],
+"correctIndex": 3,
+"keyedAnswer": "2004"
+},
+{
+"id": "q-96211c2e32dc2a28c168",
+"category": "altalanos",
+"text": "Ki a Bitcoin álneves létrehozója?",
+"choices": [
+"Vitalik Buterin",
+"Satoshi Nakamoto",
+"Hal Finney",
+"Elon Musk"
+],
+"correctIndex": 1,
+"keyedAnswer": "Satoshi Nakamoto"
+},
+{
+"id": "q-b95b40b413ef445bd84f",
+"category": "altalanos",
+"text": "Mi a @ jel köznapi magyar neve?",
+"choices": [
+"Majom",
+"Csiga",
+"Kukac",
+"Malacfarok"
+],
+"correctIndex": 2,
+"keyedAnswer": "Kukac"
+},
+{
+"id": "q-5756412cc76807e0a59f",
+"category": "altalanos",
+"text": "Mi a # jel köznapi neve?",
+"choices": [
+"Kettőskereszt",
+"Csillag",
+"Kukac",
+"Tilde"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kettőskereszt"
+},
+{
+"id": "q-49068d28d30b0ef6342a",
+"category": "altalanos",
+"text": "Melyik ételt nevezik az olaszok tiramisunak?",
+"choices": [
+"Paradicsomos tésztát",
+"Rizses egytálételt",
+"Mascarponés, kávés desszertet",
+"Sült halat"
+],
+"correctIndex": 2,
+"keyedAnswer": "Mascarponés, kávés desszertet"
+},
+{
+"id": "q-adb6043fda48b27607f6",
+"category": "altalanos",
+"text": "Melyik ország nemzeti étele a gulyásleves?",
+"choices": [
+"Magyarország",
+"Románia",
+"Ausztria",
+"Csehország"
+],
+"correctIndex": 0,
+"keyedAnswer": "Magyarország"
+},
+{
+"id": "q-65e99662d5d54d588cb2",
+"category": "altalanos",
+"text": "Melyik ország nemzeti étele a fish and chips?",
+"choices": [
+"Írország",
+"Egyesült Királyság",
+"Kanada",
+"Ausztrália"
+],
+"correctIndex": 1,
+"keyedAnswer": "Egyesült Királyság"
+},
+{
+"id": "q-e3b050c7c770cdc5f69e",
+"category": "altalanos",
+"text": "Melyik ország konyhájából származik a taco?",
+"choices": [
+"Spanyolország",
+"Argentína",
+"Peru",
+"Mexikó"
+],
+"correctIndex": 3,
+"keyedAnswer": "Mexikó"
+},
+{
+"id": "q-a4706c219aa3ee8026ce",
+"category": "altalanos",
+"text": "Melyik ország konyhájából származik a gyros?",
+"choices": [
+"Görögország",
+"Ciprus",
+"Törökország",
+"Libanon"
+],
+"correctIndex": 0,
+"keyedAnswer": "Görögország"
+},
+{
+"id": "q-8a28fc1a99e92498aabf",
+"category": "altalanos",
+"text": "Melyik ország konyhájából származik a kimcsi?",
+"choices": [
+"Vietnam",
+"Dél-Korea",
+"Japán",
+"Kína"
+],
+"correctIndex": 1,
+"keyedAnswer": "Dél-Korea"
+},
+{
+"id": "q-f21d7b84c533ea66053c",
+"category": "altalanos",
+"text": "Melyik ország konyhájából származik a pho leves?",
+"choices": [
+"Thaiföld",
+"Vietnam",
+"Kína",
+"Japán"
+],
+"correctIndex": 1,
+"keyedAnswer": "Vietnam"
+},
+{
+"id": "q-83565b594afa1951d769",
+"category": "altalanos",
+"text": "Melyik ország konyhájából származik a wiener schnitzel?",
+"choices": [
+"Csehország",
+"Németország",
+"Svájc",
+"Ausztria"
+],
+"correctIndex": 3,
+"keyedAnswer": "Ausztria"
+},
+{
+"id": "q-dd80b290b18fd26a3599",
+"category": "altalanos",
+"text": "Melyik magyar borvidék híres az aszúboráról?",
+"choices": [
+"Eger",
+"Tokaj",
+"Szekszárd",
+"Villány"
+],
+"correctIndex": 1,
+"keyedAnswer": "Tokaj"
+},
+{
+"id": "q-09b9dd21cd2a19e631fc",
+"category": "altalanos",
+"text": "Melyik magyar város híres az Egri Bikavérről?",
+"choices": [
+"Villány",
+"Tokaj",
+"Eger",
+"Szekszárd"
+],
+"correctIndex": 2,
+"keyedAnswer": "Eger"
+},
+{
+"id": "q-c6853e25e5f8c04185f1",
+"category": "altalanos",
+"text": "Melyik gyümölcsből készül a barackpálinka?",
+"choices": [
+"Kajszibarackból",
+"Almából",
+"Körtéből",
+"Szilvából"
+],
+"correctIndex": 0,
+"keyedAnswer": "Kajszibarackból"
+},
+{
+"id": "q-4ec14a3803d3c8e8b064",
+"category": "altalanos",
+"text": "Mi a kürtőskalács hagyományos sütési módja?",
+"choices": [
+"Fahengeren, parázs felett forgatva",
+"Gőzölve",
+"Olajban sütve",
+"Kemencében tepsiben"
+],
+"correctIndex": 0,
+"keyedAnswer": "Fahengeren, parázs felett forgatva"
+},
+{
+"id": "q-8da3a0b165f3492a4847",
+"category": "altalanos",
+"text": "Melyik édesség kerül a Dobos-torta tetejére?",
+"choices": [
+"Csokoládémáz",
+"Marcipán",
+"Tejszínhab",
+"Karamell"
+],
+"correctIndex": 3,
+"keyedAnswer": "Karamell"
+},
+{
+"id": "q-1ee68d55404e14470826",
+"category": "altalanos",
+"text": "Melyik hagyományos magyar ételt főzik bográcsban szabadtűzön?",
+"choices": [
+"Rakott krumplit",
+"Töltött káposztát",
+"Lecsót kemencében",
+"Bográcsgulyást"
+],
+"correctIndex": 3,
+"keyedAnswer": "Bográcsgulyást"
+}
+]
