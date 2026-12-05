@@ -12,7 +12,7 @@ for(const mode of ['stage','phones'])for(const count of [2,5,8])test(`${mode}: $
   assert.equal(state.round,round);assert.equal(state.question.correct,undefined);assert.equal(state.question.category,'Filmek');
   const stored=JSON.parse(c.sql.prepare('SELECT question_order FROM rooms WHERE code=?').get(host.code).question_order),correct=bankQuestion(stored.refs[round]).correct;
   const replies=await Promise.all(all.map(s=>call(c,room+'/answer',s,{choice:correct,round},state.serverTime+1000)));assert.ok(replies.every(s=>s.statusCode===200));
-  const duplicate=await call(c,room+'/answer',all[1],{choice:(correct+1)%4,round},state.serverTime+2000);assert.equal(duplicate.countAnswered,count);assert.ok(duplicate.players.every(p=>p.score===round*967));
+  const duplicate=await call(c,room+'/answer',all[1],{choice:(correct+1)%4,round},state.serverTime+2000);assert.equal(duplicate.statusCode,200);assert.equal(duplicate.status,'reveal');assert.equal(duplicate.countAnswered,count);assert.ok(duplicate.players.every(p=>p.score===(round+1)*967));
   state=await call(c,room+'/reveal',host,{round},state.serverTime+3000);assert.equal(state.question.correct,correct);assert.ok(state.players.every(p=>p.score===(round+1)*967));
   state=await call(c,room+'/next',host,{round},state.serverTime+4000);
  }
@@ -24,7 +24,7 @@ test('Késői csatlakozás, hiányzó/stale kör, lejárt válasz, idegen játé
  await call(c,r+'/start',h,{});assert.equal((await call(c,'join',{}, {code:h.code,name:'Késő'})).statusCode,409);
  assert.equal((await call(c,r+'/answer',g,{choice:0})).statusCode,409);assert.equal((await call(c,r+'/answer',g,{choice:0,round:0},1025000)).statusCode,409);
  assert.equal((await call(c,r,{token:'0'.repeat(48)})).statusCode,401);assert.equal((await call(c,r+'/next',g,{round:0})).statusCode,403);
- assert.equal((await call(c,r,g)).status,'question');await call(c,r+'/reveal',h,{round:0},1026000);await call(c,r+'/next',h,{round:0},1027000);
+ assert.equal((await call(c,r,g)).status,'reveal');await call(c,r+'/reveal',h,{round:0},1026000);await call(c,r+'/next',h,{round:0},1027000);
  assert.equal((await call(c,r+'/answer',g,{choice:0,round:0},1028000)).statusCode,409);assert.equal((await call(c,r+'/reveal',h,{round:0},1028000)).statusCode,409);
  assert.equal((await call(c,r,h)).round,1);
 });

@@ -41,6 +41,12 @@ python3 scripts/build.py --base /onismeret/ --out /tmp/tarsasest-base-proof
 
 A frontend relatív modulútvonalai mindkét projekt-prefixen és a `/` gyökéren is működnek. A régi `/tarsas/`, `/paros/` és játékalútvonalak megmaradnak az új repo gyökeréhez képest. A build csak a konkrét régi GitHub Pages visszahivatkozást teszi prefixfüggetlen, relatív hivatkozássá; a meglévő API-origin változatlan.
 
+## Közös kvíz helyi kipróbálása
+
+Az `npm run preview:club` a 3101-es porton indítja a klubot és a saját, memóriában tárolt kvízszobáit. A kiírt /club/ címet nyisd meg külön böngészőprofilokban. Ez az előnézet ugyanazon a gépen működik; a szobák a folyamat leállásakor megszűnnek.
+
+Az új szobáknál a házigazda választhat kávéházi pontozást és háromfordulós estet. A váróban a Játékvezetés alatt jelölhet ki helyettest vagy adhatja át a vezetést. Parti közben ezek a lehetőségek a partimenüben találhatók. A kijelölt helyettes maga kezdeményezi az átvételt. Az eredményoldalról indított következő parti megőrzi a kódot, a játékosokat és a figurákat; ekkor csatlakoznak a várólistások is. A korábbi szerverrel az eredeti játékmódok érhetők el.
+
 ## Ellenőrzés
 
 ```sh
@@ -64,3 +70,21 @@ A [QA és státusz](docs/phase-4/QA.md), [architektúra](docs/phase-4/ARCHITEKTU
 ## Adatok és kiadás
 
 Az eredeti onismeret-oldalak változatlanok. A meglévő, public kvíz Site kódfrissítést kapott, azonos DB-kötéssel és migrációs journallal. Új adatbázisséma, hozzáférésváltás vagy adattörlés nem történt. A GitHub repó létrejötte után a forrás feltölthető, de a régi URL-ek kivezetése és az új Pages élesítése külön kiadási kapu. A külső API ugyanazon `jtdevzero.github.io` originről tudja fogadni a kéréseket; új domain vagy előnézeti origin külön CORS-ellenőrzést kíván.
+
+## Activity Live – első játszható változat
+
+Node 24 vagy újabb verzióval futtasd az `npm run preview:club` parancsot. Nyisd meg a kiírt klubcímet, majd válaszd az **Activity Live megnyitása** hivatkozást. Egy böngészőablakban válaszd a **Szobát nyitok a TV-n** lehetőséget. Négy telefonon vagy négy külön böngészőmunkamenetben nyisd meg az Activity Live-ot és csatlakozz a hatkarakteres kóddal. A telefonokon a név és a szobakód elegendő. Szobánként 4–12 játékos indulhat, páros létszámmal.
+
+Saját, megbízható helyi hálózaton a `CLUB_PREVIEW_HOST=0.0.0.0 npm run preview:club` parancs után minden eszközön a szervergép helyi IP-címét használd, pl. `http://192.168.1.10:3101/club/`. A naplóban megjelenő loopback cím a szervergépen használható. Azonos hálózat és elérhető TCP-port szükséges.
+
+A szerver felváltva osztja két csapatba a belépőket. Az első körsorozatban mindenki egyszer mutogat, a másodikban mindenki egyszer körülír. Az előadó indítja a 45 másodperces órát, találatot vagy passzt rögzíthet, és korábban is lezárhatja a körét. A TV a következő előadóra léptet és a meccs végén visszavágót indíthat. A meccsen belül egy helyes megfejtés egy pont. A játékos ugyanazon böngészőprofilban frissítéskor és a klub újranyitásakor visszakapja a szerepét.
+
+A feladványtár a szerver forrásában van, a statikus webbuild kizárólag a felületet tartalmazza. A teljes játékhoz a Node szobaszervernek is futnia kell. A szobák egy szerverfolyamat memóriájában élnek, 24 óra után vagy folyamat-újraindításkor megszűnnek. Indított előnézet mellett a `npm run test:activity-live` futtatja a TV és négy telefon teljes böngészős próbáját.
+
+### Activity Live pályás játék
+
+A klub kezdőlapján válaszd az **Activity Live megnyitása** gombot. A tévén válassz 2–4 csapatot és 30, 45 vagy 60 másodpercet, majd nyiss pályás szobát. A telefonok a hatkarakteres kóddal lépnek be. A váróban szabad a csapatválasztás, induláshoz mindegyik csapatba legalább két játékos kell. A szoba legfeljebb 12 játékost fogad.
+
+Az előadó telefonon dob, majd felfedi a kártyát és elindítja az órát. A „Jel” mezőn mutogatni kell, a „Szó” mezőn körülírni. A nyílt mezőkön mindenki tippelhet, a tévén a házigazda ítéli meg a találatot. A megfejtő csapat a saját bábujával lép a dobás értékével. A cél a 18. mező. Ha nyolcszor sorra került minden csapat, a helyezés dönt, azonos első helyen döntetlen van. A korábbi gyors mód külön indítható.
+
+Helyi Wi-Fi-próbához futtasd: `CLUB_PREVIEW_HOST=0.0.0.0 npm run preview:club`. A tévén és minden telefonon ugyanazt a `http://<számítógép-IP>:3101/club/` címet nyisd meg. Az elkülönített böngészős meccseket futó szerver mellett az `npm run test:activity-board` indítja.

@@ -9,14 +9,16 @@ for(const size of [2,5,8])test(`TV-kijelző és ${size} telefon: nincs fantomjá
  const row=db.sqlite.prepare('SELECT question_order FROM rooms WHERE code=?').get(host.code);const correct=bankQuestion(JSON.parse(row.question_order).refs[0]).correct;
  assert.equal((await call(db,path+'/answer',host,{round:0,choice:correct})).http,403);
  for(const action of ['reveal','next','close'])assert.equal((await call(db,path+'/'+action,guests[0],{round:0})).http,403);
- await Promise.all(guests.map(g=>call(db,path+'/answer',g,{round:0,choice:correct},1007500)));
- const twice=await call(db,path+'/answer',guests[0],{round:0,choice:(correct+1)%4},1008000);assert.equal(twice.countAnswered,size);assert.ok(twice.players.every(p=>p.score===0));
- const reveal=await call(db,path+'/reveal',host,{round:0},1009000);assert.equal(reveal.question.correct,correct);assert.equal(reveal.countAnswered,size);assert.ok(reveal.players.every(p=>p.score===750));
+ await Promise.all(guests.slice(0,-1).map(g=>call(db,path+'/answer',g,{round:0,choice:correct},1007500)));
+ const twice=await call(db,path+'/answer',guests[0],{round:0,choice:(correct+1)%4},1008000);assert.equal(twice.status,'question');assert.equal(twice.countAnswered,size-1);assert.ok(twice.players.every(p=>p.score===0));
+ const last=await call(db,path+'/answer',guests.at(-1),{round:0,choice:correct},1007500);assert.equal(last.status,'reveal','az utolsó válasz után a szerver magától felfed');assert.equal(last.autoNextAt,1010500);assert.equal((await call(db,path+'/answer',guests[0],{round:0,choice:(correct+1)%4},1008000)).http,200,'a megismételt válasz nem hiba, de nem is ír felül');const reveal=await call(db,path+'/reveal',host,{round:0},1009000);assert.equal(reveal.http,200,'a felfedés megismételhető');assert.equal(reveal.question.correct,correct);assert.equal(reveal.countAnswered,size);assert.ok(reveal.players.every(p=>p.score===750));
  const next=await call(db,path+'/next',host,{round:0},1010000);assert.equal(next.round,1);assert.equal((await call(db,path+'/answer',guests[0],{round:0,choice:correct},1011000)).http,409);
- assert.equal((await call(db,path+'/answer',guests[0],{round:1,choice:correct},1040000)).http,409);assert.equal((await call(db,'join',{}, {name:'Késő',code:host.code},1011000)).http,409);
+ assert.equal((await call(db,'join',{}, {name:'Késő',code:host.code},1011000)).http,409);
+ assert.equal((await call(db,path,guests[0],undefined,1040500)).status,'question','a határidő utáni türelmi időn belül még nincs felfedés');const auto=await call(db,path,guests[0],undefined,1041000);assert.equal(auto.status,'reveal','lejárt kört a szerver házigazda nélkül is felfed');assert.ok(Number.isInteger(auto.question.correct));assert.equal((await call(db,path+'/answer',guests[0],{round:1,choice:correct},1041500)).http,409);assert.equal((await call(db,path+'/reveal',host,{round:1},1042000)).http,200);assert.equal((await call(db,path+'/next',host,{round:1},1043000)).round,2);
+ const second=bankQuestion(JSON.parse(row.question_order).refs[2]).correct;await Promise.all(guests.map(g=>call(db,path+'/answer',g,{round:2,choice:second},1045000)));const waiting=await call(db,path,guests[0],undefined,1047999);assert.equal(waiting.status,'reveal');assert.equal(waiting.round,2);assert.equal(waiting.autoNextAt,1048000);const moved=await call(db,path,guests[0],undefined,1048000);assert.equal(moved.status,'question','3 mp után a szerver magától továbblép');assert.equal(moved.round,3);assert.equal(moved.autoNextAt,undefined);assert.equal(moved.deadline,1078000);
  assert.equal((await call(db,path,host,undefined,1012000)).role,'display');assert.equal((await call(db,path,guests[0],undefined,1012000)).role,'player');
  assert.equal((await call(db,path+'/close',host,{})).closed,true);assert.equal((await call(db,path+'/close',host,{})).closed,true);assert.equal((await call(db,path,guests[0])).http,410);
- assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM answers').get().n,size);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM players').get().n,size+1);
+ assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM answers').get().n,size*2);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM players').get().n,size+1);
  assert.equal((await call(db,'join',{}, {code:host.code,name:'Új'})).http,410);
  }finally{db.sqlite.close();}
 });
@@ -28,4 +30,25 @@ test('lezárás és válasz/körváltás versenye: nincs késői pont vagy ál-v
  const prepare=db.prepare.bind(db);let fired=false;db.prepare=sql=>{const wrapped=prepare(sql);if(!fired&&(action==='answer'?sql.startsWith('INSERT OR IGNORE INTO answers'):sql.startsWith('UPDATE rooms SET round=round+1')))return {bind(...values){const stmt=wrapped.bind(...values);return {...stmt,run:async()=>{fired=true;await call(db,path+'/close',host,{});return stmt.run();}};}};return wrapped;};
  const result=await call(db,path+'/'+action,host,{round:0,choice:0});assert.equal(result.http,action==='answer'?409:410);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM answers').get().n,0);assert.equal((await call(db,path,host)).http,410);
  }finally{db.sqlite.close();}}
+});
+import {AVATARS as SERVER_AVATARS,PICTURE_ALIASES} from '../../tarsas/kozos-kviz/worker.js';import {AVATARS as CLIENT_AVATARS} from '../../shared/core/room-client.mjs';import {PICTURES} from '../../tarsas/kozos-kviz/pictures.mjs';import {existsSync,readFileSync} from 'node:fs';
+test('a kliens és a szerver avatárlistája azonos',()=>assert.deepEqual(SERVER_AVATARS,CLIENT_AVATARS));
+test('képes szoba: a kiküldött képnév semleges, létező és bájtra azonos másolat',async()=>{
+ const names=PICTURES.flatMap(p=>p.answers).join(' ').toLowerCase();assert.deepEqual(Object.keys(PICTURE_ALIASES).sort(),PICTURES.map(p=>p.image).sort());assert.equal(new Set(Object.values(PICTURE_ALIASES)).size,PICTURES.length);
+ for(const [source,alias] of Object.entries(PICTURE_ALIASES)){assert.match(alias,/^images\/person-[a-z]+\.webp$/);const word=alias.slice(14,-5);assert.ok(!names.includes(word),alias);const dir='tarsas/kozos-kviz/';assert.ok(existsSync(dir+alias),alias);assert.ok(readFileSync(dir+alias).equals(readFileSync(dir+source)),alias);}
+ const db=quizDB();try{const h=await call(db,'rooms',{}, {name:'Kép',mode:'phones',source:'bank',kind:'picture'});const s=await call(db,'rooms/'+h.code+'/start',h,{});assert.ok(Object.values(PICTURE_ALIASES).includes(s.question.image),s.question.image);assert.ok(!Object.keys(PICTURE_ALIASES).includes(s.question.image));}finally{db.sqlite.close();}
+});
+test('lejárt szobák takarítása új szoba létrehozásakor; az élő szoba megmarad',async()=>{
+ const db=quizDB();try{const day=24*60*60*1000,old=await call(db,'rooms',{}, {name:'Régi',mode:'phones',source:'bank',timeLimit:15},1000000),g=await call(db,'join',{}, {name:'Vendég',code:old.code},1000000);await call(db,'rooms/'+old.code+'/start',old,{},1001000);await call(db,'rooms/'+old.code+'/answer',g,{round:0,choice:0},1002000);
+ const live=await call(db,'rooms',{}, {name:'Élő',mode:'phones',source:'bank',timeLimit:15},1000000+day);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM rooms').get().n,2,'a lejárat utáni egy órában még nem törlünk');
+ await call(db,'rooms',{}, {name:'Új',mode:'phones',source:'bank',timeLimit:15},1000000+day+61*60*1000);
+ assert.deepEqual(db.sqlite.prepare('SELECT code FROM rooms ORDER BY created_at').all().map(r=>r.code).includes(old.code),false);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=?').get(old.code).n,0);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM answers WHERE room_code=?').get(old.code).n,0);assert.equal(db.sqlite.prepare('SELECT COUNT(*) AS n FROM rooms WHERE code=?').get(live.code).n,1);
+ }finally{db.sqlite.close();}
+});
+test('az állapotlekérdezés kéréskorlátja nem ír az adatbázisba, a POST továbbra is számolódik',async()=>{
+ const db=quizDB();try{const env={DB:db,ENABLE_API_LIMITS:true},req=(path,session,body)=>handle(new Request('https://example.test/api/'+path,{method:body?'POST':'GET',headers:{'cf-connecting-ip':'203.0.113.9',...(session?.token?{authorization:'Bearer '+session.token}:{}),...(body?{'content-type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})}),env,2000000);
+ const h=await (await req('rooms',null,{name:'Gazda',mode:'phones',source:'bank',timeLimit:15})).json(),count=()=>db.sqlite.prepare('SELECT COALESCE(SUM(hits),0) AS n FROM quiz_api_limits').get().n,before=count();
+ for(let i=0;i<5;i++)assert.equal((await req('rooms/'+h.code,h)).status,200);assert.equal(count(),before);
+ let limited=0;for(let i=0;i<3001;i++)if((await req('rooms/'+h.code,h)).status===429)limited++;assert.ok(limited>=1,'a memóriás korlát is érvényesül');
+ }finally{db.sqlite.close();}
 });

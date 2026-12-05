@@ -1,7 +1,7 @@
 export const API_BASE='https://tarsasest-kozos-kviz.turcsi.chatgpt.site/api/';
 export const ROOM_KEY='tarsasest.quiz.online.v1';
-export const AVATARS=['🦊','🐼','🐻','🐰','🐧','🐸','🦄','🐉','🧙','🧚','🦁','🐙'];
-export const AVATAR_NAMES=['Róka','Panda','Medve','Nyuszi','Pingvin','Béka','Unikornis','Sárkány','Varázsló','Tündér','Oroszlán','Polip'];
+export const AVATARS=['🦊','🐼','🐻','🐰','🐧','🐸','🦄','🐉','🧙','🧚','🦁','🐙','🦥','🦙','🐔','🦝','🐷','🦆','👽','🤖','🥑','🌵','👻','🦖'];
+export const AVATAR_NAMES=['Róka','Panda','Medve','Nyuszi','Pingvin','Béka','Unikornis','Sárkány','Varázsló','Tündér','Oroszlán','Polip','Lajhár','Láma','Csirke','Mosómedve','Malac','Kacsa','Ufó','Robot','Avokádó','Kaktusz','Szellem','Dinó'];
 export function validSession(s){return !!(s?.schemaVersion===1&&s.endpoint===API_BASE&&/^[A-HJ-NP-Z2-9]{6}$/.test(s.code)&&/^[a-f0-9]{48}$/.test(s.token)&&(!s.hostToken||/^[a-f0-9]{48}$/.test(s.hostToken)));}
 export function readRoom(storage){const raw=storage.getItem(ROOM_KEY);if(raw===null)return null;let s;try{if(raw.length>2000)throw Error();s=JSON.parse(raw);}catch{throw Error('A szobamentés sérült. Az eredetit megőriztük.');}if(!validSession(s))throw Error('A szobamentés verziója nem támogatott. Az eredetit megőriztük.');return sessionRecord(s);}
 export function sessionRecord(s){return {schemaVersion:1,endpoint:API_BASE,code:s.code,token:s.token,...(s.hostToken?{hostToken:s.hostToken}:{})};}
@@ -16,9 +16,9 @@ export function acceptRoom(previous,next){
 }
 export function remainingMs(state,offset=0,now=Date.now()){return state?.deadline?Math.max(0,state.deadline-now-offset):0;}
 export async function roomRequest(path,{session,body,signal,fetcher=fetch,timeoutMs=8000}={}){
- if(!/^(?:catalog|rooms|join|rooms\/[A-HJ-NP-Z2-9]{6}(?:\/(?:start|answer|reveal|next|close))?)$/.test(path))throw Error('Ismeretlen szobaművelet.');
+ if(!/^(?:catalog|rooms|join|rooms\/[A-HJ-NP-Z2-9]{6}(?:\/(?:start|answer|reveal|next|close|deputy|transfer|takeover|rematch|again))?)$/.test(path))throw Error('Ismeretlen szobaművelet.');
  const controller=new AbortController(),abort=()=>controller.abort();signal?.addEventListener('abort',abort,{once:true});if(signal?.aborted)abort();const timer=setTimeout(abort,timeoutMs);
- try{const response=await fetcher(new URL(path,API_BASE),{method:body?'POST':'GET',headers:{...(session?{authorization:'Bearer '+session.token,...(session.hostToken?{'x-host-token':session.hostToken}:{})}:{}),...(body?{'content-type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:controller.signal,cache:'no-store',redirect:'error'});let result;try{result=await response.json();}catch{throw Error('A szobaszerver most nem értelmezhető választ adott.');}if(!response.ok){const error=Error(result.error||'A szobaszerver most nem válaszol.');error.status=response.status;throw error;}return result;}
+ try{const response=await fetcher(new URL(path,API_BASE),{method:body?'POST':'GET',headers:{...(session?{authorization:'Bearer '+session.token,...(session.hostToken?{'x-host-token':session.hostToken}:{})}:{}),...(body?{'content-type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:controller.signal,cache:'no-store',redirect:'error'});let result;try{result=await response.json();}catch{throw Error('A szobaszerver most nem értelmezhető választ adott.');}if(!response.ok){const error=Error(result.error||'A szobaszerver most nem válaszol.');error.status=response.status;error.canWait=result.canWait===true;throw error;}return result;}
  catch(error){if(controller.signal.aborted&&!signal?.aborted)throw Error('A szobaszerver nem válaszolt időben. Próbáld újra!');if(error instanceof TypeError)throw Error('Nem sikerült elérni a szobaszervert. Ellenőrizd az internetkapcsolatot!');throw error;}
  finally{clearTimeout(timer);signal?.removeEventListener('abort',abort);}
 }

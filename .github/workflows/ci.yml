@@ -38,6 +38,7 @@ jobs:
       - run: npm run test:catalog
       - run: npm run audit:questions
       - run: npm run test:online
+      - run: npm run test:arena
       - name: Kép, hang, rezgési hívás és időalapú pontozás
         env:
           TARSAS_TEST_ORIGIN: http://127.0.0.1:3000

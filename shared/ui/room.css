@@ -11,5 +11,30 @@
 .avatar-9{background-position:33.333333333333336% 100%}
 .avatar-10{background-position:66.66666666666667% 100%}
 .avatar-11{background-position:100.0% 100%}
+.avatar-12,.avatar-13,.avatar-14,.avatar-15,.avatar-16,.avatar-17,.avatar-18,.avatar-19,.avatar-20,.avatar-21,.avatar-22,.avatar-23{background-image:url('../../tarsas/images/club-avatars-v3.webp')}
+.avatar-12{background-position:0% 0%}
+.avatar-13{background-position:33.333333333333336% 0%}
+.avatar-14{background-position:66.66666666666667% 0%}
+.avatar-15{background-position:100% 0%}
+.avatar-16{background-position:0% 50%}
+.avatar-17{background-position:33.333333333333336% 50%}
+.avatar-18{background-position:66.66666666666667% 50%}
+.avatar-19{background-position:100% 50%}
+.avatar-20{background-position:0% 100%}
+.avatar-21{background-position:33.333333333333336% 100%}
+.avatar-22{background-position:66.66666666666667% 100%}
+.avatar-23{background-position:100% 100%}
 
 .room-roster li{max-width:100%;min-width:0}.room-roster li>span:last-child{min-width:0;overflow-wrap:anywhere}.room-ranking li{min-width:0}.room-ranking li>span:not(.room-avatar){min-width:0;overflow-wrap:anywhere}.room-ranking strong{flex:none;white-space:nowrap}.room-lobby h1,.room-result h1{max-width:100%;overflow-wrap:anywhere}.room-avatar-choice input:checked+.room-avatar{outline:2px solid var(--accent);outline-offset:2px}.room-avatar-choice input:focus-visible+.room-avatar{outline:3px solid var(--focus);outline-offset:3px}
+/* Közös kijelző (TV-szerep): távolról is olvasható óra, kategória és válaszszámláló. */
+@media(min-width:1200px) and (min-height:700px){.room-stage .game-timer{width:96px;height:96px;font-size:44px;border-width:6px}.room-stage .game-question .eyebrow{font-size:20px}.room-stage .game-question-footer{font-size:24px}.room-stage .game-question-footer .muted{font-size:20px}.room-stage .game-question-footer button{font-size:20px}}
+
+.room-qr{width:min(36vw,12rem);margin:.75rem auto;background:white;border-radius:.5rem;padding:.25rem}
+.room-qr svg{display:block;width:100%;height:auto}
+.room-controls{max-width:28rem;margin:1rem auto;text-align:start}
+.room-controls summary,.catalog-extra summary{cursor:pointer;padding:.7rem}
+.room-controls button{margin:.4rem .3rem .2rem 0}
+#series-options[hidden]{display:none}
+.room-question :focus-visible,.room-lobby :focus-visible,.room-result :focus-visible{outline:4px solid currentColor;outline-offset:3px}
+.figure-select summary{cursor:pointer;min-height:44px;padding:.65rem .3rem}
+.figure-select[open] summary{margin-bottom:.5rem}
