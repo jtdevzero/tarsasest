@@ -1,6 +1,7 @@
 import {timeLimitMs,timePoints} from './scoring.mjs';
 import { QUESTIONS, PACKS, questionsForPack } from './questions.js';
 import {bankQuestion,bankRound,bankCatalog} from './room-bank.mjs';
+import {partySpec,partyRoom,PARTY_GAMES} from './party.mjs';
 const DEFAULT_CATALOG={questions:QUESTIONS,packs:PACKS,questionsForPack};
 
 const ORIGINS = new Set(['https://jtdevzero.github.io', 'http://localhost:3000', 'http://127.0.0.1:3000']);
@@ -12,6 +13,8 @@ const publicImage = path => PICTURE_ALIASES[path] || path;
 // Időzített körben a határidő után ennyivel a szerver maga fedi fel a választ.
 const AUTO_REVEAL_GRACE = 1000;
 const AUTO_NEXT_DELAY = 3000;
+// Csavarok: lopós kör, egyszeri duplázó joker, dupla finálé.
+const STEAL_PENALTY = 150, JOKER_PENALTY = 200;
 const ROOM_LIFETIME = 24 * 60 * 60 * 1000;
 const STALE_ROOM_AGE = ROOM_LIFETIME + 60 * 60 * 1000;
 const json = (body, status = 200, headers = {}) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers } });
@@ -51,7 +54,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       return json({ status: 'ok', storage: 'ready' });
     } catch { return fail('Az adatbázis nem érhető el.', 503); }
   }
-  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,evening:true,autoReveal:true},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
+  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true,teams:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
   if (!['GET', 'POST'].includes(method)) return fail('Nem támogatott kérés.', 405);
   if (method === 'POST' && Number(request.headers.get('content-length') || 0) > 4096)
     return fail('A kérés túl nagy.', 413);
@@ -72,9 +75,11 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if (!name) return fail('Add meg a neved.');
       const hostToken = token(), playerToken = token(), playerId = token();
       const pack = Number.isInteger(payload.pack) && PACKS[payload.pack] ? payload.pack : 0;
-      let order;try{order=payload.source==='bank'?bankRound(payload):questionsForPack(pack);}catch(error){return fail(error.message);}
+      let order;try{order=payload.party!==undefined?partySpec(String(payload.party)):payload.source==='bank'?bankRound(payload):questionsForPack(pack);}catch(error){return fail(error.message);}
       if(payload.source!=='bank'&&payload.timeLimit!==undefined){try{order={version:2,source:'legacy',scoring:'time1000',durationMs:timeLimitMs(payload.timeLimit),kind:PACKS[pack]?.adult?'poll':'quiz',refs:order,title:PACKS[pack].title};}catch(error){return fail(error.message);}}
-      if(payload.evening===true && payload.source==='bank'){
+      if(payload.twists===true && payload.source==='bank' && !Array.isArray(order) && order.scoring==='time1000' && order.kind!=='poll' && payload.cafe!==true) order.twists=true;
+      if([2,3,4].includes(payload.teams) && payload.source==='bank' && payload.party===undefined && !Array.isArray(order) && order.scoring==='time1000' && order.kind!=='poll' && payload.cafe!==true) order.teams=payload.teams;
+      if(payload.evening===true && payload.source==='bank' && payload.party===undefined){
         try{Object.assign(order, eveningSettings(payload,playerId));}catch(e){return fail(e.message);}
       }
       if(payload.hostRole!==undefined&&!['player','display'].includes(payload.hostRole))return fail('Érvénytelen házigazdai szerep.');
@@ -145,7 +150,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if (inserted.meta?.changes === 0 || inserted.changes === 0) return fail('A szoba megtelt, a név foglalt, vagy a játék már elkezdődött.', 409);
       return json({ code: roomCode, token: playerToken });
     }
-    const match = path.match(/^\/rooms\/([A-HJ-NP-Z2-9]{6})(?:\/(start|answer|reveal|next|close|deputy|transfer|takeover|rematch|again))?$/);
+    const match = path.match(/^\/rooms\/([A-HJ-NP-Z2-9]{6})(?:\/(start|answer|reveal|next|close|deputy|transfer|takeover|rematch|again|joker))?$/);
     if (!match) return fail('Ismeretlen végpont.', 404);
     const [, roomCode, action] = match;
     const room = await env.DB.prepare('SELECT * FROM rooms WHERE code=?').bind(roomCode).first();
@@ -174,6 +179,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     }
     if(Object.hasOwn(spec,'closedAt'))return fail('A házigazda lezárta ezt a szobát.',410);
     const displayId=modern?spec.displayHostId||'':'';
+    if(modern&&spec.source==='party')return partyRoom({env,now,roomCode,room,spec,player,host,displayId,action,payload,method,json,fail});
 
     if(['deputy','transfer','takeover','rematch','again'].includes(action)){
       if(method!=='POST'||!spec.owner)return fail('Ez a szobaművelet nem érhető el.',400);
@@ -200,7 +206,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
         const prior=await snapshot.json();
         if(prior.generation!==spec.generation||prior.status!=='finished')return fail('A szoba már továbblépett.',409);
         const totals=series?Object.fromEntries(prior.players.map(p=>[p.id,p.eveningScore])):{};
-        next={...next,...pack,settings,upcoming,totals,generation:spec.generation+1,serial:0,again:[],queue:[]};
+        next={...next,...pack,settings,upcoming,totals,generation:spec.generation+1,serial:0,again:[],queue:[],jokers:{}};
         const batch=[env.DB.prepare('DELETE FROM answers WHERE room_code=? AND EXISTS (SELECT 1 FROM rooms WHERE '+guard+')').bind(roomCode,...args)];
         for(const entry of spec.queue||[])batch.push(env.DB.prepare('INSERT INTO players(id,room_code,name,token,joined_at,avatar) SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM rooms WHERE '+guard+')').bind(entry.id,roomCode,entry.name,entry.token,now,entry.avatar,...args));
         batch.push(env.DB.prepare("UPDATE rooms SET question_order=?,status='lobby',round=0,round_started=0 WHERE "+guard).bind(JSON.stringify(next),...args));
@@ -238,6 +244,20 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       await env.DB.prepare("UPDATE rooms SET status='reveal' WHERE code=? AND status='question' AND round=? AND round_started=? AND question_order=?")
         .bind(roomCode, room.round, room.round_started, room.question_order).run();
       room.status = 'reveal'; autoRevealed = true;
+    }
+    const twists = modern && spec.twists === true && timed && !spec.cafe;
+    const stealRound = twists && order.length >= 5 ? order.length - 3 : -1;
+    if (action === 'joker') {
+      if (method !== 'POST') return fail('A művelethez POST szükséges.', 405);
+      if (!twists || isVote) return fail('Ebben a szobában nincs joker.', 409);
+      if (displayId === player.id) return fail('A közös kijelző nem játszik jokert.', 403);
+      if (room.status !== 'question' || expired || payload.round !== room.round) return fail('Jokert a futó kérdésnél, válasz előtt lehet kijátszani.', 409);
+      if (spec.jokers?.[player.id] !== undefined) return fail('A jokeredet már kijátszottad.', 409);
+      if (await env.DB.prepare('SELECT 1 AS ok FROM answers WHERE room_code=? AND player_id=? AND round=?').bind(roomCode, player.id, room.round).first()) return fail('Erre a kérdésre már válaszoltál.', 409);
+      const played = await env.DB.prepare("UPDATE rooms SET question_order=? WHERE code=? AND question_order=? AND status='question' AND round=?")
+        .bind(JSON.stringify({...spec, jokers: {...spec.jokers, [player.id]: room.round}, serial: (spec.serial || 0) + 1}), roomCode, room.question_order, room.round).run();
+      if (!changed(played)) return fail('A szoba közben megváltozott. Próbáld újra!', 409);
+      return handle(new Request(new URL('/api/rooms/' + roomCode, request.url), {headers: request.headers}), env, now, catalog);
     }
     if (action) {
       if (method !== 'POST') return fail('A művelethez POST szükséges.', 405);
@@ -314,8 +334,26 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     const players = (await env.DB.prepare('SELECT id,name,avatar FROM players WHERE room_code=? ORDER BY joined_at,id').bind(roomCode).all()).results;
     const answers = (await env.DB.prepare('SELECT player_id,round,choice,answered_at,round_started FROM answers WHERE room_code=?').bind(roomCode).all()).results;
     const revealed = updated.status === 'reveal' || updated.status === 'finished';
-    const leaderboard = players.filter(p=>p.id!==displayId).map(p => {
-      const score = answers.reduce((sum, a) => {
+    const contestants = players.filter(p=>p.id!==displayId);
+    const twistScore = twists ? Object.fromEntries(contestants.map(p => [p.id, 0])) : null;
+    if (twists) for (let r = 0; r <= Math.min(updated.round, order.length - 1); r++) {
+      if (r === updated.round && !revealed) break;
+      const question = resolve(order[r]);
+      if (!question || question.adult) continue;
+      const right = id => { const a = answers.find(a => a.player_id === id && a.round === r); return a && a.choice === question.correct ? a : null; };
+      const winners = contestants.filter(p => right(p.id)).length;
+      const losers = contestants.length - winners;
+      for (const p of contestants) {
+        const a = right(p.id), joker = spec.jokers?.[p.id] === r;
+        let points = a ? timePoints(a.answered_at - a.round_started, roundDuration) : 0;
+        if (joker) points = a ? points * 2 : -JOKER_PENALTY;
+        if (r === stealRound && winners && losers) points += a ? Math.floor(STEAL_PENALTY * losers / winners) : -STEAL_PENALTY;
+        if (r === order.length - 1 && points > 0) points *= 2;
+        twistScore[p.id] += points;
+      }
+    }
+    const leaderboard = contestants.map(p => {
+      const score = twists ? Math.max(0, twistScore[p.id]) : answers.reduce((sum, a) => {
         if (a.player_id !== p.id || a.round>updated.round || (a.round === updated.round && !revealed)) return sum;
         const question = resolve(order[a.round]);
         if (!question||question.adult||a.choice !== question.correct) return sum;
@@ -326,6 +364,19 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       }, 0);
       return { name: p.name, avatar: p.avatar, score, id: p.id };
     }).sort((a,b) => b.score - a.score || a.name.localeCompare(b.name, 'hu'));
+    // Csapatmód: a játékosok belépési sorrendben körbe kerülnek a csapatokba; a bábu körönként 0–3 mezőt lép a csapat találati aránya szerint.
+    const teamCount = modern && [2,3,4].includes(spec.teams) && timed && !spec.cafe ? spec.teams : 0;
+    const teamOf = Object.fromEntries(contestants.map((p, i) => [p.id, teamCount ? i % teamCount : 0]));
+    let teams = null;
+    if (teamCount) {
+      teams = Array.from({length: teamCount}, (_, i) => ({name: ['Piros','Kék','Sárga','Lila'][i], position: 0, score: 0, members: contestants.filter(p => teamOf[p.id] === i).length}));
+      for (let r = 0; r <= Math.min(updated.round, order.length - 1); r++) {
+        if (r === updated.round && !revealed) break;
+        const question = resolve(order[r]); if (!question || question.adult) continue;
+        teams.forEach((team, i) => { if (!team.members) return; const hits = contestants.filter(p => teamOf[p.id] === i && answers.some(a => a.player_id === p.id && a.round === r && a.choice === question.correct)).length; team.position += Math.round(3 * hits / team.members); });
+      }
+      teams.forEach((team, i) => { if (team.members) team.score = Math.round(leaderboard.filter(p => teamOf[p.id] === i).reduce((sum, p) => sum + p.score, 0) / team.members); });
+    }
     const current = resolve(order[Math.min(updated.round, order.length - 1)]);
     const result = { code: roomCode, mode: updated.mode, status: updated.status, round: updated.round, total: order.length,
       durationMs:duration,maxPoints:spec.cafe?1:timed?1000:150,scoring:spec.cafe?'cafe':timed?'time1000':'legacy',
@@ -334,10 +385,12 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       ...(spec.owner?{displayMember:displayId?{id:displayId,name:players.find(p=>p.id===displayId)?.name||'TV'}:null,generation:spec.generation,upcoming:spec.upcoming.length,againCount:spec.again?.length||0,votedAgain:spec.again?.includes(player.id)||false,deputy:spec.deputy===player.id,deputyName:players.find(p=>p.id===spec.deputy)?.name||'',ownerName:players.find(p=>p.id===spec.owner)?.name||'',queueCount:spec.queue?.length||0,series:!!(spec.upcoming.length||Object.keys(spec.totals||{}).length),categories:updated.status==='finished'&&!isAdult?quizThemes:[]}:{}),
       revision:(spec.generation||0)*1000000000+(spec.serial||0)*100+updated.round*4+({lobby:0,question:1,reveal:2,finished:3}[updated.status]||0),vote:!!current.adult,adult:isAdult,
       pack: modern?spec.title:PACKS[room.pack]?.title || PACKS[0].title,
-      players: leaderboard.map(({ name, avatar, score, id }) => ({ name, avatar, score, ...(spec.owner?{id,eveningScore:score+(spec.totals?.[id]||0)}:{}), isYou: id === player.id })),
+      ...(teams ? { teams, trackLength: order.length * 3 } : {}),
+      players: leaderboard.map(({ name, avatar, score, id }) => ({ name, avatar, score, ...(teams ? { team: teamOf[id] } : {}), ...(spec.owner?{id,eveningScore:score+(spec.totals?.[id]||0)}:{}), isYou: id === player.id })),
       answered: answers.some(a => a.player_id === player.id && a.round === updated.round),
       countAnswered: answers.filter(a => a.round === updated.round).length,
-      ...(updated.status === 'reveal' && autoNextAt ? { autoNextAt } : {}) };
+      ...(updated.status === 'reveal' && autoNextAt ? { autoNextAt } : {}),
+      ...(twists ? { twists: { kind: updated.round === stealRound ? 'steal' : updated.round === order.length - 1 ? 'final' : '', jokerRound: spec.jokers?.[player.id] ?? null, jokers: contestants.filter(p => spec.jokers?.[p.id] === updated.round).length } } : {}) };
     if (updated.status !== 'lobby') result.question = { category: current.category, text: current.q, options: current.a, ...(current.image?{image:publicImage(current.image)}:{}),...(revealed&&!current.adult ? { correct: current.correct } : {}) };
     if(revealed&&current.adult){result.votes=current.a.map((_,i)=>answers.filter(a=>a.round===updated.round&&a.choice===i).length);result.passCount=answers.filter(a=>a.round===updated.round&&a.choice===-1).length;}
     return json(result);

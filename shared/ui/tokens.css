@@ -1,6 +1,6 @@
 /* A közös alkalmazás és a natív játékképernyők megosztott tokenjei. */
 :root {
-  color-scheme: light;
+  color-scheme: only light; /* a böngésző kényszerített sötétítése ne írja felül a krémszínű világos témát */
   --canvas:#f5efe5; --surface:#fffaf2; --surface-alt:#eae2f6;
   --ink:#2c213a; --muted:#64586d; --line:#b8a8c5;
   --accent:#6335d3; --on-accent:#ffffff; --highlight:#f9cc49;
@@ -15,7 +15,7 @@
   --z-nav:10; --z-review:20;
 }
 [data-theme="dark"] {
-  color-scheme:dark;
+  color-scheme:only dark;
   --canvas:#20182e; --surface:#30243f; --surface-alt:#40314f;
   --ink:#fff7ed; --muted:#d1c2dd; --line:#806b94;
   --accent:#c7aaff; --on-accent:#281141; --highlight:#ffda64;

@@ -5,3 +5,5 @@
 
 #status{position:static;max-width:1180px;margin:0 auto}#status:not(:empty){position:static;margin:24px;padding:12px;border:1px solid var(--line);border-radius:12px}
 .quick-picks{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.quick-picks button{font-size:14px;min-height:44px;padding:10px 14px}.home-crew{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0;padding:16px 0;border-block:1px solid var(--line)}.home-crew h2{font-size:16px}.home-crew p{flex:1;min-width:0;overflow-wrap:anywhere;color:var(--muted);font-size:14px}.home-crew a{display:inline-flex;align-items:center;min-height:44px;font-size:14px}.category-label{font-size:12px;color:var(--muted);font-weight:700}
+/* Programból fókuszált tartalomblokk és címsor (képernyőolvasónak szól) ne kapjon látható keretet. */
+[tabindex="-1"]:focus{outline:none}
