@@ -1,4 +1,5 @@
 """Függőségmentes, külön base pathon is használható statikus többbelépős build."""
+import re
 import argparse, hashlib, json, os, pathlib, posixpath, shutil, tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -43,7 +44,9 @@ try:
     assets.update(g['cover'] for g in catalog if g.get('cover'))
     assets.update(['tarsas/images/club-hero-v2.webp', 'tarsas/images/club-pairs-v2.webp', 'tarsas/images/club-avatars-v2.webp'])
     assets.update('tarsas/kozos-kviz/' + f for f in ['local-logic.mjs', 'scoring.mjs', 'questions.js', 'bank.mjs?v=73', 'question-copy.mjs?v=73', 'bank/questions.mjs', 'pictures.mjs'])
-    assets.update(str(f.relative_to(stage)) for f in (stage / 'tarsas/kozos-kviz/images').glob('person-*.webp'))
+    # A szobák semleges nevű portrémásolatai (worker.js: PICTURE_ALIASES) csak online kellenek, az offline csomagba nem.
+    portraits = set(re.findall(r'images/(person-[a-z]+\.webp)', (stage / 'tarsas/kozos-kviz/pictures.mjs').read_text()))
+    assets.update(str(f.relative_to(stage)) for f in (stage / 'tarsas/kozos-kviz/images').glob('person-*.webp') if f.name in portraits)
     assets = sorted(assets)
     payload = ''.join(path + hashlib.sha256((stage / path.split('?')[0]).read_bytes()).hexdigest() for path in assets)
     version = hashlib.sha256(payload.encode()).hexdigest()[:16]

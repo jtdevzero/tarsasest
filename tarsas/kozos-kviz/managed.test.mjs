@@ -21,10 +21,10 @@ for(const mode of ['stage','phones'])for(const count of [2,5,8])test(`${mode}: $
 });
 test('Késői csatlakozás, hiányzó/stale kör, lejárt válasz, idegen játékostoken, host kiesés/visszatérés',async()=>{
  const c=setup(),h=await call(c,'rooms',{}, {mode:'phones',name:'Gazda',source:'bank',timeLimit:15}),g=await call(c,'join',{}, {code:h.code,name:'Vendég'}),r='rooms/'+h.code;
- await call(c,r+'/start',h,{});assert.equal((await call(c,'join',{}, {code:h.code,name:'Késő'})).statusCode,409);
+ await call(c,r+'/start',h,{});assert.equal((await call(c,'join',{}, {code:h.code,name:'Késő'})).statusCode,200);
  assert.equal((await call(c,r+'/answer',g,{choice:0})).statusCode,409);assert.equal((await call(c,r+'/answer',g,{choice:0,round:0},1025000)).statusCode,409);
  assert.equal((await call(c,r,{token:'0'.repeat(48)})).statusCode,401);assert.equal((await call(c,r+'/next',g,{round:0})).statusCode,403);
- assert.equal((await call(c,r,g)).status,'question');await call(c,r+'/reveal',h,{round:0},1026000);await call(c,r+'/next',h,{round:0},1027000);
+ assert.equal((await call(c,r,g)).status,'reveal');await call(c,r+'/reveal',h,{round:0},1026000);await call(c,r+'/next',h,{round:0},1027000);
  assert.equal((await call(c,r+'/answer',g,{choice:0,round:0},1028000)).statusCode,409);assert.equal((await call(c,r+'/reveal',h,{round:0},1028000)).statusCode,409);
  assert.equal((await call(c,r,h)).round,1);
 });

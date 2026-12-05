@@ -30,3 +30,14 @@ npm ci && npm run build && (npm start &) && npm run test:online && npm run test:
 ```
 
 Ezután jön a 2/3/4 csapatos, 4/6/8 telefonos teljes pályás meccs és visszavágó friss futtatása.
+
+## Kvízaréna-javítások ezen az ágon (2026-12-05)
+
+- A képes szobákban a szerver semleges nevű portrémásolatot küld ki (`worker.js`: `PICTURE_ALIASES`), a fájlnév nem árulja el a választ.
+- Időzített körben a határidő után egy másodperccel a szerver magától felfed; a következő kérdésre továbbra is csak a házigazda léptet.
+- Banki szobába futó parti közben is be lehet lépni; a későn érkező nulláról indul.
+- Új szoba létrehozásakor a 25 óránál régebbi szobák adagokban törlődnek.
+- Az állapotlekérdezés kéréskorlátja memóriában számol, nem ír az adatbázisba.
+- A végeredmény után a kliens nem kérdezi tovább a szervert.
+
+**A szerveroldali változások csak a kvízbackend külön kiadása után élnek.** A kliens a régi backenddel is működik; a régi backend a régi képneveket küldi, ezek megmaradtak.

@@ -5,13 +5,19 @@ const DEFAULT_CATALOG={questions:QUESTIONS,packs:PACKS,questionsForPack};
 
 const ORIGINS = new Set(['https://jtdevzero.github.io', 'http://localhost:3000', 'http://127.0.0.1:3000']);
 const CLOCK = 25000;
+// A szobákban a portré semleges nevű másolatát küldjük ki, hogy a fájlnév ne árulja el a választ.
+export const PICTURE_ALIASES = Object.freeze({'images/person-einstein.webp':'images/person-cthktrhg.webp','images/person-curie.webp':'images/person-cmfkwvkh.webp','images/person-tesla.webp':'images/person-rpwzftgj.webp','images/person-darwin.webp':'images/person-wnwscvwb.webp','images/person-newton.webp':'images/person-xqfhdznt.webp','images/person-lovelace.webp':'images/person-cxgzxdft.webp','images/person-mozart.webp':'images/person-cpncdwsf.webp','images/person-beethoven.webp':'images/person-qbkmcnmc.webp'});
+const publicImage = path => PICTURE_ALIASES[path] || path;
+// Időzített körben a határidő után ennyivel a szerver maga fedi fel a választ.
+const AUTO_REVEAL_GRACE = 1000;
 const ROOM_LIFETIME = 24 * 60 * 60 * 1000;
+const STALE_ROOM_AGE = ROOM_LIFETIME + 60 * 60 * 1000;
 const json = (body, status = 200, headers = {}) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers } });
 const fail = (message, status = 400) => json({ error: message }, status);
 const token = () => Array.from(crypto.getRandomValues(new Uint8Array(24)), n => n.toString(16).padStart(2, '0')).join('');
 const code = () => Array.from(crypto.getRandomValues(new Uint8Array(6)), n => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n % 32]).join('');
 const normalize = name => String(name ?? '').trim().replace(/\s+/g, ' ').slice(0, 24);
-const AVATARS = ['🦊','🐻','🐼','🐸','🐰','🦄','🐉','🧙','🧚','🦁','🐙','🐧'];
+export const AVATARS = ['🦊','🐼','🐻','🐰','🐧','🐸','🦄','🐉','🧙','🧚','🦁','🐙'];
 const avatar = value => AVATARS.includes(value) ? value : AVATARS[0];
 const headerToken = req => (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
 
@@ -27,7 +33,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       return json({ status: 'ok', storage: 'ready' });
     } catch { return fail('Az adatbázis nem érhető el.', 503); }
   }
-  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
+  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,lateJoin:true,autoReveal:true},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
   if (!['GET', 'POST'].includes(method)) return fail('Nem támogatott kérés.', 405);
   if (method === 'POST' && Number(request.headers.get('content-length') || 0) > 4096)
     return fail('A kérés túl nagy.', 413);
@@ -56,6 +62,15 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
         order={...order,displayHostId:playerId};
       }
       if(payload.source!=='bank'&&PACKS[pack]?.adult&&payload.adultConfirmed!==true)return fail('A 18+ módhoz önkéntes nagykorú részvétel szükséges.');
+      // Lejárt szobák takarítása kis adagokban; hiba esetén a létrehozás nem áll meg.
+      try {
+        const stale = "SELECT code FROM rooms WHERE created_at < ? ORDER BY created_at LIMIT 20";
+        await env.DB.batch([
+          env.DB.prepare(`DELETE FROM answers WHERE room_code IN (${stale})`).bind(now - STALE_ROOM_AGE),
+          env.DB.prepare(`DELETE FROM players WHERE room_code IN (${stale})`).bind(now - STALE_ROOM_AGE),
+          env.DB.prepare(`DELETE FROM rooms WHERE code IN (${stale})`).bind(now - STALE_ROOM_AGE)
+        ]);
+      } catch (err) { console.error('quiz room cleanup failure', err?.name || 'Error'); }
       for (let attempts = 0; attempts < 4; attempts++) {
         const roomCode = code();
         try {
@@ -79,7 +94,10 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if(Object.hasOwn(spec,'closedAt'))return fail('A házigazda lezárta ezt a szobát.',410);
       const displayId=spec.displayHostId||'';
       if((spec.kind==='poll'||Array.isArray(spec)&&PACKS[room.pack]?.adult)&&payload.adultConfirmed!==true)return fail('A 18+ szobához minden játékos önkéntes nagykorú részvétele szükséges.');
-      if (room.status !== 'lobby') return fail('A játék már elkezdődött.', 409);
+      // Banki (új) szobába futó parti közben is be lehet ülni; a későn érkező nulláról indul.
+      const late = !Array.isArray(spec) && spec.version === 2 && spec.source === 'bank' && ['question', 'reveal'].includes(room.status);
+      if (room.status !== 'lobby' && !late) return fail(room.status === 'finished' ? 'Ez a parti már véget ért.' : 'A játék már elkezdődött.', 409);
+      const open = late ? "status IN ('question','reveal')" : "status='lobby'";
       const count = displayId?await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).first():await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=?').bind(roomCode).first();
       if (count.n >= 24) return fail('A szoba megtelt.', 409);
       const existing = displayId?await env.DB.prepare('SELECT id FROM players WHERE room_code=? AND name=? COLLATE NOCASE AND id<>?').bind(roomCode,name,displayId).first():await env.DB.prepare('SELECT id FROM players WHERE room_code=? AND name=? COLLATE NOCASE').bind(roomCode, name).first();
@@ -88,11 +106,11 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       // Recheck capacity and duplicate names inside the write itself: two joins may
       // have passed the optimistic checks above at the same time.
       const inserted = displayId?await env.DB.prepare(`INSERT INTO players(id,room_code,name,token,joined_at,avatar)
-        SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM rooms WHERE code=? AND status='lobby' AND created_at > ?)
+        SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM rooms WHERE code=? AND ${open} AND created_at > ?)
         AND (SELECT COUNT(*) FROM players WHERE room_code=? AND id<>?) < 24
         AND NOT EXISTS (SELECT 1 FROM players WHERE room_code=? AND name=? COLLATE NOCASE AND id<>?)`)
         .bind(token(),roomCode,name,playerToken,now,avatar(payload.avatar),roomCode,now-ROOM_LIFETIME,roomCode,displayId,roomCode,name,displayId).run():await env.DB.prepare(`INSERT INTO players(id,room_code,name,token,joined_at,avatar)
-        SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM rooms WHERE code=? AND status='lobby' AND created_at > ?)
+        SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM rooms WHERE code=? AND ${open} AND created_at > ?)
         AND (SELECT COUNT(*) FROM players WHERE room_code=?) < 24
         AND NOT EXISTS (SELECT 1 FROM players WHERE room_code=? AND name=? COLLATE NOCASE)`)
         .bind(token(), roomCode, name, playerToken, now, avatar(payload.avatar), roomCode, now - ROOM_LIFETIME, roomCode, roomCode, name).run();
@@ -134,6 +152,13 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     const roundDuration=timed&&[15000,30000].includes(spec.durationMs)?spec.durationMs:CLOCK;
     const duration=modern&&isVote?0:roundDuration;
     const expired = room.status === 'question' && duration>0 && now >= room.round_started + duration;
+    let autoRevealed = false;
+    if (timed && expired && now >= room.round_started + duration + AUTO_REVEAL_GRACE) {
+      // Ha a házigazda nem fed fel, a kör nem áll meg: bármelyik kérés lezárja a lejárt kérdést.
+      await env.DB.prepare("UPDATE rooms SET status='reveal' WHERE code=? AND status='question' AND round=? AND round_started=?")
+        .bind(roomCode, room.round, room.round_started).run();
+      room.status = 'reveal'; autoRevealed = true;
+    }
     if (action) {
       if (method !== 'POST') return fail('A művelethez POST szükséges.', 405);
       if (action === 'answer') {
@@ -161,6 +186,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
         if(action!=='start'&&(modern||env.REQUIRE_ROUND_MATCH||payload.round!==undefined)&&payload.round!==room.round)return fail('A kör közben megváltozott. Frissítsd a játékot!',409);
         if(action==='start'&&displayId){const count=await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).first();if(!count.n)return fail('Várjatok legalább egy válaszoló játékosra.',409);}
         if (action === 'start' && room.status === 'lobby') await env.DB.prepare("UPDATE rooms SET status='question',round_started=? WHERE code=? AND status='lobby'").bind(now, roomCode).run();
+        else if (action === 'reveal' && autoRevealed) { /* a szerver már felfedte; a kérés ismételhető */ }
         else if (action === 'reveal' && room.status === 'question') {
           // A delayed reveal must never close a newer question that started
           // while this request was waiting for the database.
@@ -193,13 +219,13 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     const result = { code: roomCode, mode: updated.mode, status: updated.status, round: updated.round, total: order.length,
       durationMs:duration,maxPoints:timed?1000:150,scoring:timed?'time1000':'legacy',
       deadline: duration?updated.round_started + duration:0, serverTime: now, host, you: player.id,
-      role:displayId===player.id?'display':'player',features:{displayHost:true,closeRoom:true},
+      role:displayId===player.id?'display':'player',features:{displayHost:true,closeRoom:true,lateJoin:true,autoReveal:true},
       revision:updated.round*4+({lobby:0,question:1,reveal:2,finished:3}[updated.status]||0),vote:!!current.adult,adult:isAdult,
       pack: modern?spec.title:PACKS[room.pack]?.title || PACKS[0].title,
       players: leaderboard.map(({ name, avatar, score, id }) => ({ name, avatar, score, isYou: id === player.id })),
       answered: answers.some(a => a.player_id === player.id && a.round === updated.round),
       countAnswered: answers.filter(a => a.round === updated.round).length };
-    if (updated.status !== 'lobby') result.question = { category: current.category, text: current.q, options: current.a, ...(current.image?{image:current.image}:{}),...(revealed&&!current.adult ? { correct: current.correct } : {}) };
+    if (updated.status !== 'lobby') result.question = { category: current.category, text: current.q, options: current.a, ...(current.image?{image:publicImage(current.image)}:{}),...(revealed&&!current.adult ? { correct: current.correct } : {}) };
     if(revealed&&current.adult){result.votes=current.a.map((_,i)=>answers.filter(a=>a.round===updated.round&&a.choice===i).length);result.passCount=answers.filter(a=>a.round===updated.round&&a.choice===-1).length;}
     return json(result);
   } catch (err) {
@@ -222,10 +248,19 @@ export function createQuizWorker(catalog=DEFAULT_CATALOG){return {
 };}
 export default createQuizWorker();
 
+const memoryHits=new Map();let memoryWindow=0;
 async function limitRequest(request,env,now,path,method){
  const kind=path==='/rooms'&&method==='POST'?'create':path==='/join'&&method==='POST'?'join':'traffic';
  const max=kind==='create'?30:kind==='join'?240:3000,start=Math.floor(now/60000)*60000;
  const ip=request.headers.get('cf-connecting-ip')||'unattributed';
+ if(kind==='traffic'&&method==='GET'){
+  // Az állapotlekérdezés a leggyakoribb kérés: ezt példányonként memóriában számoljuk, adatbázisírás nélkül.
+  if(memoryWindow!==start){memoryWindow=start;memoryHits.clear();}
+  if(memoryHits.size>20000)memoryHits.clear();
+  const hits=(memoryHits.get(ip)||0)+1;memoryHits.set(ip,hits);
+  if(hits>max)return json({error:'Túl sok kérés. Rövidesen próbáld újra.',retryAfter:Math.ceil((start+60000-now)/1000)},429,{'retry-after':String(Math.ceil((start+60000-now)/1000))});
+  return null;
+ }
  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(ip))),n=>n.toString(16).padStart(2,'0')).join('');
  const row=await env.DB.prepare('INSERT INTO quiz_api_limits(bucket,hits,expires_at) VALUES(?,1,?) ON CONFLICT(bucket) DO UPDATE SET hits=hits+1 RETURNING hits').bind(kind+':'+start+':'+hash,start+60000).first();
  if(row.hits>max)return json({error:'Túl sok kérés. Rövidesen próbáld újra.',retryAfter:Math.ceil((start+60000-now)/1000)},429,{'retry-after':String(Math.ceil((start+60000-now)/1000))});
