@@ -18,7 +18,7 @@ const fail = (message, status = 400) => json({ error: message }, status);
 const token = () => Array.from(crypto.getRandomValues(new Uint8Array(24)), n => n.toString(16).padStart(2, '0')).join('');
 const code = () => Array.from(crypto.getRandomValues(new Uint8Array(6)), n => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[n % 32]).join('');
 const normalize = name => String(name ?? '').trim().replace(/\s+/g, ' ').slice(0, 24);
-export const AVATARS = ['🦊','🐼','🐻','🐰','🐧','🐸','🦄','🐉','🧙','🧚','🦁','🐙'];
+export const AVATARS = ['🦊','🐼','🐻','🐰','🐧','🐸','🦄','🐉','🧙','🧚','🦁','🐙','🦥','🦙','🐔','🦝','🐷','🦆','👽','🤖','🥑','🌵','👻','🦖'];
 const avatar = value => AVATARS.includes(value) ? value : AVATARS[0];
 const headerToken = req => (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
 

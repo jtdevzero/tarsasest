@@ -42,7 +42,7 @@ try:
     assets.update(str(f.relative_to(stage)) for f in (stage / 'parliamo/fonts').glob('*') if f.is_file())
     catalog = json.loads((stage / 'shared/data/games.json').read_text())
     assets.update(g['cover'] for g in catalog if g.get('cover'))
-    assets.update(['tarsas/images/club-hero-v2.webp', 'tarsas/images/club-pairs-v2.webp', 'tarsas/images/club-avatars-v2.webp'])
+    assets.update(['tarsas/images/club-hero-v2.webp', 'tarsas/images/club-pairs-v2.webp', 'tarsas/images/club-avatars-v2.webp', 'tarsas/images/club-avatars-v3.webp'])
     assets.update('tarsas/kozos-kviz/' + f for f in ['local-logic.mjs', 'scoring.mjs', 'questions.js', 'bank.mjs?v=73', 'question-copy.mjs?v=73', 'bank/questions.mjs', 'pictures.mjs'])
     # A szobák semleges nevű portrémásolatai (worker.js: PICTURE_ALIASES) csak online kellenek, az offline csomagba nem.
     portraits = set(re.findall(r'images/(person-[a-z]+\.webp)', (stage / 'tarsas/kozos-kviz/pictures.mjs').read_text()))
