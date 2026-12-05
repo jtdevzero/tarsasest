@@ -25,9 +25,9 @@
   },
   {
     "path": "tarsas/kozos-kviz/worker.js",
-    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás.",
+    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás.",
     "before": "331e52347b8e1608eaaced232b1058818b16c9514ce53c054066d96445eacc49",
-    "after": "74220d62abf4fa7d65d53cc2d4688185781a9381c4941520c0af6feda90de767"
+    "after": "a641cf473296a073fe32ccf5f8d76426858e356dbe0a955012d86ee88472a395"
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",

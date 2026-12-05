@@ -41,6 +41,12 @@ python3 scripts/build.py --base /onismeret/ --out /tmp/tarsasest-base-proof
 
 A frontend relatív modulútvonalai mindkét projekt-prefixen és a `/` gyökéren is működnek. A régi `/tarsas/`, `/paros/` és játékalútvonalak megmaradnak az új repo gyökeréhez képest. A build csak a konkrét régi GitHub Pages visszahivatkozást teszi prefixfüggetlen, relatív hivatkozássá; a meglévő API-origin változatlan.
 
+## Közös kvíz helyi kipróbálása
+
+Az `npm run preview:club` a 3101-es porton indítja a klubot és a saját, memóriában tárolt kvízszobáit. A kiírt /club/ címet nyisd meg külön böngészőprofilokban. Ez az előnézet ugyanazon a gépen működik; a szobák a folyamat leállásakor megszűnnek.
+
+Az új szobáknál a házigazda választhat kávéházi pontozást és háromfordulós estet. A váróban a Játékvezetés alatt jelölhet ki helyettest vagy adhatja át a vezetést. Parti közben ezek a lehetőségek a partimenüben találhatók. A kijelölt helyettes maga kezdeményezi az átvételt. Az eredményoldalról indított következő parti megőrzi a kódot, a játékosokat és a figurákat; ekkor csatlakoznak a várólistások is. A korábbi szerverrel az eredeti játékmódok érhetők el.
+
 ## Ellenőrzés
 
 ```sh

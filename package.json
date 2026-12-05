@@ -12,6 +12,7 @@
     "test:paros": "node --test paros/tests/content.test.cjs paros/tests/jackpot.test.cjs && node paros/tests/run.cjs && node paros/tests/jackpot-browser.cjs && node paros/tests/a11y.cjs",
     "test:hp": "HP_BACKEND_ROOT=backends/hp node --test tarsas/harry-potter/tests/*.test.cjs",
     "test:hp:server": "node --test backends/hp/tests/hp.test.mjs",
+    "preview:club": "python3 scripts/build.py --base /club/ && node scripts/preview-club.mjs",
     "test:browser": "node tests/framework/browser.cjs",
     "test:native": "node tests/framework/native-browser.cjs",
     "test:performance": "node tests/framework/performance.cjs",
