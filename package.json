@@ -21,7 +21,8 @@
     "test:arena": "node tests/framework/arena-playthrough.cjs",
     "test:catalog": "node tests/framework/legacy-browser.cjs && node tests/framework/family-browser.cjs",
     "audit:questions": "node scripts/audit-quiz-bank.mjs",
-    "test:activity-board": "node tests/framework/activity-board-browser.cjs"
+    "test:activity-board": "node tests/framework/activity-board-browser.cjs",
+    "test:activity-extra": "node tests/framework/activity-extra-browser.cjs"
   },
   "devDependencies": {
     "axe-core": "4.10.2",
