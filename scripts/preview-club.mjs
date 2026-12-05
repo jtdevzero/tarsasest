@@ -6,10 +6,13 @@ import {fileURLToPath} from 'node:url';
 import worker from '../tarsas/kozos-kviz/worker.js';
 import {quizDB} from '../tests/support/quiz-db.mjs';
 
+import {createActivityAPI} from '../backends/activity-live/server.mjs';
+const activity=createActivityAPI();
 const root=fileURLToPath(new URL('../dist/',import.meta.url));
 await readFile(path.join(root,'index.html'));
 const database=quizDB();
 const port=Number(process.env.CLUB_PREVIEW_PORT || 3101);
+const bindHost=process.env.CLUB_PREVIEW_HOST || '127.0.0.1';
 const origin='http://127.0.0.1:'+port;
 const types={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css',
   '.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml',
@@ -20,7 +23,7 @@ const server=http.createServer(async (req,res)=>{
     if(url.pathname.startsWith('/api/')){
       const request=new Request(url,{method:req.method,headers:req.headers,
         ...(req.method==='POST'?{body:req,duplex:'half'}:{})});
-      const response=await worker.fetch(request,{DB:database});
+      const response=url.pathname.startsWith('/api/activity/') ? await activity(request) : await worker.fetch(request,{DB:database});
       res.writeHead(response.status,Object.fromEntries(response.headers));
       res.end(Buffer.from(await response.arrayBuffer()));
       return;
@@ -46,4 +49,4 @@ const server=http.createServer(async (req,res)=>{
     res.writeHead(error.code==='ENOENT'?404:500).end();
   }
 });
-server.listen(port,'127.0.0.1',()=>console.log('Helyi klub és ideiglenes kvízszobák: '+origin+'/club/'));
+server.listen(port,bindHost,()=>console.log('Helyi klub és ideiglenes kvízszobák: '+origin+'/club/'));

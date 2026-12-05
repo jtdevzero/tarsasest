@@ -70,3 +70,13 @@ A [QA és státusz](docs/phase-4/QA.md), [architektúra](docs/phase-4/ARCHITEKTU
 ## Adatok és kiadás
 
 Az eredeti onismeret-oldalak változatlanok. A meglévő, public kvíz Site kódfrissítést kapott, azonos DB-kötéssel és migrációs journallal. Új adatbázisséma, hozzáférésváltás vagy adattörlés nem történt. A GitHub repó létrejötte után a forrás feltölthető, de a régi URL-ek kivezetése és az új Pages élesítése külön kiadási kapu. A külső API ugyanazon `jtdevzero.github.io` originről tudja fogadni a kéréseket; új domain vagy előnézeti origin külön CORS-ellenőrzést kíván.
+
+## Activity Live – első játszható változat
+
+Node 24 vagy újabb verzióval futtasd az `npm run preview:club` parancsot. Nyisd meg a kiírt klubcímet, majd válaszd az **Activity Live megnyitása** hivatkozást. Egy böngészőablakban válaszd a **Szobát nyitok a TV-n** lehetőséget. Négy telefonon vagy négy külön böngészőmunkamenetben nyisd meg az Activity Live-ot és csatlakozz a hatkarakteres kóddal. A telefonokon a név és a szobakód elegendő. Szobánként 4–12 játékos indulhat, páros létszámmal.
+
+Saját, megbízható helyi hálózaton a `CLUB_PREVIEW_HOST=0.0.0.0 npm run preview:club` parancs után minden eszközön a szervergép helyi IP-címét használd, pl. `http://192.168.1.10:3101/club/`. A naplóban megjelenő loopback cím a szervergépen használható. Azonos hálózat és elérhető TCP-port szükséges.
+
+A szerver felváltva osztja két csapatba a belépőket. Az első körsorozatban mindenki egyszer mutogat, a másodikban mindenki egyszer körülír. Az előadó indítja a 45 másodperces órát, találatot vagy passzt rögzíthet, és korábban is lezárhatja a körét. A TV a következő előadóra léptet és a meccs végén visszavágót indíthat. A meccsen belül egy helyes megfejtés egy pont. A játékos ugyanazon böngészőprofilban frissítéskor és a klub újranyitásakor visszakapja a szerepét.
+
+A feladványtár a szerver forrásában van, a statikus webbuild kizárólag a felületet tartalmazza. A teljes játékhoz a Node szobaszervernek is futnia kell. A szobák egy szerverfolyamat memóriájában élnek, 24 óra után vagy folyamat-újraindításkor megszűnnek. Indított előnézet mellett a `npm run test:activity-live` futtatja a TV és négy telefon teljes böngészős próbáját.
