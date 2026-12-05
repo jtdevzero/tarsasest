@@ -38,3 +38,8 @@
 .room-question :focus-visible,.room-lobby :focus-visible,.room-result :focus-visible{outline:4px solid currentColor;outline-offset:3px}
 .figure-select summary{cursor:pointer;min-height:44px;padding:.65rem .3rem}
 .figure-select[open] summary{margin-bottom:.5rem}
+.room-twist{margin:10px auto 0;padding:8px 14px;max-width:100%;border-radius:999px;background:var(--highlight);color:var(--on-highlight);font-weight:700;font-size:clamp(13px,2.6vw,17px);text-align:center;overflow-wrap:anywhere}
+.room-stage .room-twist{font-size:24px;padding:12px 22px}
+.room-round-ranking{width:100%;max-width:640px;margin:8px auto 0;min-width:0}.room-round-ranking h2{margin:0 0 4px;font-size:clamp(15px,3vw,20px);text-align:center}.room-round-ranking .room-ranking{margin:0;gap:4px}.room-round-ranking .room-ranking li{padding:3px 10px;gap:10px;font-size:15px;border-radius:12px}.room-round-ranking .room-avatar{width:28px;height:28px;border-radius:8px}
+.room-stage .room-round-ranking{max-width:900px}.room-stage .room-round-ranking h2{font-size:26px}.room-stage .room-round-ranking .room-ranking{gap:6px}.room-stage .room-round-ranking .room-ranking li{font-size:24px;padding:6px 12px}.room-stage .room-round-ranking .room-avatar{width:36px;height:36px}
+.game-quiz.room-reveal{grid-template-rows:auto auto auto minmax(0,1fr) auto}.room-reveal .game-answers{grid-auto-rows:auto;align-content:start}.room-reveal .game-answer{min-height:52px;padding:26px 12px 8px}.room-reveal .room-round-ranking{overflow:auto;align-self:start;max-height:100%}

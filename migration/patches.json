@@ -25,9 +25,9 @@
   },
   {
     "path": "tarsas/kozos-kviz/worker.js",
-    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba.",
+    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba. Választható csavarok: lopós kör, egyszeri duplázó joker, dupla finálé (séma nélkül, a szoba leírójában).",
     "before": "331e52347b8e1608eaaced232b1058818b16c9514ce53c054066d96445eacc49",
-    "after": "9cf9e1742ba93e96662ff185e013921dd19c808a1c7695a053a82974988ff42f"
+    "after": "488984303b17fb8261283b3e342e5988bf4d2aa5aaf48a43ab9438133b8dcc43"
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",

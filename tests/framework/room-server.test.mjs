@@ -52,3 +52,25 @@ test('az állapotlekérdezés kéréskorlátja nem ír az adatbázisba, a POST t
  let limited=0;for(let i=0;i<3001;i++)if((await req('rooms/'+h.code,h)).status===429)limited++;assert.ok(limited>=1,'a memóriás korlát is érvényesül');
  }finally{db.sqlite.close();}
 });
+
+test('Csavarok: joker egyszer, lopós kör, dupla finálé, pontszám nem megy nulla alá',async()=>{
+ const db=quizDB();try{const host=await call(db,'rooms',{}, {name:'Anna',mode:'phones',source:'bank',timeLimit:30,twists:true});assert.equal(host.http,200);const path='rooms/'+host.code;
+ const guest=await call(db,'join',{}, {name:'Béla',code:host.code});const refs=JSON.parse(db.sqlite.prepare('SELECT question_order FROM rooms WHERE code=?').get(host.code).question_order).refs;assert.equal(refs.length,8);
+ let t=1000000,state=await call(db,path+'/start',host,{},t);assert.equal(state.twists.kind,'');assert.equal(state.twists.jokerRound,null);
+ const play=async(round,a,b)=>{const ok=bankQuestion(refs[round]).correct,bad=(ok+1)%4;await call(db,path+'/answer',host,{round,choice:a?ok:bad},t+7500);const r=await call(db,path+'/answer',guest,{round,choice:b?ok:bad},t+7500);assert.equal(r.status,'reveal');const next=await call(db,path+'/next',host,{round},t+8000);t+=8000;return {r,next};};
+ const score=(s,name)=>s.players.find(p=>p.name===name).score;
+ // 0. kör: Béla jokerrel téved (−200, de nem megy nulla alá), Anna talál: 750
+ assert.equal((await call(db,path+'/joker',guest,{round:1},t)).http,409,'csak a futó körre');const armed=await call(db,path+'/joker',guest,{round:0},t);assert.equal(armed.http,200);assert.equal(armed.twists.jokerRound,0);assert.equal((await call(db,path+'/joker',guest,{round:0},t)).http,409,'egy joker jár');
+ let x=await play(0,true,false);assert.equal(score(x.r,'Anna'),750);assert.equal(score(x.r,'Béla'),0);
+ // 1. kör: Anna jokerrel talál: +1500; válasz után már nem játszható ki
+ assert.equal((await call(db,path+'/joker',host,{round:1},t)).http,200);x=await play(1,true,true);assert.equal(score(x.r,'Anna'),2250);assert.equal(score(x.r,'Béla'),750-200);assert.equal((await call(db,path+'/joker',guest,{round:2},t)).http,409);
+ for(const round of [2,3,4]){x=await play(round,true,true);}assert.equal(x.next.twists.kind,'steal');assert.equal(score(x.r,'Anna'),4500);assert.equal(score(x.r,'Béla'),2800);
+ // 5. kör lopós: Béla téved (−150), Anna megkapja (+150)
+ x=await play(5,true,false);assert.equal(score(x.r,'Anna'),4500+750+150);assert.equal(score(x.r,'Béla'),2800-150);
+ x=await play(6,false,false);assert.equal(x.next.twists.kind,'final');
+ // 7. kör dupla finálé
+ x=await play(7,false,true);assert.equal(score(x.r,'Béla'),2650+1500);assert.equal(score(x.r,'Anna'),5400);assert.equal(x.next.status,'finished');assert.equal(score(x.next,'Béla'),4150);
+ // csavarok nélküli szobában nincs joker
+ const plain=await call(db,'rooms',{}, {name:'Cili',mode:'phones',source:'bank',timeLimit:30});await call(db,'join',{}, {name:'Dani',code:plain.code});const ps=await call(db,'rooms/'+plain.code+'/start',plain,{},t);assert.equal(ps.twists,undefined);assert.equal((await call(db,'rooms/'+plain.code+'/joker',plain,{round:0},t)).http,409);
+ }finally{db.sqlite.close();}
+});
