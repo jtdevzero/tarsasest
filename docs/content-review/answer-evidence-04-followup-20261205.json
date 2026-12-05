@@ -1,0 +1,116 @@
+{
+  "base": "c6d98da58ddbb3d322291221160651bf13410a02",
+  "remainingBefore": 87,
+  "remainingAfter": 83,
+  "evidence": [
+    {
+      "id": "q-60a3917fe5ec11230aae",
+      "category": "Általános műveltség",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik nyelven jelent a „bonjour” jó napot?",
+      "choices": [
+        "Német",
+        "Francia",
+        "Olasz",
+        "Spanyol"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A meglévő helyes válasz elsődleges forrással igazolható: Francia.",
+      "sources": [
+        "https://www.dictionnaire-academie.fr/article/A9B1554"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.dictionnaire-academie.fr/article/A9B1554",
+          "supports": "Az Académie française francia szótára a bonjour szót nappali köszönésként határozza meg."
+        }
+      ],
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "q-03b5db7c793e60bcd7ef",
+      "category": "filmek",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik mexikói ünnep köré épül a Coco?",
+      "choices": [
+        "A halottak napja",
+        "Húsvét",
+        "Karácsony",
+        "Függetlenség napja"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "A meglévő helyes válasz elsődleges forrással igazolható: A halottak napja.",
+      "sources": [
+        "https://www.pixar.com/coco"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.pixar.com/coco",
+          "supports": "A Pixar szerint Miguel Día de los Muertos idején próbál átkelni a virághídon; az ünnep a film történetének része."
+        }
+      ],
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "q-86d3819f4926c54fc471",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik autómárka logója három piros rombusz?",
+      "choices": [
+        "Renault",
+        "Mazda",
+        "Subaru",
+        "Mitsubishi"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A meglévő helyes válasz elsődleges forrással igazolható: Mitsubishi.",
+      "sources": [
+        "https://www.mitsubishi.com/en/profile/group/mark/"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.mitsubishi.com/en/profile/group/mark/",
+          "supports": "A Mitsubishi saját márkatörténete a három rombuszból álló jelről ír, és piros színben mutatja azt."
+        }
+      ],
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "q-0ffe7d3f052bb9be48f0",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik autómárka logója egy villám egy körben?",
+      "choices": [
+        "Opel",
+        "Seat",
+        "Dacia",
+        "Volkswagen"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "A meglévő helyes válasz elsődleges forrással igazolható: Opel.",
+      "sources": [
+        "https://www.opel.com/opel-experimental.html",
+        "https://public-servicebox.opel.com/OVddb/OV/en_GB/Rocks/2021_2026/2023_10/manual_user/OROCKAQ2310en_11_onlineinbrief.pdf#page=38"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.opel.com/opel-experimental.html",
+          "supports": "A gyártó a márkajelként használt villámot Opel Blitz néven mutatja be."
+        },
+        {
+          "url": "https://public-servicebox.opel.com/OVddb/OV/en_GB/Rocks/2021_2026/2023_10/manual_user/OROCKAQ2310en_11_onlineinbrief.pdf#page=38",
+          "supports": "Az Opel kézikönyvének 38. PDF-oldalán a villám átmetszi a körvonalat."
+        }
+      ],
+      "checkedOn": "2026-12-05"
+    }
+  ]
+}
