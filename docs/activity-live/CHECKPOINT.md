@@ -10,6 +10,7 @@
 - Javítás: a menüből indított átadás/átvétel után a felület nem frissült (`closeDialog()` a `shared/runtime/online-quiz.mjs`-ben).
 - Kvízaréna, tudáskérdés: ha mindenki válaszolt (vagy lejárt az idő), a szerver felfed, majd 3 mp múlva magától a következő kérdés jön; nincs kézi léptetés.
 - Kvízaréna, csavarok (választható): egyszeri duplázó joker, lopós kör, dupla finálé; állás minden kör után.
+- Kvízaréna, csapatmód (választható): 2–4 csapat, belépési sorrendben körbeosztva; a csapat bábuja körönként 0–3 mezőt lép a találati arány szerint.
 - Társasjáték-szobák a kvízszoba kódjával és figuráival (`tarsas/kozos-kviz/party.mjs`, `shared/runtime/party-view.mjs`):
   Ki a legvalószínűbb?, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki. Séma nélkül, a meglévő táblákon.
 - Felület: középre igazított válaszszöveg, háromfokú dobogó ugráló figurákkal, 12 új klubfigura (`tarsas/images/club-avatars-v3.webp`).

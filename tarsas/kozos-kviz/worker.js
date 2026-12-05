@@ -54,7 +54,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       return json({ status: 'ok', storage: 'ready' });
     } catch { return fail('Az adatbázis nem érhető el.', 503); }
   }
-  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
+  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true,teams:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
   if (!['GET', 'POST'].includes(method)) return fail('Nem támogatott kérés.', 405);
   if (method === 'POST' && Number(request.headers.get('content-length') || 0) > 4096)
     return fail('A kérés túl nagy.', 413);
@@ -78,6 +78,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       let order;try{order=payload.party!==undefined?partySpec(String(payload.party)):payload.source==='bank'?bankRound(payload):questionsForPack(pack);}catch(error){return fail(error.message);}
       if(payload.source!=='bank'&&payload.timeLimit!==undefined){try{order={version:2,source:'legacy',scoring:'time1000',durationMs:timeLimitMs(payload.timeLimit),kind:PACKS[pack]?.adult?'poll':'quiz',refs:order,title:PACKS[pack].title};}catch(error){return fail(error.message);}}
       if(payload.twists===true && payload.source==='bank' && !Array.isArray(order) && order.scoring==='time1000' && order.kind!=='poll' && payload.cafe!==true) order.twists=true;
+      if([2,3,4].includes(payload.teams) && payload.source==='bank' && payload.party===undefined && !Array.isArray(order) && order.scoring==='time1000' && order.kind!=='poll' && payload.cafe!==true) order.teams=payload.teams;
       if(payload.evening===true && payload.source==='bank' && payload.party===undefined){
         try{Object.assign(order, eveningSettings(payload,playerId));}catch(e){return fail(e.message);}
       }
@@ -363,6 +364,19 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       }, 0);
       return { name: p.name, avatar: p.avatar, score, id: p.id };
     }).sort((a,b) => b.score - a.score || a.name.localeCompare(b.name, 'hu'));
+    // Csapatmód: a játékosok belépési sorrendben körbe kerülnek a csapatokba; a bábu körönként 0–3 mezőt lép a csapat találati aránya szerint.
+    const teamCount = modern && [2,3,4].includes(spec.teams) && timed && !spec.cafe ? spec.teams : 0;
+    const teamOf = Object.fromEntries(contestants.map((p, i) => [p.id, teamCount ? i % teamCount : 0]));
+    let teams = null;
+    if (teamCount) {
+      teams = Array.from({length: teamCount}, (_, i) => ({name: ['Piros','Kék','Sárga','Lila'][i], position: 0, score: 0, members: contestants.filter(p => teamOf[p.id] === i).length}));
+      for (let r = 0; r <= Math.min(updated.round, order.length - 1); r++) {
+        if (r === updated.round && !revealed) break;
+        const question = resolve(order[r]); if (!question || question.adult) continue;
+        teams.forEach((team, i) => { if (!team.members) return; const hits = contestants.filter(p => teamOf[p.id] === i && answers.some(a => a.player_id === p.id && a.round === r && a.choice === question.correct)).length; team.position += Math.round(3 * hits / team.members); });
+      }
+      teams.forEach((team, i) => { if (team.members) team.score = Math.round(leaderboard.filter(p => teamOf[p.id] === i).reduce((sum, p) => sum + p.score, 0) / team.members); });
+    }
     const current = resolve(order[Math.min(updated.round, order.length - 1)]);
     const result = { code: roomCode, mode: updated.mode, status: updated.status, round: updated.round, total: order.length,
       durationMs:duration,maxPoints:spec.cafe?1:timed?1000:150,scoring:spec.cafe?'cafe':timed?'time1000':'legacy',
@@ -371,7 +385,8 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       ...(spec.owner?{displayMember:displayId?{id:displayId,name:players.find(p=>p.id===displayId)?.name||'TV'}:null,generation:spec.generation,upcoming:spec.upcoming.length,againCount:spec.again?.length||0,votedAgain:spec.again?.includes(player.id)||false,deputy:spec.deputy===player.id,deputyName:players.find(p=>p.id===spec.deputy)?.name||'',ownerName:players.find(p=>p.id===spec.owner)?.name||'',queueCount:spec.queue?.length||0,series:!!(spec.upcoming.length||Object.keys(spec.totals||{}).length),categories:updated.status==='finished'&&!isAdult?quizThemes:[]}:{}),
       revision:(spec.generation||0)*1000000000+(spec.serial||0)*100+updated.round*4+({lobby:0,question:1,reveal:2,finished:3}[updated.status]||0),vote:!!current.adult,adult:isAdult,
       pack: modern?spec.title:PACKS[room.pack]?.title || PACKS[0].title,
-      players: leaderboard.map(({ name, avatar, score, id }) => ({ name, avatar, score, ...(spec.owner?{id,eveningScore:score+(spec.totals?.[id]||0)}:{}), isYou: id === player.id })),
+      ...(teams ? { teams, trackLength: order.length * 3 } : {}),
+      players: leaderboard.map(({ name, avatar, score, id }) => ({ name, avatar, score, ...(teams ? { team: teamOf[id] } : {}), ...(spec.owner?{id,eveningScore:score+(spec.totals?.[id]||0)}:{}), isYou: id === player.id })),
       answered: answers.some(a => a.player_id === player.id && a.round === updated.round),
       countAnswered: answers.filter(a => a.round === updated.round).length,
       ...(updated.status === 'reveal' && autoNextAt ? { autoNextAt } : {}),

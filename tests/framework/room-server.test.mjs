@@ -74,3 +74,16 @@ test('Csavarok: joker egyszer, lopós kör, dupla finálé, pontszám nem megy n
  const plain=await call(db,'rooms',{}, {name:'Cili',mode:'phones',source:'bank',timeLimit:30});await call(db,'join',{}, {name:'Dani',code:plain.code});const ps=await call(db,'rooms/'+plain.code+'/start',plain,{},t);assert.equal(ps.twists,undefined);assert.equal((await call(db,'rooms/'+plain.code+'/joker',plain,{round:0},t)).http,409);
  }finally{db.sqlite.close();}
 });
+
+test('Csapatkvíz: körbeosztott csapatok, a bábu a találati arány szerint lép, csapatátlag',async()=>{
+ const db=quizDB();try{const host=await call(db,'rooms',{}, {name:'Anna',mode:'phones',source:'bank',timeLimit:30,teams:2});const path='rooms/'+host.code;
+ const all=[host];for(const [i,name] of ['Béla','Cili','Dani'].entries())all.push(await call(db,'join',{}, {name,code:host.code},1000001+i));
+ const refs=JSON.parse(db.sqlite.prepare('SELECT question_order FROM rooms WHERE code=?').get(host.code).question_order).refs;let t=1000010;
+ let s=await call(db,path+'/start',host,{},t);assert.equal(s.teams.length,2);assert.deepEqual(s.teams.map(x=>x.members),[2,2]);assert.equal(s.trackLength,24);const team=name=>s.players.find(p=>p.name===name).team;assert.equal(team('Anna'),0);assert.equal(team('Béla'),1);assert.equal(team('Cili'),0);assert.equal(team('Dani'),1);
+ const ok=bankQuestion(refs[0]).correct,bad=(ok+1)%4;
+ // Piros (Anna, Cili): mindketten találnak → 3 mező; Kék (Béla, Dani): egy talál → 2 mező (1,5 kerekítve)
+ for(const [i,p] of all.entries())s=await call(db,path+'/answer',p,{round:0,choice:i===3?bad:ok},t+7500);
+ assert.equal(s.status,'reveal');assert.deepEqual(s.teams.map(x=>x.position),[3,2]);assert.deepEqual(s.teams.map(x=>x.score),[750,375]);
+ const plain=await call(db,'rooms',{}, {name:'Emma',mode:'phones',source:'bank',timeLimit:30});await call(db,'join',{}, {name:'Feri',code:plain.code});assert.equal((await call(db,'rooms/'+plain.code+'/start',plain,{},t)).teams,undefined);
+ }finally{db.sqlite.close();}
+});

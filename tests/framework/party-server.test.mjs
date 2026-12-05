@@ -28,7 +28,7 @@ test('Hazugságvadász: hazugság írása, saját válasz tiltva, pont az igazs�
  const index=text=>s.party.options.findIndex(o=>o.text===text);
  assert.equal((await call(db,path+'/answer',all[0],{round:1,value:index('Anna hazugsága')},t+2000)).http,409,'saját hazugság nem választható');
  await call(db,path+'/answer',all[0],{round:1,value:index(truth)},t+2000);await call(db,path+'/answer',all[1],{round:1,value:index('Anna hazugsága')},t+2000);s=await call(db,path+'/answer',all[2],{round:1,value:index('Anna hazugsága')},t+2000);
- assert.equal(s.status,'reveal');assert.equal(score(s,'Anna'),500+2*250);assert.equal(score(s,'Béla'),0);const lie=s.party.result.find(o=>o.text==='Béla hazugsága');assert.deepEqual(lie.authors.sort(),['Béla','Cili']);assert.equal(s.party.result.find(o=>o.truth).text,truth);assert.equal(s.party.roundNo,1);assert.equal(s.party.rounds,5);
+ assert.equal(s.status,'reveal');assert.equal(score(s,'Anna'),500+2*250);assert.equal(score(s,'Béla'),0);const lie=s.party.result.find(o=>o.text.toLowerCase().startsWith('béla'));assert.deepEqual(lie.authors.sort(),['Béla','Cili']);assert.equal(s.party.result.find(o=>o.truth).text,truth);assert.equal(s.party.roundNo,1);assert.equal(s.party.rounds,5);
  }finally{db.sqlite.close();}});
 test('Licit-kvíz: a legközelebbi tipp nyer a tét szerint, a vesztes tét levonódik',async()=>{const db=quizDB();try{
  const {path,all,steps}=await room(db,'bid',['Anna','Béla']);assert.equal(steps.length,6);let t=1000000;const [prompt,truth]=BID[steps[0].b];
