@@ -31,9 +31,9 @@
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",
-    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.",
+    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak",
     "before": "3546c1757a3f8d0354abf65c12e512654d5da22b9c33ea29dff564d1e90c59d7",
-    "after": "6b9920c2cbf4d6f6752e247361cac671288f38084a6824b4f1557d8dd150e15c"
+    "after": "546b37c0d31b6cb5432093e21543b2bed39c126422850fa4cb0ad10518732e21"
   },
   {
     "path": "tarsas/kozos-kviz/managed/README.md",
@@ -104,14 +104,14 @@
   {
     "path": "tarsas/kozos-kviz/room-bank.mjs",
     "before": "f17f13860f0c9684bafff955ee6c5f417768ea1f965599fcf6f0da6ee2c80695",
-    "reason": "7–12. fázis: játéktípusonként elkülönített kategória-metaadat; régi kliensek mezői változatlanok. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban.",
-    "after": "de5d2b473c538de7f90d8727b6a6cea812d8427ce0c0a6f7ce4ecf71f5cd99ef"
+    "reason": "7–12. fázis: játéktípusonként elkülönített kategória-metaadat; régi kliensek mezői változatlanok. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak",
+    "after": "b414e30839b694d972d5415437eb7b0a538986a04edd9d9e84d9d2b8f426e31a"
   },
   {
     "path": "tarsas/kozos-kviz/managed/bundle.mjs",
     "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
-    "reason": "12. fázis: ugyanazon Site /club/ frontend-csomagja; könyvtárindex, SVG/font/manifest MIME, régi gyökér és API megőrzése. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.",
-    "after": "536c061f5b8fe8aafa56b0b098d118e93583214ef028b67c374cf1094e6ac417"
+    "reason": "12. fázis: ugyanazon Site /club/ frontend-csomagja; könyvtárindex, SVG/font/manifest MIME, régi gyökér és API megőrzése. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak",
+    "after": "5a97363d16298c6f7578054a72c022f997940081b65c4f522d04981d9ddb28ec"
   },
   {
     "path": "tarsas/kozos-kviz/bank/questions.mjs",
@@ -146,7 +146,7 @@
   {
     "path": "tarsas/kozos-kviz/managed.test.mjs",
     "before": "92f88c230e6d65a6641a0ec85e98a5fe8067c782d73c031484e776dcdb18da17",
-    "after": "c0c0e51d24e94b2a8c49b219bb4f19c1e754a2ce9c81156c9b7928e170f348e1",
-    "reason": "RC2: frissített katalógusbankszám ellenőrzése. Kvízaréna: automatikus felfedés új elvárása. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba."
+    "after": "1a67e6c622b9f200bff92866e3b41b1be3bcb9cc43524ca55e59a535dfbbf04b",
+    "reason": "RC2: frissített katalógusbankszám ellenőrzése. Kvízaréna: automatikus felfedés új elvárása. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak"
   }
 ]
