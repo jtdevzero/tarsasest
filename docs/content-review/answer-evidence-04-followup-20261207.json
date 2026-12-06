@@ -1,0 +1,241 @@
+{
+  "base": "9c0df53813daf1e09e1815ff03836b4fbde99e7a",
+  "remainingBefore": 74,
+  "remainingAfter": 65,
+  "evidence": [
+    {
+      "id": "q-15dffa07b5898e13c846",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik autómárka logója egy aranyszínű csokornyakkendőre emlékeztető jel?",
+      "choices": [
+        "Ford",
+        "Chevrolet",
+        "Cadillac",
+        "Buick"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A Chevrolet gyári tartozékoldala aranyszínű bowtie jelvényt azonosít.",
+      "sources": [
+        "https://accessories.chevrolet.com/product/front-illuminated-bowtie-emblem-in-gold-85515612"
+      ],
+      "evidence": [
+        {
+          "url": "https://accessories.chevrolet.com/product/front-illuminated-bowtie-emblem-in-gold-85515612",
+          "supports": "A Chevrolet gyári tartozékoldala aranyszínű bowtie jelvényt azonosít."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-0055d744d4f98e8bb17b",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik autómárka logója egy V és egy W egymás alatt egy körben?",
+      "choices": [
+        "Opel",
+        "Volkswagen",
+        "Skoda",
+        "Audi"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A gyártó fejlécében körben V van a W fölött.",
+      "sources": [
+        "https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-brand-about-to-leap-into-the-electric-era-5907/download#page=2"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-brand-about-to-leap-into-the-electric-era-5907/download#page=2",
+          "supports": "A gyártó fejlécében körben V van a W fölött."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-9213a7169bae9c046473",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik autómárka logója egy dőlt H betű ovális keretben?",
+      "choices": [
+        "Haval",
+        "Honda",
+        "Hyundai",
+        "Hummer"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A gyártó fejlécében dőlt H látható ovális keretben.",
+      "sources": [
+        "https://www.hyundai.com/content/dam/hyundai/ww/en/images/company/sustainability/about-sustainability/policy/2025/governance/hyundai-advertising-marketing-ethics-declaration-eng-2025.pdf#page=1"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/company/sustainability/about-sustainability/policy/2025/governance/hyundai-advertising-marketing-ethics-declaration-eng-2025.pdf#page=1",
+          "supports": "A gyártó fejlécében dőlt H látható ovális keretben."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-9384a0b1ca64624adcde",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik luxusautó-márka logója két egymásba fonódó R betű?",
+      "choices": [
+        "Bentley",
+        "Renault",
+        "Range Rover",
+        "Rolls-Royce"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "Az átfedő dupla R-t a Rolls-Royce a saját Badge of Honour jelvényeként írja le.",
+      "sources": [
+        "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0456937EN/rolls-royce-marks-triple-anniversary-of-goodwood-era-experimental-motor-cars"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0456937EN/rolls-royce-marks-triple-anniversary-of-goodwood-era-experimental-motor-cars",
+          "supports": "Az átfedő dupla R-t a Rolls-Royce a saját Badge of Honour jelvényeként írja le."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-dc1fd0d69dc0f78f4d14",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik autómárka logója egy L betű oválisban?",
+      "choices": [
+        "Lexus",
+        "Lotus",
+        "Land Rover",
+        "Lancia"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "A Lexus gyártói sajtóanyaga ovális keretbe tett stilizált L emblémát mutat.",
+      "sources": [
+        "https://global.toyota/pages/news/images/2026/05/07/1100_TZ/Press_Release_en_2.pdf#page=15"
+      ],
+      "evidence": [
+        {
+          "url": "https://global.toyota/pages/news/images/2026/05/07/1100_TZ/Press_Release_en_2.pdf#page=15",
+          "supports": "A Lexus gyártói sajtóanyaga ovális keretbe tett stilizált L emblémát mutat."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-6171b34a3986139cd220",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik platform logója egy kék négyzetben lévő „in”?",
+      "choices": [
+        "Instagram",
+        "Indeed",
+        "LinkedIn",
+        "Pinterest"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A márkairányelv bemutatja az [in] jel kék négyzetes változatát.",
+      "sources": [
+        "https://brand.linkedin.com/in-logo"
+      ],
+      "evidence": [
+        {
+          "url": "https://brand.linkedin.com/in-logo",
+          "supports": "A márkairányelv bemutatja az [in] jel kék négyzetes változatát."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-a82ce7f93d57fd012cc1",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik online enciklopédia logója egy kirakós darabokból álló földgömb?",
+      "choices": [
+        "Quora",
+        "Britannica",
+        "Google",
+        "Wikipédia"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A Wikimedia Foundation a Wikipédiához köti a puzzle-földgömb logót.",
+      "sources": [
+        "https://wikimediafoundation.org/brand-stewardship/brand-creation-and-protection/"
+      ],
+      "evidence": [
+        {
+          "url": "https://wikimediafoundation.org/brand-stewardship/brand-creation-and-protection/",
+          "supports": "A Wikimedia Foundation a Wikipédiához köti a puzzle-földgömb logót."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-00b15d9a7f394dbb6f68",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik olajcég logója egy zöld-sárga napvirág?",
+      "choices": [
+        "OMV",
+        "BP",
+        "Shell",
+        "MOL"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A BP a zöld-sárga napraforgót Helios néven a saját logójaként azonosítja.",
+      "sources": [
+        "https://www.bp.com/about-us/who-we-are/our-history"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.bp.com/about-us/who-we-are/our-history",
+          "supports": "A BP a zöld-sárga napraforgót Helios néven a saját logójaként azonosítja."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-90e1719ea48dedac6da5",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik játékgyártó logója piros alapon fehér betűs felirat, és a műanyag építőkockáiról híres?",
+      "choices": [
+        "Mattel",
+        "Playmobil",
+        "LEGO",
+        "Hasbro"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A gyártói arculati készletben a LEGO felirat fehér, piros mezőben.",
+      "sources": [
+        "https://www.lego.com/en-us/aboutus/newsroom/lego-brand-logos-portfolio-assets"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.lego.com/en-us/aboutus/newsroom/lego-brand-logos-portfolio-assets",
+          "supports": "A gyártói arculati készletben a LEGO felirat fehér, piros mezőben."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    }
+  ]
+}
