@@ -10,3 +10,7 @@
 /* Témaváltó: a betűkészletből hiányzó jel helyett CSS-ből rajzolt, jól látható félkör. */
 #theme,[data-action=theme],.game-head button[data-action=theme]{font-size:0;display:inline-grid;place-items:center;min-width:44px}
 #theme:before,[data-action=theme]:before{content:'';display:block;width:20px;height:20px;border-radius:50%;border:2px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+/* 18+ fül: hat menüpont, pikáns asztal. */
+@media(max-width:700px){.nav{grid-template-columns:repeat(6,minmax(0,1fr))}.nav a{font-size:10.5px;padding:10px 1px;overflow:hidden}}
+.adult-tile .adult-icon{font-size:34px;line-height:1}
+@media(max-width:350px){.nav{left:6px;right:6px;padding:4px;gap:0}.nav a{font-size:9.5px;letter-spacing:-.02em;padding:10px 0}}
