@@ -24,6 +24,10 @@ function bid(p, state, reveal, display) {
   if (state.answered) return `<p class="party-wait">A tipped: <strong>${number(p.mine?.v ?? 0)}${unit}</strong> · ${p.mine?.w ?? 1}× tét. Várjuk a többieket!</p>`;
   return `<form id="party-form" class="party-form"><label class="field">A tipped${unit ? ' (' + esc(p.unit) + ')' : ''}<input name="value" type="number" inputmode="numeric" min="0" max="1000000000" step="1" required autocomplete="off"></label><fieldset class="party-wager"><legend>Tét · a legközelebbi tipp nyer</legend>${[[1, 'Biztos · +300, nincs veszteség'], [2, 'Merész · +600 vagy −100'], [3, 'Mindent bele · +900 vagy −200']].map(([w, label]) => `<label><input type="radio" name="wager" value="${w}"${w === 1 ? ' checked' : ''}> ${w}× ${label}</label>`).join('')}</fieldset><button type="submit" class="primary">Tippelek</button></form>`;
 }
+function race(p, state, reveal, display) {
+  if (reveal) return `<h2 class="party-sub">${p.winner ? 'A leggyorsabb: ' + esc(p.winner) : 'Senki nem találta el.'}</h2><ul class="party-options">${p.options.map((o, i) => `<li class="${i === p.correct ? 'truth' : 'lie'}"><strong>${esc(o)}</strong>${i === p.correct ? '<small>✓ Helyes válasz</small>' : ''}</li>`).join('')}</ul>${p.wrong.length ? `<p class="muted">Elsiette (−50 pont): ${names(p.wrong)}</p>` : ''}`;
+  return `<div class="party-options">${p.options.map((o, i) => `<button class="party-option${p.mine === i ? ' chosen' : ''}" data-action="party-pick" data-value="${i}"${display || state.answered ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>`;
+}
 function draw(p, state, reveal, display, missed) {
   const canvas = `<canvas class="party-canvas" id="party-canvas" width="600" height="600" aria-label="${p.drawing ? 'Rajzvászon' : esc(p.drawer) + ' rajza'}"></canvas>`;
   const found = `<p class="muted" id="party-found">${p.found.length ? 'Kitalálta: ' + names(p.found) : 'Még senki nem találta ki.'}</p>`;
@@ -36,8 +40,8 @@ function draw(p, state, reveal, display, missed) {
 
 export function partyBody(state, {avatar, missed = false}) {
   const p = state.party, reveal = state.status === 'reveal', display = state.role === 'display';
-  const body = p.type === 'vote' ? vote(p, state, avatar, reveal, display) : p.type === 'write' ? write(p, state, display) : p.type === 'pick' ? pick(p, state, reveal, display) : p.type === 'number' ? bid(p, state, reveal, display) : draw(p, state, reveal, display, missed);
-  const hint = {vote: 'Szavazz valakire a társaságból!', write: 'Hazugságvadász · tévesszétek meg egymást', pick: 'Melyik az igazság?', number: 'Becsüld meg!', draw: ''}[p.type];
+  const body = p.type === 'vote' ? vote(p, state, avatar, reveal, display) : p.type === 'write' ? write(p, state, display) : p.type === 'pick' ? pick(p, state, reveal, display) : p.type === 'number' ? bid(p, state, reveal, display) : p.type === 'race' ? race(p, state, reveal, display) : draw(p, state, reveal, display, missed);
+  const hint = {vote: 'Szavazz valakire a társaságból!', write: 'Hazugságvadász · tévesszétek meg egymást', pick: 'Melyik az igazság?', number: 'Becsüld meg!', race: 'Villámkör · csak a leggyorsabb helyes válasz ér pontot', draw: ''}[p.type];
   return `<section class="game-question party-question"><div class="row"><span class="eyebrow">${esc(p.category || hint)}</span>${!reveal && state.durationMs > 0 ? '<span class="game-timer" id="room-timer" aria-hidden="true"></span>' : ''}</div>${p.prompt ? `<h1 id="room-question-title">${esc(p.prompt)}</h1>` : ''}</section><div class="party-body">${body}</div>`;
 }
 

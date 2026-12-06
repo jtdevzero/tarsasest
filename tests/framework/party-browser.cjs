@@ -6,11 +6,12 @@ const ps=[];for(const[i,n]of['Anna','Béla','Cili'].entries()){const p=await mk(
 await tv.waitForFunction(()=>document.querySelectorAll('.room-roster li').length===3);await tv.locator('[data-action=start]:not(:disabled)').click();
 const fits=p=>p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1);
 const head=async n=>{for(const p of [tv,...ps])await p.waitForFunction(n=>document.querySelector('.game-head')?.textContent.includes(n+' / '),n,{timeout:20000});};
-const rounds={likely:8,bluff:5,bid:6,draw:8}[game];
+const rounds={likely:8,bluff:5,bid:6,draw:8,race:10}[game];
 for(let r=1;r<=rounds;r++){await head(r);
  if(game==='likely'){for(const p of ps){await p.locator('[data-action=party-pick]:not(:disabled)').first().waitFor();}
   await ps[0].locator('[data-action=party-pick]').nth(1).click();await ps[1].locator('[data-action=party-pick]').nth(1).click();await ps[2].locator('[data-action=party-pick]').nth(0).click();
   await tv.locator('.party-bars').waitFor();await ps[0].locator('.party-bars').waitFor();}
+ if(game==='race'){for(const p of ps)await p.locator('[data-action=party-pick]:not(:disabled)').first().waitFor();await ps[0].locator('[data-action=party-pick]').nth(0).click();await ps[1].locator('[data-action=party-pick]').nth(1).click();await ps[2].locator('[data-action=party-pick]').nth(2).click();await ps[r%3].locator('[data-action=party-pick]').nth(3).click({timeout:1500,force:true}).catch(()=>{});await tv.locator('.party-options li').first().waitFor({timeout:25000});}
  if(game==='bluff'){for(const[i,p]of ps.entries()){await p.locator('#party-form [name=value]').fill('Kamu válasz '+(i<2?i:1));await p.locator('#party-form [type=submit]').click();}
   for(const p of ps)await p.locator('[data-action=party-pick]').first().waitFor();
   for(const p of ps)await p.locator('[data-action=party-pick]:not(:disabled)').first().click();await tv.locator('.party-options li').first().waitFor();await ps[1].locator('.party-options li').first().waitFor();}
@@ -25,5 +26,6 @@ for(let r=1;r<=rounds;r++){await head(r);
   await tv.waitForFunction(w=>document.querySelector('.party-sub')?.textContent.includes(w),word);}
  for(const p of [tv,...ps])if(!await fits(p))throw Error('vízszintes túlcsordulás '+r);}
 for(const p of [tv,...ps])await p.locator('.room-result .game-ranking').waitFor({timeout:20000});console.log(game,'OK',(await tv.locator('.game-ranking').innerText()).replace(/\n/g,' '));
-if(errs.length)throw Error('konzolhiba: '+errs.slice(0,3).join(' | '));await b.close();}
-(async()=>{for(const game of ['likely','bluff','bid','draw'])await play(game);console.log('party-browser: ok');})().catch(e=>{console.error(e);process.exit(1)});
+// Villámkörben a találat után érkező koppintás szabályosan 409-et kap.
+const real=game==='race'?errs.filter(e=>!e.includes('409')):errs;if(real.length)throw Error('konzolhiba: '+real.slice(0,3).join(' | '));await b.close();}
+(async()=>{for(const game of ['likely','bluff','bid','draw','race'])await play(game);console.log('party-browser: ok');})().catch(e=>{console.error(e);process.exit(1)});
