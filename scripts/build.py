@@ -29,34 +29,34 @@ try:
             target.parent.mkdir(parents=True, exist_ok=True)
             data = file.read_bytes()
             if file.suffix == '.html':
-                back = posixpath.relpath('tarsas', str(relative.parent)).rstrip('/') + '/'
+                back = posixpath.relpath('tarsas', relative.parent.as_posix()).rstrip('/') + '/'
                 data = data.replace(b'https://jtdevzero.github.io/onismeret/tarsas/', back.encode())
-                if str(relative) in ['tarsas/index.html', 'paros/index.html']:
-                    prefix = posixpath.relpath('shared', str(relative.parent))
+                if relative.as_posix() in ['tarsas/index.html', 'paros/index.html']:
+                    prefix = posixpath.relpath('shared', relative.parent.as_posix())
                     bridge = f'<link rel="stylesheet" href="{prefix}/ui/legacy.css"><script type="module" src="{prefix}/runtime/legacy-navigation.mjs"></script>'
                     data = data.replace(b'</head>', bridge.encode() + b'</head>')
             target.write_bytes(data)
     # A natív játékalap zárt statikus függőséghalmaza. Nincs API, token vagy személyes adat.
     assets = {'manifest.webmanifest','tarsas/icons/icon-192.png','tarsas/icons/icon-512.png','tarsas/icons/icon-maskable-512.png','index.html', 'bootstrap.js', 'app.mjs', 'offline.mjs'}
-    assets.update(str(f.relative_to(stage)) for f in (stage / 'shared').rglob('*') if f.is_file())
-    assets.update(str(f.relative_to(stage)) for f in (stage / 'parliamo/fonts').glob('*') if f.is_file())
-    catalog = json.loads((stage / 'shared/data/games.json').read_text())
+    assets.update(f.relative_to(stage).as_posix() for f in (stage / 'shared').rglob('*') if f.is_file())
+    assets.update(f.relative_to(stage).as_posix() for f in (stage / 'parliamo/fonts').glob('*') if f.is_file())
+    catalog = json.loads((stage / 'shared/data/games.json').read_text(encoding="utf-8"))
     assets.update(g['cover'] for g in catalog if g.get('cover'))
     assets.update(['tarsas/images/club-hero-v2.webp', 'tarsas/images/club-pairs-v2.webp', 'tarsas/images/club-avatars-v2.webp', 'tarsas/images/club-avatars-v3.webp'])
     assets.update('tarsas/kozos-kviz/' + f for f in ['local-logic.mjs', 'scoring.mjs', 'questions.js', 'bank.mjs?v=73', 'question-copy.mjs?v=73', 'bank/questions.mjs', 'pictures.mjs'])
     # A szobák semleges nevű portrémásolatai (worker.js: PICTURE_ALIASES) csak online kellenek, az offline csomagba nem.
-    portraits = set(re.findall(r'images/(person-[a-z]+\.webp)', (stage / 'tarsas/kozos-kviz/pictures.mjs').read_text()))
-    assets.update(str(f.relative_to(stage)) for f in (stage / 'tarsas/kozos-kviz/images').glob('person-*.webp') if f.name in portraits)
+    portraits = set(re.findall(r'images/(person-[a-z]+\.webp)', (stage / 'tarsas/kozos-kviz/pictures.mjs').read_text(encoding="utf-8")))
+    assets.update(f.relative_to(stage).as_posix() for f in (stage / 'tarsas/kozos-kviz/images').glob('person-*.webp') if f.name in portraits)
     assets = sorted(assets)
     payload = ''.join(path + hashlib.sha256((stage / path.split('?')[0]).read_bytes()).hexdigest() for path in assets)
     version = hashlib.sha256(payload.encode()).hexdigest()[:16]
-    template = (ROOT / 'scripts/shell-sw.js').read_text()
-    (stage / 'sw.js').write_text(template.replace('__ASSETS__', json.dumps(assets, ensure_ascii=False)).replace('__VERSION__', json.dumps(version)))
+    template = (ROOT / 'scripts/shell-sw.js').read_text(encoding="utf-8")
+    (stage / 'sw.js').write_text(template.replace('__ASSETS__', json.dumps(assets, ensure_ascii=False)).replace('__VERSION__', json.dumps(version)), encoding='utf-8', newline='\n')
     info = {'generator': 'tarsasest-static-v1', 'base': args.base, 'files': {}}
     for file in sorted(stage.rglob('*')):
         if file.is_file():
-            info['files'][str(file.relative_to(stage))] = hashlib.sha256(file.read_bytes()).hexdigest()
-    (stage / '.tarsasest-build.json').write_text(json.dumps(info, ensure_ascii=False, indent=2) + '\n')
+            info['files'][file.relative_to(stage).as_posix()] = hashlib.sha256(file.read_bytes()).hexdigest()
+    (stage / '.tarsasest-build.json').write_text(json.dumps(info, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     if out.exists():
         backup = out.with_name(out.name + '.previous-generated')
         if backup.exists():

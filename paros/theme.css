@@ -24,3 +24,11 @@ html[data-theme] :is(#offline,.photo-credit){color:var(--muted);opacity:1}
 html[data-theme] main .hero p{color:var(--text)}
 html[data-theme] main .hero p.muted{color:var(--muted)}
 html[data-theme] .jackpot-machine{--text:#fff2e8;--muted:#e5bfcc;--accent:#ffb1ba;--on-accent:#492032;--line:#aa7c91;--raised:#573244;--panel:#422636;color:var(--text)}
+/* Játéklista: egységes kártyák, a címkék egész egységként törnek a cím alá, a leírás nem vágódik le. */
+.games .game,.games .game:nth-child(2n){border-radius:18px;box-shadow:none}
+.games .game .title{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;overflow:visible;-webkit-line-clamp:none}
+.games .game .tag{margin:0;max-width:100%;white-space:normal;font-weight:500;letter-spacing:0}
+.games .game .desc{-webkit-line-clamp:3}
+
+.games .game .tag{text-wrap:wrap}
+@media(max-width:420px){.games .game .title{gap:2px 6px}.games .game .tag{padding:0 6px;font-size:11px;line-height:1.45}.games{gap:6px}.games .game .title{line-height:1.12}.games .game,.games .game:nth-child(2n){padding:9px 12px}}
