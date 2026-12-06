@@ -5,7 +5,7 @@ const number = value => Number(value).toLocaleString('hu-HU');
 const names = list => list.map(esc).join(', ');
 
 function vote(p, state, avatar, reveal, display) {
-  if (reveal) return `<h2 class="party-sub">${p.result[0]?.count ? 'A társaság szerint: ' + esc(p.result[0].name) : 'Senki nem szavazott.'}</h2><ul class="party-bars">${p.result.map(r => `<li${r.count && r.count === p.result[0].count ? ' class="top"' : ''}>${avatar(r.avatar)}<span>${esc(r.name)}</span><strong>${r.count} szavazat</strong></li>`).join('')}</ul>`;
+  if (reveal) return `<h2 class="party-sub">${p.result[0]?.count ? 'A társaság szerint: ' + esc(p.result[0].name) : 'Senki nem szavazott.'}</h2><ul class="party-bars">${p.result.map(r => `<li${r.count && r.count === p.result[0].count ? ' class="top"' : r.count ? '' : ' class="none"'}>${avatar(r.avatar)}<span>${esc(r.name)}</span><strong>${r.count} szavazat</strong></li>`).join('')}</ul>`;
   return `<div class="party-people">${p.options.map((o, i) => `<button class="party-person${p.mine === i ? ' chosen' : ''}" data-action="party-pick" data-value="${i}"${display || state.answered ? ' disabled' : ''}>${avatar(o.avatar)}<span>${esc(o.name)}</span></button>`).join('')}</div>`;
 }
 function write(p, state, display) {
@@ -25,7 +25,7 @@ function bid(p, state, reveal, display) {
   return `<form id="party-form" class="party-form"><label class="field">A tipped${unit ? ' (' + esc(p.unit) + ')' : ''}<input name="value" type="number" inputmode="numeric" min="0" max="1000000000" step="1" required autocomplete="off"></label><fieldset class="party-wager"><legend>Tét · a legközelebbi tipp nyer</legend>${[[1, 'Biztos · +300, nincs veszteség'], [2, 'Merész · +600 vagy −100'], [3, 'Mindent bele · +900 vagy −200']].map(([w, label]) => `<label><input type="radio" name="wager" value="${w}"${w === 1 ? ' checked' : ''}> ${w}× ${label}</label>`).join('')}</fieldset><button type="submit" class="primary">Tippelek</button></form>`;
 }
 function race(p, state, reveal, display) {
-  if (reveal) return `<h2 class="party-sub">${p.winner ? 'A leggyorsabb: ' + esc(p.winner) : 'Senki nem találta el.'}</h2><ul class="party-options">${p.options.map((o, i) => `<li class="${i === p.correct ? 'truth' : 'lie'}"><strong>${esc(o)}</strong>${i === p.correct ? '<small>✓ Helyes válasz</small>' : ''}</li>`).join('')}</ul>${p.wrong.length ? `<p class="muted">Elsiette (−50 pont): ${names(p.wrong)}</p>` : ''}`;
+  if (reveal) return `<h2 class="party-sub">${p.winner ? 'A leggyorsabb: ' + esc(p.winner) : 'Senki nem találta el.'}</h2><ul class="party-options party-compact">${p.options.map((o, i) => `<li class="${i === p.correct ? 'truth' : 'lie'}"><strong>${esc(o)}</strong>${i === p.correct ? '<small>✓ Helyes válasz</small>' : ''}</li>`).join('')}</ul>${p.wrong.length ? `<p class="muted">Elsiette (−50 pont): ${names(p.wrong)}</p>` : ''}`;
   return `<div class="party-options">${p.options.map((o, i) => `<button class="party-option${p.mine === i ? ' chosen' : ''}" data-action="party-pick" data-value="${i}"${display || state.answered ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>`;
 }
 function draw(p, state, reveal, display, missed) {

@@ -25,9 +25,9 @@
   },
   {
     "path": "tarsas/kozos-kviz/worker.js",
-    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba. Választható csavarok: lopós kör, egyszeri duplázó joker, dupla finálé (séma nélkül, a szoba leírójában). Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül. Választható csapatmód közös pályával (2–4 csapat).",
+    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba. Választható csavarok: lopós kör, egyszeri duplázó joker, dupla finálé (séma nélkül, a szoba leírójában). Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül. Választható csapatmód közös pályával (2–4 csapat). Egy szobában minden figura egyszer szerepel: foglalt választás helyett az első szabad jár.",
     "before": "331e52347b8e1608eaaced232b1058818b16c9514ce53c054066d96445eacc49",
-    "after": "cef4071492795d824665f15456cccc30967b838b3949176081fd45c3d506573e"
+    "after": "59ddb887022be944f3d0919f34240269efbaac093f74dc199faf77b10952edfa"
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",
