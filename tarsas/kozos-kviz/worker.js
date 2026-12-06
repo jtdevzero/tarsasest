@@ -30,7 +30,7 @@ const headerToken = req => (req.headers.get('authorization') || '').replace(/^Be
 
 const quizThemes=bankCatalog().categoriesByKind.quiz;
 const changed = result => (result.meta?.changes ?? result.changes) === 1;
-const themeSettings = p => ({kind:p.kind||'quiz', category:p.category||'', difficulty:p.difficulty||'', timeLimit:p.timeLimit||30, adultConfirmed:p.adultConfirmed===true});
+const themeSettings = p => ({kind:p.kind||'quiz', category:p.category||'', difficulty:p.difficulty||'', timeLimit:p.timeLimit||30, adultConfirmed:p.adultConfirmed===true, ...(p.count?{count:Number(p.count)}:{})});
 function eveningSettings(payload, playerId) {
   const settings = themeSettings(payload);
   const plan = Array.isArray(payload.plan) ? payload.plan : [];
@@ -56,7 +56,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       return json({ status: 'ok', storage: 'ready' });
     } catch { return fail('Az adatbázis nem érhető el.', 503); }
   }
-  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true,teams:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
+  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true,teams:true,questionCount:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
   if (!['GET', 'POST'].includes(method)) return fail('Nem támogatott kérés.', 405);
   if (method === 'POST' && Number(request.headers.get('content-length') || 0) > 4096)
     return fail('A kérés túl nagy.', 413);
