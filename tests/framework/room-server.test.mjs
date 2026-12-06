@@ -98,3 +98,11 @@ test('egy szobában minden figura egyszer szerepel: foglalt választás helyett 
  assert.equal(a.avatarTaken,undefined);assert.equal(b.avatarTaken,true);const seen=await call(db,'rooms/'+tv.code,tv);assert.equal(new Set(seen.players.map(p=>p.avatar)).size,2);
  }finally{db.sqlite.close();}
 });
+test('választható kvízhossz: 8–20 kérdés, a ki nem tölthető szűrés érthető hibát ad',async()=>{
+ const db=quizDB();try{const cat=await call(db,'catalog');assert.deepEqual(cat.counts,[8,12,16,20]);assert.equal(cat.features.questionCount,true);assert.equal(cat.pools[''].length,4);assert.ok(cat.pools[''][0]>=cat.pools[''][3]);
+ for(const count of [8,12,16,20]){const host=await call(db,'rooms',{}, {name:'Emma',mode:'phones',source:'bank',timeLimit:30,count});await call(db,'join',{}, {name:'Feri',code:host.code});const s=await call(db,'rooms/'+host.code+'/start',host,{});assert.equal(s.total,count);}
+ const plain=await call(db,'rooms',{}, {name:'Emma',mode:'phones',source:'bank',timeLimit:30});await call(db,'join',{}, {name:'Feri',code:plain.code});assert.equal((await call(db,'rooms/'+plain.code+'/start',plain,{})).total,8);
+ const odd=await call(db,'rooms',{}, {name:'Emma',mode:'phones',source:'bank',timeLimit:30,count:999});await call(db,'join',{}, {name:'Feri',code:odd.code});assert.equal((await call(db,'rooms/'+odd.code+'/start',odd,{})).total,8);
+ const small=Object.entries(cat.pools).find(([k,v])=>k&&v[0]>=8&&v[0]<20);assert.ok(small);const bad=await call(db,'rooms',{}, {name:'Emma',mode:'phones',source:'bank',timeLimit:30,count:20,category:small[0]});assert.equal(bad.http,400);assert.match(bad.error,/nincs 20 különböző kérdés/);
+ }finally{db.sqlite.close();}
+});
