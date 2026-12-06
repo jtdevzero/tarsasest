@@ -1,8 +1,9 @@
-# Activity Live és Kvízaréna – állapot (2026-12-05)
+# Activity Live és Kvízaréna – állapot (2026-12-06)
 
-Ág: `claude/confident-brown-w408eo`. Nincs merge a főágba, nincs éles kiadás, nincs backend-telepítés.
+Főág: a #15, #16, #18 és #19 PR összevonva. A felület GitHub Pagesről megy (kézi `pages.yml`, a `main` ágról).
+A szobaszerver (ChatGPT Sites) kiadása külön lépés a `docs/phase-6/DEPLOYMENT.md` szerint; innen nem ellenőrizhető.
 
-## Mi van az ágon
+## Mi van a főágon
 
 - Activity Live többcsapatos pálya (2–4 csapat, 30/45/60 mp, szerveroldali dobás, nyílt kör, visszavágó) – a korábbi átadott ág beolvasztva.
 - Kvízaréna: azonos szobás est (várólista, helyettes, átadás, átvétel, visszavágó, QR), lejárat utáni automatikus felfedés,
@@ -14,6 +15,9 @@
 - Társasjáték-szobák a kvízszoba kódjával és figuráival (`tarsas/kozos-kviz/party.mjs`, `shared/runtime/party-view.mjs`):
   Ki a legvalószínűbb?, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki. Séma nélkül, a meglévő táblákon.
 - Felület: középre igazított válaszszöveg, háromfokú dobogó ugráló figurákkal, 12 új klubfigura (`tarsas/images/club-avatars-v3.webp`).
+
+- Villámkör (gyorsasági társasjáték), telefonon nem görgethető koppintós képernyők, szobánként egyedi figurák, dobogó reflektorral.
+- Páros est: rendezett játéklista (v47 cache); közös felület: CSS-ből rajzolt témaváltó ikon.
 
 ## Helyi kipróbálás
 

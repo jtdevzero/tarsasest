@@ -44,14 +44,14 @@
   {
     "path": "paros/index.html",
     "before": "73e554cd5c510d147c54de23b629e29af51ba1402238ac948cfa486d2d1a111a",
-    "reason": "7–12. fázis: valódi, közös tokenekhez igazított világos/sötét Páros est témaréteg.",
-    "after": "02ce0416d731f80b5392011da26dcc6dfb499e49177aab0dbc87be908ca37917"
+    "reason": "7–12. fázis: valódi, közös tokenekhez igazított világos/sötét Páros est témaréteg. v47: rendezett játéklista (címkék, egységes kártyák, teljes leírás).",
+    "after": "d1f6587854283d58cf866158ee5dafff950369b81d64de25c3d160e83ee116fa"
   },
   {
     "path": "paros/sw.js",
     "before": "63bd57e2673419eb02b7cef1c2a2f2ab82c769d254ba807238e2ed2b139e8693",
-    "reason": "7–12. fázis: v46, témaréteg/fontok/adapter cache, futó privát játékot nem megszakító aktiválás.",
-    "after": "6c910a15c69a7941dbd510140d78b8c829a12b49cf0dcfeb166e82786d2aa93d"
+    "reason": "7–12. fázis: v47, témaréteg/fontok/adapter cache, futó privát játékot nem megszakító aktiválás. v47: rendezett játéklista (címkék, egységes kártyák, teljes leírás).",
+    "after": "31d5166f62cc71af12bccb2ec758f18149409b160c504b9ee5a3401d6bbbc359"
   },
   {
     "path": "tarsas/sw.js",

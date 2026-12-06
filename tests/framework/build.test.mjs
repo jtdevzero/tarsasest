@@ -10,6 +10,6 @@ test('statikus többbelépős build három base pathon: régi útvonalak, scope 
   const manifest=JSON.parse(readFileSync(path.join(out,'manifest.webmanifest')));assert.equal(new URL(manifest.start_url,'https://example.test'+base).pathname,base);for(const icon of manifest.icons)assert.ok(existsSync(path.join(out,icon.src)));
   const hp=readFileSync(path.join(out,'tarsas/harry-potter/index.html'),'utf8');const back=hp.match(/href="([^"]+)" class="back"/)[1];assert.equal(new URL(back,`https://example.test${base}tarsas/harry-potter/`).pathname,base+'tarsas/');
   const shell=readFileSync(path.join(out,'sw.js'),'utf8');assert.ok(shell.includes('tarsasest.shell.'));assert.ok(!shell.includes('self.skipWaiting('));const assets=JSON.parse(shell.split('const ASSETS=')[1].split(';\n')[0]);for(const asset of assets)assert.ok(existsSync(path.join(out,asset.split('?')[0])),asset);assert.ok(!assets.some(a=>a.startsWith('backends/')||a.startsWith('api/')||a.startsWith('.env')));
-  const sw=readFileSync(path.join(out,'paros/sw.js'),'utf8');assert.ok(sw.includes('paros-v46'));assert.ok(!sw.includes('self.skipWaiting('));assert.ok(sw.includes('theme.css?v=46'));
+  const sw=readFileSync(path.join(out,'paros/sw.js'),'utf8');assert.ok(sw.includes('paros-v47'));assert.ok(!sw.includes('self.skipWaiting('));assert.ok(sw.includes('theme.css?v=47'));
  }}finally{rmSync(dir,{recursive:true,force:true});}
 });
