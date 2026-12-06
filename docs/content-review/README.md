@@ -56,3 +56,7 @@ A munkacsomagok (átfedésmentes ID-listák, tételenkénti eredmény, ügynöki
 ### 04. csomag – 2026. december 5-i forrásellenőrzés
 
 Az eredetileg 87 nyitott tudáskérdésből négy meglévő válaszhoz került elsődleges bizonyíték: „bonjour” (Académie française), Coco (Pixar), Mitsubishi és Opel (a gyártók). A szöveg, a négy opció és a helyes válaszindex változatlan. A [külön utóellenőrzési napló](answer-evidence-04-followup-20261205.json) tételeit az eredeti csomaghoz számítva 2522 igazolt, 77 javított és **83 nyitott** rekord marad; a fenti táblázat a beolvasztáskori állapotot mutatja. A játék kérdésbankja és az éles kiadás nem változik ebben az ellenőrzésben.
+
+### 04. csomag – 2026. december 6-i forrásellenőrzés
+
+A [második utóellenőrzési napló](answer-evidence-04-followup-20261206.json) további 9 meglévő választ igazol intézményi vagy elsődleges forrással. A két utóellenőrzést együtt számítva **74 nyitott** tudáskérdés marad. A kérdések, az opciók és a válaszkulcs változatlanok. A tartalmi átfedésre gyanús második kolibri- és flamingótétel nem része a 9-nek.

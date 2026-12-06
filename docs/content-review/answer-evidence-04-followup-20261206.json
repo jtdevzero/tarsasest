@@ -1,0 +1,246 @@
+{
+  "base": "0925a9c5626026af3722adead8df761ecef4a0b9",
+  "remainingBefore": 83,
+  "remainingAfter": 74,
+  "evidence": [
+    {
+      "id": "q-e083aee06351026dad26",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik madár tud visszafelé repülni?",
+      "choices": [
+        "Sas",
+        "Papagáj",
+        "Kolibri",
+        "Galamb"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A Smithsonian szerint a kolibrik képesek hátrafelé repülni.",
+      "sources": [
+        "https://www.nationalzoo.si.edu/migratory-birds/hummingbirds"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.nationalzoo.si.edu/migratory-birds/hummingbirds",
+          "supports": "A Smithsonian szerint a kolibrik képesek hátrafelé repülni."
+        }
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "id": "q-cd02492ab5ea3c764664",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Hány húrja van egy hagyományos hegedűnek?",
+      "choices": [
+        "Hat",
+        "Négy",
+        "Öt",
+        "Három"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A hangszergyártó a hagyományos hegedű négy húrját mutatja.",
+      "sources": [
+        "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism002.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism002.html",
+          "supports": "A hangszergyártó a hagyományos hegedű négy húrját mutatja."
+        }
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "id": "q-18e5a84538f68fbc1a32",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Miért rózsaszínűek a flamingók?",
+      "choices": [
+        "Mert így születnek",
+        "A táplálékukban lévő karotinoidok miatt",
+        "A napfény miatt",
+        "A víz sótartalma miatt"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A Smithsonian az étellel bevitt karotinoidokkal magyarázza a flamingók rózsaszínét.",
+      "sources": [
+        "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+      ],
+      "evidence": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+          "supports": "A Smithsonian az étellel bevitt karotinoidokkal magyarázza a flamingók rózsaszínét."
+        }
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "id": "q-a4f037ec25a71109d9d9",
+      "category": "zenek",
+      "status": "verified",
+      "kind": "source",
+      "text": "Hány tagú zenekar a kvartett?",
+      "choices": [
+        "Négy",
+        "Három",
+        "Öt",
+        "Hat"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "Carnegie Hall: kvartett esetén négy zenész.",
+      "sources": [
+        "https://www.carnegiehall.org/Education/Programs/Link-Up/National-Program/Instrument-Families"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.carnegiehall.org/Education/Programs/Link-Up/National-Program/Instrument-Families",
+          "supports": "Carnegie Hall: kvartett esetén négy zenész."
+        }
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "id": "q-d04f5dec30f135634d43",
+      "category": "zenek",
+      "status": "verified",
+      "kind": "source",
+      "text": "Hány tagú a trió?",
+      "choices": [
+        "Három",
+        "Öt",
+        "Kettő",
+        "Négy"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "Carnegie Hall: trió esetén három zenész.",
+      "sources": [
+        "https://www.carnegiehall.org/Education/Programs/Link-Up/National-Program/Instrument-Families"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.carnegiehall.org/Education/Programs/Link-Up/National-Program/Instrument-Families",
+          "supports": "Carnegie Hall: trió esetén három zenész."
+        }
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "id": "q-c5d17a93ccc1b41d9e2a",
+      "category": "filmek",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik állat Timon Az oroszlánkirályban?",
+      "choices": [
+        "Mandrill",
+        "Varacskos disznó",
+        "Hiéna",
+        "Szurikáta"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A Disney útmutató Timon mellett a meerkat fajt írja.",
+      "sources": [
+        "https://impact.disney.com/resources/the-lion-king-activity-packet/#page=7"
+      ],
+      "evidence": [
+        {
+          "url": "https://impact.disney.com/resources/the-lion-king-activity-packet/#page=7",
+          "supports": "A Disney útmutató Timon mellett a meerkat fajt írja."
+        }
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "id": "q-02ff931283df1ece8479",
+      "category": "filmek",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik állat Pumba Az oroszlánkirályban?",
+      "choices": [
+        "Szurikáta",
+        "Mandrill",
+        "Varacskos disznó",
+        "Antilop"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A Disney útmutató Pumbaa mellett a warthog fajt írja.",
+      "sources": [
+        "https://impact.disney.com/resources/the-lion-king-activity-packet/#page=7"
+      ],
+      "evidence": [
+        {
+          "url": "https://impact.disney.com/resources/the-lion-king-activity-packet/#page=7",
+          "supports": "A Disney útmutató Pumbaa mellett a warthog fajt írja."
+        }
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "id": "q-60fbc58fd90d1404baf4",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Régebbi-e az Oxfordi Egyetem az Azték Birodalomnál?",
+      "choices": [
+        "Igen, az egyetem régebbi",
+        "Egyidősek",
+        "Nem, a birodalom régebbi",
+        "Nem tudni"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "Oxfordban 1096-ban már dokumentált az oktatás, az azték birodalom a Met összefoglalója szerint 1428–1521 között állt fenn.",
+      "sources": [
+        "https://www.ox.ac.uk/about/the-university/history",
+        "https://www.metmuseum.org/exhibitions/listings/2018/golden-kingdoms/exhibition-galleries"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ox.ac.uk/about/the-university/history",
+          "supports": "Az Oxfordi Egyetem 1096-ból dokumentál oktatást."
+        },
+        {
+          "url": "https://www.metmuseum.org/exhibitions/listings/2018/golden-kingdoms/exhibition-galleries",
+          "supports": "A Metropolitan Museum az Azték Birodalom időszakát 1428–1521-re teszi."
+        }
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    {
+      "id": "q-646cbb4717da169661aa",
+      "category": "erettsegi-angol",
+      "status": "verified",
+      "kind": "source",
+      "text": "Mit jelent magyarul a „cheap” szó?",
+      "choices": [
+        "Csendes",
+        "Olcsó",
+        "Gyors",
+        "Drága"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "Az árra vonatkozó alapjelentés alacsony árú; a megadott választások között az olcsó az egyetlen megfelelő.",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/cheap"
+      ],
+      "evidence": [
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/cheap",
+          "supports": "Az árra vonatkozó alapjelentés alacsony árú; a megadott választások között az olcsó az egyetlen megfelelő."
+        }
+      ],
+      "checkedOn": "2026-12-06"
+    }
+  ]
+}
