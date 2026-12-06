@@ -24,7 +24,9 @@ for(let r=1;r<=rounds;r++){await head(r);
    await others[0].locator('#party-form [name=value]').fill('nem ez');await others[0].locator('#party-form [type=submit]').click();await others[0].locator('.error').waitFor();}
   for(const p of others){await p.locator('#party-form [name=value]').fill(word);await p.locator('#party-form [type=submit]').click();}
   await tv.waitForFunction(w=>document.querySelector('.party-sub')?.textContent.includes(w),word);}
- for(const p of [tv,...ps])if(!await fits(p))throw Error('vízszintes túlcsordulás '+r);}
+ for(const p of [tv,...ps])if(!await fits(p))throw Error('vízszintes túlcsordulás '+r);
+ // A koppintós képernyők telefonon nem görgethetők.
+ if(game==='likely'||game==='race')for(const p of ps)if(!await p.evaluate(()=>!document.querySelector('.room-party')||document.documentElement.scrollHeight<=innerHeight+1))throw Error('görgethető telefonképernyő '+r);}
 for(const p of [tv,...ps])await p.locator('.room-result .game-ranking').waitFor({timeout:20000});console.log(game,'OK',(await tv.locator('.game-ranking').innerText()).replace(/\n/g,' '));
 // Villámkörben a találat után érkező koppintás szabályosan 409-et kap.
 const real=game==='race'?errs.filter(e=>!e.includes('409')):errs;if(real.length)throw Error('konzolhiba: '+real.slice(0,3).join(' | '));await b.close();}

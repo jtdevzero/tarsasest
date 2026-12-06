@@ -87,3 +87,12 @@
 .team-row.team-3 progress::-webkit-progress-value{background:var(--violet)}.team-row.team-3 progress::-moz-progress-bar{background:var(--violet)}
 .room-stage .team-track{max-width:1000px}.room-stage .team-row{font-size:24px}.room-stage .team-row span{font-size:20px}.room-stage .team-row progress{height:28px}
 .room-round-ranking .team-row{padding:5px 10px}.room-question:not(.room-stage) .room-round-ranking .team-row span{display:none}
+/* Telefonon a koppintós társasjáték-képernyők egy képernyőre férnek: az oldal nem görgethető. Szövegbevitelnél a billentyűzet miatt marad a szabad magasság. */
+.room-party:not(.room-stage):not(:has(#party-form)){height:100svh;height:100dvh;min-height:0;overflow:hidden;gap:8px;overscroll-behavior:none}
+.room-party:not(.room-stage):not(:has(#party-form))>*{flex:none}
+.room-party:not(.room-stage):not(:has(#party-form))>.party-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;align-content:start}
+.room-party:not(.room-stage) .party-bars li.none{display:none}
+.room-party:not(.room-stage) .room-round-ranking{margin-top:0}
+.room-party .game-head>:last-child{flex:none;flex-wrap:nowrap}
+@media(max-height:700px){.room-party:not(.room-stage) .party-question h1{font-size:clamp(1.05rem,4.8vw,1.4rem)}.room-party:not(.room-stage) .party-sub{font-size:1.05rem}.room-party:not(.room-stage) .party-options{gap:6px}.room-party:not(.room-stage) .party-options li{padding:5px 12px}.room-party:not(.room-stage) .party-option,.room-party:not(.room-stage) .party-person{min-height:48px;padding:6px 12px}.room-party:not(.room-stage) .party-bars{gap:5px}.room-party:not(.room-stage) .party-bars li{padding:4px 12px}.room-party:not(.room-stage) .party-bars .room-avatar{width:28px;height:28px}.room-party:not(.room-stage) .party-body>.muted{margin:0;font-size:13px}.room-party:not(.room-stage) .room-round-ranking h2{display:none}}
+@media(max-height:700px){.room-party:not(.room-stage) .party-compact{grid-template-columns:repeat(2,minmax(0,1fr))}.room-party:not(.room-stage) .party-compact li{align-content:center}}

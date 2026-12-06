@@ -87,3 +87,14 @@ test('Csapatkvíz: körbeosztott csapatok, a bábu a találati arány szerint l�
  const plain=await call(db,'rooms',{}, {name:'Emma',mode:'phones',source:'bank',timeLimit:30});await call(db,'join',{}, {name:'Feri',code:plain.code});assert.equal((await call(db,'rooms/'+plain.code+'/start',plain,{},t)).teams,undefined);
  }finally{db.sqlite.close();}
 });
+test('egy szobában minden figura egyszer szerepel: foglalt választás helyett szabad jár',async()=>{
+ const db=quizDB();try{const host=await call(db,'rooms',{}, {name:'Emma',mode:'phones',source:'bank',timeLimit:30,avatar:'🦊'});
+ const same=await call(db,'join',{}, {name:'Feri',code:host.code,avatar:'🦊'});assert.equal(same.http,200);assert.equal(same.avatarTaken,true);
+ const own=await call(db,'join',{}, {name:'Gizi',code:host.code,avatar:'🐸'});assert.equal(own.avatarTaken,undefined);
+ const rush=await Promise.all(Array.from({length:21},(_,i)=>call(db,'join',{}, {name:'Vendég '+i,code:host.code,avatar:'🐸'})));assert.ok(rush.every(r=>r.http===200));
+ const state=await call(db,'rooms/'+host.code,host);assert.equal(state.players.length,24);assert.equal(new Set(state.players.map(p=>p.avatar)).size,24);
+ assert.equal(state.players.find(p=>p.name==='Emma').avatar,'🦊');assert.equal(state.players.find(p=>p.name==='Gizi').avatar,'🐸');
+ const tv=await call(db,'rooms',{}, {name:'Kijelző',mode:'stage',hostRole:'display',source:'bank',timeLimit:30});const a=await call(db,'join',{}, {name:'Anna',code:tv.code,avatar:'🦊'}),b=await call(db,'join',{}, {name:'Béla',code:tv.code,avatar:'🦊'});
+ assert.equal(a.avatarTaken,undefined);assert.equal(b.avatarTaken,true);const seen=await call(db,'rooms/'+tv.code,tv);assert.equal(new Set(seen.players.map(p=>p.avatar)).size,2);
+ }finally{db.sqlite.close();}
+});

@@ -24,6 +24,8 @@ const code = () => Array.from(crypto.getRandomValues(new Uint8Array(6)), n => 'A
 const normalize = name => String(name ?? '').trim().replace(/\s+/g, ' ').slice(0, 24);
 export const AVATARS = ['🦊','🐼','🐻','🐰','🐧','🐸','🦄','🐉','🧙','🧚','🦁','🐙','🦥','🦙','🐔','🦝','🐷','🦆','👽','🤖','🥑','🌵','👻','🦖'];
 const avatar = value => AVATARS.includes(value) ? value : AVATARS[0];
+// Egy szobában minden figura egyszer szerepelhet: foglalt választás helyett az első szabad jár.
+const freeAvatar = (value, taken) => { const want = avatar(value); return taken.includes(want) ? AVATARS.find(a => !taken.includes(a)) || want : want; };
 const headerToken = req => (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
 
 const quizThemes=bankCatalog().categoriesByKind.quiz;
@@ -122,10 +124,10 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if((spec.kind==='poll'||Array.isArray(spec)&&PACKS[room.pack]?.adult)&&payload.adultConfirmed!==true)return fail('A 18+ szobához minden játékos önkéntes nagykorú részvétele szükséges.');
       if (room.status !== 'lobby' && payload.wait===true && spec.owner) {
         const queue=spec.queue||[];
-        const members=await env.DB.prepare('SELECT name FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).all();
+        const members=await env.DB.prepare('SELECT name,avatar FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).all();
         if(members.results.length+queue.length>=24)return fail('A várólista megtelt.',409);
         if([...members.results,...queue].some(p=>p.name.toLocaleLowerCase('hu')===name.toLocaleLowerCase('hu')))return fail('Ez a név már foglalt.',409);
-        const entry={id:token(),token:token(),name,avatar:avatar(payload.avatar)};
+        const entry={id:token(),token:token(),name,avatar:freeAvatar(payload.avatar,[...members.results,...queue].map(p=>p.avatar))};
         const next={...spec,queue:[...queue,entry],serial:spec.serial+1};
         const saved=await env.DB.prepare('UPDATE rooms SET question_order=? WHERE code=? AND question_order=? AND status=?').bind(JSON.stringify(next),roomCode,room.question_order,room.status).run();
         return changed(saved)?json({code:roomCode,token:entry.token}):fail('Közben megváltozott a várólista. Próbáld újra!',409);
@@ -136,19 +138,31 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       const existing = displayId?await env.DB.prepare('SELECT id FROM players WHERE room_code=? AND name=? COLLATE NOCASE AND id<>?').bind(roomCode,name,displayId).first():await env.DB.prepare('SELECT id FROM players WHERE room_code=? AND name=? COLLATE NOCASE').bind(roomCode, name).first();
       if (existing) return fail('Ez a név már foglalt ebben a szobában.', 409);
       const playerToken = token();
+      const others=async()=>(displayId?await env.DB.prepare('SELECT token,avatar FROM players WHERE room_code=? AND id<>? ORDER BY joined_at,rowid').bind(roomCode,displayId).all():await env.DB.prepare('SELECT token,avatar FROM players WHERE room_code=? ORDER BY joined_at,rowid').bind(roomCode).all()).results;
+      const figure=freeAvatar(payload.avatar,(await others()).map(p=>p.avatar));
       // Recheck capacity and duplicate names inside the write itself: two joins may
       // have passed the optimistic checks above at the same time.
       const inserted = displayId?await env.DB.prepare(`INSERT INTO players(id,room_code,name,token,joined_at,avatar)
         SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM rooms WHERE code=? AND status='lobby' AND created_at > ?)
         AND (SELECT COUNT(*) FROM players WHERE room_code=? AND id<>?) < 24
         AND NOT EXISTS (SELECT 1 FROM players WHERE room_code=? AND name=? COLLATE NOCASE AND id<>?)`)
-        .bind(token(),roomCode,name,playerToken,now,avatar(payload.avatar),roomCode,now-ROOM_LIFETIME,roomCode,displayId,roomCode,name,displayId).run():await env.DB.prepare(`INSERT INTO players(id,room_code,name,token,joined_at,avatar)
+        .bind(token(),roomCode,name,playerToken,now,figure,roomCode,now-ROOM_LIFETIME,roomCode,displayId,roomCode,name,displayId).run():await env.DB.prepare(`INSERT INTO players(id,room_code,name,token,joined_at,avatar)
         SELECT ?,?,?,?,?,? WHERE EXISTS (SELECT 1 FROM rooms WHERE code=? AND status='lobby' AND created_at > ?)
         AND (SELECT COUNT(*) FROM players WHERE room_code=?) < 24
         AND NOT EXISTS (SELECT 1 FROM players WHERE room_code=? AND name=? COLLATE NOCASE)`)
-        .bind(token(), roomCode, name, playerToken, now, avatar(payload.avatar), roomCode, now - ROOM_LIFETIME, roomCode, roomCode, name).run();
+        .bind(token(), roomCode, name, playerToken, now, figure, roomCode, now - ROOM_LIFETIME, roomCode, roomCode, name).run();
       if (inserted.meta?.changes === 0 || inserted.changes === 0) return fail('A szoba megtelt, a név foglalt, vagy a játék már elkezdődött.', 409);
-      return json({ code: roomCode, token: playerToken });
+      // Két egyszerre érkező belépő ugyanazt a figurát kaphatta: a később érkező szabadot kap.
+      let final=figure;
+      for(let pass=0;pass<6;pass++){
+        const seated=await others(),mine=seated.findIndex(p=>p.token===playerToken);
+        if(mine<0||!seated.slice(0,mine).some(p=>p.avatar===seated[mine].avatar))break;
+        const clash=seated.filter((p,n)=>seated.slice(0,n).some(q=>q.avatar===p.avatar)),kept=seated.filter(p=>!clash.includes(p)).map(p=>p.avatar),free=AVATARS.filter(a=>!kept.includes(a));
+        if(!free.length)break;
+        final=free[clash.findIndex(p=>p.token===playerToken)%free.length];
+        await env.DB.prepare('UPDATE players SET avatar=? WHERE room_code=? AND token=?').bind(final,roomCode,playerToken).run();
+      }
+      return json({ code: roomCode, token: playerToken, ...(final!==avatar(payload.avatar)?{avatarTaken:true}:{}) });
     }
     const match = path.match(/^\/rooms\/([A-HJ-NP-Z2-9]{6})(?:\/(start|answer|reveal|next|close|deputy|transfer|takeover|rematch|again|joker))?$/);
     if (!match) return fail('Ismeretlen végpont.', 404);
