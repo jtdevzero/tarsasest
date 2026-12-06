@@ -31,4 +31,4 @@ html[data-theme] .jackpot-machine{--text:#fff2e8;--muted:#e5bfcc;--accent:#ffb1b
 .games .game .desc{-webkit-line-clamp:3}
 
 .games .game .tag{text-wrap:wrap}
-@media(max-width:420px){.games .game .title{gap:2px 6px}.games .game .tag{padding:0 6px;font-size:11px;line-height:1.45}.games{gap:6px}.games .game .title{line-height:1.12}}
+@media(max-width:420px){.games .game .title{gap:2px 6px}.games .game .tag{padding:0 6px;font-size:11px;line-height:1.45}.games{gap:6px}.games .game .title{line-height:1.12}.games .game,.games .game:nth-child(2n){padding:9px 12px}}
