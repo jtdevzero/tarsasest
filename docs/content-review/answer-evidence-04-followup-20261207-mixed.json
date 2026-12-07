@@ -1,0 +1,131 @@
+{
+  "base": "31e6b1b1c7bd0c9eeff06af652af8d1556c062bf",
+  "remainingBefore": 52,
+  "remainingAfter": 48,
+  "evidence": [
+    {
+      "id": "q-98e6d66aa5b689ebf65d",
+      "category": "erettsegi-angol",
+      "status": "verified",
+      "kind": "source",
+      "text": "Mit jelent magyarul a „Thank you very much” kifejezés?",
+      "choices": [
+        "Nagyon köszönöm",
+        "Elnézést",
+        "Szívesen",
+        "Viszontlátásra"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "A kétnyelvű tananyag pontosan ezzel a magyar fordítással adja meg a kifejezést.",
+      "sources": [
+        "https://angolozona.hu/jegyzetek/angol-alapfok-szovegek"
+      ],
+      "evidence": [
+        {
+          "url": "https://angolozona.hu/jegyzetek/angol-alapfok-szovegek",
+          "supports": "A kétnyelvű tananyag pontosan ezzel a magyar fordítással adja meg a kifejezést."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-9e15490567107be14ac7",
+      "category": "erettsegi-angol",
+      "status": "verified",
+      "kind": "source",
+      "text": "Mit jelent magyarul az „although” kötőszó?",
+      "choices": [
+        "Ezért",
+        "Ha",
+        "Bár, habár",
+        "Mert"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A kétnyelvű tanulószótár a „bár” és „habár” alakokat is megadja. A Cambridge szótár megengedő kötőszóként határozza meg, nem okként, feltételként vagy következményként.",
+      "sources": [
+        "https://www.angolszokincs.com/although-magyarul.html",
+        "https://dictionary.cambridge.org/dictionary/english/although"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.angolszokincs.com/although-magyarul.html",
+          "supports": "A kétnyelvű tanulószótár a „bár” és „habár” alakokat is megadja."
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/although",
+          "supports": "A Cambridge szótár megengedő kötőszóként határozza meg, nem okként, feltételként vagy következményként."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-284582bd9f472940e4ec",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik állatnak nincs agya, szíve és csontja sem?",
+      "choices": [
+        "Polip",
+        "Medúza",
+        "Giliszta",
+        "Csiga"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A NOAA leírja, hogy a medúzáknak nincs agyuk és szívük. A Smithsonian Ocean szerint a medúzáknak nincsenek csontjaik.",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/jellyfish.html",
+        "https://ocean.si.edu/ocean-life/invertebrates/jellyfish-and-comb-jellies"
+      ],
+      "evidence": [
+        {
+          "url": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+          "supports": "A NOAA leírja, hogy a medúzáknak nincs agyuk és szívük."
+        },
+        {
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/jellyfish-and-comb-jellies",
+          "supports": "A Smithsonian Ocean szerint a medúzáknak nincsenek csontjaik."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-84d5d13d4eb48907d46a",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Kleopátra időben közelebb élt a Holdra szálláshoz vagy a gízai Nagy Piramis építéséhez?",
+      "choices": [
+        "Pontosan félúton",
+        "A Holdra szálláshoz",
+        "Egy időben a piramissal",
+        "A piramis építéséhez"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "VII. Kleopátra halálát i. e. 30-ra teszi. A Nagy Piramist az i. e. 2589–2566 körüli időszakban uralkodó Hufu számára építették; Kleopátra halálától ez legalább kb. 2536 év. Az első emberes holdraszállás 1969-ben volt, i. e. 30-tól 1998 évre (nulladik év nélkül), közelebb Kleopátra életéhez.",
+      "sources": [
+        "https://www.metmuseum.org/exhibitions/listings/2000/mummy-portraits",
+        "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+        "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/exhibitions/listings/2000/mummy-portraits",
+          "supports": "VII. Kleopátra halálát i. e. 30-ra teszi."
+        },
+        {
+          "url": "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+          "supports": "A Nagy Piramist az i. e. 2589–2566 körüli időszakban uralkodó Hufu számára építették; Kleopátra halálától ez legalább kb. 2536 év."
+        },
+        {
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+          "supports": "Az első emberes holdraszállás 1969-ben volt, i. e. 30-tól 1998 évre (nulladik év nélkül), közelebb Kleopátra életéhez."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    }
+  ]
+}

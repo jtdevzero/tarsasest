@@ -72,3 +72,7 @@ A [harmadik utóellenőrzési napló](answer-evidence-04-followup-20261207.json)
 ### 04. csomag – 2026. december 7-i természettudományi ellenőrzés
 
 Az [ötödik utóellenőrzési napló](answer-evidence-04-followup-20261207-nature.json) hat meglévő tudáskérdés válaszához ad intézményi vagy elsődleges forrást. Az ellenőrzés után **52 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak. A hasonló bőr-, polip- és vombatkérdések másik megfogalmazását ez a csomag nem zárja le.
+
+### 04. csomag – 2026. december 7-i vegyes ellenőrzés
+
+A [hatodik utóellenőrzési napló](answer-evidence-04-followup-20261207-mixed.json) két fordítás, a medúza anatómiája és a Kleopátra-idővonal válaszát igazolja. Utóbbinál a források évszámait is összevetettük. Az ellenőrzés után **48 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.

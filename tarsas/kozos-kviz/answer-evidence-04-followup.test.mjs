@@ -6,7 +6,7 @@ import { SOURCE_BANK } from './bank.mjs';
 const read = name => JSON.parse(readFileSync(new URL('../../docs/content-review/' + name, import.meta.url)));
 test('A 04. csomag utóellenőrzése csak pontosan egyező, korábban nyitott tételeket zár', () => {
   const prior = read('answer-evidence-04.json');
-  const batches = ['20261205', '20261206', '20261207', '20261207-pop', '20261207-nature'].map(d => read('answer-evidence-04-followup-' + d + '.json'));
+  const batches = ['20261205', '20261206', '20261207', '20261207-pop', '20261207-nature', '20261207-mixed'].map(d => read('answer-evidence-04-followup-' + d + '.json'));
   const pending = new Map(prior.records.filter(x => x.status === 'open').map(x => [x.id, x]));
   const live = new Map(SOURCE_BANK.map(q => [q.id, q]));
   for (const batch of batches) {
