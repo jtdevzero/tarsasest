@@ -60,3 +60,7 @@ Az eredetileg 87 nyitott tudáskérdésből négy meglévő válaszhoz került e
 ### 04. csomag – 2026. december 6-i forrásellenőrzés
 
 A [második utóellenőrzési napló](answer-evidence-04-followup-20261206.json) további 9 meglévő választ igazol intézményi vagy elsődleges forrással. A két utóellenőrzést együtt számítva **74 nyitott** tudáskérdés marad. A kérdések, az opciók és a válaszkulcs változatlanok. A tartalmi átfedésre gyanús második kolibri- és flamingótétel nem része a 9-nek.
+
+### 04. csomag – 2026. december 7-i logóellenőrzés
+
+A [harmadik utóellenőrzési napló](answer-evidence-04-followup-20261207.json) kilenc meglévő logókérdés válaszát erősíti meg a márkák saját arculati anyagaival vagy hivatalos leírásaival. A három utóellenőrzés után **65 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.
