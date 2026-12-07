@@ -68,3 +68,7 @@ A [harmadik utóellenőrzési napló](answer-evidence-04-followup-20261207.json)
 ### 04. csomag – 2026. december 7-i popkultúra-ellenőrzés
 
 [A negyedik utóellenőrzési napló](answer-evidence-04-followup-20261207-pop.json) hét meglévő tudáskérdés válaszához ad hivatalos műsor-, kiadói vagy intézményi forrást. Az ellenőrzés után **58 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak. A Letterman-, Ken Jeong- és Blinky-tétel fordított irányú kérdéspárja nem része a hetes csomagnak.
+
+### 04. csomag – 2026. december 7-i természettudományi ellenőrzés
+
+Az [ötödik utóellenőrzési napló](answer-evidence-04-followup-20261207-nature.json) hat meglévő tudáskérdés válaszához ad intézményi vagy elsődleges forrást. Az ellenőrzés után **52 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak. A hasonló bőr-, polip- és vombatkérdések másik megfogalmazását ez a csomag nem zárja le.
