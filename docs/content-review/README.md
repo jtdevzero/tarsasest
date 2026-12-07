@@ -64,3 +64,7 @@ A [második utóellenőrzési napló](answer-evidence-04-followup-20261206.json)
 ### 04. csomag – 2026. december 7-i logóellenőrzés
 
 A [harmadik utóellenőrzési napló](answer-evidence-04-followup-20261207.json) kilenc meglévő logókérdés válaszát erősíti meg a márkák saját arculati anyagaival vagy hivatalos leírásaival. A három utóellenőrzés után **65 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.
+
+### 04. csomag – 2026. december 7-i popkultúra-ellenőrzés
+
+[A negyedik utóellenőrzési napló](answer-evidence-04-followup-20261207-pop.json) hét meglévő tudáskérdés válaszához ad hivatalos műsor-, kiadói vagy intézményi forrást. Az ellenőrzés után **58 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak. A Letterman-, Ken Jeong- és Blinky-tétel fordított irányú kérdéspárja nem része a hetes csomagnak.
