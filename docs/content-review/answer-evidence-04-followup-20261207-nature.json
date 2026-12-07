@@ -1,0 +1,168 @@
+{
+  "base": "cff3020cf7a977b0d1f3ee0204f4f67c805f0e7c",
+  "remainingBefore": 58,
+  "remainingAfter": 52,
+  "evidence": [
+    {
+      "id": "q-3fe572c4126fb3651327",
+      "category": "Vicces tények",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik állat képes a saját bőrének színét megváltoztatni?",
+      "choices": [
+        "Pingvin",
+        "Ló",
+        "Sün",
+        "Kaméleon"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A Smithsonian állatkert szakértője leírja, hogy a Meller-kaméleon a hangulatának megfelelően változtatja a bőrszínét.",
+      "sources": [
+        "https://nationalzoo.si.edu/animals/news/new-zoo-meet-mellers-chameleon"
+      ],
+      "evidence": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/new-zoo-meet-mellers-chameleon",
+          "supports": "A Smithsonian állatkert szakértője leírja, hogy a Meller-kaméleon a hangulatának megfelelően változtatja a bőrszínét."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-13a9991789684bdb2af1",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik szervünk a legnagyobb a testünkben?",
+      "choices": [
+        "Tüdő",
+        "Máj",
+        "Bőr",
+        "Agy"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "Az amerikai National Academies szakkönyve szerint a bőr a test legnagyobb szerve tömeg és felület alapján is.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/sites/books/NBK22247/"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK22247/",
+          "supports": "Az amerikai National Academies szakkönyve szerint a bőr a test legnagyobb szerve tömeg és felület alapján is."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-3716072439b11bc1c03d",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Milyen színű a polip vére?",
+      "choices": [
+        "Zöld",
+        "Vörös",
+        "Sárga",
+        "Kék"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A Smithsonian leírja, hogy a polipokat is magukba foglaló fejlábúak vérét az oxigénkötő hemocianin teszi kékké.",
+      "sources": [
+        "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+      ],
+      "evidence": [
+        {
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+          "supports": "A Smithsonian leírja, hogy a polipokat is magukba foglaló fejlábúak vérét az oxigénkötő hemocianin teszi kékké."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-334ea454459805f10956",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik állat ürülékéből kocka alakú lesz, mielőtt kiürül?",
+      "choices": [
+        "Vombat",
+        "Kengurú",
+        "Koala",
+        "Oposszum"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "Az elsődleges kutatás a vombat vastagbelében mutatta ki a kocka alak kialakulását, tehát még az ürülés előtt.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/33289747/"
+      ],
+      "evidence": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33289747/",
+          "supports": "Az elsődleges kutatás a vombat vastagbelében mutatta ki a kocka alak kialakulását, tehát még az ürülés előtt."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-42372c665a7fad2d20b1",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Miért radioaktív kis mértékben a banán?",
+      "choices": [
+        "Kálium-40 tartalma miatt",
+        "A permetszerek miatt",
+        "A szállítás miatt",
+        "Urántartalma miatt"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "Az EPA a banán csekély természetes radioaktivitását a benne lévő kálium radioaktív részéhez köti. Az EPA a természetben előforduló kálium-40-et azonosítja a radioaktív izotópként.",
+      "sources": [
+        "https://www.epa.gov/radtown/natural-radioactivity-food",
+        "https://www.epa.gov/radiation/radiation-basics"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.epa.gov/radtown/natural-radioactivity-food",
+          "supports": "Az EPA a banán csekély természetes radioaktivitását a benne lévő kálium radioaktív részéhez köti."
+        },
+        {
+          "url": "https://www.epa.gov/radiation/radiation-basics",
+          "supports": "Az EPA a természetben előforduló kálium-40-et azonosítja a radioaktív izotópként."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-cfbafe2985c9e554b429",
+      "category": "furcsa-tenyek",
+      "status": "verified",
+      "kind": "source",
+      "text": "Furcsa, de igaz! Melyik csont a legkisebb az emberi testben?",
+      "choices": [
+        "Kengyel",
+        "Bordacsont",
+        "Sípcsont",
+        "Kulcscsont"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "A kutatás összefoglalója a kengyelt (stapes) nevezi az emberi csontváz legkisebb csontjának.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42276740/"
+      ],
+      "evidence": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42276740/",
+          "supports": "A kutatás összefoglalója a kengyelt (stapes) nevezi az emberi csontváz legkisebb csontjának."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    }
+  ]
+}
