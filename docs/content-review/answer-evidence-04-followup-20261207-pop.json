@@ -1,0 +1,189 @@
+{
+  "base": "e67425d16e0a579cb5235fe194b9de22012e5a88",
+  "remainingBefore": 65,
+  "remainingAfter": 58,
+  "evidence": [
+    {
+      "id": "q-fd0f163a313b4d94a42b",
+      "category": "sorozatok",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik magyar vígjátéksorozat játszódik a kitalált Pajkaszeg faluban?",
+      "choices": [
+        "Família Kft.",
+        "Kisváros",
+        "Mi kis falunk",
+        "Tanyasiak"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A sorozat hivatalos RTL-leírása Pajkaszeget nevezi meg helyszínként.",
+      "sources": [
+        "https://rtl.hu/a-mi-kis-falunk/2025/01/29/a-mi-kis-falunk-musorleiras"
+      ],
+      "evidence": [
+        {
+          "url": "https://rtl.hu/a-mi-kis-falunk/2025/01/29/a-mi-kis-falunk-musorleiras",
+          "supports": "A sorozat hivatalos RTL-leírása Pajkaszeget nevezi meg helyszínként."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-594ddc5dd32a46551bea",
+      "category": "sorozatok",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik animesorozat főhőse egy nindzsa, akiben egy kilencfarkú róka szelleme lakozik?",
+      "choices": [
+        "Bleach",
+        "Death Note",
+        "One Piece",
+        "Naruto"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A hivatalos történetleírás szerint a Kilencfarkú Rókát a címszereplő Narutóba zárták.",
+      "sources": [
+        "https://naruto-official.com/en/about"
+      ],
+      "evidence": [
+        {
+          "url": "https://naruto-official.com/en/about",
+          "supports": "A hivatalos történetleírás szerint a Kilencfarkú Rókát a címszereplő Narutóba zárták."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-d9a27e51f8ef842f450b",
+      "category": "zenek",
+      "status": "verified",
+      "kind": "source",
+      "text": "Kit neveztek a diszkó királynőjének?",
+      "choices": [
+        "Cher",
+        "Donna Summer",
+        "Gloria Gaynor",
+        "Diana Ross"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A Recording Academy Donna Summert a diszkó királynőjeként azonosítja.",
+      "sources": [
+        "https://www.grammy.com/news/video-donna-summer-1948-2012/"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.grammy.com/news/video-donna-summer-1948-2012/",
+          "supports": "A Recording Academy Donna Summert a diszkó királynőjeként azonosítja."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-3821778b4f4f378d57bf",
+      "category": "pop-9",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „My Next Guest Needs No Introduction”?",
+      "choices": [
+        "Graham Norton",
+        "David Letterman",
+        "RuPaul",
+        "Gordon Ramsay"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A Netflix bemutató közleménye David Lettermant nevezi meg a talkshow műsorvezetőjeként.",
+      "sources": [
+        "https://about.netflix.com/en/news/new-netflix-series-my-next-guest-needs-no-introduction-with-david-letterman-to-launch-as-a-monthly-event-starting-on-january-12-2018"
+      ],
+      "evidence": [
+        {
+          "url": "https://about.netflix.com/en/news/new-netflix-series-my-next-guest-needs-no-introduction-with-david-letterman-to-launch-as-a-monthly-event-starting-on-january-12-2018",
+          "supports": "A Netflix bemutató közleménye David Lettermant nevezi meg a talkshow műsorvezetőjeként."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-b660017e4d07da61b785",
+      "category": "pop-9",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik előadó, műsorvezető vagy alkotó köthető ehhez a produkcióhoz vagy szereplőhöz: „The Masked Singer (USA)”?",
+      "choices": [
+        "Ken Jeong",
+        "Jimmy Fallon",
+        "Ellen DeGeneres",
+        "Rowan Atkinson"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "Az amerikai FOX műsor konkrét évadnyitója Ken Jeongot a zsűri tagjaként sorolja fel.",
+      "sources": [
+        "https://www.fox.com/watch/episode/fmc-0yf2hppn64uf1hu1/lucky-season-13-group-a-premiere"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.fox.com/watch/episode/fmc-0yf2hppn64uf1hu1/lucky-season-13-group-a-premiere",
+          "supports": "Az amerikai FOX műsor konkrét évadnyitója Ken Jeongot a zsűri tagjaként sorolja fel."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-5b83ad60606b30d82cb2",
+      "category": "retro-pop",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik produkcióhoz vagy alkotóhoz kötődik „Blinky”?",
+      "choices": [
+        "Super Mario",
+        "Fortnite",
+        "Pac-Man",
+        "Minecraft"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A kiadó hivatalos PAC-MAN szereplőlistájában szerepel Blinky.",
+      "sources": [
+        "https://www.pacman.com/en/character/"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.pacman.com/en/character/",
+          "supports": "A kiadó hivatalos PAC-MAN szereplőlistájában szerepel Blinky."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    },
+    {
+      "id": "q-a6e6a5e707adc074470c",
+      "category": "furcsa-tenyek",
+      "status": "verified",
+      "kind": "source",
+      "text": "Furcsa, de igaz! Melyik együttes borítóján látható prizma a Dark Side of the Moon albumon?",
+      "choices": [
+        "ABBA",
+        "Oasis",
+        "Pink Floyd",
+        "Queen"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A Pink Floyd hivatalos kiadása a zenekar albumaként és a prizmát ábrázoló borítóval azonosítja a lemezt.",
+      "sources": [
+        "https://store.pinkfloyd.com/products/the-dark-side-of-the-moon-50th-anniversary-deluxe-box-set"
+      ],
+      "evidence": [
+        {
+          "url": "https://store.pinkfloyd.com/products/the-dark-side-of-the-moon-50th-anniversary-deluxe-box-set",
+          "supports": "A Pink Floyd hivatalos kiadása a zenekar albumaként és a prizmát ábrázoló borítóval azonosítja a lemezt."
+        }
+      ],
+      "checkedOn": "2026-12-07"
+    }
+  ]
+}
