@@ -1,0 +1,155 @@
+{
+  "base": "29b4441b8652fb7b6cea4aa856fe6efcd5f09005",
+  "remainingBefore": 30,
+  "remainingAfter": 26,
+  "evidence": [
+    {
+      "id": "q-78a24e97f379ec675524",
+      "category": "altalanos",
+      "before": {
+        "text": "Melyik híres építmény magassága változhat a napsütés miatt néhány centiméterrel?",
+        "choices": [
+          "Eiffel-torony",
+          "Big Ben",
+          "Colosseum",
+          "Pisai ferde torony"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik párizsi építmény lesz melegben kicsit magasabb a hőtágulás miatt?",
+        "choices": [
+          "Eiffel-torony",
+          "Big Ben",
+          "Colosseum",
+          "Pisai ferde torony"
+        ],
+        "correct": 0
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A torony üzemeltetője a magasságváltozást a fém hőtágulásával, a közvetlen napsütést az oldalirányú elmozdulással magyarázza. Az eltérő nagyságrendű közlések miatt nincs számszerű állítás.",
+      "sources": [
+        "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
+          "supports": "A torony üzemeltetője a magasságváltozást a fém hőtágulásával, a közvetlen napsütést az oldalirányú elmozdulással magyarázza. Az eltérő nagyságrendű közlések miatt nincs számszerű állítás."
+        }
+      ]
+    },
+    {
+      "id": "q-4c9d4a1188e56ac6675e",
+      "category": "filmek",
+      "before": {
+        "text": "Melyik filmben kapja meg Jim Carrey Isten hatalmát?",
+        "choices": [
+          "Bruce, a mindenható",
+          "A maszk",
+          "Ace Ventura",
+          "Truman Show"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik filmben kapja meg Jim Carrey karaktere Isten hatalmát?",
+        "choices": [
+          "A minden6ó",
+          "A maszk",
+          "Ace Ventura",
+          "Truman Show"
+        ],
+        "correct": 0
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "Az RTL magyar címe A minden6ó; a szinopszis szerint Isten Bruce Nolannek, Jim Carrey karakterének adja át a hatalmát.",
+      "sources": [
+        "https://rtl.hu/filmplusz/2019/06/10/a-minden6o"
+      ],
+      "evidence": [
+        {
+          "url": "https://rtl.hu/filmplusz/2019/06/10/a-minden6o",
+          "supports": "Az RTL magyar címe A minden6ó; a szinopszis szerint Isten Bruce Nolannek, Jim Carrey karakterének adja át a hatalmát."
+        }
+      ]
+    },
+    {
+      "id": "q-753a2ae78c6092d33e36",
+      "category": "logo",
+      "before": {
+        "text": "Melyik technológiai cég logója kék vízszintes csíkokból álló betűk?",
+        "choices": [
+          "Dell",
+          "IBM",
+          "HP",
+          "Intel"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik technológiai cég logójának betűi állnak nyolc vízszintes csíkból?",
+        "choices": [
+          "Dell",
+          "IBM",
+          "HP",
+          "Intel"
+        ],
+        "correct": 1
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "Az IBM saját arculati útmutatója nyolcsávos emblémát ír le, pozitív és inverz változattal. A szín nem azonosító feltétel.",
+      "sources": [
+        "https://www.ibm.com/design/language/ibm-logos/8-bar/"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ibm.com/design/language/ibm-logos/8-bar/",
+          "supports": "Az IBM saját arculati útmutatója nyolcsávos emblémát ír le, pozitív és inverz változattal. A szín nem azonosító feltétel."
+        }
+      ]
+    },
+    {
+      "id": "q-d2f0846b73632d56cd26",
+      "category": "pop-9",
+      "before": {
+        "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „David Letterman”?",
+        "choices": [
+          "My Next Guest Needs No Introduction",
+          "The Daily Show (2015–2022)",
+          "Jimmy Kimmel Live!",
+          "The Ellen DeGeneres Show"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik interjúsorozatot vezeti David Letterman a Netflixen?",
+        "choices": [
+          "My Next Guest Needs No Introduction",
+          "The Daily Show (2015–2022)",
+          "Jimmy Kimmel Live!",
+          "The Ellen DeGeneres Show"
+        ],
+        "correct": 0
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A Netflix a sorozat házigazdájaként nevezi meg Lettermant, nem egyszerű vendégszereplőként. Az opcióban a jellegzetes rövid cím szerepel.",
+      "sources": [
+        "https://www.netflix.com/title/80209096"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.netflix.com/title/80209096",
+          "supports": "A Netflix a sorozat házigazdájaként nevezi meg Lettermant, nem egyszerű vendégszereplőként. Az opcióban a jellegzetes rövid cím szerepel."
+        }
+      ]
+    }
+  ]
+}

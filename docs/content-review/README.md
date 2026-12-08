@@ -92,3 +92,7 @@ A [hatodik utóellenőrzési napló](answer-evidence-04-followup-20261207-mixed.
 ### 04. csomag – 2026. december 8-i filmes ellenőrzés
 
 [A tizedik utóellenőrzési napló](answer-evidence-04-followup-20261208-screen.json) Groot magyar mondatát és a Universal forgó földgömbös emblémáját igazolja. Az ellenőrzés után **30 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.
+
+### 04. csomag – 2026. december 9-i kérdéspontosítások
+
+[A javítási napló](answer-evidence-04-corrections-20261209.json) az Eiffel-torony hőtágulását, az A minden6ó magyar címét, az IBM emblémáját és David Letterman Netflix-műsorát pontosítja. Az eredeti szöveg és opciók megmaradnak a naplóban; a játékban négy szöveg és egy válaszlehetőség változott, a helyes válaszok indexe nem. **26 nyitott** tudáskérdés marad.

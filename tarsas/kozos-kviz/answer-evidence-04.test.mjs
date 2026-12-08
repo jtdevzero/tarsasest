@@ -4,6 +4,9 @@ import {readFileSync} from 'node:fs';
 import {SOURCE_BANK} from './bank.mjs';
 const read=name=>JSON.parse(readFileSync(new URL('../../docs/content-review/'+name,import.meta.url)));
 const a=read('answer-evidence-04.json');
+const followup=read('answer-evidence-04-corrections-20261209.json');
+const laterCorrections=new Map(followup.evidence.map(x=>[x.id,x]));
+const question=q=>({text:q.text,choices:q.answers,correct:q.correct});
 test('04. válaszellenőrzés: minden tétel a jelenlegi kérdéshez, opciókhoz és kulcshoz kötött',()=>{
  const rows=new Map(SOURCE_BANK.map(q=>[q.id,q]));
  assert.equal(rows.size,5000);
@@ -17,9 +20,13 @@ test('04. válaszellenőrzés: minden tétel a jelenlegi kérdéshez, opciókhoz
   ids.add(x.id);
   assert.equal(q.kind,'quiz',x.id);
   assert.equal(q.category,x.category,x.id);
-  assert.equal(q.text,x.text,x.id);
-  assert.deepEqual(q.answers,x.choices,x.id);
-  assert.equal(q.correct,x.newCorrect,x.id);
+  const latest=laterCorrections.get(x.id);
+  const recorded={text:x.text,choices:x.choices,correct:x.newCorrect};
+  if(latest){
+   assert.equal(x.status,'open',x.id);
+   assert.deepEqual(latest.before,recorded,x.id);
+  }
+  assert.deepEqual(question(q),latest?.after??recorded,x.id);
   assert.equal(new Set(q.answers.map(v=>v.trim().toLocaleLowerCase('hu'))).size,4,x.id);
   ++counts[x.status];
   if(x.status==='open'){assert.ok(x.missing,x.id);continue;}
