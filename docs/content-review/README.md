@@ -88,3 +88,7 @@ A [hatodik utóellenőrzési napló](answer-evidence-04-followup-20261207-mixed.
 ### 04. csomag – 2026. december 8-i popkultúra és retró ellenőrzés
 
 [A kilencedik utóellenőrzési napló](answer-evidence-04-followup-20261208-person.json) hat meglévő kérdést igazol: két oda-vissza kérdéspárt és két másik popkulturális tételt. Az ellenőrzés után **32 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.
+
+### 04. csomag – 2026. december 8-i filmes ellenőrzés
+
+[A tizedik utóellenőrzési napló](answer-evidence-04-followup-20261208-screen.json) Groot magyar mondatát és a Universal forgó földgömbös emblémáját igazolja. Az ellenőrzés után **30 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.
