@@ -1,0 +1,178 @@
+{
+  "base": "241577df977b23e169130246055bd07c831687bf",
+  "remainingBefore": 44,
+  "remainingAfter": 38,
+  "evidence": [
+    {
+      "id": "q-5d55d4f74c6fb23fa605",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik böngésző logója egy iránytű?",
+      "choices": [
+        "Edge",
+        "Firefox",
+        "Chrome",
+        "Safari"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "Az Apple iPhone használati útmutató Safari-fejezetének nyitóoldalán iránytűt ábrázoló Safari-ikon látszik.",
+      "sources": [
+        "https://cdsassets.apple.com/live/6GJYWVAV/user/ma1724_iphone_user_guide.pdf#page=63"
+      ],
+      "evidence": [
+        {
+          "url": "https://cdsassets.apple.com/live/6GJYWVAV/user/ma1724_iphone_user_guide.pdf#page=63",
+          "supports": "Az Apple iPhone használati útmutató Safari-fejezetének nyitóoldalán iránytűt ábrázoló Safari-ikon látszik."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-7ed343cbd0585cdf6baf",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik alkalmazás logója egy fehér szellem sárga alapon?",
+      "choices": [
+        "Snapchat",
+        "Discord",
+        "TikTok",
+        "Telegram"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "A Snap, Inc. App Store-listázásának alkalmazásikonján fehér, fekete körvonalú szellem látható sárga háttéren. A gyártó saját arculati oldala Ghost logónak nevezi a hivatalos emblémát.",
+      "sources": [
+        "https://apps.apple.com/us/app/snapchat/id447188370",
+        "https://www.snap.com/brand-guidelines"
+      ],
+      "evidence": [
+        {
+          "url": "https://apps.apple.com/us/app/snapchat/id447188370",
+          "supports": "A Snap, Inc. App Store-listázásának alkalmazásikonján fehér, fekete körvonalú szellem látható sárga háttéren."
+        },
+        {
+          "url": "https://www.snap.com/brand-guidelines",
+          "supports": "A gyártó saját arculati oldala Ghost logónak nevezi a hivatalos emblémát."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-732b28bdeb178b0aa371",
+      "category": "pop-7",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „UIN-azonosítós chatprogram”",
+      "choices": [
+        "ICQ",
+        "Microsoft",
+        "Atari",
+        "Orkut"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "Az ICQ saját útmutatója egyedi ICQ-számot ír le, amely minden ICQ kliensben használható. Az ICQ saját felülete az azonosítót ICQ New UIN néven említi.",
+      "sources": [
+        "https://icq.com/images/communication/for-sms/pdf/ICQ_for_SMS%20_User_Guide_%2028_11_02.pdf#page=6",
+        "https://icq.com/xxxx/verifyphone/ru"
+      ],
+      "evidence": [
+        {
+          "url": "https://icq.com/images/communication/for-sms/pdf/ICQ_for_SMS%20_User_Guide_%2028_11_02.pdf#page=6",
+          "supports": "Az ICQ saját útmutatója egyedi ICQ-számot ír le, amely minden ICQ kliensben használható."
+        },
+        {
+          "url": "https://icq.com/xxxx/verifyphone/ru",
+          "supports": "Az ICQ saját felülete az azonosítót ICQ New UIN néven említi."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-e29c003da2864f0e712e",
+      "category": "pop-7",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „ICQ”",
+      "choices": [
+        "Zenei scrobbling",
+        "2600-as játékkonzol",
+        "UIN-azonosítós chatprogram",
+        "Láma-emblémás zenelejátszó"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "Az ICQ saját útmutatója egyedi ICQ-számot ír le, amely minden ICQ kliensben használható. Az ICQ saját felülete az azonosítót ICQ New UIN néven említi.",
+      "sources": [
+        "https://icq.com/images/communication/for-sms/pdf/ICQ_for_SMS%20_User_Guide_%2028_11_02.pdf#page=6",
+        "https://icq.com/xxxx/verifyphone/ru"
+      ],
+      "evidence": [
+        {
+          "url": "https://icq.com/images/communication/for-sms/pdf/ICQ_for_SMS%20_User_Guide_%2028_11_02.pdf#page=6",
+          "supports": "Az ICQ saját útmutatója egyedi ICQ-számot ír le, amely minden ICQ kliensben használható."
+        },
+        {
+          "url": "https://icq.com/xxxx/verifyphone/ru",
+          "supports": "Az ICQ saját felülete az azonosítót ICQ New UIN néven említi."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-7573c57de8808bad3cc5",
+      "category": "pop-7",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Hat másodperces rövidvideók”",
+      "choices": [
+        "BlackBerry",
+        "Vine",
+        "Yahoo!",
+        "Sony"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A szolgáltatás indulásakor a Twitter rövid, ismétlődő, legfeljebb hat másodperces videók készítését és megosztását nevezte meg a Vine fő funkciójaként.",
+      "sources": [
+        "https://blog.x.com/en/company/vine-a-new-way-to-share-video"
+      ],
+      "evidence": [
+        {
+          "url": "https://blog.x.com/en/company/vine-a-new-way-to-share-video",
+          "supports": "A szolgáltatás indulásakor a Twitter rövid, ismétlődő, legfeljebb hat másodperces videók készítését és megosztását nevezte meg a Vine fő funkciójaként."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-c48ff30e7f0636fa0cbe",
+      "category": "pop-7",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Vine”",
+      "choices": [
+        "3310-es mobiltelefon",
+        "Korai peer-to-peer zenemegosztás",
+        "AOL Instant Messenger",
+        "Hat másodperces rövidvideók"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A szolgáltatás indulásakor a Twitter rövid, ismétlődő, legfeljebb hat másodperces videók készítését és megosztását nevezte meg a Vine fő funkciójaként.",
+      "sources": [
+        "https://blog.x.com/en/company/vine-a-new-way-to-share-video"
+      ],
+      "evidence": [
+        {
+          "url": "https://blog.x.com/en/company/vine-a-new-way-to-share-video",
+          "supports": "A szolgáltatás indulásakor a Twitter rövid, ismétlődő, legfeljebb hat másodperces videók készítését és megosztását nevezte meg a Vine fő funkciójaként."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    }
+  ]
+}
