@@ -80,3 +80,7 @@ A [hatodik utóellenőrzési napló](answer-evidence-04-followup-20261207-mixed.
 ### 04. csomag – 2026. december 8-i jelképelemzés
 
 [A hetedik utóellenőrzési napló](answer-evidence-04-followup-20261208-symbols.json) három emblémát és a kettőskereszt elnevezését igazolja eredeti arculati anyaggal vagy nyelvészeti kiadvánnyal. Az ellenőrzés után **44 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.
+
+### 04. csomag – 2026. december 8-i digitális retró ellenőrzés
+
+[A nyolcadik utóellenőrzési napló](answer-evidence-04-followup-20261208-retro.json) két emblémát és az ICQ, illetve a Vine egy-egy oda-vissza kérdéspárját igazolja. Ez hat banktétel, nem hat külön tény. Az ellenőrzés után **38 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.
