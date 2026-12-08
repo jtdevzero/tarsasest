@@ -1,0 +1,69 @@
+{
+  "base": "8220ff2c3c954d0ca57c879b5050c64c4e8ea020",
+  "remainingBefore": 32,
+  "remainingAfter": 30,
+  "evidence": [
+    {
+      "id": "q-bda533c43c2d9cde3dc6",
+      "category": "filmek",
+      "status": "verified",
+      "kind": "source",
+      "text": "Mit mond szinte mindig Groot A galaxis őrzőiben?",
+      "choices": [
+        "Én Groot",
+        "Groot vagyok én",
+        "Mi vagyunk Groot",
+        "Én vagyok Groot"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A Marvel hivatalos filmbeli válogatása Groot visszatérő mondatát I Am Groot formában azonosítja. A trilógiát sugárzó RTL a szereplő bemutatásánál a mondat magyar alakját Én vagyok Groot formában közli.",
+      "sources": [
+        "https://www.marvel.com/teams-and-groups/guardians-of-the-galaxy/",
+        "https://rtl.hu/kultura/2025/03/07/galaxis-orzoi-szereplok"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.marvel.com/teams-and-groups/guardians-of-the-galaxy/",
+          "supports": "A Marvel hivatalos filmbeli válogatása Groot visszatérő mondatát I Am Groot formában azonosítja."
+        },
+        {
+          "url": "https://rtl.hu/kultura/2025/03/07/galaxis-orzoi-szereplok",
+          "supports": "A trilógiát sugárzó RTL a szereplő bemutatásánál a mondat magyar alakját Én vagyok Groot formában közli."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-33bffa732763e2eb82a3",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik filmstúdió logója egy forgó földgömb?",
+      "choices": [
+        "Universal",
+        "Columbia",
+        "Warner Bros.",
+        "Paramount"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "A Universal Pictures hivatalos csatornáján a stúdió centenáriumi mozgó földgömbös emblémája szerepel. A Warwick Egyetem repozitóriumában közölt filmtörténeti disszertáció a Universal forgó földgömbjét név és egy korai filmpélda szerint is azonosítja.",
+      "sources": [
+        "https://www.youtube.com/watch?v=bNJW113tbKk",
+        "https://wrap.warwick.ac.uk/id/eprint/194828/1/WRAP_Theses_Morton_2024.pdf#page=75"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=bNJW113tbKk",
+          "supports": "A Universal Pictures hivatalos csatornáján a stúdió centenáriumi mozgó földgömbös emblémája szerepel."
+        },
+        {
+          "url": "https://wrap.warwick.ac.uk/id/eprint/194828/1/WRAP_Theses_Morton_2024.pdf#page=75",
+          "supports": "A Warwick Egyetem repozitóriumában közölt filmtörténeti disszertáció a Universal forgó földgömbjét név és egy korai filmpélda szerint is azonosítja."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    }
+  ]
+}
