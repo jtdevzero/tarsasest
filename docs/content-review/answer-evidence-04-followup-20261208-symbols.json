@@ -1,0 +1,111 @@
+{
+  "base": "d0092127aafb50524fbf28b4166895505c774fe4",
+  "remainingBefore": 48,
+  "remainingAfter": 44,
+  "evidence": [
+    {
+      "id": "q-5756412cc76807e0a59f",
+      "category": "altalanos",
+      "status": "verified",
+      "kind": "source",
+      "text": "Mi a # jel köznapi neve?",
+      "choices": [
+        "Kettőskereszt",
+        "Csillag",
+        "Kukac",
+        "Tilde"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "A nyelvészeti konferenciakötet az írásjelet alakjával együtt kettőskereszt (#) néven azonosítja.",
+      "sources": [
+        "https://archive.nytud.hu/oszt/korpusz/resources/ib_etal_emtsv.pdf#page=5"
+      ],
+      "evidence": [
+        {
+          "url": "https://archive.nytud.hu/oszt/korpusz/resources/ib_etal_emtsv.pdf#page=5",
+          "supports": "A nyelvészeti konferenciakötet az írásjelet alakjával együtt kettőskereszt (#) néven azonosítja."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-30127f15048995e60d7f",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik üzenetküldő logója egy papírrepülő?",
+      "choices": [
+        "Viber",
+        "Signal",
+        "Telegram",
+        "WeChat"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A Telegram hivatalos csomagjában a Logo.png fehér, stilizált papírrepülőt mutat kék körben.",
+      "sources": [
+        "https://telegram.org/tour/screenshots"
+      ],
+      "evidence": [
+        {
+          "url": "https://telegram.org/tour/screenshots",
+          "supports": "A Telegram hivatalos csomagjában a Logo.png fehér, stilizált papírrepülőt mutat kék körben."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-52d91d1bbff9ec92eef1",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik filmstúdió logójában horgászik egy fiú a holdon ülve?",
+      "choices": [
+        "Pixar",
+        "Universal",
+        "Paramount",
+        "DreamWorks"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A DreamWorks saját kiadványának negyedik oldalán a DREAMWORKS felirat felett egy holdsarlón ülő, horgászbotos figura látszik.",
+      "sources": [
+        "https://www.dreamworks.com/downloads/BG2_ActivityKit_PW_Complete.pdf#page=4"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.dreamworks.com/downloads/BG2_ActivityKit_PW_Complete.pdf#page=4",
+          "supports": "A DreamWorks saját kiadványának negyedik oldalán a DREAMWORKS felirat felett egy holdsarlón ülő, horgászbotos figura látszik."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-f671d2fd3c5e09d28be0",
+      "category": "logo",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik filmstúdió logójában tart fáklyát egy nő?",
+      "choices": [
+        "Columbia Pictures",
+        "MGM",
+        "Universal",
+        "Paramount"
+      ],
+      "oldCorrect": 0,
+      "newCorrect": 0,
+      "reason": "A Sony Pictures a Columbia képi jelét fáklyát tartó nőként írja le a jubileumi animált embléma bemutatásakor.",
+      "sources": [
+        "https://www.sonypictures.com/corp/press_releases/2024/0116"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sonypictures.com/corp/press_releases/2024/0116",
+          "supports": "A Sony Pictures a Columbia képi jelét fáklyát tartó nőként írja le a jubileumi animált embléma bemutatásakor."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    }
+  ]
+}

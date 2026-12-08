@@ -76,3 +76,7 @@ Az [ötödik utóellenőrzési napló](answer-evidence-04-followup-20261207-natu
 ### 04. csomag – 2026. december 7-i vegyes ellenőrzés
 
 A [hatodik utóellenőrzési napló](answer-evidence-04-followup-20261207-mixed.json) két fordítás, a medúza anatómiája és a Kleopátra-idővonal válaszát igazolja. Utóbbinál a források évszámait is összevetettük. Az ellenőrzés után **48 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.
+
+### 04. csomag – 2026. december 8-i jelképelemzés
+
+[A hetedik utóellenőrzési napló](answer-evidence-04-followup-20261208-symbols.json) három emblémát és a kettőskereszt elnevezését igazolja eredeti arculati anyaggal vagy nyelvészeti kiadvánnyal. Az ellenőrzés után **44 nyitott** tudáskérdés marad. A játékbeli szöveg, opciók és válaszkulcs nem változtak.
