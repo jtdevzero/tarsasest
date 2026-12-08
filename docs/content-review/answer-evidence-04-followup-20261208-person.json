@@ -1,0 +1,173 @@
+{
+  "base": "735f4077c5983d3499d27c12e193395c29912b12",
+  "remainingBefore": 38,
+  "remainingAfter": 32,
+  "evidence": [
+    {
+      "id": "q-2b43fb0aef55fa25faef",
+      "category": "pop-7",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Tom mint alapértelmezett ismerős”",
+      "choices": [
+        "Apple",
+        "MySpace",
+        "Atari",
+        "Yahoo!"
+      ],
+      "oldCorrect": 1,
+      "newCorrect": 1,
+      "reason": "A korabeli FTC-átirat szerint regisztrációkor Tom Anderson volt a MySpace-fiók első ismerőse. Anderson saját Myspace-profilja korábbi első ismerősként azonosítja őt.",
+      "sources": [
+        "https://www.ftc.gov/sites/default/files/documents/public_events/spam-summit-next-generation-threats-and-solutions/draft_transcript_day1.pdf#page=249",
+        "https://myspace.com/tom"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ftc.gov/sites/default/files/documents/public_events/spam-summit-next-generation-threats-and-solutions/draft_transcript_day1.pdf#page=249",
+          "supports": "A korabeli FTC-átirat szerint regisztrációkor Tom Anderson volt a MySpace-fiók első ismerőse."
+        },
+        {
+          "url": "https://myspace.com/tom",
+          "supports": "Anderson saját Myspace-profilja korábbi első ismerősként azonosítja őt."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-c4a233d37c4c69e93665",
+      "category": "pop-7",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „MySpace”",
+      "choices": [
+        "Instant fényképezőgép",
+        "MSN Messenger",
+        "Tom mint alapértelmezett ismerős",
+        "Game Boy"
+      ],
+      "oldCorrect": 2,
+      "newCorrect": 2,
+      "reason": "A korabeli FTC-átirat szerint regisztrációkor Tom Anderson volt a MySpace-fiók első ismerőse. Anderson saját Myspace-profilja korábbi első ismerősként azonosítja őt.",
+      "sources": [
+        "https://www.ftc.gov/sites/default/files/documents/public_events/spam-summit-next-generation-threats-and-solutions/draft_transcript_day1.pdf#page=249",
+        "https://myspace.com/tom"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.ftc.gov/sites/default/files/documents/public_events/spam-summit-next-generation-threats-and-solutions/draft_transcript_day1.pdf#page=249",
+          "supports": "A korabeli FTC-átirat szerint regisztrációkor Tom Anderson volt a MySpace-fiók első ismerőse."
+        },
+        {
+          "url": "https://myspace.com/tom",
+          "supports": "Anderson saját Myspace-profilja korábbi első ismerősként azonosítja őt."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-c0b7f84865ba8f5405d5",
+      "category": "pop-8",
+      "status": "verified",
+      "kind": "source",
+      "text": "Ki vagy melyik csapat köthető ehhez a magyar műsorhoz, produkcióhoz vagy dalhoz: „Megasztár műsorvezetés”?",
+      "choices": [
+        "Animal Cannibals",
+        "Győzike",
+        "D. Tóth Kriszta",
+        "Tilla"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A műsort sugárzó TV2 Csoport Till Attila életrajzában a Megasztárt is az általa vezetett műsorok közé sorolja; az állítás nem a jelenlegi évad műsorvezetésére vonatkozik.",
+      "sources": [
+        "https://tv2csoport.hu/sztarjaink/till-attila"
+      ],
+      "evidence": [
+        {
+          "url": "https://tv2csoport.hu/sztarjaink/till-attila",
+          "supports": "A műsort sugárzó TV2 Csoport Till Attila életrajzában a Megasztárt is az általa vezetett műsorok közé sorolja; az állítás nem a jelenlegi évad műsorvezetésére vonatkozik."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-8a50e3c7e23c6f4fd0bd",
+      "category": "pop-8",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik magyar műsor, produkció vagy dal köthető ehhez a névhez: „Tilla”?",
+      "choices": [
+        "Áll az alku",
+        "Zenés paródiák",
+        "Nánásiék",
+        "Megasztár műsorvezetés"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A műsort sugárzó TV2 Csoport Till Attila életrajzában a Megasztárt is az általa vezetett műsorok közé sorolja; az állítás nem a jelenlegi évad műsorvezetésére vonatkozik.",
+      "sources": [
+        "https://tv2csoport.hu/sztarjaink/till-attila"
+      ],
+      "evidence": [
+        {
+          "url": "https://tv2csoport.hu/sztarjaink/till-attila",
+          "supports": "A műsort sugárzó TV2 Csoport Till Attila életrajzában a Megasztárt is az általa vezetett műsorok közé sorolja; az állítás nem a jelenlegi évad műsorvezetésére vonatkozik."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-3e4f7c7b714d9da50a97",
+      "category": "pop-9",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik produkcióhoz vagy szereplőhöz köthető ez az előadó, műsorvezető vagy alkotó: „Ken Jeong”?",
+      "choices": [
+        "Borat",
+        "Jackass",
+        "My Next Guest Needs No Introduction",
+        "The Masked Singer (USA)"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A FOX hivatalos műsoroldala Ken Jeongot az amerikai The Masked Singer zsűritagjaként azonosítja.",
+      "sources": [
+        "https://www.fox.com/hub/talent/TAL0000292615/ken-jeong"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.fox.com/hub/talent/TAL0000292615/ken-jeong",
+          "supports": "A FOX hivatalos műsoroldala Ken Jeongot az amerikai The Masked Singer zsűritagjaként azonosítja."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    },
+    {
+      "id": "q-aa99b0a427eeff11f36b",
+      "category": "retro-pop",
+      "status": "verified",
+      "kind": "source",
+      "text": "Melyik szereplő, dal vagy helyszín kötődik ehhez: „Pac-Man”? (97. retrókör)",
+      "choices": [
+        "Luigi",
+        "Dr. Eggman",
+        "Simlish",
+        "Blinky"
+      ],
+      "oldCorrect": 3,
+      "newCorrect": 3,
+      "reason": "A Bandai Namco hivatalos Pac-Man karakteroldalán Blinky a szellemek vezetőjeként szerepel.",
+      "sources": [
+        "https://www.pacman.com/en/character/"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.pacman.com/en/character/",
+          "supports": "A Bandai Namco hivatalos Pac-Man karakteroldalán Blinky a szellemek vezetőjeként szerepel."
+        }
+      ],
+      "checkedOn": "2026-12-08"
+    }
+  ]
+}
