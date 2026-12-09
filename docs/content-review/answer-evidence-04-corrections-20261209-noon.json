@@ -1,0 +1,207 @@
+{
+  "base": "d721ddea2f51392e2bdc7f1cc7a5c08a98f26800",
+  "remainingBefore": 20,
+  "remainingAfter": 15,
+  "evidence": [
+    {
+      "id": "q-6e4df73dc28bed5a3c10",
+      "category": "altalanos",
+      "before": {
+        "text": "Mivel ízlelnek a pillangók?",
+        "choices": [
+          "A csápjukkal",
+          "A szárnyukkal",
+          "A lábukkal",
+          "A szemükkel"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik testrészükkel érzik a lepkék a levél ízét, amikor rászállnak?",
+        "choices": [
+          "A csápjukkal",
+          "A szárnyukkal",
+          "A lábukkal",
+          "A szemükkel"
+        ],
+        "correct": 2
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A Smithsonian szerint a lepkék a lábuk ízérzékelőivel tudják megvizsgálni a levelet, amelyre leszállnak. Az általános kérdés több választ engedett, mert a csáp is részt vehet az érzékelésben.",
+      "sources": [
+        "https://www.si.edu/object/princeps-sammlung-exotischer-schmetterlinge%3Asilgoi_68308",
+        "https://nationalzoo.si.edu/animals/news/8-reasons-bee-awe-pollinators"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.si.edu/object/princeps-sammlung-exotischer-schmetterlinge%3Asilgoi_68308",
+          "supports": "Lábbal, illetve csáppal is érzékelnek; leszállva a lábukkal vizsgálják a levelet."
+        },
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/8-reasons-bee-awe-pollinators",
+          "supports": "A láb ízérzékelését támasztja alá."
+        }
+      ]
+    },
+    {
+      "id": "q-0010ba79c96dddecd478",
+      "category": "altalanos",
+      "before": {
+        "text": "Milyen színű a zsiráf nyelve?",
+        "choices": [
+          "Zöldes",
+          "Rózsaszín",
+          "Vörös",
+          "Sötét, kékes-fekete"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Milyen színű a zsiráf nyelvének elülső része?",
+        "choices": [
+          "Zöldes",
+          "Rózsaszín",
+          "Vörös",
+          "Sötét, kékesfekete"
+        ],
+        "correct": 3
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A Giraffe Conservation Foundation sötét elülső részt és rózsaszín nyelvtövet különböztet meg; a koppenhágai állatkert sötétkék nyelvet ír le a recés zsiráfnál.",
+      "sources": [
+        "https://giraffeconservation.org/facts-about-giraffe/how-long-is-a-giraffes-tongue-what-color-is-it/",
+        "https://www.zoo.dk/en/animal-encyclopedia/reticulated-giraffe"
+      ],
+      "evidence": [
+        {
+          "url": "https://giraffeconservation.org/facts-about-giraffe/how-long-is-a-giraffes-tongue-what-color-is-it/",
+          "supports": "Sötét elülső nyelvrész, rózsaszín nyelvtő."
+        },
+        {
+          "url": "https://www.zoo.dk/en/animal-encyclopedia/reticulated-giraffe",
+          "supports": "A recés zsiráf nyelvét sötétkékként jellemzi."
+        }
+      ]
+    },
+    {
+      "id": "q-2fbbe88db353c2fce01d",
+      "category": "altalanos",
+      "before": {
+        "text": "Melyik állat élt előbb a Földön: a cápa vagy a fa?",
+        "choices": [
+          "A fa",
+          "A fa, de csak százmillió évvel",
+          "Egyszerre jelentek meg",
+          "A cápa"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik jelent meg korábban: a cápák ősei vagy az első fák?",
+        "choices": [
+          "Az első fák",
+          "Nem maradt utánuk fosszília",
+          "Nagyjából egyszerre jelentek meg",
+          "A cápák ősei"
+        ],
+        "correct": 3
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A londoni és a Smithsonian természettudományi múzeum fosszíliák alapján ír a cápák ősi vonaláról; a londoni múzeum az első fáknál korábbra teszi ennek megjelenését. A fa nem állat, a mai cápafajok koráról a kérdés nem tesz állítást.",
+      "sources": [
+        "https://www.nhm.ac.uk/discover/shark-evolution-a-450-million-year-timeline.html",
+        "https://ocean.si.edu/ocean-life/sharks-rays/sharks"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.nhm.ac.uk/discover/shark-evolution-a-450-million-year-timeline.html",
+          "supports": "A cápák ősi fejlődési vonala a fák előtti fosszíliákig követhető."
+        },
+        {
+          "url": "https://ocean.si.edu/ocean-life/sharks-rays/sharks",
+          "supports": "Több mint 400 millió éves cápafosszíliákat ismertet."
+        }
+      ]
+    },
+    {
+      "id": "q-0cee9ba19c0e6b3d1df2",
+      "category": "logo",
+      "before": {
+        "text": "Melyik böngésző logója egy földgömb köré tekeredő narancssárga róka?",
+        "choices": [
+          "Opera",
+          "Safari",
+          "Firefox",
+          "Chrome"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik böngésző ikonján tekeredik egy róka a lila földgömb köré?",
+        "choices": [
+          "Opera",
+          "Safari",
+          "Firefox",
+          "Chrome"
+        ],
+        "correct": 2
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A Mozilla külön megmutatja a lila földgömböt körülölelő rókát a böngésző ikonján és a tágabb Firefox márkacsalád eltérő jelét.",
+      "sources": [
+        "https://blog.mozilla.org/en/firefox/the-fox-is-still-in-the-firefox-logo/"
+      ],
+      "evidence": [
+        {
+          "url": "https://blog.mozilla.org/en/firefox/the-fox-is-still-in-the-firefox-logo/",
+          "supports": "A Mozilla külön megmutatja a lila földgömböt körülölelő rókát a böngésző ikonján és a tágabb Firefox márkacsalád eltérő jelét."
+        }
+      ]
+    },
+    {
+      "id": "q-f6c508c955c6dda4c4bc",
+      "category": "altalanos",
+      "before": {
+        "text": "Melyik ország rendelkezik a legtöbb időzónával a tengerentúli területeivel együtt?",
+        "choices": [
+          "Egyesült Államok",
+          "Oroszország",
+          "Egyesült Királyság",
+          "Franciaország"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "A Guinness szerint melyik országnak van a legtöbb időzónája a tengerentúli területeivel együtt?",
+        "choices": [
+          "Egyesült Államok",
+          "Oroszország",
+          "Egyesült Királyság",
+          "Franciaország"
+        ],
+        "correct": 3
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A Guinness nyilvántartása Franciaországot nevezi meg, tengerentúli területeivel együtt; az alkalmazott időeltolások száma az év során változik.",
+      "sources": [
+        "https://www.guinnessworldrecords.com/world-records/584626-country-with-the-most-time-zones"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/584626-country-with-the-most-time-zones",
+          "supports": "A Guinness nyilvántartása Franciaországot nevezi meg, tengerentúli területeivel együtt; az alkalmazott időeltolások száma az év során változik."
+        }
+      ]
+    }
+  ]
+}
