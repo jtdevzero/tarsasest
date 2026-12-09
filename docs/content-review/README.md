@@ -104,3 +104,7 @@ A [hatodik utóellenőrzési napló](answer-evidence-04-followup-20261207-mixed.
 ### 04. csomag – 2026. december 9-i harmadik javítás
 
 [A javítási napló](answer-evidence-04-corrections-20261209-noon.json) a lepkék ízérzékelését, a zsiráf nyelvének színét, a cápák fejlődési vonalát, a Firefox ikonját és a Guinness időzónarekordját pontosítja. A kérdések azonosítója és a helyes válaszok indexe változatlan. **15 nyitott** tudáskérdés marad.
+
+### 04. csomag – 2026. december 9-i negyedik javítás
+
+[A javítási napló](answer-evidence-04-corrections-20261209-pm.json) a Cavendish banánfajtát, a Backrub keresőt, Alice és a Fehér Nyúl történetét, a Honda H-jelvényét és a gönci barackpálinka alapanyagát köti közvetlen forráshoz. A kérdések azonosítója és a helyes válaszok indexe változatlan. **10 nyitott** tudáskérdés marad.
