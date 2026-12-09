@@ -44,6 +44,12 @@
       "changedRecords": 4,
       "remaining": 26,
       "ledger": "docs/content-review/answer-evidence-04-corrections-20261209.json"
+    },
+    "answerEvidenceCorrections20261209AM": {
+      "source": 6,
+      "changedRecords": 6,
+      "remaining": 20,
+      "ledger": "docs/content-review/answer-evidence-04-corrections-20261209-am.json"
     }
   }
 }

@@ -5,7 +5,7 @@ import {SOURCE_BANK} from './bank.mjs';
 const reviews=JSON.parse(readFileSync(new URL('../../docs/content-review/duplicate-replacements.json',import.meta.url)));
 // A 04. válaszellenőrzési csomag dokumentált, bizonyítékkal alátámasztott javításai felülírhatják a korábbi állapotot.
 const second=new Map(JSON.parse(readFileSync(new URL('../../docs/content-review/answer-evidence-04.json',import.meta.url))).changes.map(x=>[x.id,x]));
-const followupCorrections=JSON.parse(readFileSync(new URL('../../docs/content-review/answer-evidence-04-corrections-20261209.json',import.meta.url))).evidence;
+const followupCorrections=['answer-evidence-04-corrections-20261209.json', 'answer-evidence-04-corrections-20261209-am.json'].flatMap(name=>JSON.parse(readFileSync(new URL('../../docs/content-review/'+name,import.meta.url))).evidence);
 for(const x of followupCorrections){
   assert.ok(!second.has(x.id),x.id);
   second.set(x.id,x);
