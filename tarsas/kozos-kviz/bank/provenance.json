@@ -38,6 +38,12 @@
       "source": 2520,
       "changedRecords": 77,
       "remaining": 87
+    },
+    "answerEvidenceCorrections20261209": {
+      "source": 4,
+      "changedRecords": 4,
+      "remaining": 26,
+      "ledger": "docs/content-review/answer-evidence-04-corrections-20261209.json"
     }
   }
 }
