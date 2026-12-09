@@ -96,3 +96,7 @@ A [hatodik utóellenőrzési napló](answer-evidence-04-followup-20261207-mixed.
 ### 04. csomag – 2026. december 9-i kérdéspontosítások
 
 [A javítási napló](answer-evidence-04-corrections-20261209.json) az Eiffel-torony hőtágulását, az A minden6ó magyar címét, az IBM emblémáját és David Letterman Netflix-műsorát pontosítja. Az eredeti szöveg és opciók megmaradnak a naplóban; a játékban négy szöveg és egy válaszlehetőség változott, a helyes válaszok indexe nem. **26 nyitott** tudáskérdés marad.
+
+### 04. csomag – 2026. december 9-i második javítás
+
+[A javítási napló](answer-evidence-04-corrections-20261209-am.json) hat tételt pontosít: Rapunzel, a Csizmás kandúr első Shrek-szereplése, a DeLorean, a Belo embléma, az ujjak száma és a Mustang-jelvény. A kérdések azonosítója és a helyes válaszok indexe változatlan. **20 nyitott** tudáskérdés marad.

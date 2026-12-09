@@ -56,8 +56,8 @@
   {
     "path": "tarsas/sw.js",
     "before": "51377758135da2b3f8ba577fee8196ef2caac97835168dbdddcd67e52e194105",
-    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai. v75: a javított kvízbank offline frissítése. A portál belépő erőforrásainak verziója szintén v75. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat.",
-    "after": "39d42f9decc2742cfee9dbba656a8f34d1a36a806f23c798338ccd6ca8f6d1f6"
+    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai. v75: a javított kvízbank offline frissítése. A portál belépő erőforrásainak verziója szintén v75. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat.",
+    "after": "cd5fc4db5539e01f58c23f1b435cc0a9d5b416f3265ef5cc2a4689ad54f00c6b"
   },
   {
     "path": "tarsas/theme.css",
@@ -92,8 +92,8 @@
   {
     "path": "tarsas/index.html",
     "before": "dd9b61cce33faa535dc754eee9b27b25b8b6a7413a03785d6b6d8b07dfd39a0e",
-    "reason": "7–12. fázis: v74 portálbelépők és egyező offline cache-verzió. v75: a portál belépő erőforrásai egyeznek az offline cache verziójával. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat.",
-    "after": "ea7ac2362fe029e92b12b6e410938f22b6156ba196b611b5133e2e9597400561"
+    "reason": "7–12. fázis: v74 portálbelépők és egyező offline cache-verzió. v75: a portál belépő erőforrásai egyeznek az offline cache verziójával. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat.",
+    "after": "2cfbbdcbcf1fb4fa8326aafe39cf655d9841ac3e3675842573c7999a0fd312f4"
   },
   {
     "path": "tarsas/theme.js",
@@ -116,14 +116,14 @@
   {
     "path": "tarsas/kozos-kviz/bank/questions.mjs",
     "before": "f821cbee1f5b1de2927ab554d1eb13aef769524f1983e30cea6709219d8fb2d5",
-    "after": "a70ea5ee60bad82d63ff1b23cd0b69a694e8094e04c74de76e71ff08c82fd59f",
-    "reason": "A #127-es audit 612 javítása és hét forrásolt pontosítás; stabil ID, sorrend és válaszindex. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat."
+    "after": "e263635892142ed934f075935d496d55b7d45f33c189c2037b2e296ba3d44064",
+    "reason": "A #127-es audit 612 javítása és hét forrásolt pontosítás; stabil ID, sorrend és válaszindex. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat."
   },
   {
     "path": "tarsas/kozos-kviz/bank/provenance.json",
     "before": "c1d69bafbfa861c98dcaced74db7005a2dd3bc926361521e4615ed54d2d1a7c3",
-    "after": "8e8580bf4cd1a236b91cc5bf10da1b9e3ac146b72f8379c104befc09dfebcf9b",
-    "reason": "A tartalmi forrás és ellenőrzési korlát dokumentálása. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat."
+    "after": "19b821d3c7f331471adcc4061bec4dd82d6f7555fd7384b534d89a80d35bb5fe",
+    "reason": "A tartalmi forrás és ellenőrzési korlát dokumentálása. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat."
   },
   {
     "path": "tarsas/kozos-kviz/questions.js",

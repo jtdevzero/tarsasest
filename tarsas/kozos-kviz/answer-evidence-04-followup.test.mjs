@@ -25,26 +25,27 @@ test('A 04. csomag utóellenőrzése csak pontosan egyező, korábban nyitott t�
     }
     assert.equal(pending.size, batch.remainingAfter);
   }
-  const corrections = read('answer-evidence-04-corrections-20261209.json');
-  assert.equal(pending.size, corrections.remainingBefore);
-  for (const x of corrections.evidence) {
-    const p = pending.get(x.id), q = live.get(x.id);
-    assert.ok(p && q && q.kind === 'quiz', x.id);
-    assert.equal(x.category, p.category, x.id);
-    assert.equal(q.category, x.category, x.id);
-    assert.deepEqual(x.before, {text:p.text, choices:p.choices, correct:p.newCorrect}, x.id);
-    assert.deepEqual(x.after, {text:q.text, choices:q.answers, correct:q.correct}, x.id);
-    assert.notDeepEqual(x.before, x.after, x.id);
-    assert.equal(x.before.correct, x.after.correct, x.id);
-    assert.ok(Number.isInteger(q.correct) && q.correct >= 0 && q.correct < 4, x.id);
-    assert.equal(q.answers.length, 4, x.id);
-    assert.equal(new Set(q.answers.map(a => a.normalize('NFC').trim().toLocaleLowerCase('hu'))).size, 4, x.id);
-    assert.equal(x.status, 'corrected', x.id);
-    assert.equal(x.kind, 'source', x.id);
-    assert.ok(x.reason && x.checkedOn && x.evidence.length, x.id);
-    assert.ok(x.sources.length && x.sources.every(s => new URL(s).protocol === 'https:'), x.id);
-    assert.ok(x.evidence.every(e => e.supports && x.sources.includes(e.url)), x.id);
-    pending.delete(x.id);
+  for (const corrections of ['answer-evidence-04-corrections-20261209.json', 'answer-evidence-04-corrections-20261209-am.json'].map(read)) {
+    assert.equal(pending.size, corrections.remainingBefore);
+    for (const x of corrections.evidence) {
+      const p = pending.get(x.id), q = live.get(x.id);
+      assert.ok(p && q && q.kind === 'quiz', x.id);
+      assert.equal(x.category, p.category, x.id);
+      assert.equal(q.category, x.category, x.id);
+      assert.deepEqual(x.before, {text:p.text, choices:p.choices, correct:p.newCorrect}, x.id);
+      assert.deepEqual(x.after, {text:q.text, choices:q.answers, correct:q.correct}, x.id);
+      assert.notDeepEqual(x.before, x.after, x.id);
+      assert.equal(x.before.correct, x.after.correct, x.id);
+      assert.ok(Number.isInteger(q.correct) && q.correct >= 0 && q.correct < 4, x.id);
+      assert.equal(q.answers.length, 4, x.id);
+      assert.equal(new Set(q.answers.map(a => a.normalize('NFC').trim().toLocaleLowerCase('hu'))).size, 4, x.id);
+      assert.equal(x.status, 'corrected', x.id);
+      assert.equal(x.kind, 'source', x.id);
+      assert.ok(x.reason && x.checkedOn && x.evidence.length, x.id);
+      assert.ok(x.sources.length && x.sources.every(s => new URL(s).protocol === 'https:'), x.id);
+      assert.ok(x.evidence.every(e => e.supports && x.sources.includes(e.url)), x.id);
+      pending.delete(x.id);
+    }
+    assert.equal(pending.size, corrections.remainingAfter);
   }
-  assert.equal(pending.size, corrections.remainingAfter);
 });

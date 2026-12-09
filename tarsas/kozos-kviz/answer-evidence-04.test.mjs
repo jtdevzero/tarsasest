@@ -4,8 +4,9 @@ import {readFileSync} from 'node:fs';
 import {SOURCE_BANK} from './bank.mjs';
 const read=name=>JSON.parse(readFileSync(new URL('../../docs/content-review/'+name,import.meta.url)));
 const a=read('answer-evidence-04.json');
-const followup=read('answer-evidence-04-corrections-20261209.json');
-const laterCorrections=new Map(followup.evidence.map(x=>[x.id,x]));
+const followup=['answer-evidence-04-corrections-20261209.json', 'answer-evidence-04-corrections-20261209-am.json'].flatMap(name=>read(name).evidence);
+const laterCorrections=new Map(followup.map(x=>[x.id,x]));
+assert.equal(laterCorrections.size,followup.length);
 const question=q=>({text:q.text,choices:q.answers,correct:q.correct});
 test('04. válaszellenőrzés: minden tétel a jelenlegi kérdéshez, opciókhoz és kulcshoz kötött',()=>{
  const rows=new Map(SOURCE_BANK.map(q=>[q.id,q]));

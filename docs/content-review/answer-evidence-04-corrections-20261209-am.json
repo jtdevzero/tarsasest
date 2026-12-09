@@ -1,0 +1,259 @@
+{
+  "base": "40923e374d64127f0a7fecb0c8e15696b928a624",
+  "remainingBefore": 26,
+  "remainingAfter": 20,
+  "evidence": [
+    {
+      "id": "q-0ebea4939526891485ae",
+      "category": "altalanos",
+      "before": {
+        "text": "Melyik Disney-film szereplője Rapunzel?",
+        "choices": [
+          "Aranyhaj",
+          "Hamupipőke",
+          "Hófehérke",
+          "Szépség"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik Disney-film főszereplője Rapunzel?",
+        "choices": [
+          "Aranyhaj és a nagy gubanc",
+          "Hamupipőke",
+          "Hófehérke és a hét törpe",
+          "A szépség és a szörnyeteg"
+        ],
+        "correct": 0
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "Az eredeti film adatlapja Rapunzelt nevezi meg főszereplőként.",
+      "sources": [
+        "https://movies.disney.com/tangled",
+        "https://www.disneyplus.com/hu-hu/browse/entity-197d29a0-7a57-4eca-afa9-da1c050c5abe",
+        "https://www.disneyplus.com/hu-hu/browse/entity-f51f7e6c-2d9a-443c-9831-f3cc22e822b4",
+        "https://www.disneyplus.com/hu-hu/browse/entity-97babebc-7013-455a-b377-aa3d7a6e79c1"
+      ],
+      "evidence": [
+        {
+          "url": "https://movies.disney.com/tangled",
+          "supports": "Az eredeti film adatlapja Rapunzelt nevezi meg főszereplőként."
+        },
+        {
+          "url": "https://www.disneyplus.com/hu-hu/browse/entity-197d29a0-7a57-4eca-afa9-da1c050c5abe",
+          "supports": "A 2010-es film hivatalos magyar címe és a főszereplő magyar neve."
+        },
+        {
+          "url": "https://www.disneyplus.com/hu-hu/browse/entity-f51f7e6c-2d9a-443c-9831-f3cc22e822b4",
+          "supports": "A Hófehérke-film teljes magyar címe."
+        },
+        {
+          "url": "https://www.disneyplus.com/hu-hu/browse/entity-97babebc-7013-455a-b377-aa3d7a6e79c1",
+          "supports": "A korábban töredékes utolsó opció teljes magyar filmcíme."
+        }
+      ]
+    },
+    {
+      "id": "q-83cbc38d3ecd009795ba",
+      "category": "filmek",
+      "before": {
+        "text": "Melyik film Shrek-féle figurája, Puss in Boots, egy?",
+        "choices": [
+          "Szamár",
+          "Csizmás Macska",
+          "Shrek",
+          "Fiona"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szereplő bukkan fel először a Shrek 2-ben?",
+        "choices": [
+          "Szamár",
+          "Csizmás kandúr",
+          "Shrek",
+          "Fiona"
+        ],
+        "correct": 1
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A stúdió szerint a kandúr először a Shrek 2-ben szerepelt.",
+      "sources": [
+        "https://www.dreamworks.com/movies/puss-in-boots-the-last-wish",
+        "https://www.dreamworks.com/movies/shrek",
+        "https://rtl.hu/rtlplusz/2024/12/06/hoeses-rtl-plusz-karacsonyi-mesek"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.dreamworks.com/movies/puss-in-boots-the-last-wish",
+          "supports": "A stúdió szerint a kandúr először a Shrek 2-ben szerepelt."
+        },
+        {
+          "url": "https://www.dreamworks.com/movies/shrek",
+          "supports": "A másik három szereplőt az első Shrek szinopszisa már megnevezi."
+        },
+        {
+          "url": "https://rtl.hu/rtlplusz/2024/12/06/hoeses-rtl-plusz-karacsonyi-mesek",
+          "supports": "A magyar műsorszolgáltató Csizmás Kandúr néven említi a szereplőt."
+        }
+      ]
+    },
+    {
+      "id": "q-87b3165756999c1b48ff",
+      "category": "filmek",
+      "before": {
+        "text": "Mekkora sebességnél utazik időben a DeLorean a Vissza a jövőbe filmekben?",
+        "choices": [
+          "88 mérföld/óra",
+          "100 mérföld/óra",
+          "120 mérföld/óra",
+          "60 mérföld/óra"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Mekkora sebességet kell elérnie a DeLoreannek az időutazáshoz az első Vissza a jövőbe filmben?",
+        "choices": [
+          "88 mérföld/óra",
+          "100 mérföld/óra",
+          "120 mérföld/óra",
+          "60 mérföld/óra"
+        ],
+        "correct": 0
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "Az alkotók magyarázata szerint az időgép 88 mérföld/órára gyorsul az első filmben.",
+      "sources": [
+        "https://www.backtothefuture.com/movies/faq"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.backtothefuture.com/movies/faq",
+          "supports": "Az alkotók magyarázata szerint az időgép 88 mérföld/órára gyorsul az első filmben."
+        }
+      ]
+    },
+    {
+      "id": "q-1e4b489cd1a20f4fab8a",
+      "category": "logo",
+      "before": {
+        "text": "Melyik szálláskereső platform logója egy szív és egy hely-jelölő ötvözete?",
+        "choices": [
+          "Booking.com",
+          "Airbnb",
+          "Trivago",
+          "Expedia"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szállásfoglaló platform hívja „Belo”-nak az emblémáját?",
+        "choices": [
+          "Booking.com",
+          "Airbnb",
+          "Trivago",
+          "Expedia"
+        ],
+        "correct": 1
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "Az Airbnb hivatalos idővonala így nevezi az emblémát a 2014. júliusi bemutatásnál.",
+      "sources": [
+        "https://news.airbnb.com/en-uk/about-us"
+      ],
+      "evidence": [
+        {
+          "url": "https://news.airbnb.com/en-uk/about-us",
+          "supports": "Az Airbnb hivatalos idővonala így nevezi az emblémát a 2014. júliusi bemutatásnál."
+        }
+      ]
+    },
+    {
+      "id": "q-da989c733f7bdf0dc98a",
+      "category": "altalanos",
+      "before": {
+        "text": "Hány ujja van egy embernek mindkét kezén összesen?",
+        "choices": [
+          "Tizenkettő",
+          "Tíz",
+          "Nyolc",
+          "Nyolcvan"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Általában hány ujj van a két kezünkön összesen, a hüvelykujjakat is beleszámítva?",
+        "choices": [
+          "Tizenkettő",
+          "Tíz",
+          "Nyolc",
+          "Nyolcvan"
+        ],
+        "correct": 1
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A NLM összefoglalója kézenként öt ujjat ír le tipikusan; két kézen ez tíz.",
+      "sources": [
+        "https://medlineplus.gov/ency/presentations/100096_1.htm"
+      ],
+      "evidence": [
+        {
+          "url": "https://medlineplus.gov/ency/presentations/100096_1.htm",
+          "supports": "A NLM összefoglalója kézenként öt ujjat ír le tipikusan; két kézen ez tíz."
+        }
+      ]
+    },
+    {
+      "id": "q-64e667bfdb9f09ca8a0a",
+      "category": "logo",
+      "before": {
+        "text": "Melyik amerikai autó logója egy vágtató ló, a modell nevén?",
+        "choices": [
+          "Ferrari",
+          "Ford Mustang",
+          "Porsche",
+          "Dodge Charger"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik amerikai autómodell emblémáján látható vágtató ló?",
+        "choices": [
+          "Ferrari",
+          "Ford Mustang",
+          "Porsche",
+          "Dodge Charger"
+        ],
+        "correct": 1
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A Ford sajtóközleménye vágtató lóként nevezi meg a Mustang emblémáját.",
+      "sources": [
+        "https://www.india.ford.com/about-ford/media/newsroom/2016/jul-12/",
+        "https://performanceparts.ford.com/part/M-1096-O"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.india.ford.com/about-ford/media/newsroom/2016/jul-12/",
+          "supports": "A Ford sajtóközleménye vágtató lóként nevezi meg a Mustang emblémáját."
+        },
+        {
+          "url": "https://performanceparts.ford.com/part/M-1096-O",
+          "supports": "A Ford alkatrészlapja névvel és képpel azonosítja a Mustang-emblémát."
+        }
+      ]
+    }
+  ]
+}
