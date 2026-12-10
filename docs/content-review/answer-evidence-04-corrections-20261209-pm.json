@@ -1,0 +1,197 @@
+{
+  "base": "249974a56e957b3e2a7905779f068dd434e22fdc",
+  "remainingBefore": 15,
+  "remainingAfter": 10,
+  "evidence": [
+    {
+      "id": "q-7c02488e81cda8a70d16",
+      "category": "altalanos",
+      "before": {
+        "text": "Melyik gyümölcs a világ legnépszerűbb tropikus gyümölcse?",
+        "choices": [
+          "Papaja",
+          "Mangó",
+          "Guava",
+          "Banán"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik gyümölcs egyik elterjedt fajtája a Cavendish?",
+        "choices": [
+          "Papaja",
+          "Mangó",
+          "Guava",
+          "Banán"
+        ],
+        "correct": 3
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A FAO a Cavendish-t a világkereskedelem legelterjedtebb banánfajtájaként ismerteti.",
+      "sources": [
+        "https://www.fao.org/markets-and-trade/commodities-overview/bananas-tropical-fruits/bananas/"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.fao.org/markets-and-trade/commodities-overview/bananas-tropical-fruits/bananas/",
+          "supports": "A FAO a Cavendish-t a világkereskedelem legelterjedtebb banánfajtájaként ismerteti."
+        }
+      ]
+    },
+    {
+      "id": "q-2a09a684fb6c8eec921f",
+      "category": "altalanos",
+      "before": {
+        "text": "Melyik keresőmotor a legnépszerűbb a világon?",
+        "choices": [
+          "Google",
+          "DuckDuckGo",
+          "Bing",
+          "Yahoo"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik keresőmotor elődjét hívták Backrubnak?",
+        "choices": [
+          "Google",
+          "DuckDuckGo",
+          "Bing",
+          "Yahoo"
+        ],
+        "correct": 0
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A Google cégtörténete szerint Larry Page és Sergey Brin keresője előbb a Backrub nevet kapta, majd átnevezték Google-re.",
+      "sources": [
+        "https://about.google/company-info/our-story/?hl=en-US"
+      ],
+      "evidence": [
+        {
+          "url": "https://about.google/company-info/our-story/?hl=en-US",
+          "supports": "A Google cégtörténete szerint Larry Page és Sergey Brin keresője előbb a Backrub nevet kapta, majd átnevezték Google-re."
+        }
+      ]
+    },
+    {
+      "id": "q-dd8a53dddb026d8cc9fe",
+      "category": "filmek",
+      "before": {
+        "text": "Melyik filmben van a „A világ hátrafelé” mondás?",
+        "choices": [
+          "Pinokkió",
+          "Hamupipőke",
+          "Csipkerózsika",
+          "Alice Csodaországban"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik 1951-es Disney-rajzfilmben ered egy kislány a Fehér Nyúl nyomába?",
+        "choices": [
+          "Pinokkió",
+          "Hamupipőke",
+          "Csipkerózsika",
+          "Alice Csodaországban"
+        ],
+        "correct": 3
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A Disney filmleírása szerint Alice a Fehér Nyulat követi; ez váltja fel a nem igazolt idézetet.",
+      "sources": [
+        "https://movies.disney.com/alice-in-wonderland-1951/",
+        "https://www.disneyplus.com/hu-hu/browse/entity-7ccabaf6-d01a-4163-a613-862f2c4f1446"
+      ],
+      "evidence": [
+        {
+          "url": "https://movies.disney.com/alice-in-wonderland-1951/",
+          "supports": "A Disney filmleírása szerint Alice a Fehér Nyulat követi; ez váltja fel a nem igazolt idézetet."
+        },
+        {
+          "url": "https://www.disneyplus.com/hu-hu/browse/entity-7ccabaf6-d01a-4163-a613-862f2c4f1446",
+          "supports": "A hivatalos magyar cím, év és karaktermegnevezés."
+        }
+      ]
+    },
+    {
+      "id": "q-1ff37b563fadf0f9453e",
+      "category": "logo",
+      "before": {
+        "text": "Melyik autómárka logója egy egyenes H betű?",
+        "choices": [
+          "Holden",
+          "Hummer",
+          "Hyundai",
+          "Honda"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik japán autómárka nevezte el az emblémáját „H mark”-nak?",
+        "choices": [
+          "Holden",
+          "Hummer",
+          "Hyundai",
+          "Honda"
+        ],
+        "correct": 3
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A Honda hivatalos kiadványa H mark néven azonosítja autóipari emblémáját. A kérdés nem tesz állítást a betű dőléséről vagy minden modell jelvényéről.",
+      "sources": [
+        "https://global.honda/en/newsroom/news/2026/c260113eng.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://global.honda/en/newsroom/news/2026/c260113eng.html",
+          "supports": "A Honda hivatalos kiadványa H mark néven azonosítja autóipari emblémáját. A kérdés nem tesz állítást a betű dőléséről vagy minden modell jelvényéről."
+        }
+      ]
+    },
+    {
+      "id": "q-c6853e25e5f8c04185f1",
+      "category": "altalanos",
+      "before": {
+        "text": "Melyik gyümölcsből készül a barackpálinka?",
+        "choices": [
+          "Kajszibarackból",
+          "Almából",
+          "Körtéből",
+          "Szilvából"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik gyümölcsből készül az eredetvédett gönci barackpálinka?",
+        "choices": [
+          "Kajszibarackból",
+          "Almából",
+          "Körtéből",
+          "Szilvából"
+        ],
+        "correct": 0
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-09",
+      "reason": "A hivatalos termékleírás meghatározott fajtájú, a termőtájról származó kajszibarackot ír elő.",
+      "sources": [
+        "https://gi.kormany.hu/download/4/91/41000/G%C3%B6nci_Barackp%C3%A1linka.pdf#page=1"
+      ],
+      "evidence": [
+        {
+          "url": "https://gi.kormany.hu/download/4/91/41000/G%C3%B6nci_Barackp%C3%A1linka.pdf#page=1",
+          "supports": "A hivatalos termékleírás meghatározott fajtájú, a termőtájról származó kajszibarackot ír elő."
+        }
+      ]
+    }
+  ]
+}
