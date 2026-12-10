@@ -1,0 +1,186 @@
+{
+  "base": "3cf5a7657f7055655d5704b394d56c29c8d3784b",
+  "remainingBefore": 5,
+  "remainingAfter": 0,
+  "evidence": [
+    {
+      "id": "q-15073508719ad942f702",
+      "category": "logo",
+      "before": {
+        "text": "Melyik üzenetküldő logója egy zöld szövegbuborék telefonkagylóval?",
+        "choices": [
+          "Viber",
+          "Signal",
+          "Messenger",
+          "WhatsApp"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik üzenetküldő felvásárlását jelentette be a Facebook 2014 februárjában?",
+        "choices": [
+          "Viber",
+          "Signal",
+          "Messenger",
+          "WhatsApp"
+        ],
+        "correct": 3
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-10",
+      "reason": "A Facebook február 19-i hivatalos közleménye a WhatsApp felvásárlásáról szóló megállapodást jelenti be.",
+      "sources": [
+        "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/"
+      ],
+      "evidence": [
+        {
+          "url": "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/",
+          "supports": "A Facebook február 19-i hivatalos közleménye a WhatsApp felvásárlásáról szóló megállapodást jelenti be."
+        }
+      ]
+    },
+    {
+      "id": "q-3221d8707540085fd88c",
+      "category": "logo",
+      "before": {
+        "text": "Melyik alkalmazás logója egy hangjegy fekete alapon, kék és piros árnyékkal?",
+        "choices": [
+          "TikTok",
+          "Spotify",
+          "Shazam",
+          "SoundCloud"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik rövidvideós appba olvadt be a musical.ly 2018-ban?",
+        "choices": [
+          "TikTok",
+          "Spotify",
+          "Shazam",
+          "SoundCloud"
+        ],
+        "correct": 0
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-10",
+      "reason": "Az egyesülés bejelentése szerint az új alkalmazás megtartotta a TikTok nevet.",
+      "sources": [
+        "https://newsroom.tiktok.com/musical-ly-and?lang=en"
+      ],
+      "evidence": [
+        {
+          "url": "https://newsroom.tiktok.com/musical-ly-and?lang=en",
+          "supports": "Az egyesülés bejelentése szerint az új alkalmazás megtartotta a TikTok nevet."
+        }
+      ]
+    },
+    {
+      "id": "q-a99af6e498bec57805c1",
+      "category": "pop-7",
+      "before": {
+        "text": "Melyik céghez vagy platformhoz kötődik ez az eszköz/jelenség? „Láma-emblémás zenelejátszó”",
+        "choices": [
+          "Nintendo",
+          "Winamp",
+          "Atari",
+          "Last.fm"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik zenelejátszóhoz készült a .wsz kiterjesztésű klasszikus skin?",
+        "choices": [
+          "Nintendo",
+          "Winamp",
+          "Atari",
+          "Last.fm"
+        ],
+        "correct": 1
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-10",
+      "reason": "A Winamp dokumentációja a WSZ-t a lejátszó klasszikus kinézetcsomagjának formátumaként nevezi meg.",
+      "sources": [
+        "https://support.winamp.com/winamp-desktop-player-for-windows"
+      ],
+      "evidence": [
+        {
+          "url": "https://support.winamp.com/winamp-desktop-player-for-windows",
+          "supports": "A Winamp dokumentációja a WSZ-t a lejátszó klasszikus kinézetcsomagjának formátumaként nevezi meg."
+        }
+      ]
+    },
+    {
+      "id": "q-ee89a8e29fc97eb1e180",
+      "category": "pop-7",
+      "before": {
+        "text": "Melyik termék vagy jelenség kötődik ehhez a márkához? „Winamp”",
+        "choices": [
+          "Láma-emblémás zenelejátszó",
+          "Instant fényképezőgép",
+          "Korai peer-to-peer zenemegosztás",
+          "Kodachrome film"
+        ],
+        "correct": 0
+      },
+      "after": {
+        "text": "Melyik cégcsoport szervezte a Jamendo és a Hotmix szolgáltatásait a Winamp márka alá?",
+        "choices": [
+          "Llama Group",
+          "Universal Music Group",
+          "Warner Music Group",
+          "Sony Music Group"
+        ],
+        "correct": 0
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-10",
+      "reason": "A Winamp hivatalos közleménye a Llama Group átszervezését és mindkét szolgáltatás közös márka alá vonását írja le.",
+      "sources": [
+        "https://winamp.com/press/llama-group-strengthens-winamp-ecosystem-ahead-of-major-commercial-push"
+      ],
+      "evidence": [
+        {
+          "url": "https://winamp.com/press/llama-group-strengthens-winamp-ecosystem-ahead-of-major-commercial-push",
+          "supports": "A Winamp hivatalos közleménye a Llama Group átszervezését és mindkét szolgáltatás közös márka alá vonását írja le."
+        }
+      ]
+    },
+    {
+      "id": "q-5489cdb7bbfc402dde87",
+      "category": "agycsavaro-vicces",
+      "before": {
+        "text": "Mit csinál egy matematikus a strandon a szóvicc szerint?",
+        "choices": [
+          "Főzi a tengert",
+          "Árulja a napszemüveget",
+          "Számolja a hullámokat",
+          "Festi a homokot"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "A strandon tölcsérenként az első gombóc fagyi 400 Ft, minden további 300 Ft. Három tölcsérbe összesen hét gombócot kértek, mindegyikbe legalább egyet. Mennyit fizettek?",
+        "choices": [
+          "2100 Ft",
+          "2300 Ft",
+          "2400 Ft",
+          "2800 Ft"
+        ],
+        "correct": 2
+      },
+      "status": "corrected",
+      "kind": "deterministic",
+      "checkedOn": "2026-12-10",
+      "reason": "Az ellenőrizhetetlen szóvicc helyett egyértelműen kiszámítható strandfeladvány.",
+      "sources": [],
+      "evidence": [],
+      "derivation": "Mindhárom tölcsérben egy-egy első gombóc van. A többi hétből három levonásával négy. 3 × 400 + 4 × 300 = 2400 Ft, az elosztástól függetlenül."
+    }
+  ]
+}

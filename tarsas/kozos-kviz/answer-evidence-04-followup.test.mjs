@@ -25,7 +25,7 @@ test('A 04. csomag utóellenőrzése csak pontosan egyező, korábban nyitott t�
     }
     assert.equal(pending.size, batch.remainingAfter);
   }
-  for (const corrections of ['answer-evidence-04-corrections-20261209.json', 'answer-evidence-04-corrections-20261209-am.json', 'answer-evidence-04-corrections-20261209-noon.json', 'answer-evidence-04-corrections-20261209-pm.json', 'answer-evidence-04-corrections-20261210-nature.json'].map(read)) {
+  for (const corrections of ['answer-evidence-04-corrections-20261209.json', 'answer-evidence-04-corrections-20261209-am.json', 'answer-evidence-04-corrections-20261209-noon.json', 'answer-evidence-04-corrections-20261209-pm.json', 'answer-evidence-04-corrections-20261210-nature.json', 'answer-evidence-04-corrections-20261210-final.json'].map(read)) {
     assert.equal(pending.size, corrections.remainingBefore);
     for (const x of corrections.evidence) {
       const p = pending.get(x.id), q = live.get(x.id);
@@ -40,12 +40,25 @@ test('A 04. csomag utóellenőrzése csak pontosan egyező, korábban nyitott t�
       assert.equal(q.answers.length, 4, x.id);
       assert.equal(new Set(q.answers.map(a => a.normalize('NFC').trim().toLocaleLowerCase('hu'))).size, 4, x.id);
       assert.equal(x.status, 'corrected', x.id);
-      assert.equal(x.kind, 'source', x.id);
-      assert.ok(x.reason && x.checkedOn && x.evidence.length, x.id);
-      assert.ok(x.sources.length && x.sources.every(s => new URL(s).protocol === 'https:'), x.id);
-      assert.ok(x.evidence.every(e => e.supports && x.sources.includes(e.url)), x.id);
+      assert.ok(x.reason && x.checkedOn, x.id);
+      if (x.kind === 'source') {
+        assert.ok(x.sources.length && x.sources.every(s => new URL(s).protocol === 'https:'), x.id);
+        assert.ok(x.evidence.length && x.evidence.every(e => e.supports && x.sources.includes(e.url)), x.id);
+      } else {
+        assert.equal(x.kind, 'deterministic', x.id);
+        assert.equal(x.id, 'q-5489cdb7bbfc402dde87');
+        assert.equal(x.sources.length + x.evidence.length, 0, x.id);
+        assert.ok(x.derivation, x.id);
+        const result = new Set();
+        for (let a = 1; a < 7; a++) for (let b = 1; b < 7 - a; b++) {
+          const c = 7 - a - b;
+          result.add([a, b, c].reduce((sum, scoops) => sum + 400 + (scoops - 1) * 300, 0));
+        }
+        assert.deepEqual([...result].map(v => v + ' Ft'), [q.answers[q.correct]], x.id);
+      }
       pending.delete(x.id);
     }
     assert.equal(pending.size, corrections.remainingAfter);
   }
+  assert.equal(pending.size, 0);
 });
