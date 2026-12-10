@@ -1,5 +1,7 @@
 # Társasest tartalmi átvétel és ellenőrzés
 
+**A forrásbank auditjának állása (2026. december 10.):** 4186 tudáskérdés, 0 nyitott a tételes naplóban; 814 véleményszavazás megoldókulcs nélkül. A lenti fejezetek történeti állapotokat is tartalmaznak. Ez nem igazolja az éles kiadást vagy a fizikai eszköztesztet.
+
 Az élő klub különálló repójába a [#127-es upstream audit](https://github.com/jtdevzero/onismeret/pull/127) 612 ellenőrzött átvételét alkalmaztuk a korábbi szöveg és opciók 612/612 pontos egyezése alapján. Nem lett áthúzva a teljes upstream módosításcsomag. A 318 tudáskvíz és 294 parti szavazás javítása a szövegre és választartalomra korlátozódott; az 5000 stabil ID, a sorrend, a korhatár, a nehézség, a kategória és a megoldásindex nem változott.
 
 A kiadási javításokhoz hét további, forrással dokumentált tudáskérdés és két régi (100-as bankot érintő) pontosítás készült. A pontos szöveg és forrás a [javítási naplóban](release-corrections.json) van.
@@ -112,3 +114,7 @@ A [hatodik utóellenőrzési napló](answer-evidence-04-followup-20261207-mixed.
 ### 04. csomag – 2026. december 10-i természetismereti javítás
 
 [A javítási napló](answer-evidence-04-corrections-20261210-nature.json) öt ismétlődő tényt külön, forrásolt kérdéssel vált fel: kubai méhkolibri, vombaterszény, polip tapadókorongjai, felhám és flamingóbegytej. Az azonosító, a kategória, az opciók sorrendje és a helyes válasz indexe változatlan. **5 nyitott** tudáskérdés marad.
+
+### 04. csomag – 2026. december 10-i záró javítás
+
+[A záró napló](answer-evidence-04-corrections-20261210-final.json) négy digitális témájú kérdést közvetlen forráshoz köt, és egy igazolhatatlan szóvicc helyére kiszámítható feladványt tesz. Az auditnaplóban **0 nyitott** tudáskérdés marad: 4186 tudáskérdés, valamint 814 véleményszavazás helyes válasz nélkül. A módszert és a forrásokat a tételes naplók rögzítik; nem minden hivatkozás elsődleges. A változás nem éles kiadás.

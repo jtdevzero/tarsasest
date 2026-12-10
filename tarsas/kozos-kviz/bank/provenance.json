@@ -4,7 +4,7 @@
   "records": 5000,
   "quiz": 4186,
   "poll": 814,
-  "review": "A forrás szerkezetét, stabil azonosítóit és válaszindexeit megőrző tartalmi átvétel. A külső tényellenőrzés még nem teljes.",
+  "review": "A 4186 tudáskérdés tartalmi auditnaplója lezárt. A források és levezetések tételenként szerepelnek a naplókban; nem minden hivatkozás elsődleges. A 814 véleményszavazásnak nincs megoldókulcsa.",
   "contentAudit": {
     "source": "https://github.com/jtdevzero/onismeret/pull/127",
     "commit": "abf1655749a9075f94fb349f478089fb9343ad67",
@@ -68,6 +68,13 @@
       "changedRecords": 5,
       "remaining": 5,
       "ledger": "docs/content-review/answer-evidence-04-corrections-20261210-nature.json"
+    },
+    "answerEvidenceCorrections20261210Final": {
+      "source": 4,
+      "deterministic": 1,
+      "changedRecords": 5,
+      "remaining": 0,
+      "ledger": "docs/content-review/answer-evidence-04-corrections-20261210-final.json"
     }
   }
 }
