@@ -62,6 +62,12 @@
       "changedRecords": 5,
       "remaining": 10,
       "ledger": "docs/content-review/answer-evidence-04-corrections-20261209-pm.json"
+    },
+    "answerEvidenceCorrections20261210Nature": {
+      "source": 5,
+      "changedRecords": 5,
+      "remaining": 5,
+      "ledger": "docs/content-review/answer-evidence-04-corrections-20261210-nature.json"
     }
   }
 }
