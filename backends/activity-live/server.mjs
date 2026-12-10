@@ -192,7 +192,16 @@ export function createActivityAPI({
           : member.id !== room.presenter
     )
       return fail('Ezt a saját szerepedben nem végezheted el.', 403);
-    if (data.revision !== room.revision)
+    // A váróban egy másik játékos belépése nem írhatja felül a saját
+    // csapatválasztást. Minden játékbeli művelethez pontos revízió kell.
+    const staleTeamChoice =
+      action === 'team' &&
+      room.board &&
+      room.phase === 'lobby' &&
+      Number.isInteger(data.revision) &&
+      data.revision >= 0 &&
+      data.revision < room.revision;
+    if (data.revision !== room.revision && !staleTeamChoice)
       return fail('A játék már továbblépett.');
     switch (action) {
       case 'team':
@@ -204,6 +213,7 @@ export function createActivityAPI({
           data.team >= room.count
         )
           return fail('Most nem váltható csapat.');
+        if (member.team === data.team) return reply(view(room, member, time));
         member.team = data.team;
         break;
       case 'roll':
