@@ -25,7 +25,7 @@ test('A 04. csomag utóellenőrzése csak pontosan egyező, korábban nyitott t�
     }
     assert.equal(pending.size, batch.remainingAfter);
   }
-  for (const corrections of ['answer-evidence-04-corrections-20261209.json', 'answer-evidence-04-corrections-20261209-am.json', 'answer-evidence-04-corrections-20261209-noon.json', 'answer-evidence-04-corrections-20261209-pm.json'].map(read)) {
+  for (const corrections of ['answer-evidence-04-corrections-20261209.json', 'answer-evidence-04-corrections-20261209-am.json', 'answer-evidence-04-corrections-20261209-noon.json', 'answer-evidence-04-corrections-20261209-pm.json', 'answer-evidence-04-corrections-20261210-nature.json'].map(read)) {
     assert.equal(pending.size, corrections.remainingBefore);
     for (const x of corrections.evidence) {
       const p = pending.get(x.id), q = live.get(x.id);

@@ -1,0 +1,197 @@
+{
+  "base": "7469ba3ccf1cf20de1dab83537a45bfd34b5da5e",
+  "remainingBefore": 10,
+  "remainingAfter": 5,
+  "evidence": [
+    {
+      "id": "q-3624c0dc3358d7b1f313",
+      "category": "furcsa-tenyek",
+      "before": {
+        "text": "Furcsa, de igaz! Melyik madár tud hátrafelé is repülni?",
+        "choices": [
+          "Sirály",
+          "Varjú",
+          "Pelikán",
+          "Kolibri"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "Melyik madárnak él Kubában olyan faja, amelyik két grammnál is könnyebb lehet?",
+        "choices": [
+          "Sirály",
+          "Varjú",
+          "Pelikán",
+          "Kolibri"
+        ],
+        "correct": 3
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-10",
+      "reason": "Korábban ismételt tény helyett külön kérdés. A Smithsonian a kubai méhkolibri tömegére 1,95 grammot ad meg.",
+      "sources": [
+        "https://nationalzoo.si.edu/migratory-birds/hummingbirds"
+      ],
+      "evidence": [
+        {
+          "url": "https://nationalzoo.si.edu/migratory-birds/hummingbirds",
+          "supports": "A Smithsonian a kubai méhkolibri tömegére 1,95 grammot ad meg."
+        }
+      ]
+    },
+    {
+      "id": "q-b75e3f98964e7bb3e671",
+      "category": "furcsa-tenyek",
+      "before": {
+        "text": "Furcsa, de igaz! Melyik állat ürüléke lehet kocka alakú?",
+        "choices": [
+          "Róka",
+          "Zebra",
+          "Panda",
+          "Vombat"
+        ],
+        "correct": 3
+      },
+      "after": {
+        "text": "A felsorolt állatok közül melyiknek nyílik hátrafelé az erszénye?",
+        "choices": [
+          "Róka",
+          "Zebra",
+          "Panda",
+          "Vombat"
+        ],
+        "correct": 3
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-10",
+      "reason": "Korábban ismételt tény helyett külön kérdés. Az Australian Museum szerint a vombatok erszénye hátrafelé nyílik.",
+      "sources": [
+        "https://australian.museum/learn/animals/mammals/greater-bilby/",
+        "https://australian.museum/learn/animals/mammals/bare-nosed-wombat/"
+      ],
+      "evidence": [
+        {
+          "url": "https://australian.museum/learn/animals/mammals/greater-bilby/",
+          "supports": "Az Australian Museum szerint a vombatok erszénye hátrafelé nyílik."
+        },
+        {
+          "url": "https://australian.museum/learn/animals/mammals/bare-nosed-wombat/",
+          "supports": "A fajleírás megerősíti, hogy a vombat kölyke az anyja erszényében fejlődik."
+        }
+      ]
+    },
+    {
+      "id": "q-316aa886cf3e12ac6834",
+      "category": "furcsa-tenyek",
+      "before": {
+        "text": "Furcsa, de igaz! Melyik állatnak van kék, réztartalmú vére?",
+        "choices": [
+          "Zsiráf",
+          "Ló",
+          "Polip",
+          "Tigris"
+        ],
+        "correct": 2
+      },
+      "after": {
+        "text": "Melyik állat érzékel a karján lévő tapadókorongokkal kémiai jeleket?",
+        "choices": [
+          "Zsiráf",
+          "Ló",
+          "Polip",
+          "Tigris"
+        ],
+        "correct": 2
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-10",
+      "reason": "Korábban ismételt tény helyett külön kérdés. Az akvárium szerint a polip karjain lévő tapadókorongok kémiai jeleket érzékelnek.",
+      "sources": [
+        "https://www.montereybayaquarium.org/about-us/stories/animal-training-enrichment"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.montereybayaquarium.org/about-us/stories/animal-training-enrichment",
+          "supports": "Az akvárium szerint a polip karjain lévő tapadókorongok kémiai jeleket érzékelnek."
+        }
+      ]
+    },
+    {
+      "id": "q-3a793f26a0a65d58bbf3",
+      "category": "furcsa-tenyek",
+      "before": {
+        "text": "Furcsa, de igaz! Melyik testrészünk a legnagyobb szervünk?",
+        "choices": [
+          "Agy",
+          "Bőr",
+          "Tüdő",
+          "Máj"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik szervünk külső rétegét nevezzük felhámnak?",
+        "choices": [
+          "Agy",
+          "Bőr",
+          "Tüdő",
+          "Máj"
+        ],
+        "correct": 1
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-10",
+      "reason": "Korábban ismételt tény helyett külön kérdés. A MedlinePlus a bőr külső rétegeként azonosítja az epidermiszt, magyarul a felhámot.",
+      "sources": [
+        "https://medlineplus.gov/ency/article/004014.htm"
+      ],
+      "evidence": [
+        {
+          "url": "https://medlineplus.gov/ency/article/004014.htm",
+          "supports": "A MedlinePlus a bőr külső rétegeként azonosítja az epidermiszt, magyarul a felhámot."
+        }
+      ]
+    },
+    {
+      "id": "q-bde70cf5e17bc257da86",
+      "category": "furcsa-tenyek",
+      "before": {
+        "text": "Furcsa, de igaz! Melyik állat színe függhet a táplálék karotinoidjaitól?",
+        "choices": [
+          "Pingvin",
+          "Flamingó",
+          "Strucc",
+          "Sas"
+        ],
+        "correct": 1
+      },
+      "after": {
+        "text": "Melyik madár etetheti a fiókáját élénkpiros begytejjel?",
+        "choices": [
+          "Pingvin",
+          "Flamingó",
+          "Strucc",
+          "Sas"
+        ],
+        "correct": 1
+      },
+      "status": "corrected",
+      "kind": "source",
+      "checkedOn": "2026-12-10",
+      "reason": "Korábban ismételt tény helyett külön kérdés. A Smithsonian állatkert élénkpiros begytejet dokumentált a flamingóknál.",
+      "sources": [
+        "https://nationalzoo.si.edu/animals/news/practical-tips-anyone-currently-raising-nine-flamingo-chicks-same-time"
+      ],
+      "evidence": [
+        {
+          "url": "https://nationalzoo.si.edu/animals/news/practical-tips-anyone-currently-raising-nine-flamingo-chicks-same-time",
+          "supports": "A Smithsonian állatkert élénkpiros begytejet dokumentált a flamingóknál."
+        }
+      ]
+    }
+  ]
+}
