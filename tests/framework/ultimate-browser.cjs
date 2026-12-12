@@ -23,7 +23,9 @@ const base=process.env.FRAMEWORK_BASE||'http://127.0.0.1:3000/';
  const tap=cmd=>page.locator('[data-turn="'+cmd+'"]').click();
  for(const hash of links){
    await page.goto(base+hash);
-   await page.locator('[data-turn=start]').waitFor();await fits();await tap('start');
+   await page.locator('[data-turn=start]').waitFor();await fits();
+   if(hash.endsWith('melody')){await page.locator('#participants').selectOption('2');await page.locator('[data-player-name="0"]').fill('Anna');await page.locator('[data-player-name="1"]').fill('Bence');}
+   await tap('start');if(hash.endsWith('melody'))await page.getByText('Anna',{exact:true}).waitFor();
    let turns=0;
    while(!await page.locator('[data-turn=again]').count()&&turns++<18){
      if(await page.locator('[data-turn=go]').count())await tap('go');
@@ -32,7 +34,7 @@ const base=process.env.FRAMEWORK_BASE||'http://127.0.0.1:3000/';
      else{
        if(hash.endsWith('melody'))await tap('listen');
        await page.locator('[data-turn=pick0]').waitFor();await fits();
-       await tap('pick0');
+       await tap('pick0');if(hash.endsWith('melody'))assert.ok((await page.locator('.badge').allTextContents()).some(text=>text.includes('Anna')));
      }
      if(await page.locator('[data-turn=next]').count())await tap('next');
    }
