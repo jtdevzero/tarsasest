@@ -43,7 +43,7 @@ jobs:
         env:
           TARSAS_TEST_ORIGIN: http://127.0.0.1:3000
         run: node tarsas/tests/visual-feedback-flow.cjs
-      - name: Activity Live – kétcsapatos teljes böngészős próba
+      - name: Activity Live és öt online partijáték végigjátszása
         env:
           CLUB_TEST_URL: http://127.0.0.1:3101/club/
         run: |
@@ -57,7 +57,12 @@ jobs:
             sleep 1
           done
           curl -fsS "$CLUB_TEST_URL" -o /dev/null || { cat /tmp/activity-live-preview.log; exit 1; }
-          npm run test:activity-board -- 2
+          npm run test:party &
+          party_pid=$!
+          npm run test:activity-board
+          npm run test:activity-live
+          npm run test:activity-extra
+          wait "$party_pid"
       - name: Képernyőképek
         if: always()
         uses: actions/upload-artifact@v4

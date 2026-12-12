@@ -7,7 +7,15 @@ import worker from '../tarsas/kozos-kviz/worker.js';
 import {quizDB} from '../tests/support/quiz-db.mjs';
 
 import {createActivityAPI} from '../backends/activity-live/server.mjs';
-const activity=createActivityAPI();
+import {openRooms} from '../backends/activity-live/store.mjs';
+import {mkdirSync} from 'node:fs';
+const directory=fileURLToPath(new URL('../.data/',import.meta.url));
+mkdirSync(directory,{recursive:true,mode:0o700});
+const rooms=openRooms(path.join(directory,'activity.sqlite'));
+const activity=createActivityAPI({rooms});
+const cleanup=()=>rooms.expire(Date.now());
+cleanup();
+setInterval(cleanup,60000).unref();
 const root=fileURLToPath(new URL('../dist/',import.meta.url));
 await readFile(path.join(root,'index.html'));
 const database=quizDB();

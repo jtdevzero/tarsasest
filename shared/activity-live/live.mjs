@@ -1,3 +1,4 @@
+import { activityRequest } from './request.mjs';
 import { esc } from '../runtime/ui.mjs';
 
 import { setup, boardGame } from './track.mjs';
@@ -87,28 +88,14 @@ function render() {
   }
   tick();
 }
-async function api(path, body) {
-  const response = await fetch('/api/activity/rooms' + path, {
-    method: body ? 'POST' : 'GET',
-    cache: 'no-store',
-    redirect: 'error',
-    headers: {
-      ...(session ? { authorization: 'Bearer ' + session.token } : {}),
-      ...(body ? { 'content-type': 'application/json' } : {}),
-    },
-    ...(body ? { body: JSON.stringify(body) } : {}),
-  });
-  let result;
-  try {
-    result = await response.json();
-  } catch {
-    throw Error('Az Activity Live szobaszerver most nem érhető el.');
-  }
-  if (!response.ok)
-    throw Object.assign(Error(result.error), { status: response.status });
-  return result;
+const api = (path, body) => activityRequest(path, body, session);
+let failures = 0, retryAt = 0;
+function resetRetry() {
+  failures = 0;
+  retryAt = 0;
 }
 function accept(next) {
+  resetRetry();
   if (state && next.revision < state.revision) return;
   clockOffset = next.serverTime - Date.now();
   if (state && next.revision === state.revision && !redraw) return;
@@ -118,6 +105,7 @@ function accept(next) {
 }
 async function refresh() {
   if (!session || busy || polling || document.hidden) return;
+  if (!navigator.onLine || Date.now() < retryAt) return;
   polling = true;
   const current = session;
   try {
@@ -126,6 +114,8 @@ async function refresh() {
     accept(next);
     notice.textContent = '';
   } catch (e) {
+    if (current !== session) return;
+    retryAt = Date.now() + Math.min(15000, 800 * 2 ** Math.min(++failures, 5));
     if (e.status === 401 || e.status === 404) {
       session = null;
       state = null;
@@ -214,10 +204,18 @@ board.addEventListener('click', (e) => {
       b.hasAttribute('data-team') ? { team: Number(b.dataset.team) } : {},
     );
 });
+window.addEventListener('offline', () => {
+  if (session) notice.textContent = 'Nincs kapcsolat. A belépésed megmaradt.';
+});
+window.addEventListener('online', () => {
+  resetRetry();
+  refresh();
+});
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) board.querySelector('.card')?.setAttribute('hidden', '');
   else {
     redraw = true;
+    resetRetry();
     refresh();
   }
 });

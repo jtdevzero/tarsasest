@@ -79,7 +79,7 @@ Saját, megbízható helyi hálózaton a `CLUB_PREVIEW_HOST=0.0.0.0 npm run prev
 
 A szerver felváltva osztja két csapatba a belépőket. Az első körsorozatban mindenki egyszer mutogat, a másodikban mindenki egyszer körülír. Az előadó indítja a 45 másodperces órát, találatot vagy passzt rögzíthet, és korábban is lezárhatja a körét. A TV a következő előadóra léptet és a meccs végén visszavágót indíthat. A meccsen belül egy helyes megfejtés egy pont. A játékos ugyanazon böngészőprofilban frissítéskor és a klub újranyitásakor visszakapja a szerepét.
 
-A feladványtár a szerver forrásában van, a statikus webbuild kizárólag a felületet tartalmazza. A teljes játékhoz a Node szobaszervernek is futnia kell. A szobák egy szerverfolyamat memóriájában élnek, 24 óra után vagy folyamat-újraindításkor megszűnnek. Indított előnézet mellett a `npm run test:activity-live` futtatja a TV és négy telefon teljes böngészős próbáját.
+A feladványtár a szerver forrásában van, a statikus webbuild kizárólag a felületet tartalmazza. A teljes játékhoz a Node szobaszervernek is futnia kell. A helyi Node-előnézet az Activity-szobákat a webes builden kívül, a `.data/activity.sqlite` fájlban tárolja. Ugyanazon fájllal és böngészőprofillal a játék szerverújraindítás után folytatódik. A kör órája közben tovább jár. A szoba létrehozás után 24 óráig használható. A szerver induláskor, kéréskor és percenként törli a lejárt szobákat. A fájl játékosneveket, feladványokat és belépési kulcsok lenyomatait tartalmazza. Tartsd privát, tartós köteten, egyetlen szerverfolyamattal. A helyi kvíz adatbázisa továbbra is ideiglenes. Indított előnézet mellett a `npm run test:activity-live` futtatja a TV és négy telefon teljes böngészős próbáját.
 
 ### Activity Live pályás játék
 

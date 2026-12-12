@@ -11,7 +11,33 @@ for(let r=1;r<=rounds;r++){await head(r);
  if(game==='likely'){for(const p of ps){await p.locator('[data-action=party-pick]:not(:disabled)').first().waitFor();}
   await ps[0].locator('[data-action=party-pick]').nth(1).click();await ps[1].locator('[data-action=party-pick]').nth(1).click();await ps[2].locator('[data-action=party-pick]').nth(0).click();
   await tv.locator('.party-bars').waitFor();await ps[0].locator('.party-bars').waitFor();}
- if(game==='race'){for(const p of ps)await p.locator('[data-action=party-pick]:not(:disabled)').first().waitFor();await ps[0].locator('[data-action=party-pick]').nth(0).click();await ps[1].locator('[data-action=party-pick]').nth(1).click();await ps[2].locator('[data-action=party-pick]').nth(2).click();await ps[r%3].locator('[data-action=party-pick]').nth(3).click({timeout:1500,force:true}).catch(()=>{});await tv.locator('.party-options li').first().waitFor({timeout:25000});}
+ if(game==='race'){
+  // Hold all three requests until the taps have landed. A correct answer
+  // immediately removes the other phones' buttons on the next poll.
+  const pattern='**/rooms/*/answer';
+  let release;
+  const gate=new Promise(resolve=>{release=resolve;});
+  const sent=ps.map(()=>Promise.withResolvers());
+  const handlers=sent.map(done=>async route=>{
+   done.resolve();
+   await gate;
+   await route.continue();
+  });
+  await Promise.all(ps.map((p,i)=>p.route(pattern,handlers[i])));
+  let timeout;
+  try{
+   await Promise.all(ps.map((p,i)=>p.locator('[data-action=party-pick]:not(:disabled)').nth(i).click()));
+   await Promise.race([
+    Promise.all(sent.map(done=>done.promise)),
+    new Promise((_,reject)=>{timeout=setTimeout(()=>reject(Error('Villámkör: három válaszkérés szükséges')),5000);})
+   ]);
+  }finally{
+   clearTimeout(timeout);
+   release();
+  }
+  await tv.locator('.party-options li').first().waitFor({timeout:25000});
+  await Promise.all(ps.map((p,i)=>p.unroute(pattern,handlers[i])));
+ }
  if(game==='bluff'){for(const[i,p]of ps.entries()){await p.locator('#party-form [name=value]').fill('Kamu válasz '+(i<2?i:1));await p.locator('#party-form [type=submit]').click();}
   for(const p of ps)await p.locator('[data-action=party-pick]').first().waitFor();
   for(const p of ps)await p.locator('[data-action=party-pick]:not(:disabled)').first().click();await tv.locator('.party-options li').first().waitFor();await ps[1].locator('.party-options li').first().waitFor();}
