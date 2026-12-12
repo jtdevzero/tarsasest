@@ -193,7 +193,7 @@ export async function partyRoom({env, now, roomCode, room, spec, player, host, d
   return json({code: roomCode, mode: room.mode, status: room.status, round: room.round, total: steps.length, durationMs: duration, maxPoints: 500, scoring: 'party',
     deadline: duration ? room.round_started + duration : 0, serverTime: now, host, you: player.id, role: displayId === player.id ? 'display' : 'player',
     features: {displayHost: true, closeRoom: true, party: true}, revision: room.round * 4 + ({lobby: 0, question: 1, reveal: 2, finished: 3}[room.status] || 0), vote: false, adult: false, pack: spec.title,
-    players: leaderboard.map(({name, avatar, score, id}) => ({name, avatar, score, isYou: id === player.id})),
+    players: leaderboard.map(({name, avatar, score, id}) => ({name, avatar, score, ...(spec.hub?{id}:{}), isYou: id === player.id})),
     answered: !!mineRow && !(step.t === 'draw' && view.drawing), countAnswered: answers.filter(a => a.round === room.round && need.some(p => p.id === a.player_id)).length, expected: need.length,
     ...(room.status === 'reveal' && autoNextAt ? {autoNextAt} : {}), ...(miss ? {miss: true} : {}), party: view});
 }

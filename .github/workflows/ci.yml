@@ -57,6 +57,7 @@ jobs:
             sleep 1
           done
           curl -fsS "$CLUB_TEST_URL" -o /dev/null || { cat /tmp/activity-live-preview.log; exit 1; }
+          node tests/framework/hub-browser.cjs
           npm run test:party &
           party_pid=$!
           npm run test:activity-board
