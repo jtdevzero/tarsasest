@@ -6,4 +6,4 @@
 - [x] PROJEKT.md vázlat
 - [ ] JT jóváhagyja a kiadási definíciót és a két nyitott kérdést (Activity Live, fizikai eszközpróba)
 
-**Következő lépés:** a független QA hibalistája alapján az első kódos PR (valószínűleg TV-navigáció vagy QA-ban talált fontos hiba).
+**Következő lépés:** tiltott localStorage mellett is induló helyi/online kvíz (memóriás tartalék), utána a TV-nyílnavigáció.
