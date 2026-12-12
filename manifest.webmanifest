@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Társasest Ultimate 2.0",
+  "name": "Társasest Nexus 3.0",
   "short_name": "Társasest",
   "description": "Egy játékklub a társaságotoknak. Kvíz, partijátékok és Páros est.",
   "lang": "hu",
   "start_url": "./#home",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f5efe5",
-  "theme_color": "#f5efe5",
+  "background_color": "#080b18",
+  "theme_color": "#080b18",
   "shortcuts": [
     {"name":"Offline játékok","url":"./#ultimate"},
     {"name":"Esttervező","url":"./#planner"},

@@ -1,5 +1,6 @@
 import {festival,festivalDeck,narrative} from '../../tarsas/kozos-kviz/festival.mjs';
-import {esc} from './ui.mjs';
+import {cover} from './covers.mjs';
+import {esc,feedback as cue,releaseFeedback} from './ui.mjs';
 import {recordLaunch} from './planner.mjs';
 
 export const additions=Object.entries(festival).map(([id,[title,icon,description]],i)=>({
@@ -28,7 +29,7 @@ export function collection(){
  return `<section class="section ultimate"><div class="marquee"><span class="eyebrow">ULTIMATE · 10 JÁTÉK</span>
  <h1>Ma tiétek a színpad.</h1><p>Adjatok körbe egy telefont, vagy játsszatok saját kijelzőn egy közös szobában.</p>
  <div class="row"><a class="primary" href="#planner">Esttervező</a><a class="secondary" href="#settings">Megjelenés</a></div></div>
- <div class="festival-grid">${additions.map((g,i)=>`<article class="ticket"><div class="poster tone-${i%5}" aria-hidden="true"><b>${String(i+1).padStart(2,'0')}</b><span>${g.icon}</span></div>
+ <div class="festival-grid">${additions.map((g,i)=>`<article class="ticket">${cover(g.id)}
  <div><h2>${g.title}</h2><p>${g.description}</p><small>${g.minPlayers}–24 fő · kb. ${g.minutes} perc</small>
  <div class="row"><a class="primary" href="#solo/${g.festival}">Egy telefon</a><a class="secondary" href="#hub/phones/${g.festival}">Online</a><a class="secondary" href="#hub/stage/${g.festival}">TV</a></div></div></article>`).join('')}</div></section>`;
 }
@@ -49,7 +50,7 @@ export function localGame(root,id,signal){
  }
  function setup(){
    round=null;stage='setup';
-   show(`<strong class="big-glyph" aria-hidden="true">${game.icon}</strong><h1>${game.title}</h1><p>${game.description}</p>
+   show(`${cover(game.id)}<h1>${game.title}</h1><p>${game.description}</p>
    <p>${cooperative?'Közös küldetés. Három hibáig próbálkozhattok.':tale?'Nyolc döntés után olvassátok fel a saját meséteket.':team?'Alkossatok két csapatot. Felváltva jöttök, minden találat 1 pont.':id==='echo'?'Az előadó csak hangokkal segíthet. Sikeres megfejtésnél ő kap pontot.':'Játékonként egy pont jár minden helyes válaszért. A körökben felváltva válaszoltok.'}</p>
    ${cooperative||team||tale?'':`<label class="field">Játékosok<select id="participants">${Array.from({length:Math.min(8,festivalDeck(id,()=>.5).length)-game.minPlayers+1},(_,i)=>`<option>${game.minPlayers+i}</option>`).join('')}</select></label>`}
    ${btn('Játék indítása','start')}`);
@@ -73,13 +74,13 @@ export function localGame(root,id,signal){
    clearInterval(clock);stopNotes();const item=prompt();
    if(!tale&&ok)points[round%points.length]++;
    if(cooperative&&!ok)attempts--;
-   stage='result';
+   stage='result';cue(tale?'tap':ok?'correct':'miss');
    const retry=cooperative&&!ok&&attempts>0;
    feedback=tale?narrative(story):retry?'Próbáljátok újra!':(ok?'Találat! ':'A megoldás · ')+item.a[item.correct];
    show(`<h2 aria-live="polite">${esc(feedback)}</h2>${scoreboard()}${btn(retry?'Új próbálkozás':round+1>=deck.length||!attempts?'Eredmény':'Következő',retry?'retry':'next')}`);
  }
  function finish(){
-   stage='end';const best=Math.max(...points);
+   stage='end';cue('end');const best=Math.max(...points);
    const title=tale?'A mi mesénk':cooperative?attempts?(id==='vault'?'Kijutottatok!':'Az ékszer előkerült!'):'Ezúttal nem sikerült.':labels().filter((_,i)=>points[i]===best).join(' · ');
    show(`<div class="marquee award"><span class="eyebrow">Döntő · ${game.title}</span><h2>${esc(title)}</h2>${tale?'<p>'+esc(narrative(story))+'</p>':''}</div>
     ${scoreboard()}${btn('Új játék','again')} <a class="secondary" href="#ultimate">Másik játék</a>`);
@@ -107,7 +108,7 @@ export function localGame(root,id,signal){
    if(cmd==='next'&&stage==='result')return next();
    if(cmd==='again'&&stage==='end')setup();
  },{signal});
- signal.addEventListener('abort',()=>{clearInterval(clock);stopNotes();},{once:true});
+ signal.addEventListener('abort',()=>{clearInterval(clock);stopNotes();releaseFeedback();},{once:true});
  setup();
 }
 export function initStudio(){
