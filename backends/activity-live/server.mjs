@@ -1,7 +1,9 @@
-import { randomBytes, randomInt } from 'node:crypto';
+import { openRooms } from './store.mjs';
+import { createHash, randomBytes, randomInt } from 'node:crypto';
 import { cards } from './cards.mjs';
 
 const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const digest = token => createHash('sha256').update(token).digest('hex');
 const secret = () => randomBytes(24).toString('hex');
 const reply = (body, status = 200) =>
   Response.json(body, {
@@ -83,11 +85,11 @@ function view(room, member, serverTime) {
 
 // One authoritative Node process. All state transitions below are synchronous after parsing.
 export function createActivityAPI({
+  rooms = openRooms(),
   now = Date.now,
   seconds = 45,
   roll = () => randomInt(1, 7),
 } = {}) {
-  const rooms = new Map();
   return async function activity(request) {
     const path = new URL(request.url).pathname;
     const method = request.method;
@@ -104,8 +106,7 @@ export function createActivityAPI({
         return fail('Hibás kérés.', 400);
     }
     const time = now();
-    for (const [key, room] of rooms)
-      if (room.expires <= time) rooms.delete(key);
+    rooms.expire(time);
     if (path === '/api/activity/rooms' && method === 'POST') {
       if (rooms.size >= 1000)
         return fail('Jelenleg minden asztal foglalt.', 503);
@@ -116,7 +117,8 @@ export function createActivityAPI({
           () => alphabet[randomInt(alphabet.length)],
         ).join('');
       } while (rooms.has(code));
-      const tv = { id: 'tv', role: 'tv', token: secret() };
+      const token = secret();
+      const tv = { id: 'tv', role: 'tv', digest: digest(token) };
       const board = data.variant === 'board';
       const count = board ? data.count : 2;
       const duration = board ? data.seconds : seconds;
@@ -139,8 +141,8 @@ export function createActivityAPI({
         phase: 'lobby',
         bags: { mime: [], talk: [] },
       };
-      rooms.set(code, room);
-      return reply({ code, token: tv.token }, 201);
+      rooms.save(room);
+      return reply({ code, token }, 201);
     }
     const match = path.match(
       /^\/api\/activity\/rooms\/([A-HJ-NP-Z2-9]{6})(?:\/(join|team|roll|award|start|begin|hit|pass|end|next|rematch))?$/,
@@ -161,25 +163,29 @@ export function createActivityAPI({
         )
       )
         return fail('Ez a név már foglalt.');
+      const token = secret();
       const member = {
         name,
         id: randomBytes(8).toString('hex'),
-        token: secret(),
+        digest: digest(token),
         role: 'player',
         team: room.players.length % room.count,
       };
       room.players.push(member);
       room.revision++;
-      return reply({ code: room.code, token: member.token }, 201);
+      rooms.save(room);
+      return reply({ code: room.code, token }, 201);
     }
     const auth = request.headers.get('authorization');
+    const supplied = auth?.startsWith('Bearer ') ? digest(auth.slice(7)) : null;
     const member = [room.tv, ...room.players].find(
-      (m) => auth === 'Bearer ' + m.token,
+      (m) => supplied === m.digest,
     );
     if (!member) return fail('Érvénytelen szobabelépés.', 401);
     if (room.phase === 'playing' && time >= room.deadline) {
       endTurn(room);
       room.revision++;
+      rooms.save(room);
     }
     if (!action && method === 'GET') return reply(view(room, member, time));
     if (!action || method !== 'POST') return fail('Ismeretlen művelet.', 405);
@@ -301,6 +307,7 @@ export function createActivityAPI({
         return fail('Ismeretlen művelet.', 400);
     }
     room.revision++;
+    rooms.save(room);
     return reply(view(room, member, time));
   };
 }

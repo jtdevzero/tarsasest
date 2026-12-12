@@ -11,7 +11,24 @@ for(let r=1;r<=rounds;r++){await head(r);
  if(game==='likely'){for(const p of ps){await p.locator('[data-action=party-pick]:not(:disabled)').first().waitFor();}
   await ps[0].locator('[data-action=party-pick]').nth(1).click();await ps[1].locator('[data-action=party-pick]').nth(1).click();await ps[2].locator('[data-action=party-pick]').nth(0).click();
   await tv.locator('.party-bars').waitFor();await ps[0].locator('.party-bars').waitFor();}
- if(game==='race'){for(const p of ps)await p.locator('[data-action=party-pick]:not(:disabled)').first().waitFor();await ps[0].locator('[data-action=party-pick]').nth(0).click();await ps[1].locator('[data-action=party-pick]').nth(1).click();await ps[2].locator('[data-action=party-pick]').nth(2).click();await ps[r%3].locator('[data-action=party-pick]').nth(3).click({timeout:1500,force:true}).catch(()=>{});await tv.locator('.party-options li').first().waitFor({timeout:25000});}
+ if(game==='race'){
+  // Hold all three requests until the taps have landed. A correct answer
+  // immediately removes the other phones' buttons on the next poll.
+  const pattern='**/rooms/*/answer';
+  const pending=[];
+  const hold=route=>{pending.push(route);};
+  for(const p of ps)await p.route(pattern,hold);
+  try{
+   await Promise.all(ps.map((p,i)=>p.locator('[data-action=party-pick]:not(:disabled)').nth(i).click()));
+   const deadline=Date.now()+5000;
+   while(pending.length<3 && Date.now()<deadline)await new Promise(resolve=>setTimeout(resolve,20));
+   if(pending.length!==3)throw Error('Villámkör: három válaszkérés szükséges');
+  }finally{
+   await Promise.all(ps.map(p=>p.unroute(pattern,hold)));
+   await Promise.all(pending.map(route=>route.continue()));
+  }
+  await tv.locator('.party-options li').first().waitFor({timeout:25000});
+ }
  if(game==='bluff'){for(const[i,p]of ps.entries()){await p.locator('#party-form [name=value]').fill('Kamu válasz '+(i<2?i:1));await p.locator('#party-form [type=submit]').click();}
   for(const p of ps)await p.locator('[data-action=party-pick]').first().waitFor();
   for(const p of ps)await p.locator('[data-action=party-pick]:not(:disabled)').first().click();await tv.locator('.party-options li').first().waitFor();await ps[1].locator('.party-options li').first().waitFor();}
