@@ -9,6 +9,12 @@ for(const [width,height]of[[320,568],[375,667],[390,844],[430,932],[768,1024],[1
 }
 await p.setViewportSize({width:390,height:844});await p.goto(BASE+'?keyboard=1#home');await p.locator('#content h1').waitFor();await p.keyboard.press('Tab');assert.equal(await p.locator('.skip').evaluate(n=>n===document.activeElement),true);await p.keyboard.press('Enter');assert.equal(await p.evaluate(()=>document.activeElement.id),'content');assert.equal(new URL(p.url()).hash,'#home');await p.goto(BASE+'#games');await p.locator('.card').first().waitFor();assert.equal(await p.locator('.card').count(),30);await p.locator('#query').fill('verfarkas');assert.equal(await p.locator('.card').count(),1);await p.locator('#query').fill('semmiilyennincs');assert.equal(await p.locator('.card').count(),0);await p.locator('#reset-filters').click();assert.equal(await p.locator('.card').count(),30);
 await p.locator('[data-filter=players]').selectOption('2');await p.getByText('További szűrők',{exact:true}).click();await p.locator('[data-filter=audience]').selectOption('adult');assert.ok(await p.locator('.card').count()>0);await p.goto(BASE+'#pair-games');assert.ok(await p.locator('.card').count()>0);assert.equal(await p.locator('.card').count(),14);
+await p.goto(BASE+'#home');
+await p.locator('[data-menu]').click();
+assert.equal(await p.locator('#nx-title').evaluate(n=>n===document.activeElement),true);
+await p.locator('.nx-party').click();
+await p.locator('.nx-feature a[href="#solo/casebook"]').click();
+await p.locator('[data-turn]').first().waitFor();
 await p.goto(BASE+'#games');
 assert.equal(await p.locator('[data-filter=audience]').inputValue(),'adult');
 assert.equal(await p.locator("details.catalog-extra").evaluate(el=>el.open),true);
