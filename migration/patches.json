@@ -148,5 +148,23 @@
     "before": "92f88c230e6d65a6641a0ec85e98a5fe8067c782d73c031484e776dcdb18da17",
     "after": "1a67e6c622b9f200bff92866e3b41b1be3bcb9cc43524ca55e59a535dfbbf04b",
     "reason": "RC2: frissített katalógusbankszám ellenőrzése. Kvízaréna: automatikus felfedés új elvárása. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak"
+  },
+  {
+    "path": "tarsas/kozos-kviz/index.html",
+    "before": "8147c5499ad98584ea1a4aeccebc146a6ca889cb82034295fc8972cf2fe9bd5a",
+    "after": "bccde70d77365006e8e83c6f171b2fa59836f73dac93632f14cf6753c562e4f9",
+    "reason": "A fő Társasest alkalmazás online szobáit az ellenőrzött saját Cloudflare Worker + D1 API-ra kapcsolja."
+  },
+  {
+    "path": "tarsas/tests/launchpad.test.cjs",
+    "before": "6e663f32c8a2a81ca4e4e0c128d50ef05de4eeb56bab4976c8722b087c685e0f",
+    "after": "25474ac329d9e902825ee4064925b9f09e7b5f33799d932a68aac49523420b79",
+    "reason": "A fő Társasest alkalmazás online szobáit az ellenőrzött saját Cloudflare Worker + D1 API-ra kapcsolja."
+  },
+  {
+    "path": "tarsas/kozos-kviz/README.md",
+    "before": "aefa43f786eb566e6ba1286c409ee50fee30ca6ec142011506c5616eec8bb62e",
+    "after": "e6b117c664cff75db0e865a2c68edcfb4cbc5c21e6e61bda68acdb49b22241d1",
+    "reason": "A fő Társasest alkalmazás online szobáit az ellenőrzött saját Cloudflare Worker + D1 API-ra kapcsolja."
   }
 ]
