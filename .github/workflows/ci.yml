@@ -73,3 +73,46 @@ jobs:
           name: tarsasest-qa
           path: test-artifacts/
           if-no-files-found: warn
+
+  # One release only. Subsequent main pushes cannot match this predecessor.
+  nexus-pages:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == 'd4c76aaeca3980e2c459096c3645c9c00addf193' && startsWith(github.event.head_commit.message, 'Nexus v3.0.0')
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - run: python3 scripts/build.py --base /tarsasest/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  nexus-release:
+    needs: nexus-pages
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Nexus v3.0.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v3.0.0 --target "$GITHUB_SHA" --title "Társasest Nexus 3.0" --notes-file docs/releases/v3.0.0.md
+          gh release view v3.0.0 --json url,tagName,isDraft
