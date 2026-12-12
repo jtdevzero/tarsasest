@@ -1,8 +1,8 @@
-# Társasest · önálló repó
+# Társasest · Nexus 3.0
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
-**GitHub-cél:** `jtdevzero/tarsasest`, a felhasználó döntése alapján nyilvános. A kezdeti `createRepository` elutasítás után a felhasználó által létrehozott repó elérhetővé vált. A forrás és a tesztek feltölthetők; a repó megléte önmagában nem éles alkalmazás vagy sikeres CI bizonyítéka.
+**Projektállapot – karbantartás.** A 3.0 funkciófejlesztése lezárult. A szerverfrissítés és a fizikai eszközpróbák külön követendők. [Kiadási jegyzetek és ismert korlátok](docs/releases/v3.0.0.md) · [Játékklub](https://jtdevzero.github.io/tarsasest/)
 
 ## Mi működik ebben a fázisban?
 
@@ -17,7 +17,7 @@ A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusb�
 - Két páros alapjáték 48–48 forráshű lappal: fokozatos beszélgetés és két teljes titkos válaszblokk. Privát válasz/eredmény csak RAM, háttérbe lépéskor letakarva.
 - Verziózott, scope-hoz kötött natív offline-csomag. Az aktív lapot frissítés nem tölti újra. A teljes letöltésről külön állapotjelzés tájékoztat.
 
-**Aktuális kiadási állapot:** az önálló frontend forrása tesztelt; az új Pages-cél tulajdonosi aktiválásra vár. A meglévő public Site `/club/` útvonalára ugyanennek a forrásnak a teljes buildje kiadható; aktuális státusz a kiadási bejegyzésben. A meglévő kvízbackend 11-es verziója publikált és tényleges API-/kétböngészős próbán sikeres. Nem versenyző TV-szerep és jogosult szobalezárás működik. A mostani végső tartalmi metadata külön következő kiadásban kerül élesbe. [7–12. fázis és nyitott elfogadási pontok](docs/phase-7-12/ROADMAP.md).
+**Kiadás.** A GitHub Release a verziózott forrást jelöli. A GitHub Pages a statikus klienst publikálja. A kvíz Worker és az Activity Live telepítése külön történik. A forráskiadásból az éles szolgáltatások állapota nem állapítható meg.
 
 A két páros alapjáték natív; a további csomagok és játékok teljes dokumentumadapterben, eredeti logikájukkal maradnak. Közös klub-visszalépés, valódi világos/sötét téma és 34 belépő 544 elrendezési esete ellenőrzött. A Mini Arcade négy minijátékot, köztük háromdobásos kosárkihívást tartalmaz. A kérdésbank 173 hiányzó nehézsége besorolt; a nyers bank változatlan. Fizikai készülékes QA és teljes külső tényellenőrzés még nincs.
 
@@ -69,7 +69,7 @@ A [QA és státusz](docs/phase-4/QA.md), [architektúra](docs/phase-4/ARCHITEKTU
 
 ## Adatok és kiadás
 
-Az eredeti onismeret-oldalak változatlanok. A meglévő, public kvíz Site kódfrissítést kapott, azonos DB-kötéssel és migrációs journallal. Új adatbázisséma, hozzáférésváltás vagy adattörlés nem történt. A GitHub repó létrejötte után a forrás feltölthető, de a régi URL-ek kivezetése és az új Pages élesítése külön kiadási kapu. A külső API ugyanazon `jtdevzero.github.io` originről tudja fogadni a kéréseket; új domain vagy előnézeti origin külön CORS-ellenőrzést kíván.
+Az eredeti onismeret-oldalak külön maradnak. A kvíz szolgáltatás frissítésekor tartsd meg a meglévő DB-kötést és a migrációs naplót. A telepítés után a `node scripts/check-live-quiz.mjs` olvasási próba ellenőrzi a szolgáltatást. A Party Hubhoz a katalógus `hub`, az új játékokhoz az `ultimate` jelzője is szükséges.
 
 ## Activity Live – első játszható változat
 
