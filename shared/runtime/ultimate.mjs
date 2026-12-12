@@ -12,9 +12,17 @@ export const additions=Object.entries(festival).map(([id,[title,icon,description
 let audio,playing=[];
 function stopNotes(){for(const source of playing)source.stop();playing=[];}
 export async function playNotes(notes){
-  if(!notes||!window.AudioContext)throw Error('Ez a böngésző nem támogatja a hanglejátszást.');
-  audio??=new AudioContext();
-  await audio.resume();stopNotes();
+  const Audio=window.AudioContext||window.webkitAudioContext;
+  if(!notes||!Audio)throw Error('Ez a böngésző nem támogatja a hanglejátszást.');
+  audio??=new Audio();
+  if(audio.state==='closed')audio=new Audio();
+  // iOS uses an ambient audio session by default, which may be silent when
+  // the device's silent switch is on. Request playback where the API exists.
+  try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch{}
+  // Keep the resume and oscillator start in the original tap activation.
+  // Awaiting resume first can lose that activation in mobile WebViews.
+  const resumed=audio.state==='running'?null:audio.resume();
+  stopNotes();
   const pitch={C:0,D:2,E:4,F:5,G:7,A:9,B:11,c:12,d:14};
   [...notes].forEach((ch,i)=>{
     if(!Object.hasOwn(pitch,ch))return;
@@ -24,6 +32,7 @@ export async function playNotes(notes){
     gain.gain.exponentialRampToValueAtTime(.001,start+.33);
     osc.connect(gain);gain.connect(audio.destination);osc.start(start);osc.stop(start+.35);playing.push(osc);
   });
+  if(resumed)await resumed;
 }
 export function collection(){
  return `<section class="section ultimate"><div class="marquee"><span class="eyebrow">ULTIMATE · 10 JÁTÉK</span>
