@@ -1,6 +1,7 @@
 import {esc,header,button} from './ui.mjs';
 
-const names={quiz:'Tudáskvíz',picture:'Képes kvíz',likely:'Ki a legvalószínűbb?',bluff:'Hazugságvadász',bid:'Licit-kvíz',draw:'Rajzolj és találd ki',race:'Villámkör'};
+import {festival} from '../../tarsas/kozos-kviz/festival.mjs';
+const names={...Object.fromEntries(Object.entries(festival).map(([id,[title]])=>[id,title])),quiz:'Tudáskvíz',picture:'Képes kvíz',likely:'Ki a legvalószínűbb?',bluff:'Hazugságvadász',bid:'Licit-kvíz',draw:'Rajzolj és találd ki',race:'Villámkör'};
 const teams=['Korall','Indigó','Arany','Menta'];
 export function parseHub(hash){
  const [,mode,list]=hash.split('/');
@@ -9,10 +10,11 @@ export function parseHub(hash){
 }
 export function hubSetup(config,catalog,busy,notice){
  const tv=config.mode==='stage';
+ const supported=catalog?.features?.hub&&(!config.playlist.some(id=>Object.hasOwn(festival,id))||catalog.features.ultimate);
  return `<div class="game-flow">${header('Party Hub')}<section class="game-setup"><div class="night">
  <span class="eyebrow">Egy szoba · Egy bajnokság</span><h1>Az egész este együtt.</h1>
  <ol>${config.playlist.map(id=>'<li>'+names[id]+'</li>').join('')}</ol></div>
- ${notice}${busy?'<p role="status">A szobaszerver ellenőrzése…</p>':catalog?.features?.hub?`
+ ${notice}${busy?'<p role="status">A szobaszerver ellenőrzése…</p>':supported?`
  <form id="room-form" data-join="false" class="panel stack">
  <label class="field">${tv?'A kijelző neve':'Játékosneved'}<input name="name" required maxlength="24" value="${tv?'TV':''}"></label>
  <p>${tv?'A TV vezeti a játékot. A játékosok telefonon csatlakoznak.':'Házigazdaként te is versenyzel.'}</p>
@@ -43,7 +45,7 @@ export function hubPanel(s){
  ${s.role==='display'?'':control(h.voted===o.id?'Rá szavaztál':'Szavazok','vote',o.id,h.voted===o.id,s.players.length<o.min)}
  ${s.host?control(!finished&&o.id===h.game?'Kiválasztva':o.id===plan[0]?'Program szerint →':'Kiválasztom','switch',o.id,!finished&&o.id===h.game,!finished&&o.id===h.game):''}
  <small>Legalább ${o.min} játékos</small></div>`).join('')}</div>
- ${s.host&&!finished?`<h3>Csapatbeosztás</h3><div class="row">${(n?[h.teamScores.length]:[0,2,3,4]).map(c=>control(c?c+' csapat · keverés':'Egyéni','teams',c,h.teamScores.length===c)).join('')}</div>`:''}
+ ${s.host&&!finished?`<h3>Csapatbeosztás</h3><div class="row">${(n?[h.teamScores.length]:h.game==='derby'?[2,3,4]:[0,2,3,4]).map(c=>control(c?c+' csapat · keverés':'Egyéni','teams',c,h.teamScores.length===c)).join('')}</div>`:''}
  ${s.host&&finished?button('Est lezárása és díjátadó','hub','primary','data-op="end"'):''}`}
  ${standings(h)}
  <details><summary>Pontozás és eredménynapló</summary><p>Helyezésenként 10, 7, 5, 3, majd 1 pont jár. Holtversenynél azonos pontot kaptok. A csapatokat a tagok játékbeli átlagpontja rangsorolja. Az est végén minden azonos pontú első díjat kap.</p>

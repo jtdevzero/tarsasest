@@ -15,6 +15,8 @@
     "preview:club": "python3 scripts/build.py --base /club/ && node scripts/preview-club.mjs",
     "test:activity-live": "node tests/framework/activity-live-browser.cjs",
     "test:browser": "node tests/framework/browser.cjs",
+    "test:ultimate": "node tests/framework/ultimate-browser.cjs",
+    "test:load": "node tests/framework/ultimate-load.mjs",
     "test:native": "node tests/framework/native-browser.cjs",
     "test:performance": "node tests/framework/performance.cjs",
     "test:online": "node tests/framework/online-browser.cjs",

@@ -25,15 +25,15 @@
   },
   {
     "path": "tarsas/kozos-kviz/worker.js",
-    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba. Választható csavarok: lopós kör, egyszeri duplázó joker, dupla finálé (séma nélkül, a szoba leírójában). Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül. Választható csapatmód közös pályával (2–4 csapat). Egy szobában minden figura egyszer szerepel: foglalt választás helyett az első szabad jár. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban. 1.4–1.5: Party Hub, játékok közti szobaváltás nélkül, csapatok, szavazás és összetett pontozás.",
+    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba. Választható csavarok: lopós kör, egyszeri duplázó joker, dupla finálé (séma nélkül, a szoba leírójában). Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül. Választható csapatmód közös pályával (2–4 csapat). Egy szobában minden figura egyszer szerepel: foglalt választás helyett az első szabad jár. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban. 1.4–1.5: Party Hub, játékok közti szobaváltás nélkül, csapatok, szavazás és összetett pontozás. Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok.",
     "before": "331e52347b8e1608eaaced232b1058818b16c9514ce53c054066d96445eacc49",
-    "after": "bbde57ac00543459dc77588c02de06f5726587cd9697192f9596f2f3042d7970"
+    "after": "cf1a737a0e00a6c3fd969824f653ba32f83ce493d5b7e0c56218e6038519211c"
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",
-    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak",
+    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok.",
     "before": "3546c1757a3f8d0354abf65c12e512654d5da22b9c33ea29dff564d1e90c59d7",
-    "after": "546b37c0d31b6cb5432093e21543b2bed39c126422850fa4cb0ad10518732e21"
+    "after": "9866cbb8ae6be099f6acc90358d59c3409ef7e78dbd88f774d8c6377fc4e388a"
   },
   {
     "path": "tarsas/kozos-kviz/managed/README.md",
@@ -110,8 +110,8 @@
   {
     "path": "tarsas/kozos-kviz/managed/bundle.mjs",
     "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
-    "reason": "12. fázis: ugyanazon Site /club/ frontend-csomagja; könyvtárindex, SVG/font/manifest MIME, régi gyökér és API megőrzése. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak",
-    "after": "5a97363d16298c6f7578054a72c022f997940081b65c4f522d04981d9ddb28ec"
+    "reason": "12. fázis: ugyanazon Site /club/ frontend-csomagja; könyvtárindex, SVG/font/manifest MIME, régi gyökér és API megőrzése. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok.",
+    "after": "6642f24758ffdd7d40abb2d3233af9774be1ccbcba03548e183357bc78a0f273"
   },
   {
     "path": "tarsas/kozos-kviz/bank/questions.mjs",

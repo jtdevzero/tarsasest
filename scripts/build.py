@@ -38,6 +38,7 @@ try:
             target.write_bytes(data)
     # A natív játékalap zárt statikus függőséghalmaza. Nincs API, token vagy személyes adat.
     assets = {'manifest.webmanifest','tarsas/icons/icon-192.png','tarsas/icons/icon-512.png','tarsas/icons/icon-maskable-512.png','index.html', 'bootstrap.js', 'app.mjs', 'offline.mjs'}
+    assets.add('tarsas/kozos-kviz/festival.mjs')
     assets.update(f.relative_to(stage).as_posix() for f in (stage / 'shared').rglob('*') if f.is_file())
     assets.update(f.relative_to(stage).as_posix() for f in (stage / 'parliamo/fonts').glob('*') if f.is_file())
     catalog = json.loads((stage / 'shared/data/games.json').read_text(encoding="utf-8"))

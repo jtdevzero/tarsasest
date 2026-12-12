@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "Társasest 3.0",
+  "name": "Társasest Ultimate 2.0",
   "short_name": "Társasest",
   "description": "Egy játékklub a társaságotoknak. Kvíz, partijátékok és Páros est.",
   "lang": "hu",
@@ -9,6 +9,11 @@
   "display": "standalone",
   "background_color": "#f5efe5",
   "theme_color": "#f5efe5",
+  "shortcuts": [
+    {"name":"Offline játékok","url":"./#ultimate"},
+    {"name":"Esttervező","url":"./#planner"},
+    {"name":"Csatlakozás","url":"./#join-online"}
+  ],
   "icons": [
     {"src": "tarsas/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
     {"src": "tarsas/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},

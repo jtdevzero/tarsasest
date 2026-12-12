@@ -1,0 +1,128 @@
+import {festival,festivalDeck,narrative} from '../../tarsas/kozos-kviz/festival.mjs';
+import {esc} from './ui.mjs';
+import {recordLaunch} from './planner.mjs';
+
+export const additions=Object.entries(festival).map(([id,[title,icon,description]],i)=>({
+ id:'fest-'+id,festival:id,product:'club',title,icon,description,
+ minutes:[10,5,10,10,10,10,10,15,5,15][i],minPlayers:['echo','derby'].includes(id)?2:1,maxPlayers:24,
+ modes:['offline','online'],tags:[['zene','rejtvény','logika','utazás','logika','nyomozás','mutogatás','kreatív','memória','csapat'][i]],
+ difficulty:['vault','casebook','derby'].includes(id)?'Közepes':'Könnyű',adult:false,
+}));
+let audio,playing=[];
+function stopNotes(){for(const source of playing)source.stop();playing=[];}
+export async function playNotes(notes){
+  if(!notes||!window.AudioContext)throw Error('Ez a böngésző nem támogatja a hanglejátszást.');
+  audio??=new AudioContext();
+  await audio.resume();stopNotes();
+  const pitch={C:0,D:2,E:4,F:5,G:7,A:9,B:11,c:12,d:14};
+  [...notes].forEach((ch,i)=>{
+    if(!Object.hasOwn(pitch,ch))return;
+    const start=audio.currentTime+i*.24,osc=audio.createOscillator(),gain=audio.createGain();
+    osc.type='triangle';osc.frequency.value=261.63*2**(pitch[ch]/12);
+    gain.gain.setValueAtTime(.001,start);gain.gain.exponentialRampToValueAtTime(.19,start+.018);
+    gain.gain.exponentialRampToValueAtTime(.001,start+.33);
+    osc.connect(gain);gain.connect(audio.destination);osc.start(start);osc.stop(start+.35);playing.push(osc);
+  });
+}
+export function collection(){
+ return `<section class="section ultimate"><div class="marquee"><span class="eyebrow">ULTIMATE · 10 JÁTÉK</span>
+ <h1>Ma tiétek a színpad.</h1><p>Adjatok körbe egy telefont, vagy játsszatok saját kijelzőn egy közös szobában.</p>
+ <div class="row"><a class="primary" href="#planner">Esttervező</a><a class="secondary" href="#settings">Megjelenés</a></div></div>
+ <div class="festival-grid">${additions.map((g,i)=>`<article class="ticket"><div class="poster tone-${i%5}" aria-hidden="true"><b>${String(i+1).padStart(2,'0')}</b><span>${g.icon}</span></div>
+ <div><h2>${g.title}</h2><p>${g.description}</p><small>${g.minPlayers}–24 fő · kb. ${g.minutes} perc</small>
+ <div class="row"><a class="primary" href="#solo/${g.festival}">Egy telefon</a><a class="secondary" href="#hub/phones/${g.festival}">Online</a><a class="secondary" href="#hub/stage/${g.festival}">TV</a></div></div></article>`).join('')}</div></section>`;
+}
+export function localGame(root,id,signal){
+ const game=additions.find(g=>g.festival===id);
+ if(!game){location.hash='ultimate';return;}
+ let deck,round,points,story,stage,clock,party,attempts,seconds,deadline,feedback;
+ const cooperative=['vault','casebook'].includes(id),team=id==='derby',tale=id==='tale';
+ const prompt=()=>deck[round];
+ const btn=(text,cmd,css='primary')=>`<button type="button" class="${css}" data-turn="${cmd}">${esc(text)}</button>`;
+ const labels=()=>Array.from({length:team?2:party},(_,i)=>team?['Korall','Indigó'][i]:(i+1)+'. játékos');
+ const scoreboard=()=>cooperative?`<p>Hátralévő hibalehetőség · ${attempts}</p>`:tale?'':`<div class="row">${labels().map((n,i)=>`<span class="badge">${n} · ${points[i]}</span>`).join('')}</div>`;
+ const next=()=>{round++;if(round===deck.length||attempts===0)return finish();stage='pass';show(`<h2>${tale||cooperative?'Következő állomás':labels()[round%points.length]}</h2><p>${id==='echo'?'Csak az előadó nézze a titkos szót!':tale?'Döntsetek közösen, majd mondjatok egy mondatot.':cooperative?'Egyeztessetek, mielőtt válaszoltok.':'Most te jössz. Készen állsz?'}</p>${btn('Indulhat','go')}`);};
+ function show(html){
+   root.innerHTML=`<section class="section ultimate local-stage"><div class="row"><a href="#ultimate">← Játékok</a><span class="eyebrow">${game.title} · ${round==null?'':Math.min(round+1,deck.length)+' / '+deck.length}</span></div>
+    <div class="panel" tabindex="-1">${html}</div></section>`;
+   root.querySelector('.panel').focus({preventScroll:true});window.scrollTo(0,0);
+ }
+ function setup(){
+   round=null;stage='setup';
+   show(`<strong class="big-glyph" aria-hidden="true">${game.icon}</strong><h1>${game.title}</h1><p>${game.description}</p>
+   <p>${cooperative?'Közös küldetés. Három hibáig próbálkozhattok.':tale?'Nyolc döntés után olvassátok fel a saját meséteket.':team?'Alkossatok két csapatot. Felváltva jöttök, minden találat 1 pont.':id==='echo'?'Az előadó csak hangokkal segíthet. Sikeres megfejtésnél ő kap pontot.':'Játékonként egy pont jár minden helyes válaszért. A körökben felváltva válaszoltok.'}</p>
+   ${cooperative||team||tale?'':`<label class="field">Játékosok<select id="participants">${Array.from({length:Math.min(8,festivalDeck(id,()=>.5).length)-game.minPlayers+1},(_,i)=>`<option>${game.minPlayers+i}</option>`).join('')}</select></label>`}
+   ${btn('Játék indítása','start')}`);
+ }
+ function ask(){
+   stage='answer';const item=prompt();
+   show(`${tale?'<p>'+esc(narrative(story))+'</p>':''}<h2>${esc(item.q)}</h2>
+   ${item.notes?btn('▶ Dallam lejátszása','listen','secondary')+'<p role="status"></p>':''}
+   <div class="answer-grid">${item.a.map((a,i)=>btn(a,'pick'+i,'secondary')).join('')}</div>${scoreboard()}`);
+ }
+ function go(){
+   const item=prompt();
+   if(id==='echo'){
+     stage='secret';show(`<p>Utánozd ezt a hangot</p><h2>${esc(item.a[item.correct])}</h2>${btn('Elrejtem · 30 mp indul','hide')}`);
+   }else if(item.sequence){
+     stage='memorize';show(`<h2>Jegyezd meg a sorrendet!</h2><p class="symbols">${item.sequence.join(' ')}</p><p>4 másodperced van.</p>`);
+     clock=setTimeout(ask,4000);
+   }else ask();
+ }
+ function reveal(ok){
+   clearInterval(clock);stopNotes();const item=prompt();
+   if(!tale&&ok)points[round%points.length]++;
+   if(cooperative&&!ok)attempts--;
+   stage='result';
+   const retry=cooperative&&!ok&&attempts>0;
+   feedback=tale?narrative(story):retry?'Próbáljátok újra!':(ok?'Találat! ':'A megoldás · ')+item.a[item.correct];
+   show(`<h2 aria-live="polite">${esc(feedback)}</h2>${scoreboard()}${btn(retry?'Új próbálkozás':round+1>=deck.length||!attempts?'Eredmény':'Következő',retry?'retry':'next')}`);
+ }
+ function finish(){
+   stage='end';const best=Math.max(...points);
+   const title=tale?'A mi mesénk':cooperative?attempts?(id==='vault'?'Kijutottatok!':'Az ékszer előkerült!'):'Ezúttal nem sikerült.':labels().filter((_,i)=>points[i]===best).join(' · ');
+   show(`<div class="marquee award"><span class="eyebrow">Döntő · ${game.title}</span><h2>${esc(title)}</h2>${tale?'<p>'+esc(narrative(story))+'</p>':''}</div>
+    ${scoreboard()}${btn('Új játék','again')} <a class="secondary" href="#ultimate">Másik játék</a>`);
+ }
+ root.addEventListener('click',async e=>{
+   const cmd=e.target.closest('[data-turn]')?.dataset.turn;if(!cmd)return;
+   if(cmd==='start'&&stage==='setup'){
+     party=Number(root.querySelector('#participants')?.value||2);
+     points=labels().map(()=>0);deck=festivalDeck(id);round=-1;story=[];attempts=3;
+     recordLaunch(game.id);return next();
+   }
+   if(cmd==='go'&&stage==='pass'||cmd==='retry'&&stage==='result')return go();
+   if(cmd==='hide'&&stage==='secret'){
+     stage='echo';seconds=30;deadline=Date.now()+30000;
+     show(`<h2>Mi lehet ez?</h2><p class="symbols" id="echo-time">30</p>${btn('Kitalálták','hit')}${btn('Passz','pass','secondary')}`);
+     clock=setInterval(()=>{seconds=Math.ceil((deadline-Date.now())/1000);if(seconds<=0)return reveal(false);root.querySelector('#echo-time').textContent=seconds;},200);return;
+   }
+   if(stage==='echo'&&['hit','pass'].includes(cmd))return reveal(cmd==='hit'&&Date.now()<deadline);
+   if(stage==='answer'&&cmd==='listen'){
+     try{await playNotes(prompt().notes);}catch(err){const msg=root.querySelector('[role=status]');if(msg)msg.textContent=err.message;}return;
+   }
+   if(stage==='answer'&&cmd.startsWith('pick')){
+     const i=Number(cmd.slice(4));if(tale)story.push(prompt().a[i]);return reveal(i===prompt().correct);
+   }
+   if(cmd==='next'&&stage==='result')return next();
+   if(cmd==='again'&&stage==='end')setup();
+ },{signal});
+ signal.addEventListener('abort',()=>{clearInterval(clock);stopNotes();},{once:true});
+ setup();
+}
+export function initStudio(){
+ const html=document.documentElement;
+ const set=(name,value)=>{html.dataset[name]=value;try{localStorage.setItem('tarsasest.'+name,value);}catch{}};
+ try{for(const name of ['palette','motion'])html.dataset[name]=localStorage.getItem('tarsasest.'+name)||'';}catch{}
+ document.addEventListener('change',e=>{if(e.target.dataset.style)set(e.target.dataset.style,e.target.value);});
+ let install;
+ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();install=e;const b=document.querySelector('#install-app');if(b)b.hidden=false;});
+ document.addEventListener('click',async e=>{
+   if(e.target.id!=='install-app'||!install)return;
+   const event=install;install=null;e.target.hidden=true;await event.prompt();
+ });
+ return ()=>`<section class="panel studio"><h2>Stúdió</h2><label>Színvilág<select data-style="palette">${[['','Szilva'],['sea','Lagúna'],['ember','Naplemente']].map(([v,t])=>`<option value="${v}" ${html.dataset.palette===v?'selected':''}>${t}</option>`).join('')}</select></label>
+ <label>Mozgás<select data-style="motion"><option value="">Rendszer szerint</option><option value="still" ${html.dataset.motion==='still'?'selected':''}>Csökkentett</option></select></label>
+ <button id="install-app" class="primary" ${install?'':'hidden'}>Alkalmazás telepítése</button>
+ <p>iPhone-on a Safari megosztás menüjében válaszd a Főképernyőhöz adást. Az első online betöltés után a tíz Ultimate játékot egy telefonon offline is indíthatod.</p><a href="#ultimate">Offline játéktár →</a></section>`;
+}
