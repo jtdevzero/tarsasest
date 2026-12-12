@@ -3,3 +3,13 @@ header.top{flex-wrap:wrap;gap:8px}
 header.top .brand{min-width:0;overflow-wrap:anywhere}
 header.top .club-return{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:8px 10px;border:1px solid var(--club-line,var(--line));border-radius:12px;background:var(--club-raised,var(--raised,var(--panel)));color:var(--club-ink,var(--text));font:700 14px Figtree,system-ui,sans-serif;text-decoration:none}
 header.top .club-return:focus-visible{outline:3px solid var(--club-focus,var(--premium-focus));outline-offset:3px}
+html[data-nexus=club][data-theme=dark]{
+ --club-bg:#080b18;--club-surface:#14182e;--club-raised:#252044;--club-ink:#f5f7ff;
+ --club-accent:#c5a5ff;--club-button:#c5a5ff;--club-button-ink:#170d30;--club-focus:#00e5ff;
+}
+html[data-nexus=pair][data-theme=dark]{
+ --bg:#1b0816;--panel:#321428;--raised:#532038;--line:#b47c94;
+ --accent:#ffc0b7;--rose:#ffc0b7;--on-accent:#492032;
+}
+html[data-nexus] header.top .club-return{box-shadow:inset 0 -3px 0 #20042124}
+html[data-nexus] button:active{filter:brightness(.93)}

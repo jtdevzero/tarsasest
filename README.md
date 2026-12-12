@@ -110,3 +110,11 @@ Az `npm test` egy szobában végigjátssza mind a tíz módot. A buildet a 3000-
 ## Nexus Edition · kezdőlap és katalógus
 
 A Játsszunk! gomb a főmenühöz görget és átadja a billentyűzetfókuszt. A kódos csatlakozás és az Esttervező közvetlenül elérhető. A Játékok oldalon a Nyomozós est helyben vagy telefonos szobában indítható. Első látogatáskor sötét a felület, a mentett témabeállítás elsőbbséget élvez. A négy új illusztráció egy közös WebP-fájlban töltődik be. A böngészős teszt a kezdőlapról a kiemelt játékig vezető útvonalat is ellenőrzi.
+
+## 3.0 · Nexus Edition
+
+A 30 társas és 14 páros játék, valamint a nyolc online mód azonosító alapján kap borítót. A névtől és sorrendtől független kiosztás a `shared/runtime/covers.mjs` fájlban található. Az öt borítólap és a 24 figurát tartalmazó kép összesen 1 MiB alatt marad. Az offline telepítő a közös grafikákat menti, a korábbi borítókat a régi játékoldalak igény szerint töltik be.
+
+A közös kijelzőn legalább 1000 képpont szélességtől egymás mellett látható a meghívó és a játékoslista. Az időzített kvíz utolsó öt másodpercét külön szín jelzi. A hangjelzések a Beállításokban kapcsolhatók be. A páros játékok személyes válaszai továbbra is csak memóriában maradnak. A saját oldalon futó régi játékok szabályai és egyedi felületei megmaradtak, a közös társas és páros dokumentum a Nexus színeit használja sötét módban.
+
+A 3.0 a felület neve. A kiadás külön művelet. A böngészős ellenőrzés Chromiumot használ, fizikai telefonon és TV-n külön érdemes kipróbálni a QR-olvasást, hangot és a teljes képernyőt.

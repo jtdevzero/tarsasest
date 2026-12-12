@@ -39,7 +39,7 @@ export function mount(root,{signal,onExit=()=>{location.hash='arena';},importRec
     if(focus){const target=session?.game.phase==='reveal'?root.querySelector('#quiz-feedback'):root.querySelector('h1');target?.setAttribute('tabindex','-1');target?.focus({preventScroll:true});}
     if(session?.game.phase==='question'){
       const current=session;
-      const tick=()=>{if(disposed||session!==current||current.game.phase!=='question')return;const game=current.game;if(game.kind==='poll')return;const remaining=Math.max(0,game.deadline-Date.now());const el=root.querySelector('#game-timer');if(el)el.textContent=String(Math.ceil(remaining/1000));if(!remaining){if(answer(game,null)){persist();feedback('end');render();}}};
+      const tick=()=>{if(disposed||session!==current||current.game.phase!=='question')return;const game=current.game;if(game.kind==='poll')return;const remaining=Math.max(0,game.deadline-Date.now());const el=root.querySelector('#game-timer');if(el){el.textContent=String(Math.ceil(remaining/1000));el.classList.toggle('urgent',remaining>0&&remaining<=5000);}if(!remaining){if(answer(game,null)){persist();feedback('end');render();}}};
       tick();if(session?.game.phase==='question')timer=setInterval(tick,200);
     }
   }
