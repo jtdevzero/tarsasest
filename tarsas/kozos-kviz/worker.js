@@ -56,7 +56,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       return json({ status: 'ok', storage: 'ready' });
     } catch { return fail('Az adatbázis nem érhető el.', 503); }
   }
-  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true,teams:true,questionCount:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
+  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{hub:true,displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true,teams:true,questionCount:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
   if (!['GET', 'POST'].includes(method)) return fail('Nem támogatott kérés.', 405);
   if (method === 'POST' && Number(request.headers.get('content-length') || 0) > 4096)
     return fail('A kérés túl nagy.', 413);
@@ -83,6 +83,12 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if([2,3,4].includes(payload.teams) && payload.source==='bank' && payload.party===undefined && !Array.isArray(order) && order.scoring==='time1000' && order.kind!=='poll' && payload.cafe!==true) order.teams=payload.teams;
       if(payload.evening===true && payload.source==='bank' && payload.party===undefined){
         try{Object.assign(order, eveningSettings(payload,playerId));}catch(e){return fail(e.message);}
+      }
+      if(payload.hub===true){
+        const plan=payload.playlist;
+        if(payload.source!=='bank'||payload.kind!=='quiz'||payload.party!==undefined||!Array.isArray(plan)||!plan.length||plan.length>12||!plan.every(g=>typeof g==='string'&&Object.hasOwn(hubTitles,g)))
+          return fail('Érvénytelen esti program.',400);
+        order=hubPack(plan[0],playerId,{history:[],count:0,seed:0,plan,ended:false},0,'');
       }
       if(payload.hostRole!==undefined&&!['player','display'].includes(payload.hostRole))return fail('Érvénytelen házigazdai szerep.');
       if(payload.hostRole==='display'){
@@ -122,6 +128,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       if(Object.hasOwn(spec,'closedAt'))return fail('A házigazda lezárta ezt a szobát.',410);
       const displayId=spec.displayHostId||'';
       if((spec.kind==='poll'||Array.isArray(spec)&&PACKS[room.pack]?.adult)&&payload.adultConfirmed!==true)return fail('A 18+ szobához minden játékos önkéntes nagykorú részvétele szükséges.');
+      if(spec.hub&&room.status!=='lobby')return fail('A következő játék várójában csatlakozhatsz.',409);
       if (room.status !== 'lobby' && payload.wait===true && spec.owner) {
         const queue=spec.queue||[];
         const members=await env.DB.prepare('SELECT name,avatar FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).all();
@@ -164,7 +171,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       }
       return json({ code: roomCode, token: playerToken, ...(final!==avatar(payload.avatar)?{avatarTaken:true}:{}) });
     }
-    const match = path.match(/^\/rooms\/([A-HJ-NP-Z2-9]{6})(?:\/(start|answer|reveal|next|close|deputy|transfer|takeover|rematch|again|joker))?$/);
+    const match = path.match(/^\/rooms\/([A-HJ-NP-Z2-9]{6})(?:\/(start|answer|reveal|next|close|deputy|transfer|takeover|rematch|again|joker|hub))?$/);
     if (!match) return fail('Ismeretlen végpont.', 404);
     const [, roomCode, action] = match;
     const room = await env.DB.prepare('SELECT * FROM rooms WHERE code=?').bind(roomCode).first();
@@ -193,7 +200,19 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     }
     if(Object.hasOwn(spec,'closedAt'))return fail('A házigazda lezárta ezt a szobát.',410);
     const displayId=modern?spec.displayHostId||'':'';
-    if(modern&&spec.source==='party')return partyRoom({env,now,roomCode,room,spec,player,host,displayId,action,payload,method,json,fail});
+    if(action==='hub'){
+      if(method!=='POST')return fail('POST szükséges.',405);
+      return await hubAction({room,spec,player,host,displayId,payload,env,request,now,catalog});
+    }
+    if(spec.hub&&action){
+      if(spec.hub.ended||!['start','answer','reveal','next'].includes(action))return fail('Ez a művelet most nem érhető el.',409);
+      if(action==='start'&&spec.hub.count){
+        const n=await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).first();
+        if(n.n<spec.hub.count)return fail('Minden csapatba kell játékos.',409);
+      }
+    }
+    const gameJson=view=>{if(spec.hub)hubView(spec,view);return json(view);};
+    if(modern&&spec.source==='party')return partyRoom({env,now,roomCode,room,spec,player,host,displayId,action,payload,method,json:gameJson,fail});
 
     if(['deputy','transfer','takeover','rematch','again'].includes(action)){
       if(method!=='POST'||!spec.owner)return fail('Ez a szobaművelet nem érhető el.',400);
@@ -407,7 +426,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       ...(twists ? { twists: { kind: updated.round === stealRound ? 'steal' : updated.round === order.length - 1 ? 'final' : '', jokerRound: spec.jokers?.[player.id] ?? null, jokers: contestants.filter(p => spec.jokers?.[p.id] === updated.round).length } } : {}) };
     if (updated.status !== 'lobby') result.question = { category: current.category, text: current.q, options: current.a, ...(current.image?{image:publicImage(current.image)}:{}),...(revealed&&!current.adult ? { correct: current.correct } : {}) };
     if(revealed&&current.adult){result.votes=current.a.map((_,i)=>answers.filter(a=>a.round===updated.round&&a.choice===i).length);result.passCount=answers.filter(a=>a.round===updated.round&&a.choice===-1).length;}
-    return json(result);
+    return gameJson(result);
   } catch (err) {
     console.error('quiz api failure',err?.name||'Error');
     return fail('Átmeneti szerverhiba.', 500);
@@ -446,4 +465,111 @@ async function limitRequest(request,env,now,path,method){
  if(row.hits>max)return json({error:'Túl sok kérés. Rövidesen próbáld újra.',retryAfter:Math.ceil((start+60000-now)/1000)},429,{'retry-after':String(Math.ceil((start+60000-now)/1000))});
  if(kind==='create')await env.DB.prepare('DELETE FROM quiz_api_limits WHERE bucket IN (SELECT bucket FROM quiz_api_limits WHERE expires_at<? LIMIT 50)').bind(now-300000).run();
  return null;
+}
+
+// Party Hub: public state never contains room credentials, answer keys or individual votes.
+const hubTitles={quiz:'Tudáskvíz',picture:'Képes kvíz',...PARTY_GAMES};
+const hubMinimum=game=>['quiz','picture'].includes(game)?1:['bid','race'].includes(game)?2:3;
+function hubPack(game,owner,hub,generation,displayHostId){
+  const settings={kind:game,timeLimit:15,count:8};
+  const pack=Object.hasOwn(PARTY_GAMES,game)?partySpec(game):bankRound(settings);
+  return {...pack,owner,displayHostId,settings,generation,serial:0,upcoming:[],queue:[],again:[],
+    hub:{...hub,game,votes:{}}};
+}
+function teamMap(players,hub){
+  const ordered=players.map(p=>p.id).sort();
+  if(!hub.count)return {};
+  // Seeded Fisher-Yates: the assignment survives reloads on every device.
+  let seed=hub.seed;
+  for(let i=ordered.length-1;i>0;i--){
+    seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+    const j=seed%(i+1);
+    [ordered[i],ordered[j]]=[ordered[j],ordered[i]];
+  }
+  return Object.fromEntries(ordered.map((id,i)=>[id,i%hub.count]));
+}
+function hubView(spec,view){
+  const h=spec.hub,players=view.players,teams=teamMap(players,h);
+  const completed=view.status==='finished';
+  const round={game:h.game,points:{},scores:{},teams:[]};
+  const award=(score,list)=>[10,7,5,3][list.filter(n=>n>score).length]??1;
+  if(completed){
+    for(const p of players){
+      round.points[p.id]=award(p.score,players.map(x=>x.score));
+      round.scores[p.id]=p.score;
+    }
+    const averages=Array.from({length:h.count},(_,i)=>{
+      const members=players.filter(p=>teams[p.id]===i);
+      return members.reduce((sum,p)=>sum+p.score,0)/Math.max(1,members.length);
+    });
+    round.teams=averages.map(score=>award(score,averages));
+  }
+  const history=completed?[...h.history,round]:h.history;
+  const standings=players.map(p=>({name:p.name,team:teams[p.id],isYou:p.isYou,
+    points:history.reduce((s,r)=>s+(r.points[p.id]||0),0),
+    wins:history.filter(r=>r.points[p.id]===10).length,
+    last:round.points[p.id]||0})).sort((a,b)=>b.points-a.points||b.wins-a.wins);
+  const teamScores=Array.from({length:h.count},(_,i)=>({index:i,
+    points:history.reduce((s,r)=>s+(r.teams[i]||0),0)})).sort((a,b)=>b.points-a.points);
+  const options=Object.entries(hubTitles).map(([id,title])=>({id,title,min:hubMinimum(id),
+    votes:Object.values(h.votes).filter(v=>v===id).length}));
+  view.hub={game:h.game,options,standings,teamScores,ended:h.ended,plan:h.plan,
+    voted:h.votes[view.you],history:history.map(r=>({game:r.game,
+      winners:players.filter(p=>r.points[p.id]===10).map(p=>p.name),
+      results:players.filter(p=>Object.hasOwn(r.points,p.id)).map(p=>({name:p.name,score:r.scores[p.id],points:r.points[p.id]}))}))};
+  view.generation=spec.generation;
+  if(view.party)view.revision+=spec.generation*1e9+spec.serial*100;
+  return round;
+}
+
+async function hubAction({room,spec,player,host,displayId,payload,env,request,now,catalog}){
+  const h=spec.hub,op=payload.op,game=payload.game;
+  const lobby=room.status==='lobby',finished=room.status==='finished';
+  if(!h||h.ended||(!lobby&&!finished)||payload.generation!==spec.generation)
+    return fail('Az est közben továbblépett.',409);
+  if(op!=='vote'&&!host)return fail('Ezt csak a házigazda teheti meg.',403);
+  const db=env.DB;
+  const people=(await db.prepare('SELECT id,name FROM players WHERE room_code=? AND id<>?').bind(room.code,displayId).all()).results;
+  const guard='code=? AND status=? AND question_order=? AND (SELECT COUNT(*) FROM players WHERE room_code=? AND id<>?)=?';
+  const args=[room.code,room.status,room.question_order,room.code,displayId,people.length];
+  let next={...spec,serial:spec.serial+1},reset=false;
+  if(op==='vote'){
+    if(player.id===displayId||typeof game!=='string'||!Object.hasOwn(hubTitles,game)||people.length<hubMinimum(game))
+      return fail('Erre a játékra most nem szavazhatsz.',409);
+    // Different phones can vote at once. Only update this player's field.
+    const ballot=await db.prepare(`UPDATE rooms SET question_order=json_set(question_order,
+      ?,?, '$.serial', json_extract(question_order,'$.serial')+1)
+      WHERE code=? AND status=? AND json_extract(question_order,'$.generation')=?
+      AND json_extract(question_order,'$.hub.ended')=0
+      AND json_extract(question_order,'$.closedAt') IS NULL`)
+      .bind('$.hub.votes."'+player.id+'"',game,room.code,room.status,spec.generation).run();
+    if(!changed(ballot))return fail('A szavazás már lezárult.',409);
+    return handle(new Request(new URL('/api/rooms/'+room.code,request.url),{headers:request.headers}),env,now,catalog);
+  }else if(op==='teams'){
+    if(!lobby||![0,2,3,4].includes(payload.count)||h.history.length&&payload.count!==h.count)
+      return fail('A csapatok száma csak az est kezdetén állítható.',409);
+    h.count=payload.count;h.seed=crypto.getRandomValues(new Uint32Array(1))[0];
+  }else if(op==='end'&&finished){
+    h.ended=true;
+  }else if(op==='switch'){
+    if(typeof game!=='string'||!Object.hasOwn(hubTitles,game)||finished&&h.history.length>=11)
+      return fail('Legfeljebb 12 játék fér egy bajnokságba.',409);
+    if(finished){
+      const response=await handle(new Request(new URL('/api/rooms/'+room.code,request.url),{headers:request.headers}),env,now,catalog);
+      if(!response.ok)return response;
+      const view=await response.json();
+      if(view.status!=='finished'||view.generation!==spec.generation)return fail('Már új játék indult.',409);
+      h.history.push(hubView(spec,view));
+      if(h.plan.length)h.plan.shift();
+    }
+    h.plan[0]=game;
+    next=hubPack(game,spec.owner,h,spec.generation+1,displayId);
+    reset=true;
+  }else return fail('Ismeretlen vagy lezárt művelet.',409);
+  const batch=[];
+  if(reset)batch.push(db.prepare('DELETE FROM answers WHERE room_code=? AND EXISTS (SELECT 1 FROM rooms WHERE '+guard+')').bind(room.code,...args));
+  batch.push(db.prepare('UPDATE rooms SET question_order=?'+(reset?",status='lobby',round=0,round_started=0":'')+' WHERE '+guard).bind(JSON.stringify(next),...args));
+  const result=await db.batch(batch);
+  if(!changed(result.at(-1)))return fail('A szoba változott, próbáld újra.',409);
+  return handle(new Request(new URL('/api/rooms/'+room.code,request.url),{headers:request.headers}),env,now,catalog);
 }
