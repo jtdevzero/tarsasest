@@ -15,19 +15,28 @@ for(let r=1;r<=rounds;r++){await head(r);
   // Hold all three requests until the taps have landed. A correct answer
   // immediately removes the other phones' buttons on the next poll.
   const pattern='**/rooms/*/answer';
-  const pending=[];
-  const hold=route=>{pending.push(route);};
-  for(const p of ps)await p.route(pattern,hold);
+  let release;
+  const gate=new Promise(resolve=>{release=resolve;});
+  const sent=ps.map(()=>Promise.withResolvers());
+  const handlers=sent.map(done=>async route=>{
+   done.resolve();
+   await gate;
+   await route.continue();
+  });
+  await Promise.all(ps.map((p,i)=>p.route(pattern,handlers[i])));
+  let timeout;
   try{
    await Promise.all(ps.map((p,i)=>p.locator('[data-action=party-pick]:not(:disabled)').nth(i).click()));
-   const deadline=Date.now()+5000;
-   while(pending.length<3 && Date.now()<deadline)await new Promise(resolve=>setTimeout(resolve,20));
-   if(pending.length!==3)throw Error('Villámkör: három válaszkérés szükséges');
+   await Promise.race([
+    Promise.all(sent.map(done=>done.promise)),
+    new Promise((_,reject)=>{timeout=setTimeout(()=>reject(Error('Villámkör: három válaszkérés szükséges')),5000);})
+   ]);
   }finally{
-   await Promise.all(ps.map(p=>p.unroute(pattern,hold)));
-   await Promise.all(pending.map(route=>route.continue()));
+   clearTimeout(timeout);
+   release();
   }
   await tv.locator('.party-options li').first().waitFor({timeout:25000});
+  await Promise.all(ps.map((p,i)=>p.unroute(pattern,handlers[i])));
  }
  if(game==='bluff'){for(const[i,p]of ps.entries()){await p.locator('#party-form [name=value]').fill('Kamu válasz '+(i<2?i:1));await p.locator('#party-form [type=submit]').click();}
   for(const p of ps)await p.locator('[data-action=party-pick]').first().waitFor();
