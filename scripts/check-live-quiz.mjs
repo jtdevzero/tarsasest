@@ -1,7 +1,7 @@
 // Read-only by default. Room exercises require an explicit flag and only close their own QA rooms.
 import assert from 'node:assert/strict';
 import {writeFileSync,mkdirSync} from 'node:fs';
-import {BANK} from '../tarsas/kozos-kviz/bank.mjs';
+import {BANK} from '../tarsas/kozos-kviz/bank-plus.mjs';
 const origin='https://tarsasest-kozos-kviz.turcsi.chatgpt.site',report={checkedAt:new Date().toISOString(),origin,physicalDevices:false,rooms:[]};
 async function call(path,session={},body){const r=await fetch(origin+'/api/'+path,{method:body?'POST':'GET',redirect:'error',headers:{origin:'https://jtdevzero.github.io',...(body?{'content-type':'application/json'}:{}),...(session.token?{authorization:'Bearer '+session.token}:{}),...(session.hostToken?{'x-host-token':session.hostToken}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(15000)});assert.equal(r.headers.get('access-control-allow-origin'),'https://jtdevzero.github.io');const value=await r.json();return {...value,http:r.status};}
 try{report.health=await call('health');assert.equal(report.health.storage,'ready');const catalog=await call('catalog');assert.equal(catalog.http,200);assert.equal(catalog.features.displayHost,true);assert.equal(catalog.features.closeRoom,true);report.features=catalog.features;

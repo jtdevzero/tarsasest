@@ -9,7 +9,7 @@ A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusb�
 - Új közös kezdőlap és katalógus: 30 társas játék, 14 páros játék és külön Kvízaréna.
 - Ékezetfüggetlen keresés, létszám/idő/nehézség/korhatár/kapcsolat szűrők, üres állapot, világos és sötét nézet, külön keretes névsor.
 - A megőrzött játékok pontos saját útvonala nyílik meg, teljes dokumentumváltással. A két globális játékállapot nem töltődik egymásra.
-- A meglévő játékok és 5000 rekordos kvízbank megőrzött forrása. A 20 társasjáték-borító változatlan; 14 új, kis méretű saját SVG párosborító.
+- A megőrzött 5000 rekordos alapkészlet mellett a többtelefonos kvíz a bővített, 8915 kérdésből álló bankot használja. Az éles ellenőrző szkript ugyanebből a készletből dolgozik.
 - Ellenőrzött adatátvételi csomag nevekhez, témához, helyi kvíz v1/v2/v3 mentésekhez; külön hozzájárulással két páros opt-in tárhoz. Az eredeti kulcsok megmaradnak, az ismételt import nem dupláz.
 - Külön HP-backend forrás és helyi SQLite-os teszt, a korábban kimaradt böngészős integráció bevonásához.
 
