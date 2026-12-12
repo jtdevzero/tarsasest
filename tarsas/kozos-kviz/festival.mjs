@@ -1,7 +1,7 @@
 // Shared, self-contained game decks. Only a public prompt is sent to online players.
 export const festival={
  melody:['Zenefelismerő','♫','Ismerd fel a dallamot a lejátszott hangokból.'],
- rebus:['Emoji rejtély','☀','Fejtsd meg a képek mögötti magyar kifejezést.'],
+ rebus:['Emoji rejtély','☀','Fejtsd meg a szólásokat és a híres filmcímeket emojikból.'],
  era:['Idővonal','◷','Keresd a legkorábbi vagy legkésőbbi eseményt.'],
  atlas:['Földrajzi kaland','◎','Utazz városról városra földrajzi nyomok alapján.'],
  vault:['Szabadulószoba','⚿','Hat zár választ el a világítótorony kijáratától.'],
@@ -23,6 +23,22 @@ const emoji=[
  ['🌳🍎⬇️','Nem esik messze az alma a fájától'],['🪡🌾🔍','Tűt keres a szénakazalban'],
  ['🦉🐦👀','Bagoly mondja verébnek'],['🐶🥓🚫','Kutyából nem lesz szalonna'],
  ['☀️🌻','Napraforgó'],['❄️👨🥕','Hóember'],['🐊💧','Krokodilkönnyek'],['👂➡️👂','Egyik fülén be, a másikon ki']
+];
+const films=[
+ ['🚢🧊🌊','Titanic'],['👦🏠🎄🪤','Reszkessetek, betörők!'],['🦁👑🌅','Az oroszlánkirály'],
+ ['🐠🔎🌊','Némó nyomában'],['🧸🤠🚀','Toy Story'],['🟢👹🏰🫏','Shrek'],
+ ['🏠🎈👴🏻☁️','Fel!'],['🦖🚙🌴','Jurassic Park'],['🦈🌊🏖️','A cápa'],
+ ['🚗⏰⚡','Vissza a jövőbe'],['💊🕶️💻','Mátrix'],['🌌⚔️🤖','Star Wars'],
+ ['⚡🧙🏻‍♂️🦉🏰','Harry Potter'],['💍🧝🏻‍♂️🌋','A Gyűrűk Ura'],['🏴‍☠️💀🚢','A Karib-tenger kalózai'],
+ ['🎭🕶️💣🏃','Mission: Impossible'],['🤖🔴👁️','Terminátor'],['👽🚀🌑','A nyolcadik utas: a Halál'],
+ ['👻🚫🪤','Szellemirtók'],['🥊🏃‍♂️🏆','Rocky'],['✈️🕶️🏐','Top Gun'],
+ ['💃🕺🍉🎶','Dirty Dancing'],['💗👱‍♀️👠','Barbie'],['⚛️💥🎩','Oppenheimer'],
+ ['🏜️🪱🌕','Dűne'],['🚀🪐⏳','Csillagok között'],['🌀🛌🪙','Eredet'],
+ ['💀🎸🌼','Coco'],['🐀👨‍🍳🍲','L’ecsó'],['🐼🥋🍜','Kung Fu Panda'],
+ ['🌊🛶🐓','Vaiana'],['🏠🕯️🌺','Encanto'],['🧜‍♀️🐚🌊','A kis hableány'],
+ ['🌹🫖🕯️🏰','A szépség és a szörnyeteg'],['🐱🕵️‍♂️🧀','Macskafogó'],
+ ['🪿⚖️👊','Lúdas Matyi'],['🍉🕵️‍♂️🚬','A tanú'],['🐯🚚🥤','Üvegtigris'],
+ ['🚇🎫🌃','Kontroll'],['🎬🇭🇺✈️','Valami Amerika']
 ];
 const eras=['A gízai nagy piramis építése','Az első feljegyzett ókori olimpia','A Colosseum megnyitása','A magyar honfoglalás','Az Aranybulla kiadása','A mohácsi csata','A Lánchíd átadása','Budapest egyesítése','Az első újkori olimpia','Az első motoros Wright-repülés','Az első ember az űrben','Az első holdra lépés','A berlini fal leomlása','Magyarország EU-csatlakozása'];
 const cities=[
@@ -74,7 +90,7 @@ export function festivalDeck(game,random=Math.random){
  if(game==='derby')return ['era','rebus','atlas','recall','rebus','era','atlas','recall'].map((g,i)=>festivalDeck(g,random)[i]);
  if(game==='melody')return mix(songs).map(([title,notes])=>card('Melyik dallamot hallod?',options(title,songs.map(s=>s[0])),{notes}));
  if(game==='rebus'||game==='atlas'){
-   const pool=game==='rebus'?emoji:cities;
+   const pool=game==='rebus'?[...emoji,...films]:cities;
    return pick(pool,8).map(([q,a])=>card(q,options(a,pool.map(v=>v[1]))));
  }
  if(game==='era')return Array.from({length:8},(_,i)=>{
