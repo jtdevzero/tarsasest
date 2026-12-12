@@ -50,8 +50,8 @@ export function localGame(root,id,signal){
  const prompt=()=>deck[round];
  const btn=(text,cmd,css='primary')=>`<button type="button" class="${css}" data-turn="${cmd}">${esc(text)}</button>`;
  const labels=()=>Array.from({length:team?2:party},(_,i)=>team?['Korall','Indigó'][i]:(playerNames[i]||((i+1)+'. játékos')));
- const scoreboard=()=>cooperative?`<p>Hátralévő hibalehetőség · ${attempts}</p>`:tale?'':`<div class="row">${labels().map((n,i)=>`<span class="badge">${n} · ${points[i]}</span>`).join('')}</div>`;
- const next=()=>{round++;if(round===deck.length||attempts===0)return finish();stage='pass';show(`<h2>${tale||cooperative?'Következő állomás':labels()[round%points.length]}</h2><p>${id==='echo'?'Csak az előadó nézze a titkos szót!':tale?'Döntsetek közösen, majd mondjatok egy mondatot.':cooperative?'Egyeztessetek, mielőtt válaszoltok.':'Most te jössz. Készen állsz?'}</p>${btn('Indulhat','go')}`);};
+ const scoreboard=()=>cooperative?`<p>Hátralévő hibalehetőség · ${attempts}</p>`:tale?'':`<div class="row">${labels().map((n,i)=>`<span class="badge">${esc(n)} · ${points[i]}</span>`).join('')}</div>`;
+ const next=()=>{round++;if(round===deck.length||attempts===0)return finish();stage='pass';show(`<h2>${tale||cooperative?'Következő állomás':esc(labels()[round%points.length])}</h2><p>${id==='echo'?'Csak az előadó nézze a titkos szót!':tale?'Döntsetek közösen, majd mondjatok egy mondatot.':cooperative?'Egyeztessetek, mielőtt válaszoltok.':'Most te jössz. Készen állsz?'}</p>${btn('Indulhat','go')}`);};
  function show(html){
    root.innerHTML=`<section class="section ultimate local-stage"><div class="row"><a href="#ultimate">← Játékok</a><span class="eyebrow">${game.title} · ${round==null?'':Math.min(round+1,deck.length)+' / '+deck.length}</span></div>
     <div class="panel" tabindex="-1">${html}</div></section>`;
