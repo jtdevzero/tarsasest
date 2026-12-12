@@ -45,25 +45,36 @@ export function collection(){
 export function localGame(root,id,signal){
  const game=additions.find(g=>g.festival===id);
  if(!game){location.hash='ultimate';return;}
- let deck,round,points,story,stage,clock,party,attempts,seconds,deadline,feedback;
+ let deck,round,points,story,stage,clock,party,playerNames=[],draftNames=[],attempts,seconds,deadline,feedback;
  const cooperative=['vault','casebook'].includes(id),team=id==='derby',tale=id==='tale';
  const prompt=()=>deck[round];
  const btn=(text,cmd,css='primary')=>`<button type="button" class="${css}" data-turn="${cmd}">${esc(text)}</button>`;
- const labels=()=>Array.from({length:team?2:party},(_,i)=>team?['Korall','Indigó'][i]:(i+1)+'. játékos');
- const scoreboard=()=>cooperative?`<p>Hátralévő hibalehetőség · ${attempts}</p>`:tale?'':`<div class="row">${labels().map((n,i)=>`<span class="badge">${n} · ${points[i]}</span>`).join('')}</div>`;
- const next=()=>{round++;if(round===deck.length||attempts===0)return finish();stage='pass';show(`<h2>${tale||cooperative?'Következő állomás':labels()[round%points.length]}</h2><p>${id==='echo'?'Csak az előadó nézze a titkos szót!':tale?'Döntsetek közösen, majd mondjatok egy mondatot.':cooperative?'Egyeztessetek, mielőtt válaszoltok.':'Most te jössz. Készen állsz?'}</p>${btn('Indulhat','go')}`);};
+ const labels=()=>Array.from({length:team?2:party},(_,i)=>team?['Korall','Indigó'][i]:(playerNames[i]||((i+1)+'. játékos')));
+ const scoreboard=()=>cooperative?`<p>Hátralévő hibalehetőség · ${attempts}</p>`:tale?'':`<div class="row">${labels().map((n,i)=>`<span class="badge">${esc(n)} · ${points[i]}</span>`).join('')}</div>`;
+ const next=()=>{round++;if(round===deck.length||attempts===0)return finish();stage='pass';show(`<h2>${tale||cooperative?'Következő állomás':esc(labels()[round%points.length])}</h2><p>${id==='echo'?'Csak az előadó nézze a titkos szót!':tale?'Döntsetek közösen, majd mondjatok egy mondatot.':cooperative?'Egyeztessetek, mielőtt válaszoltok.':'Most te jössz. Készen állsz?'}</p>${btn('Indulhat','go')}`);};
  function show(html){
    root.innerHTML=`<section class="section ultimate local-stage"><div class="row"><a href="#ultimate">← Játékok</a><span class="eyebrow">${game.title} · ${round==null?'':Math.min(round+1,deck.length)+' / '+deck.length}</span></div>
     <div class="panel" tabindex="-1">${html}</div></section>`;
    root.querySelector('.panel').focus({preventScroll:true});window.scrollTo(0,0);
  }
+ const nameFields=count=>Array.from({length:count},(_,i)=>`<label class="field">${i+1}. játékos neve<input type="text" data-player-name="${i}" maxlength="20" autocomplete="off" placeholder="${i+1}. játékos" value="${esc(draftNames[i]||'')}"></label>`).join('');
  function setup(){
    round=null;stage='setup';
+   const participantCount=party||game.minPlayers;
    show(`${cover(game.id)}<h1>${game.title}</h1><p>${game.description}</p>
    <p>${cooperative?'Közös küldetés. Három hibáig próbálkozhattok.':tale?'Nyolc döntés után olvassátok fel a saját meséteket.':team?'Alkossatok két csapatot. Felváltva jöttök, minden találat 1 pont.':id==='echo'?'Az előadó csak hangokkal segíthet. Sikeres megfejtésnél ő kap pontot.':'Játékonként egy pont jár minden helyes válaszért. A körökben felváltva válaszoltok.'}</p>
-   ${cooperative||team||tale?'':`<label class="field">Játékosok<select id="participants">${Array.from({length:Math.min(8,festivalDeck(id,()=>.5).length)-game.minPlayers+1},(_,i)=>`<option>${game.minPlayers+i}</option>`).join('')}</select></label>`}
+   ${cooperative||team||tale?'':`<label class="field">Játékosok<select id="participants">${Array.from({length:Math.min(8,festivalDeck(id,()=>.5).length)-game.minPlayers+1},(_,i)=>{const count=game.minPlayers+i;return `<option ${count===participantCount?'selected':''}>${count}</option>`;}).join('')}</select></label><div class="player-name-fields">${nameFields(participantCount)}</div><p class="muted">A név megadása nem kötelező; név nélkül sorszámot mutatunk.</p>`}
    ${btn('Játék indítása','start')}`);
  }
+ root.addEventListener('input',e=>{
+   const input=e.target.closest('[data-player-name]');
+   if(input)draftNames[Number(input.dataset.playerName)]=input.value;
+ },{signal});
+ root.addEventListener('change',e=>{
+   if(e.target.id!=='participants')return;
+   draftNames=Array.from(root.querySelectorAll('[data-player-name]'),input=>input.value);
+   root.querySelector('.player-name-fields').innerHTML=nameFields(Number(e.target.value));
+ },{signal});
  function ask(){
    stage='answer';const item=prompt();
    show(`${tale?'<p>'+esc(narrative(story))+'</p>':''}<h2>${esc(item.q)}</h2>
@@ -98,6 +109,7 @@ export function localGame(root,id,signal){
    const cmd=e.target.closest('[data-turn]')?.dataset.turn;if(!cmd)return;
    if(cmd==='start'&&stage==='setup'){
      party=Number(root.querySelector('#participants')?.value||2);
+     playerNames=Array.from({length:party},(_,i)=>root.querySelector(`[data-player-name="${i}"]`)?.value.trim().slice(0,20)||((i+1)+'. játékos'));
      points=labels().map(()=>0);deck=festivalDeck(id);round=-1;story=[];attempts=3;
      recordLaunch(game.id);return next();
    }
