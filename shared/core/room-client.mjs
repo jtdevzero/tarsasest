@@ -1,4 +1,4 @@
-export const API_BASE='https://tarsasest-kozos-kviz.turcsi.chatgpt.site/api/';
+export const API_BASE='https://tarsasest-kozos-kviz.turcsanyijozsef1002.workers.dev/api/';
 export const ROOM_KEY='tarsasest.quiz.online.v1';
 export const AVATARS=['🦊','🐼','🐻','🐰','🐧','🐸','🦄','🐉','🧙','🧚','🦁','🐙','🦥','🦙','🐔','🦝','🐷','🦆','👽','🤖','🥑','🌵','👻','🦖'];
 export const AVATAR_NAMES=['Róka','Panda','Medve','Nyuszi','Pingvin','Béka','Unikornis','Sárkány','Varázsló','Tündér','Oroszlán','Polip','Lajhár','Láma','Csirke','Mosómedve','Malac','Kacsa','Ufó','Robot','Avokádó','Kaktusz','Szellem','Dinó'];
