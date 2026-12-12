@@ -7,6 +7,35 @@ try{
  const own=p=>p.evaluate(()=>JSON.parse(localStorage.getItem('tarsasest.quiz.online.v1')));
  async function host(mode,name='Házigazda'){const c=await client();await c.p.goto(BASE+'#play-online');await c.p.locator('[data-action=setup-'+mode+']:not(:disabled)').waitFor();await c.p.locator('[data-action=setup-'+mode+']').click();if(mode==='phones')await c.p.locator('[name=name]').fill(name);await c.p.locator('#room-form [type=submit]').click();await c.p.locator('.room-code').waitFor();return {...c,code:(await c.p.locator('.room-code').innerText()).trim()};}
  async function join(code,index){const c=await client();await c.p.goto(BASE+'?room='+code+'#play-online');await c.p.locator('#room-form').waitFor();await c.p.locator('[name=name]').fill('Játékos '+index);await c.p.locator('.figure-select summary').click();await c.p.locator('[name=avatar]').nth(index%12).check({force:true});await c.p.locator('#room-form [type=submit]').click();await c.p.locator('.room-code').waitFor();return c;}
+ {
+   const a=await host('stage'), b=await host('stage');
+   const invite=BASE+'?room='+b.code+'#play-online';
+   await a.p.goto(invite);
+   await a.p.locator('[data-action=cancel-invite]').click();
+   assert.equal((await own(a.p)).code,a.code);
+   await a.p.goto(invite);
+   await a.p.locator('[data-action=resume-room]').click();
+   assert.equal((await a.p.locator('.room-code').innerText()).trim(),a.code);
+   await a.p.goto(invite);
+   await a.p.locator('[data-action=use-invite]').click();
+   assert.equal(await a.p.locator('[name=code]').inputValue(),b.code);
+   assert.equal((await own(a.p)).code,a.code);
+   await a.p.locator('[name=name]').fill('Kata');
+   await a.p.locator('#room-form [type=submit]').click();
+   await a.p.locator('.room-code').waitFor();
+   assert.equal((await own(a.p)).code,b.code);
+   await a.p.reload();
+   await a.p.locator('.room-code').waitFor();
+   await a.context.close();await b.context.close();
+   const c=await client();
+   await c.p.goto(BASE+'#games');
+   await c.p.locator('#query').fill('rajzolj');
+   await c.p.locator('[data-game=online-party-draw]').click();
+   await c.p.locator('[data-action=setup-stage]:not(:disabled)').click();
+   assert.equal(await c.p.locator('[name=kind]').inputValue(),'party:draw');
+   await c.context.close();
+   flows.push('Eltérő meghívó: mégse, folytatás, váltás, újratöltés és online játékválasztás');
+ }
  const direct=await client();await direct.p.goto(BASE+'#home');await direct.p.locator('a[href="#join-online"]').click();await direct.p.locator('#room-form [name=code]').waitFor();await direct.p.reload();await direct.p.locator('#room-form [name=code]').waitFor();await direct.context.close();flows.push('Kezdőlapi csatlakozás egy lépésben, közvetlenül a kódmezőre; frissítés után is');
  // 2, 5 és 8 külön böngészőkontextus, valódi HTTP és SQLite, nem hamisított szobaállapot.
  for(const size of [2,5,8]){const h=await host('stage'),guests=[];for(let i=0;i<size;i++)guests.push(await join(h.code,i));await h.p.waitForFunction(n=>document.querySelectorAll('.room-roster li').length===n,size);

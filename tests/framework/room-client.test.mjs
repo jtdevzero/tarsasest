@@ -10,3 +10,15 @@ test('hálózati hiba, timeout és HTTP hiba magyar üzenet; lejárt token megk�
 test('hibás kérdés vagy idő előtti megoldás nem kerülhet a felület állapotába',()=>{const s={code:'ABC234',status:'question',round:0,total:8,serverTime:1,deadline:30000,durationMs:30000,countAnswered:0,players:[],question:{category:'Általános',text:'Kérdés?',options:['A','B','C','D']}};assert.equal(acceptRoom(null,s),s);assert.throws(()=>acceptRoom(s,{...s,question:{...s.question,correct:0}}),/formátuma/);assert.throws(()=>acceptRoom(s,{...s,players:[null]}),/hiányos/);assert.throws(()=>acceptRoom(s,{...s,question:null}),/formátuma/);});
 
 test('régi API végállapota: round=total esetén is megjelenhet a szerver-ranglista',()=>{const finished={code:'ABC234',status:'finished',round:8,total:8,serverTime:1000,deadline:30000,durationMs:30000,countAnswered:2,players:[{name:'Ági',score:7500},{name:'Béla',score:7000}]};assert.equal(acceptRoom(null,finished),finished);assert.throws(()=>acceptRoom(null,{...finished,status:'question'}),/hiányos/);assert.throws(()=>acceptRoom(null,{...finished,round:9}),/hiányos/);});
+
+test('Szobaváltás csak a kiválasztott korábbi belépést cseréli le',()=>{
+  const storage=new Store(), old=record();
+  const next=sessionRecord({code:'DEF567',token:'d'.repeat(48)});
+  saveRoom(storage,old);
+  assert.throws(()=>saveRoom(storage,next));
+  assert.throws(()=>saveRoom(storage,next,{...old,token:'c'.repeat(48)}));
+  assert.deepEqual(readRoom(storage),old);
+  saveRoom(storage,next,old);
+  forgetRoom(storage,old);
+  assert.deepEqual(readRoom(storage),next);
+});
