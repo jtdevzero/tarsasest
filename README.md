@@ -106,3 +106,7 @@ A `#ultimate` oldalon tíz új játék érhető el egy készüléken, valamint a
 A megjelenésben három színvilág választható. Az animációk figyelembe veszik a rendszer csökkentett mozgás beállítását. Az első online betöltés és a gyorsítótár feltöltése után az új játékok helyi módja offline is működik. A telepítés lehetősége böngészőfüggő. A közös szobákhoz hálózat és a frissített kvíz Worker szükséges. A régi játékoldalak teljes offline működését nem garantáljuk.
 
 Az `npm test` egy szobában végigjátssza mind a tíz módot. A buildet a 3000-es porton kiszolgálva az `npm run test:ultimate` offline Chromium-próbát végez. Az `npm run test:load` helyi SQLite-adatbázissal, API-korlátozás nélkül ellenőrzi 24 játékos és egy kijelző párhuzamos forgalmát. A mért késleltetés csak a tesztkörnyezetre vonatkozik. A 2.0 a fejlesztési ütemterv jelölése, a kiadási címkék ettől függetlenek.
+
+## Nexus Edition · kezdőlap és katalógus
+
+A Játsszunk! gomb a főmenühöz görget és átadja a billentyűzetfókuszt. A kódos csatlakozás és az Esttervező közvetlenül elérhető. A Játékok oldalon a Nyomozós est helyben vagy telefonos szobában indítható. Első látogatáskor sötét a felület, a mentett témabeállítás elsőbbséget élvez. A négy új illusztráció egy közös WebP-fájlban töltődik be. A böngészős teszt a kezdőlapról a kiemelt játékig vezető útvonalat is ellenőrzi.

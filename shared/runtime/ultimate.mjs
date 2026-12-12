@@ -121,7 +121,7 @@ export function initStudio(){
    if(e.target.id!=='install-app'||!install)return;
    const event=install;install=null;e.target.hidden=true;await event.prompt();
  });
- return ()=>`<section class="panel studio"><h2>Stúdió</h2><label>Színvilág<select data-style="palette">${[['','Szilva'],['sea','Lagúna'],['ember','Naplemente']].map(([v,t])=>`<option value="${v}" ${html.dataset.palette===v?'selected':''}>${t}</option>`).join('')}</select></label>
+ return ()=>`<section class="panel studio"><h2>Stúdió</h2><label>Színvilág<select data-style="palette">${[['','Nexus'],['sea','Lagúna'],['ember','Naplemente']].map(([v,t])=>`<option value="${v}" ${html.dataset.palette===v?'selected':''}>${t}</option>`).join('')}</select></label>
  <label>Mozgás<select data-style="motion"><option value="">Rendszer szerint</option><option value="still" ${html.dataset.motion==='still'?'selected':''}>Csökkentett</option></select></label>
  <button id="install-app" class="primary" ${install?'':'hidden'}>Alkalmazás telepítése</button>
  <p>iPhone-on a Safari megosztás menüjében válaszd a Főképernyőhöz adást. Az első online betöltés után a tíz Ultimate játékot egy telefonon offline is indíthatod.</p><a href="#ultimate">Offline játéktár →</a></section>`;
