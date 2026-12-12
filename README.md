@@ -1,12 +1,12 @@
 # Társasest · önálló repó
 
-A Társasest és Páros est külön fejleszthető, magyar nyelvű játékklubja. Az új közös belépő és katalógus mellett az 5. fázisban saját helyi kvíz, Közelebb hozzád és Flörtradar alapjáték működik. A többi játék megőrzött dokumentumadapterben indul.
+A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
 **GitHub-cél:** `jtdevzero/tarsasest`, a felhasználó döntése alapján nyilvános. A kezdeti `createRepository` elutasítás után a felhasználó által létrehozott repó elérhetővé vált. A forrás és a tesztek feltölthetők; a repó megléte önmagában nem éles alkalmazás vagy sikeres CI bizonyítéka.
 
 ## Mi működik ebben a fázisban?
 
-- Új közös kezdőlap és katalógus: 20 társas játék, 14 páros játék és külön Kvízaréna.
+- Új közös kezdőlap és katalógus: 30 társas játék, 14 páros játék és külön Kvízaréna.
 - Ékezetfüggetlen keresés, létszám/idő/nehézség/korhatár/kapcsolat szűrők, üres állapot, világos és sötét nézet, külön keretes névsor.
 - A megőrzött játékok pontos saját útvonala nyílik meg, teljes dokumentumváltással. A két globális játékállapot nem töltődik egymásra.
 - A meglévő játékok és 5000 rekordos kvízbank megőrzött forrása. A 20 társasjáték-borító változatlan; 14 új, kis méretű saját SVG párosborító.
@@ -98,3 +98,11 @@ Több telefon vagy TV választásakor a szerkesztett program egyetlen szobában 
 A házigazda az első rajt előtt 2–4 csapatot állíthat be. A létszámkülönbség legfeljebb egy fő. A játékok között a tagok újrakeverhetők, a csapatok eddigi eredménye megmarad. Helyezésenként 10, 7, 5, 3, majd 1 bajnoki pont jár. Azonos eredménynél azonos pont jár, a csapatokat tagjaik játékpontjainak átlaga rangsorolja. A díjátadó egy befejezett játék után kézzel, a tizenkettedik után automatikusan jelenik meg. A részletes pontok a szobában a pontozási naplóban olvashatók. A szoba meglévő lejárata továbbra is érvényes.
 
 A Party Hubhoz a kliens és a kvíz Worker azonos verziója kell. A meglévő adatbázissémát használja. Ha a szerver nem jelzi a támogatást, a kliens letiltja az új bajnokság létrehozását. A helyi ellenőrzéshez futtasd az `npm run preview:club` parancsot, majd külön terminálban a `node tests/framework/hub-browser.cjs` próbát. A CI ezt önálló lépésként a klub előnézetében is végrehajtja.
+
+## 1.6–2.0 · Ultimate
+
+A `#ultimate` oldalon tíz új játék érhető el egy készüléken, valamint a Party Hubban telefonokkal vagy TV-vel. A zenefelismerő dallamait a böngésző gombnyomásra szintetizálja. Az emojirejtvény, az időrend, a földrajz, a szabadulószoba és a nyomozás négy válaszlehetőséget kínál. A Hangutánzóban csak az előadó nézze meg a titkot. A közös történet elágazásait a játékosok választják. A memóriajátékban négy másodpercig látható a sorozat. A csapatpárbajhoz legalább két játékos kell.
+
+A megjelenésben három színvilág választható. Az animációk figyelembe veszik a rendszer csökkentett mozgás beállítását. Az első online betöltés és a gyorsítótár feltöltése után az új játékok helyi módja offline is működik. A telepítés lehetősége böngészőfüggő. A közös szobákhoz hálózat és a frissített kvíz Worker szükséges. A régi játékoldalak teljes offline működését nem garantáljuk.
+
+Az `npm test` egy szobában végigjátssza mind a tíz módot. A buildet a 3000-es porton kiszolgálva az `npm run test:ultimate` offline Chromium-próbát végez. Az `npm run test:load` helyi SQLite-adatbázissal, API-korlátozás nélkül ellenőrzi 24 játékos és egy kijelző párhuzamos forgalmát. A mért késleltetés csak a tesztkörnyezetre vonatkozik. A 2.0 a fejlesztési ütemterv jelölése, a kiadási címkék ettől függetlenek.

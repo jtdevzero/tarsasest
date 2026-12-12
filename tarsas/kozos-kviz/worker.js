@@ -1,5 +1,6 @@
 import {timeLimitMs,timePoints} from './scoring.mjs';
 import { QUESTIONS, PACKS, questionsForPack } from './questions.js';
+import {festival,festivalDeck,narrative} from './festival.mjs';
 import {bankQuestion,bankRound,bankCatalog} from './room-bank.mjs';
 import {partySpec,partyRoom,PARTY_GAMES} from './party.mjs';
 const DEFAULT_CATALOG={questions:QUESTIONS,packs:PACKS,questionsForPack};
@@ -56,7 +57,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       return json({ status: 'ok', storage: 'ready' });
     } catch { return fail('Az adatbázis nem érhető el.', 503); }
   }
-  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{hub:true,displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true,teams:true,questionCount:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
+  if(path==='/catalog'&&method==='GET')return json({apiVersion:2,features:{ultimate:true,hub:true,displayHost:true,closeRoom:true,evening:true,autoReveal:true,twists:true,party:true,teams:true,questionCount:true},partyGames:{...PARTY_GAMES},...bankCatalog(),legacyPacks:PACKS.map((p,id)=>({id,title:p.title,adult:!!p.adult}))});
   if (!['GET', 'POST'].includes(method)) return fail('Nem támogatott kérés.', 405);
   if (method === 'POST' && Number(request.headers.get('content-length') || 0) > 4096)
     return fail('A kérés túl nagy.', 413);
@@ -206,8 +207,9 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     }
     if(spec.hub&&action){
       if(spec.hub.ended||!['start','answer','reveal','next'].includes(action))return fail('Ez a művelet most nem érhető el.',409);
-      if(action==='start'&&spec.hub.count){
+      if(action==='start'&&(spec.hub.count||spec.source==='festival')){
         const n=await env.DB.prepare('SELECT COUNT(*) AS n FROM players WHERE room_code=? AND id<>?').bind(roomCode,displayId).first();
+        if(n.n<hubMinimum(spec.hub.game))return fail('Ehhez a játékhoz több játékos kell.',409);
         if(n.n<spec.hub.count)return fail('Minden csapatba kell játékos.',409);
       }
     }
@@ -263,10 +265,14 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
 
     const order=modern?spec.refs:spec;
     if(!Array.isArray(order)||!order.length)return fail('A szoba kérdéssorrendje sérült.',503);
-    const resolve=ref=>typeof ref==='string'?bankQuestion(ref):QUESTIONS[ref];
+    const resolve=ref=>spec.source==='festival'?ref:typeof ref==='string'?bankQuestion(ref):QUESTIONS[ref];
     const q=resolve(order[Math.min(room.round,order.length-1)]);
     const isAdult=modern?spec.kind==='poll':!!PACKS[room.pack]?.adult;
     const isVote=!!q?.adult;
+    const echo=spec.source==='festival'&&spec.kind==='echo';
+    const storytellers=spec.source==='festival'&&spec.kind==='tale';
+    const performers=echo?(await env.DB.prepare('SELECT id,name FROM players WHERE room_code=? AND id<>? ORDER BY joined_at,id').bind(roomCode,displayId).all()).results:[];
+    const actor=r=>performers[r%performers.length];
     const timed=modern&&spec.scoring==='time1000';
     const roundDuration=timed&&[15000,30000].includes(spec.durationMs)?spec.durationMs:CLOCK;
     const duration=modern&&(isVote||spec.cafe)?0:roundDuration;
@@ -302,6 +308,8 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
         if (!settled) {
         if (room.status !== 'question' || expired) return fail('Ez a kör már lezárult.', 409);
         if((modern||env.REQUIRE_ROUND_MATCH||payload.round!==undefined)&&payload.round!==room.round)return fail('Ez már egy másik kérdés. Frissítsd a kört!',409);
+        if(echo&&actor(room.round)?.id===player.id)return fail('Az előadó ebben a körben nem tippel.',403);
+        if(q.sequence&&now<room.round_started+4000)return fail('Még tart a megfigyelés.',409);
         const choice=isVote&&payload.choice===null?-1:payload.choice;
         if (!Number.isInteger(choice) || choice < (isVote?-1:0) || choice >= q.a.length) return fail('Érvénytelen válasz.');
         // Validate the round again at insertion time, not only against the
@@ -346,7 +354,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
         const tally = await env.DB.prepare(`SELECT (SELECT COUNT(*) FROM players WHERE room_code=? AND id<>?) AS n, COUNT(*) AS m, MAX(answered_at) AS last
           FROM answers WHERE room_code=? AND round=? AND round_started=? AND player_id IN (SELECT id FROM players WHERE room_code=? AND id<>?)`)
           .bind(roomCode, displayId || '', roomCode, live.round, live.round_started, roomCode, displayId || '').first();
-        const all = tally.n > 0 && tally.m >= tally.n;
+        const all = tally.n > 0 && tally.m >= tally.n-(echo?1:0);
         if (all && live.status === 'question') {
           await env.DB.prepare("UPDATE rooms SET status='reveal' WHERE code=? AND status='question' AND round=? AND round_started=? AND question_order=?")
             .bind(roomCode, live.round, live.round_started, live.question_order).run();
@@ -368,6 +376,13 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
     const answers = (await env.DB.prepare('SELECT player_id,round,choice,answered_at,round_started FROM answers WHERE room_code=?').bind(roomCode).all()).results;
     const revealed = updated.status === 'reveal' || updated.status === 'finished';
     const contestants = players.filter(p=>p.id!==displayId);
+    if(storytellers){
+      for(let r=0;r<order.length;r++){
+        const counts=[0,0,0,0];
+        for(const a of answers)if(a.round===r)counts[a.choice]++;
+        order[r].correct=counts.indexOf(Math.max(...counts));
+      }
+    }
     const twistScore = twists ? Object.fromEntries(contestants.map(p => [p.id, 0])) : null;
     if (twists) for (let r = 0; r <= Math.min(updated.round, order.length - 1); r++) {
       if (r === updated.round && !revealed) break;
@@ -386,16 +401,22 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       }
     }
     const leaderboard = contestants.map(p => {
+      const performanceBonus=echo?order.reduce((sum,card,i)=>{
+        if(i>updated.round||i===updated.round&&!revealed||actor(i)?.id!==p.id)return sum;
+        const hits=answers.filter(a=>a.round===i&&a.choice===card.correct).length;
+        return sum+Math.round(1000*hits/Math.max(1,contestants.length-1));
+      },0):0;
       const score = twists ? Math.max(0, twistScore[p.id]) : answers.reduce((sum, a) => {
         if (a.player_id !== p.id || a.round>updated.round || (a.round === updated.round && !revealed)) return sum;
         const question = resolve(order[a.round]);
         if (!question||question.adult||a.choice !== question.correct) return sum;
+        if(storytellers)return sum+100;
         if(spec.cafe)return sum+1;
         if(timed)return sum+timePoints(a.answered_at-a.round_started,roundDuration);
         const bonus = Math.max(0, Math.floor((CLOCK - Math.max(0, a.answered_at - a.round_started)) / 5000));
         return sum + 100 + Math.min(5, bonus) * 10;
       }, 0);
-      return { name: p.name, avatar: p.avatar, score, id: p.id };
+      return { name: p.name, avatar: p.avatar, score:score+performanceBonus, id: p.id };
     }).sort((a,b) => b.score - a.score || a.name.localeCompare(b.name, 'hu'));
     // Csapatmód: a játékosok belépési sorrendben körbe kerülnek a csapatokba; a bábu körönként 0–3 mezőt lép a csapat találati aránya szerint.
     const teamCount = modern && [2,3,4].includes(spec.teams) && timed && !spec.cafe ? spec.teams : 0;
@@ -426,6 +447,19 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       ...(twists ? { twists: { kind: updated.round === stealRound ? 'steal' : updated.round === order.length - 1 ? 'final' : '', jokerRound: spec.jokers?.[player.id] ?? null, jokers: contestants.filter(p => spec.jokers?.[p.id] === updated.round).length } } : {}) };
     if (updated.status !== 'lobby') result.question = { category: current.category, text: current.q, options: current.a, ...(current.image?{image:publicImage(current.image)}:{}),...(revealed&&!current.adult ? { correct: current.correct } : {}) };
     if(revealed&&current.adult){result.votes=current.a.map((_,i)=>answers.filter(a=>a.round===updated.round&&a.choice===i).length);result.passCount=answers.filter(a=>a.round===updated.round&&a.choice===-1).length;}
+    if(spec.source==='festival'&&result.question){
+      if(current.notes)result.question.notes=current.notes;
+      if(current.sequence&&updated.status==='question'&&now<updated.round_started+4000){
+        result.question.sequence=current.sequence;
+        result.question.hideAt=updated.round_started+4000;
+      }
+      if(echo){
+        const performer=actor(Math.min(updated.round,order.length-1));
+        result.question.actor=performer?.name;
+        if(performer?.id===player.id&&updated.status==='question')result.question.secret=current.a[current.correct];
+      }
+      if(storytellers)result.story=narrative(order.slice(0,updated.round+(revealed?1:0)).map(c=>c.a[c.correct]));
+    }
     return gameJson(result);
   } catch (err) {
     console.error('quiz api failure',err?.name||'Error');
@@ -468,11 +502,14 @@ async function limitRequest(request,env,now,path,method){
 }
 
 // Party Hub: public state never contains room credentials, answer keys or individual votes.
-const hubTitles={quiz:'Tudáskvíz',picture:'Képes kvíz',...PARTY_GAMES};
-const hubMinimum=game=>['quiz','picture'].includes(game)?1:['bid','race'].includes(game)?2:3;
+const hubTitles={...Object.fromEntries(Object.entries(festival).map(([id,[title]])=>[id,title])),quiz:'Tudáskvíz',picture:'Képes kvíz',...PARTY_GAMES};
+const hubMinimum=game=>Object.hasOwn(festival,game)?2:['quiz','picture'].includes(game)?1:['bid','race'].includes(game)?2:3;
 function hubPack(game,owner,hub,generation,displayHostId){
   const settings={kind:game,timeLimit:15,count:8};
-  const pack=Object.hasOwn(PARTY_GAMES,game)?partySpec(game):bankRound(settings);
+  if(game==='derby'&&!hub.count)hub.count=2;
+  const pack=Object.hasOwn(festival,game)?
+    {version:2,source:'festival',kind:game,scoring:'time1000',durationMs:30000,title:festival[game][0],refs:festivalDeck(game)}:
+    Object.hasOwn(PARTY_GAMES,game)?partySpec(game):bankRound(settings);
   return {...pack,owner,displayHostId,settings,generation,serial:0,upcoming:[],queue:[],again:[],
     hub:{...hub,game,votes:{}}};
 }
@@ -546,7 +583,7 @@ async function hubAction({room,spec,player,host,displayId,payload,env,request,no
     if(!changed(ballot))return fail('A szavazás már lezárult.',409);
     return handle(new Request(new URL('/api/rooms/'+room.code,request.url),{headers:request.headers}),env,now,catalog);
   }else if(op==='teams'){
-    if(!lobby||![0,2,3,4].includes(payload.count)||h.history.length&&payload.count!==h.count)
+    if(!lobby||h.game==='derby'&&!payload.count||![0,2,3,4].includes(payload.count)||h.history.length&&payload.count!==h.count)
       return fail('A csapatok száma csak az est kezdetén állítható.',409);
     h.count=payload.count;h.seed=crypto.getRandomValues(new Uint32Array(1))[0];
   }else if(op==='end'&&finished){

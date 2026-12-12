@@ -2,26 +2,26 @@ import {esc} from './ui.mjs';
 
 const key='tarsasest.planner.v1';
 const styles={
- funny:'likely never bluff homlok taboo act impostor story party:likely party:bluff party:draw',
- fast:'bomb quickfive arcade act taboo homlok party:race party:bid',
- calm:'closer radar dreams memories match honest future wave scale picture quiz',
- creative:'story codes dreams act party:draw party:bluff',
+ funny:'echo rebus likely never bluff homlok taboo act impostor story party:likely party:bluff party:draw',
+ fast:'derby recall bomb quickfive arcade act taboo homlok party:race party:bid',
+ calm:'melody era atlas closer radar dreams memories match honest future wave scale picture quiz',
+ creative:'casebook vault tale story codes dreams act party:draw party:bluff',
  bold:'never activity18 truth dice wish jackpot scene',
 };
-const groups={family:'codes bomb act estimate quickfive arcade story quiz picture party:draw party:race',
- friends:'impostor likely bluff never party:likely party:bluff party:bid',
- work:'codes act taboo wave scale quiz picture party:bid party:draw',
+const groups={family:'melody rebus atlas codes bomb act estimate quickfive arcade story quiz picture party:draw party:race',
+ friends:'echo derby impostor likely bluff never party:likely party:bluff party:bid',
+ work:'casebook recall era codes act taboo wave scale quiz picture party:bid party:draw',
  pair:'closer radar match memories future honest bucket'};
-const active='act homlok activity18 taboo bomb'.split(' ');
-const cooperative='codes act taboo homlok story closer memories future bucket party:draw'.split(' ');
+const active='echo act homlok activity18 taboo bomb'.split(' ');
+const cooperative='vault tale casebook codes act taboo homlok story closer memories future bucket party:draw'.split(' ');
 const has=(list,id)=>list?.split(' ').includes(id);
 export function suggest(games,p,favorites=[],offset=0){
   const ranked=games.filter(g=>g.product!=='arena'&&g.minPlayers<=p.players&&g.maxPlayers>=p.players
     &&g.minutes<=p.minutes&&(!g.adult||p.adult&&p.group!=='family')
-    &&(p.device==='one'?!g.kind:g.kind&&g.kind!=='poll')
+    &&(g.festival?(p.device!=='one'||p.players<=8||['tale','vault','casebook','derby'].includes(g.festival)):p.device==='one'?!g.kind:g.kind&&g.kind!=='poll')
     &&(!p.only||favorites.includes(g.id)))
   .map((g,i)=>{
-    const id=g.kind||g.id,why=[];
+    const id=g.festival||g.kind||g.id,why=[];
     if(has(styles[p.mood],id))why.push('hangulat');
     if(has(groups[p.group],id))why.push('társaság');
     if(p.activity==='move'&&active.includes(id)||p.activity==='sit'&&!active.includes(id))why.push('aktivitás');
@@ -87,8 +87,8 @@ export function bindPlanner(root,games,url){
    dest.innerHTML=`<section class="panel"><span class="eyebrow">02 / Mai program</span><h2 aria-live="polite">${planned.length} játék · kb. ${used} / ${esc(prefs.minutes)} perc</h2>
    <progress max="${esc(prefs.minutes)}" value="${used}"></progress>
    ${current.map((g,i)=>row(g,i,true)).join('')||'<p>Nincs kiválasztott játék. Adj hozzá egyet alul, vagy módosítsd a feltételeket.</p>'}
-   ${current.length&&prefs.device!=='one'?`<a class="primary" href="#hub/${prefs.device==='tv'?'stage':'phones'}/${current.map(g=>g.kind.replace('party:','')).join(',')}">Party Hub · közös est indítása →</a>`:''}
-   <p class="muted">A létszám, idő és eszköz szűr. A többi preferencia a sorrendet alakítja. A bajnokságban hét pontozható mód választható.</p></section>
+   ${current.length&&prefs.device!=='one'?`<a class="primary" href="#hub/${prefs.device==='tv'?'stage':'phones'}/${current.map(g=>g.festival||g.kind.replace('party:','')).join(',')}">Party Hub · közös est indítása →</a>`:''}
+   <p class="muted">A létszám, idő és eszköz szűr. A többi preferencia a sorrendet alakítja. A bajnokságban 17 pontozható mód választható.</p></section>
    ${extra.length?`<details class="panel" open><summary>További ajánlatok · ${extra.length}</summary>${extra.map((g,i)=>row(g,i,false)).join('')}</details>`:''}
    <details class="panel"><summary>Kedvencek és helyi statisztika</summary><p>${games.filter(g=>favorites.has(g.id)).map(g=>esc(g.title)).join(' · ')||'Még nincs kedvenc.'}</p>
    <h3>Indítások ezen az eszközön</h3>${played.map(g=>`<p>${esc(g.title)} · ${Number(launches[g.id])}</p>`).join('')||'<p>Még nincs indítás.</p>'}

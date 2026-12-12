@@ -8,7 +8,7 @@ async function register(){
     if(registration.waiting)pending();
     registration.addEventListener('updatefound',()=>{const worker=registration.installing;worker?.addEventListener('statechange',()=>{if(worker.state==='installed'&&registration.active)pending();});});
     await navigator.serviceWorker.ready;
-    if(!registration.waiting)status.textContent='A helyi kvíz és a két páros alapjáték offline is készen áll.';
+    if(!registration.waiting)status.textContent='A tíz Ultimate játék, a helyi kvíz és a két páros alapjáték offline is készen áll.';
   }catch{status.textContent='Az offline csomag most nem töltődött le. Hálózattal játszhattok tovább.';}
 }
 if(document.readyState==='complete')register();else window.addEventListener('load',register,{once:true});
