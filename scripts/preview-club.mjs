@@ -49,7 +49,7 @@ const server=http.createServer(async (req,res)=>{
     if(!file.startsWith(root)){res.writeHead(404).end();return;}
     let data=await readFile(file);
     if(route==='shared/core/room-client.mjs'){
-      data=data.toString().replace("export const API_BASE='https://tarsasest-kozos-kviz.turcsi.chatgpt.site/api/';","export const API_BASE=new URL('/api/',location.origin).href;");
+      data=data.toString().replace("export const API_BASE='https://tarsasest-kozos-kviz.turcsanyijozsef1002.workers.dev/api/';","export const API_BASE=new URL('/api/',location.origin).href;");
     }
     res.writeHead(200,{'content-type':types[path.extname(file)]||'application/octet-stream','cache-control':'no-store'});
     res.end(data);
