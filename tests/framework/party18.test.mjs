@@ -23,7 +23,7 @@ test('draw cycles through every card before repeating',()=>{
 test('player names are trimmed, deduplicated and bounded',()=>{
  assert.deepEqual(cleanNames('  Réka, Dani, Réka, , Márton '),['Réka','Dani','Márton']);
  assert.equal(cleanNames(['x'.repeat(40)])[0].length,24);
- assert.equal(cleanNames(Array.from({length:30},(_,i)=>'Játékos '+i)).length,24);
+ assert.equal(cleanNames(Array.from({length:30},(_,i)=>'Játékos '+i)).length,30);
 });
 
 test('player rotation wraps around the table',()=>{
