@@ -45,6 +45,7 @@ const base=process.env.FRAMEWORK_BASE||'http://127.0.0.1:3000/';
  await page.locator('#rebus-mode').selectOption('letters');
  await page.locator('#session-length').selectOption('10');
  await tap('start');
+ await tap('go');
  await page.locator('.letter-grid').waitFor();
  assert.equal(await page.locator('.letter-grid button').count(),26);
  assert.match(await page.locator('.hangman-word').innerText(),/_/);
