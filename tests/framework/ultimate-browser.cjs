@@ -41,6 +41,19 @@ const base=process.env.FRAMEWORK_BASE||'http://127.0.0.1:3000/';
    await page.locator('.award').waitFor();
    await fits();console.log(hash,turns,'OK');
  }
+ await page.goto(base+'#solo/rebus');
+ await page.locator('#rebus-mode').selectOption('letters');
+ await page.locator('#session-length').selectOption('10');
+ await tap('start');
+ await tap('go');
+ await page.locator('.letter-grid').waitFor();
+ assert.equal(await page.locator('.letter-grid button').count(),26);
+ assert.match(await page.locator('.hangman-word').innerText(),/_/);
+ let guesses=0;
+ while(!await page.locator('[data-turn=next]').count()&&guesses++<26){
+   await page.locator('.letter-grid button:not(:disabled)').first().click();
+ }
+ assert.ok(await page.locator('[data-turn=next]').count(),'letter guessing should resolve the first clue');
  assert.deepEqual(errors,[]);
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

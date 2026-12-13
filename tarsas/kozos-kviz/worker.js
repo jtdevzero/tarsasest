@@ -89,7 +89,11 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
         const plan=payload.playlist;
         if(payload.source!=='bank'||payload.kind!=='quiz'||payload.party!==undefined||!Array.isArray(plan)||!plan.length||plan.length>12||!plan.every(g=>typeof g==='string'&&Object.hasOwn(hubTitles,g)))
           return fail('Érvénytelen esti program.',400);
-        order=hubPack(plan[0],playerId,{history:[],count:0,seed:0,plan,ended:false},0,'');
+        const rounds=payload.rounds===undefined?10:Number(payload.rounds);
+        const rebusMode=payload.rebusMode===undefined?'choice':payload.rebusMode;
+        if(![10,20,30].includes(rounds))return fail('A Party Hub játékhossza 10, 20 vagy 30 feladvány lehet.',400);
+        if(!['choice','typed'].includes(rebusMode))return fail('Érvénytelen Emoji-rejtély nehézség.',400);
+        order=hubPack(plan[0],playerId,{history:[],count:0,seed:0,plan,ended:false,rounds,rebusMode},0,'');
       }
       if(payload.hostRole!==undefined&&!['player','display'].includes(payload.hostRole))return fail('Érvénytelen házigazdai szerep.');
       if(payload.hostRole==='display'){
@@ -310,8 +314,14 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
         if((modern||env.REQUIRE_ROUND_MATCH||payload.round!==undefined)&&payload.round!==room.round)return fail('Ez már egy másik kérdés. Frissítsd a kört!',409);
         if(echo&&actor(room.round)?.id===player.id)return fail('Az előadó ebben a körben nem tippel.',403);
         if(q.sequence&&now<room.round_started+4000)return fail('Még tart a megfigyelés.',409);
-        const choice=isVote&&payload.choice===null?-1:payload.choice;
-        if (!Number.isInteger(choice) || choice < (isVote?-1:0) || choice >= q.a.length) return fail('Érvénytelen válasz.');
+        const typedRebus=spec.hub?.game==='rebus'&&spec.hub.rebusMode==='typed';
+        let choice;
+        if(typedRebus){
+          if(typeof payload.answerText!=='string'||payload.answerText.length>80)return fail('Írd be a film címét (legfeljebb 80 karakter).');
+          const normalizeAnswer=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('hu').replace(/[^a-z0-9]/g,'');
+          choice=normalizeAnswer(payload.answerText)===normalizeAnswer(q.a[q.correct])?q.correct:-1;
+        }else choice=isVote&&payload.choice===null?-1:payload.choice;
+        if (!Number.isInteger(choice) || choice < (isVote||typedRebus?-1:0) || choice >= q.a.length) return fail('Érvénytelen válasz.');
         // Validate the round again at insertion time, not only against the
         // earlier read. This closes a race with a host reveal/round transition.
         const inserted = await env.DB.prepare(`INSERT OR IGNORE INTO answers(room_code,player_id,round,choice,answered_at,round_started)
@@ -445,7 +455,7 @@ export async function handle(request, env, now = Date.now(), catalog = DEFAULT_C
       countAnswered: answers.filter(a => a.round === updated.round).length,
       ...(updated.status === 'reveal' && autoNextAt ? { autoNextAt } : {}),
       ...(twists ? { twists: { kind: updated.round === stealRound ? 'steal' : updated.round === order.length - 1 ? 'final' : '', jokerRound: spec.jokers?.[player.id] ?? null, jokers: contestants.filter(p => spec.jokers?.[p.id] === updated.round).length } } : {}) };
-    if (updated.status !== 'lobby') result.question = { category: current.category, text: current.q, options: current.a, ...(current.image?{image:publicImage(current.image)}:{}),...(revealed&&!current.adult ? { correct: current.correct } : {}) };
+    if (updated.status !== 'lobby') {const hideOptions=spec.hub?.game==='rebus'&&spec.hub.rebusMode==='typed'&&!revealed;result.question = { category: current.category, text: current.q, ...(hideOptions?{}:{options:current.a}), ...(current.image?{image:publicImage(current.image)}:{}),...(revealed&&!current.adult ? { correct: current.correct } : {}) };}
     if(revealed&&current.adult){result.votes=current.a.map((_,i)=>answers.filter(a=>a.round===updated.round&&a.choice===i).length);result.passCount=answers.filter(a=>a.round===updated.round&&a.choice===-1).length;}
     if(spec.source==='festival'&&result.question){
       if(current.notes)result.question.notes=current.notes;
@@ -505,10 +515,10 @@ async function limitRequest(request,env,now,path,method){
 const hubTitles={...Object.fromEntries(Object.entries(festival).map(([id,[title]])=>[id,title])),quiz:'Tudáskvíz',picture:'Képes kvíz',...PARTY_GAMES};
 const hubMinimum=game=>Object.hasOwn(festival,game)?2:['quiz','picture'].includes(game)?1:['bid','race'].includes(game)?2:3;
 function hubPack(game,owner,hub,generation,displayHostId){
-  const settings={kind:game,timeLimit:15,count:8};
+  const settings={kind:game,timeLimit:15,count:hub.rounds||10};
   if(game==='derby'&&!hub.count)hub.count=2;
   const pack=Object.hasOwn(festival,game)?
-    {version:2,source:'festival',kind:game,scoring:'time1000',durationMs:30000,title:festival[game][0],refs:festivalDeck(game)}:
+    {version:2,source:'festival',kind:game,scoring:'time1000',durationMs:30000,title:festival[game][0],refs:festivalDeck(game,Math.random,hub.rounds||10)}:
     Object.hasOwn(PARTY_GAMES,game)?partySpec(game):bankRound(settings);
   return {...pack,owner,displayHostId,settings,generation,serial:0,upcoming:[],queue:[],again:[],
     hub:{...hub,game,votes:{}}};
@@ -550,7 +560,7 @@ function hubView(spec,view){
     points:history.reduce((s,r)=>s+(r.teams[i]||0),0)})).sort((a,b)=>b.points-a.points);
   const options=Object.entries(hubTitles).map(([id,title])=>({id,title,min:hubMinimum(id),
     votes:Object.values(h.votes).filter(v=>v===id).length}));
-  view.hub={game:h.game,options,standings,teamScores,ended:h.ended,plan:h.plan,
+  view.hub={game:h.game,options,standings,teamScores,ended:h.ended,plan:h.plan,rounds:h.rounds||10,rebusMode:h.rebusMode||'choice',
     voted:h.votes[view.you],history:history.map(r=>({game:r.game,
       winners:players.filter(p=>r.points[p.id]===10).map(p=>p.name),
       results:players.filter(p=>Object.hasOwn(r.points,p.id)).map(p=>({name:p.name,score:r.scores[p.id],points:r.points[p.id]}))}))};

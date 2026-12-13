@@ -25,15 +25,15 @@
   },
   {
     "path": "tarsas/kozos-kviz/worker.js",
-    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba. Választható csavarok: lopós kör, egyszeri duplázó joker, dupla finálé (séma nélkül, a szoba leírójában). Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül. Választható csapatmód közös pályával (2–4 csapat). Egy szobában minden figura egyszer szerepel: foglalt választás helyett az első szabad jár. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban. 1.4–1.5: Party Hub, játékok közti szobaváltás nélkül, csapatok, szavazás és összetett pontozás. Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok.",
+    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba. Választható csavarok: lopós kör, egyszeri duplázó joker, dupla finálé (séma nélkül, a szoba leírójában). Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül. Választható csapatmód közös pályával (2–4 csapat). Egy szobában minden figura egyszer szerepel: foglalt választás helyett az első szabad jár. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban. 1.4–1.5: Party Hub, játékok közti szobaváltás nélkül, csapatok, szavazás és összetett pontozás. Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok. 3.1: Party Hub 10/20/30 kérdéses játékhossz, Emoji-rejtély gépelős online mód és szerveroldali ellenőrzés.",
     "before": "331e52347b8e1608eaaced232b1058818b16c9514ce53c054066d96445eacc49",
-    "after": "cf1a737a0e00a6c3fd969824f653ba32f83ce493d5b7e0c56218e6038519211c"
+    "after": "1b260dc1887123c9a414215bd41abedeb8612b4f247727164e4b595a52058e86"
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",
-    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok.",
+    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok. 3.1: Party Hub 10/20/30 kérdéses játékhossz, Emoji-rejtély gépelős online mód és szerveroldali ellenőrzés.",
     "before": "3546c1757a3f8d0354abf65c12e512654d5da22b9c33ea29dff564d1e90c59d7",
-    "after": "9866cbb8ae6be099f6acc90358d59c3409ef7e78dbd88f774d8c6377fc4e388a"
+    "after": "34d9e9e90fbd3cb578f3c78abd0217e303e6aa4187906c93d989dde9e67cc75c"
   },
   {
     "path": "tarsas/kozos-kviz/managed/README.md",
@@ -166,5 +166,11 @@
     "before": "aefa43f786eb566e6ba1286c409ee50fee30ca6ec142011506c5616eec8bb62e",
     "after": "e6b117c664cff75db0e865a2c68edcfb4cbc5c21e6e61bda68acdb49b22241d1",
     "reason": "A fő Társasest alkalmazás online szobáit az ellenőrzött saját Cloudflare Worker + D1 API-ra kapcsolja."
+  },
+  {
+    "path": "tarsas/kozos-kviz/managed/bundle.mjs",
+    "reason": "A bővített 300 filmes feladványpakli beemelése a Worker bundle-be, hogy a telepített online szolgáltatás is ugyanazt a forráscsomagot használja.",
+    "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
+    "after": "8f3c9b4ca037a1685bcd311fccd956b3fd5a18b41b19c78fcea7e3d8684204ae"
   }
 ]

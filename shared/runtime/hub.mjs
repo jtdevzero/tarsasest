@@ -17,6 +17,8 @@ export function hubSetup(config,catalog,busy,notice){
  ${notice}${busy?'<p role="status">A szobaszerver ellenőrzése…</p>':supported?`
  <form id="room-form" data-join="false" class="panel stack">
  <label class="field">${tv?'A kijelző neve':'Játékosneved'}<input name="name" required maxlength="24" value="${tv?'TV':''}"></label>
+ ${config.playlist.some(id=>Object.hasOwn(festival,id))?`<label class="field">Feladványok játékonként<select name="hubRounds">${[10,20,30].map(n=>`<option value="${n}" ${Number(config.rounds||10)===n?'selected':''}>${n} feladvány</option>`).join('')}</select></label>`:''}
+ ${config.playlist.includes('rebus')?`<label class="field">Emoji-rejtély nehézsége<select name="rebusMode"><option value="choice">Négy válaszlehetőség</option><option value="typed">Teljes cím begépelése</option></select></label>`:''}
  <p>${tv?'A TV vezeti a játékot. A játékosok telefonon csatlakoznak.':'Házigazdaként te is versenyzel.'}</p>
  <button type="submit" class="primary">Közös szoba létrehozása</button></form>`:
  '<p>Ez a szobaszerver még nem támogatja a Party Hubot.</p>'+button('Újrapróbálom','catalog')}
@@ -34,7 +36,7 @@ export function hubPanel(s){
  const leaders=h.standings.filter(p=>p.points===h.standings[0].points);
  const top=h.teamScores.filter(t=>t.points===h.teamScores[0].points);
  const plan=h.plan.slice(finished?1:0);
- return `<section class="hub-box"><span class="eyebrow">Party Hub · ${n} / 12 befejezett játék</span>
+ return `<section class="hub-box"><span class="eyebrow">Party Hub · ${n} / 12 befejezett játék · ${h.rounds||10} feladvány játékonként</span>
  ${awards?`<div class="night"><h2>🏆 Az est bajnoka${leaders.length>1?'i':''}</h2><p>${leaders.map(p=>esc(p.name)).join(' · ')}</p>
  ${top.length?'<p>Győztes csapat · '+top.map(t=>teams[t.index]).join(' · ')+'</p>':''}</div>`:`
  <h2>${finished?'Mi legyen a következő?':names[h.game]}</h2>

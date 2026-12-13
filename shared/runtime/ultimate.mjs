@@ -45,7 +45,7 @@ export function collection(){
 export function localGame(root,id,signal){
  const game=additions.find(g=>g.festival===id);
  if(!game){location.hash='ultimate';return;}
- let deck,round,points,story,stage,clock,party,playerNames=[],draftNames=[],attempts,seconds,deadline,feedback;
+ let deck,round,points,story,stage,clock,party,playerNames=[],draftNames=[],attempts,seconds,deadline,feedback,hangman=false,guesses=new Set(),misses=0,sessionLength=8;
  const cooperative=['vault','casebook'].includes(id),team=id==='derby',tale=id==='tale';
  const prompt=()=>deck[round];
  const btn=(text,cmd,css='primary')=>`<button type="button" class="${css}" data-turn="${cmd}">${esc(text)}</button>`;
@@ -63,7 +63,9 @@ export function localGame(root,id,signal){
    const participantCount=party||game.minPlayers;
    show(`${cover(game.id)}<h1>${game.title}</h1><p>${game.description}</p>
    <p>${cooperative?'Közös küldetés. Három hibáig próbálkozhattok.':tale?'Nyolc döntés után olvassátok fel a saját meséteket.':team?'Alkossatok két csapatot. Felváltva jöttök, minden találat 1 pont.':id==='echo'?'Az előadó csak hangokkal segíthet. Sikeres megfejtésnél ő kap pontot.':'Játékonként egy pont jár minden helyes válaszért. A körökben felváltva válaszoltok.'}</p>
-   ${cooperative||team||tale?'':`<label class="field">Játékosok<select id="participants">${Array.from({length:Math.min(8,festivalDeck(id,()=>.5).length)-game.minPlayers+1},(_,i)=>{const count=game.minPlayers+i;return `<option ${count===participantCount?'selected':''}>${count}</option>`;}).join('')}</select></label><div class="player-name-fields">${nameFields(participantCount)}</div><p class="muted">A név megadása nem kötelező; név nélkül sorszámot mutatunk.</p>`}
+   <label class="field">Feladványok száma<select id="session-length">${[10,20,30].map(n=>`<option value="${n}" ${sessionLength===n?'selected':''}>${n} feladvány</option>`).join('')}</select></label>
+   ${id==='rebus'?`<label class="field">Nehézség<select id="rebus-mode"><option value="choice">Négy válaszlehetőség</option><option value="letters">Betűtippek · 6 hibalehetőség</option></select></label>`:''}
+   ${cooperative||team||tale?'':`<label class="field">Játékosok<select id="participants">${Array.from({length:Math.min(8,festivalDeck(id,()=>.5,30).length)-game.minPlayers+1},(_,i)=>{const count=game.minPlayers+i;return `<option ${count===participantCount?'selected':''}>${count}</option>`;}).join('')}</select></label><div class="player-name-fields">${nameFields(participantCount)}</div><p class="muted">A név megadása nem kötelező; név nélkül sorszámot mutatunk.</p>`}
    ${btn('Játék indítása','start')}`);
  }
  root.addEventListener('input',e=>{
@@ -77,9 +79,14 @@ export function localGame(root,id,signal){
  },{signal});
  function ask(){
    stage='answer';const item=prompt();
+   const target=item.a[item.correct];
+   const normal=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('hu').replace(/[^a-z0-9]/g,'');
+   const masked=hangman&&id==='rebus';
+   const board=masked?`<p class="hangman-word" aria-label="Megfejtés betűhelyei">${[...target].map(char=>/[\p{L}\p{N}]/u.test(char)?guesses.has(normal(char))?esc(char):'<span aria-hidden="true">_</span>':esc(char)).join(' ')}</p><p class="muted">Hibák: ${misses} / 6</p><div class="answer-grid letter-grid" aria-label="Betűtippek">${[...'abcdefghijklmnopqrstuvwxyz'].map(letter=>`<button type="button" class="secondary" data-turn="letter-${letter}" ${guesses.has(letter)?'disabled aria-pressed="true"':''}>${letter}</button>`).join('')}</div>`:
+     `<div class="answer-grid">${item.a.map((a,i)=>btn(a,'pick'+i,'secondary')).join('')}</div>`;
    show(`${tale?'<p>'+esc(narrative(story))+'</p>':''}<h2>${esc(item.q)}</h2>
    ${item.notes?btn('▶ Dallam lejátszása','listen','secondary')+'<p role="status"></p>':''}
-   <div class="answer-grid">${item.a.map((a,i)=>btn(a,'pick'+i,'secondary')).join('')}</div>${scoreboard()}`);
+   ${board}${scoreboard()}`);
  }
  function go(){
    const item=prompt();
@@ -110,7 +117,8 @@ export function localGame(root,id,signal){
    if(cmd==='start'&&stage==='setup'){
      party=Number(root.querySelector('#participants')?.value||2);
      playerNames=Array.from({length:party},(_,i)=>root.querySelector(`[data-player-name="${i}"]`)?.value.trim().slice(0,20)||((i+1)+'. játékos'));
-     points=labels().map(()=>0);deck=festivalDeck(id);round=-1;story=[];attempts=3;
+     sessionLength=Number(root.querySelector('#session-length')?.value||8);hangman=root.querySelector('#rebus-mode')?.value==='letters';
+     points=labels().map(()=>0);deck=festivalDeck(id,Math.random,sessionLength);round=-1;story=[];attempts=3;
      recordLaunch(game.id);return next();
    }
    if(cmd==='go'&&stage==='pass'||cmd==='retry'&&stage==='result')return go();
@@ -123,10 +131,21 @@ export function localGame(root,id,signal){
    if(stage==='answer'&&cmd==='listen'){
      try{await playNotes(prompt().notes);}catch(err){const msg=root.querySelector('[role=status]');if(msg)msg.textContent=err.message;}return;
    }
+   if(stage==='answer'&&cmd.startsWith('letter-')&&hangman){
+     const letter=cmd.slice(7),item=prompt(),target=item.a[item.correct],normal=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('hu').replace(/[^a-z0-9]/g,'');
+     if(guesses.has(letter)||misses>=6)return;
+     guesses.add(letter);if(!normal(target).includes(letter))misses++;
+     if([...normal(target)].every(char=>guesses.has(char)))return reveal(true);
+     if(misses>=6)return reveal(false);
+     return ask();
+   }
+   if(stage==='answer'&&cmd==='solve'&&hangman){
+     const item=prompt();return reveal([...item.a[item.correct]].filter(char=>/[\p{L}\p{N}]/u.test(char)).every(char=>guesses.has(char.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('hu'))));
+   }
    if(stage==='answer'&&cmd.startsWith('pick')){
      const i=Number(cmd.slice(4));if(tale)story.push(prompt().a[i]);return reveal(i===prompt().correct);
    }
-   if(cmd==='next'&&stage==='result')return next();
+   if(cmd==='next'&&stage==='result'){guesses=new Set();misses=0;return next();}
    if(cmd==='again'&&stage==='end')setup();
  },{signal});
  signal.addEventListener('abort',()=>{clearInterval(clock);stopNotes();releaseFeedback();},{once:true});
