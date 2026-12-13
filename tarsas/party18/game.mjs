@@ -2,7 +2,7 @@ import {truth,dare,know} from './prompts.mjs';
 
 export function cleanNames(value) {
   const values=Array.isArray(value)?value:String(value||'').split(',');
-  return [...new Set(values.map(name=>String(name).trim()).filter(Boolean))].slice(0,24).map(name=>name.slice(0,24));
+  return [...new Set(values.map(name=>String(name).trim()).filter(Boolean))].map(name=>name.slice(0,24));
 }
 export function draw(deck, used=[], random=Math.random) {
   if(!Array.isArray(deck)||deck.length===0) throw new Error('Üres kártyapakli.');
