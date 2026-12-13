@@ -4,7 +4,7 @@ export const covers = [
   'estimate','dreams','activity18','homlok','harry-potter','atkozott','quickfive','arcade',
   'fest-melody','fest-rebus','fest-era','fest-atlas','fest-vault','fest-casebook','fest-echo',
   'fest-tale','fest-recall','fest-derby','closer','radar','truth','match','honest','quiz',
-  'memories','future','bucket','spin','dice','jackpot','wish','scene','pair-banner','arena'
+  'memories','future','bucket','spin','dice','jackpot','wish','scene','pair-banner','arena','party18'
 ];
 const online=['online-quiz','online-picture','online-poll','online-party-likely','online-party-bluff','online-party-bid','online-party-draw','online-party-race'];
 export function cover(id){
