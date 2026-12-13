@@ -13,10 +13,37 @@ test('Ultimate – tíz csomag, egyértelmű opciók, újrajátszhatóság',()=>
      assert.equal(c.a.length,4);assert.equal(new Set(c.a).size,4);
      assert.ok(c.q&&c.a[c.correct]);
      if(c.sequence)assert.equal(c.a[c.correct],c.sequence[Number(c.q.match(/\d+/)[0])-1]);
-     if(c.notes)assert.match(c.notes,/^[A-Gcd ]+$/);
+     if(c.notes)assert.match(c.notes,/^[A-Gcde ]+$/);
    }
  }
+ for(const game of Object.keys(festival))for(const rounds of [10,20,30]){
+   const cards=festivalDeck(game,()=>.5,rounds);
+   assert.equal(cards.length,rounds,game+' / '+rounds);
+   assert.ok(cards.every(c=>c&&c.a.length===4&&new Set(c.a).size===4),game+' / '+rounds);
+   assert.equal(new Set(cards.map(c=>JSON.stringify([c.q,c.a[c.correct],c.notes,c.sequence]))).size,rounds,game+' / repeated prompt');
+ }
  assert.ok(narrative(festivalDeck('tale').map(c=>c.a[0])).length>80);
+});
+test('Party Hub: házigazda 10, 20 vagy 30 feladványt választhat, hibás szám elutasítva',async t=>{
+ const DB=quizDB();t.after(()=>DB.sqlite.close());let now=Date.now();
+ async function call(path,body,status=200){const response=await handle(new Request('https://test.invalid/api/'+path,{method:'POST',body:JSON.stringify(body)}),{DB},now++);const data=await response.json();assert.equal(response.status,status,data.error);return data;}
+ const host=await call('rooms',{mode:'phones',source:'bank',kind:'quiz',name:'Anna',hub:true,playlist:['rebus'],rounds:20});
+ const spec=JSON.parse(DB.sqlite.prepare('select question_order from rooms where code=?').get(host.code).question_order);
+ assert.equal(spec.refs.length,20);assert.equal(spec.hub.rounds,20);
+ await call('rooms',{mode:'phones',source:'bank',kind:'quiz',name:'Béla',hub:true,playlist:['rebus'],rounds:25},400);
+});
+test('Emoji-rejtély gépelős mód: a válaszlista rejtve marad, a szerver ellenőrzi a címeket',async t=>{
+ const DB=quizDB();t.after(()=>DB.sqlite.close());let now=Date.now();
+ async function call(path,s,body,status=200){const response=await handle(new Request('https://test.invalid/api/'+path,{method:body?'POST':'GET',headers:s?{authorization:'Bearer '+s.token}:{},body:JSON.stringify(body)}),{DB},now++);const data=await response.json();assert.equal(response.status,status,path+' '+JSON.stringify(body)+' '+data.error);return data;}
+ const host=await call('rooms',null,{mode:'phones',source:'bank',kind:'quiz',name:'Anna',hub:true,playlist:['rebus'],rounds:10,rebusMode:'typed'});
+ const guest=await call('join',null,{name:'Béla',code:host.code}),path='rooms/'+host.code;
+ let state=await call(path,host);assert.equal(state.hub.rebusMode,'typed');
+ state=await call(path+'/start',host,{round:state.round,generation:state.generation});
+ assert.equal(state.question.options,undefined);assert.equal(state.question.correct,undefined);
+ const spec=JSON.parse(DB.sqlite.prepare('select question_order from rooms where code=?').get(host.code).question_order),ref=spec.refs[0];
+ await call(path+'/answer',host,{round:0,generation:state.generation,answerText:'nem ez a film'});
+ state=await call(path+'/answer',guest,{round:0,generation:state.generation,answerText:ref.a[ref.correct].toLocaleUpperCase('hu')});
+ assert.equal(state.status,'reveal');assert.equal(state.question.options[ref.correct],ref.a[ref.correct]);assert.equal(state.question.correct,ref.correct);
 });
 test('Ultimate – tíz egymást követő játék, titkos hang, történet és csapatpontok',async t=>{
  const DB=quizDB();t.after(()=>DB.sqlite.close());let now=Date.now();

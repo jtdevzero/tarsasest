@@ -103,6 +103,12 @@ A Party Hubhoz a kliens és a kvíz Worker azonos verziója kell. A meglévő ad
 
 A `#ultimate` oldalon tíz új játék érhető el egy készüléken, valamint a Party Hubban telefonokkal vagy TV-vel. A zenefelismerő dallamait a böngésző gombnyomásra szintetizálja. Az emojirejtvény, az időrend, a földrajz, a szabadulószoba és a nyomozás négy válaszlehetőséget kínál. A Hangutánzóban csak az előadó nézze meg a titkot. A közös történet elágazásait a játékosok választják. A memóriajátékban négy másodpercig látható a sorozat. A csapatpárbajhoz legalább két játékos kell.
 
+## Hosszabb játékmenetek és Emoji-rejtély
+
+Az Ultimate mind a tíz játéka 10, 20 vagy 30 feladvánnyal indítható egy készüléken és Party Hubban is. A paklik a kiválasztott hosszra ismétlés nélkül adnak egyedi kártyákat. Az Emoji-rejtély 14 magyar szólást és 300 különböző filmcímet tartalmaz; helyben választható a négy opciós vagy a hat hibalehetőséges betűtippes mód, online a házigazda választhat feleletválasztást vagy begépelős megfejtést. A filmes válogatás a Rotten Tomatoes 300 Best Movies listájának 2025. decemberi kiadásából merít, a korábbi magyar filmfeladványok megőrzésével.
+
+A kliens és a Worker együtt frissítendő, mert az online Party Hub a beállított körszámot a szerveroldali pakligenerátornak adja át.
+
 A megjelenésben három színvilág választható. Az animációk figyelembe veszik a rendszer csökkentett mozgás beállítását. Az első online betöltés és a gyorsítótár feltöltése után az új játékok helyi módja offline is működik. A telepítés lehetősége böngészőfüggő. A közös szobákhoz hálózat és a frissített kvíz Worker szükséges. A régi játékoldalak teljes offline működését nem garantáljuk.
 
 Az `npm test` egy szobában végigjátssza mind a tíz módot. A buildet a 3000-es porton kiszolgálva az `npm run test:ultimate` offline Chromium-próbát végez. Az `npm run test:load` helyi SQLite-adatbázissal, API-korlátozás nélkül ellenőrzi 24 játékos és egy kijelző párhuzamos forgalmát. A mért késleltetés csak a tesztkörnyezetre vonatkozik. A 2.0 a fejlesztési ütemterv jelölése, a kiadási címkék ettől függetlenek.

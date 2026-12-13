@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {playNotes} from '../../shared/runtime/ultimate.mjs';
-import {festival,festivalDeck} from '../../tarsas/kozos-kviz/festival.mjs';
+import {festival,festivalDeck,rebusFilms} from '../../tarsas/kozos-kviz/festival.mjs';
 
 test('mobile melody playback unlocks audio on the tap and requests iOS playback mode', async t=>{
   const previousWindow=globalThis.window;
@@ -33,7 +33,9 @@ test('mobile melody playback unlocks audio on the tap and requests iOS playback 
 });
 
 test('emoji rejtvény: híres magyar és nemzetközi filmcímek is bekerülnek a pakliba',()=>{
-  const answers=festivalDeck('rebus',()=>.5).map(card=>card.a[card.correct]);
-  assert.match(festival.rebus[2],/filmcímeket/);
+  const answers=rebusFilms.map(([,title])=>title);
+  assert.match(festival.rebus[2],/300 filmes/);
+  assert.equal(rebusFilms.length,300);
+  assert.equal(new Set(rebusFilms.map(([,title])=>title)).size,300);
   for(const title of ['Rocky','Lúdas Matyi','Coco','Mission: Impossible'])assert.ok(answers.includes(title),title);
 });
