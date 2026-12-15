@@ -32,13 +32,26 @@ A Társasest és a Páros est közös magyar játékklubja (Nexus 3.0), statikus
 
 Prioritás szerint (kritikus hiba → kiadást blokkoló hiányzó funkció → fontos hiba → csiszolás). Mindegyik egy PR-nyi feladat.
 
-1. **[Fontos hiba] Tiltott localStorage mellett is induljon a helyi és az online kvíz** (`local-quiz.mjs:9`, `online-quiz.mjs:18`: memóriás tartalék try/catch-csel).
-2. **[Kiadást blokkoló] Élő szolgáltatás ellenőrzése** a Pages-en: a Party Hub és az Ultimate többtelefonos mód csak az új kvíz Workerrel működik; a kiadás előtti éles katalógus csak a közös kijelzőt és a szobalezárást jelezte (`docs/releases/v3.0.0.md`).
-3. **[Kiadást blokkoló] TV-navigáció**: térbeli nyílnavigáció és kezdő fókusz a Nexus kezdőlapon és a katalógusban.
-4. **[Fontos] Fizikai eszközös próba** jegyzőkönyve (JT vagy tesztelő): iPhone, Android, TV.
-5. **[Csiszolás] Dokumentáció rendezése**: a README sok fázis-leírást tartalmaz (1.3–1.5, 1.6–2.0, Nexus, 3.0); egy rövid felhasználói és egy fejlesztői rész elég lenne.
+1. **[Kritikus hiba] Az online Emoji „Teljes cím begépelése” mód induljon el**: a Worker elrejti az `options` mezőt (`tarsas/kozos-kviz/worker.js:458`), a kliens viszont mindig 4 opciót vár (`shared/core/room-client.mjs:13`).
+2. **[Fontos hiba] Pontozási hibák az új 10/20/30 körös játékokban** (`tarsas/kozos-kviz/festival.mjs`): Idővonal sorrendje, elfogyó nyomok a Nyomozós estben, kettős helyes válasz a Zenefelismerőben.
+3. **[Fontos hiba] Emoji betűtippes mód**: a számot tartalmazó filmcímek is megfejthetők legyenek (`shared/runtime/ultimate.mjs:138`).
+4. **[Fontos hiba] Tiltott localStorage mellett is induljon a helyi és az online kvíz** (`local-quiz.mjs:9`, `online-quiz.mjs:18`: memóriás tartalék try/catch-csel).
+5. **[Kiadást blokkoló] Élő szolgáltatás ellenőrzése** a Pages-en: a Party Hub és az Ultimate többtelefonos mód csak az új kvíz Workerrel működik; a kiadás előtti éles katalógus csak a közös kijelzőt és a szobalezárást jelezte (`docs/releases/v3.0.0.md`).
+6. **[Kiadást blokkoló] TV-navigáció**: térbeli nyílnavigáció és kezdő fókusz a Nexus kezdőlapon és a katalógusban.
+7. **[Fontos] Fizikai eszközös próba** jegyzőkönyve (JT vagy tesztelő): iPhone, Android, TV.
+8. **[Csiszolás] Dokumentáció rendezése**: a README sok fázis-leírást tartalmaz (1.3–1.5, 1.6–2.0, Nexus, 3.0); egy rövid felhasználói és egy fejlesztői rész elég lenne.
 
 ## Ismert hibák
+
+A 2026-12-15-i független QA a main ágon (fb7622b, az #50–#54 PR-ek után):
+
+- **Kritikus:** a Party Hub online Emoji játéka „Teljes cím begépelése” módban nem indul el, minden kliens a váróban marad.
+- **Fontos:** Idővonal – az `eras` lista bővítése nem időrendben van, a kód viszont index szerint dönti el a helyes választ (`festival.mjs:46`, `:127`). A Csapatpárbaj is ezt a paklit használja.
+- **Fontos:** Nyomozós est – a 7. kártyától nincs nyom (`festival.mjs:149`).
+- **Fontos:** Emoji betűtippes mód – 11, számot tartalmazó cím nem fejthető meg (pl. Paddington 2), mert csak a–z gomb van.
+- **Fontos:** Zenefelismerő – az eredeti dallam és a „hangfekvés” változata egyszerre lehet opció (`festival.mjs:114`).
+- Apró: 46 filmnek csak 🎬🔍 a nyoma (`film-pool.mjs:307`); néhány film magyar és angol címmel is szerepel; a party18 „Játékmód-választás” gombja stílus nélküli, kb. 21 px magas.
+- A lenti két fontos hiba (TV-nyilak, tiltott localStorage) továbbra is fennáll. Az API-korlát (`ENABLE_API_LIMITS`) már alapból bekapcsol (`worker.js:486`); a localhost-originek még a listán vannak (`worker.js:8`).
 
 A 2026-12-12-i független QA (PR #49) a main ágon:
 
@@ -56,6 +69,10 @@ A dokumentációból ismert korlátok:
 - A #127 tartalmi ág (onismeret repó) nincs beolvasztva (`docs/phase-4/QA.md:43`).
 
 ## Utolsó QA-ítélet
+
+2026-12-15 – **Javítás után élesíthető** (main, fb7622b): 1 kritikus és 6 fontos hiba; `npm test` 77/77, konzolhiba 0, megerősített biztonsági találat nincs, a mentett adatok formátuma nem változott. Nem ellenőrzött: élő Worker, valódi TV, iPhone-hang.
+
+Korábbi:
 
 2026-12-12 – **Javítás után élesíthető** (PR #49, dokumentáció; a pontatlanságok ugyanazon az ágon javítva). App: kritikus hiba és megerősített biztonsági találat nincs; 2 fontos hiba (TV-nyílnavigáció, tiltott localStorage). UX: mobil 7/8, asztali 6/6, TV 6/8.
 

@@ -6,4 +6,4 @@
 - [x] PROJEKT.md vázlat
 - [ ] JT jóváhagyja a kiadási definíciót és a két nyitott kérdést (Activity Live, fizikai eszközpróba)
 
-**Következő lépés:** tiltott localStorage mellett is induló helyi/online kvíz (memóriás tartalék), utána a TV-nyílnavigáció.
+**Következő lépés:** (a #49 lezárása után) az online Emoji „Teljes cím begépelése” mód javítása, utána az Idővonal és a többi új játék pontozása.
