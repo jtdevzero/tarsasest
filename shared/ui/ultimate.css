@@ -21,6 +21,7 @@
 .local-stage .panel .row{justify-content:center;flex-wrap:wrap}.local-stage button{min-height:50px;margin:6px}.local-stage .big-glyph{color:var(--accent);text-shadow:3px 4px var(--highlight)}
 .answer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:20px auto}
 .answer-grid button{margin:0;min-height:92px;white-space:normal;overflow-wrap:anywhere;padding:10px;border:2px solid var(--accent)}
+.hangman-word{font-size:clamp(24px,6vw,42px);font-weight:800;letter-spacing:.14em;line-height:1.6;overflow-wrap:anywhere}.letter-grid{grid-template-columns:repeat(7,minmax(0,1fr));max-width:560px}.local-stage .letter-grid button{min-height:42px;padding:4px;text-transform:uppercase}.letter-grid button:focus-visible{outline:3px solid var(--highlight);outline-offset:2px}
 .symbols{font-size:clamp(24px,5vw,52px);letter-spacing:.06em}
 .studio label{display:grid;gap:7px;margin:12px 0}.studio [hidden]{display:none}
 .memory-curtain,.stage-cut{position:fixed;inset:0;display:grid;place-content:center;gap:20px;background:#1a1135;color:#ffdd73;text-align:center;z-index:60;font-weight:800;padding:18px}

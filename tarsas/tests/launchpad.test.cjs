@@ -98,7 +98,7 @@ test('A kvíz a tényleges nyilvános szervert használja, hiányzó konfigurác
   const app=fs.readFileSync(path.join(__dirname,'../kozos-kviz/app.js'),'utf8');
   const sw=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8');
   const html=fs.readFileSync(path.join(__dirname,'../kozos-kviz/index.html'),'utf8');
-  assert.match(html,/<meta name="quiz-api-origin" content="https:\/\/tarsasest-kozos-kviz\.turcsi\.chatgpt\.site">/);
+  assert.match(html,/<meta name="quiz-api-origin" content="https:\/\/tarsasest-kozos-kviz\.turcsanyijozsef1002\.workers\.dev">/);
   assert.match(app,/location\.hostname\.endsWith\('\.github\.io'\)/);
   assert.match(app,/szobaszerver ezen a címen még nincs beállítva/);
   assert.match(app,/ROOM_SERVER_READY\?'':'disabled'/);

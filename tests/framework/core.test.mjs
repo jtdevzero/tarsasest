@@ -7,9 +7,9 @@ import {createPrivateSession} from '../../shared/core/private-session.mjs';
 import {createGame} from '../../tarsas/kozos-kviz/local-logic.mjs';
 const games=JSON.parse(readFileSync(new URL('../../shared/data/games.json',import.meta.url)));
 class Store{constructor(data={}){this.data=new Map(Object.entries(data));}get length(){return this.data.size;}key(i){return [...this.data.keys()][i];}getItem(k){return this.data.has(k)?this.data.get(k):null;}setItem(k,v){this.data.set(k,v);}}
-test('35 játékleírás; 20 társas, 14 páros, külön aréna, helyes régi útvonalak',()=>{
- assert.equal(games.length,35);assert.equal(new Set(games.map(g=>g.id)).size,35);
- assert.equal(games.filter(g=>g.product==='club').length,20);assert.equal(games.filter(g=>g.product==='pair').length,14);
+test('36 játékleírás; 21 társas, 14 páros, külön aréna, helyes régi útvonalak',()=>{
+ assert.equal(games.length,36);assert.equal(new Set(games.map(g=>g.id)).size,36);
+ assert.equal(games.filter(g=>g.product==='club').length,21);assert.equal(games.filter(g=>g.product==='pair').length,14);
  for(const base of ['https://jtdevzero.github.io/tarsasest/','https://jtdevzero.github.io/onismeret/','http://localhost:3000/'])for(const game of games){const u=launchURL(game,base);assert.ok(u.startsWith(base));}
  assert.throws(()=>launchURL({href:'https://example.com',adapter:'legacy-document'},'https://a.test/'));
 });

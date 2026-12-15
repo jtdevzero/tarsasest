@@ -1,5 +1,26 @@
 [
   {
+    "id": "party18",
+    "product": "club",
+    "title": "Pikáns körök",
+    "description": "Két új 18+ mód: Igazság vagy kihívás, és Mennyire ismeritek egymást?",
+    "minPlayers": 2,
+    "maxPlayers": 24,
+    "minutes": 15,
+    "difficulty": "Könnyű",
+    "adult": true,
+    "mode": "offline",
+    "tags": [
+      "partijáték",
+      "18+"
+    ],
+    "href": "tarsas/party18/",
+    "modes": [
+      "offline"
+    ],
+    "adapter": "legacy-document"
+  },
+  {
     "id": "impostor",
     "product": "club",
     "title": "Impostor",

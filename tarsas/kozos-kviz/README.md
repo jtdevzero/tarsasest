@@ -3,9 +3,9 @@
 A webes felület a GitHub Pages-en marad. A szobák, válaszok és pontszámok
 Cloudflare Worker + D1 alatt futnak, nem böngészős `localStorage`-ban.
 
-A működő, nyilvánosan megnyitott backend a meglévő Sites-projekt: `https://tarsasest-kozos-kviz.turcsi.chatgpt.site`. A fő felület `quiz-api-origin` beállítása ezt használja. Saját Cloudflare-fiók nem szükséges; az alábbi sajátfiókos telepítés alternatíva. Részletek: [kezelt backend](managed/README.md).
+Az aktív, ellenőrzött backend a saját Cloudflare Worker + D1 telepítés: `https://tarsasest-kozos-kviz.turcsanyijozsef1002.workers.dev`. A Társasest főfelülete és a Közös kvíz is ezt használja. A szerver állapotát a `/api/health` végponton lehet ellenőrizni.
 
-## Alternatív üzembe helyezés saját Cloudflare-fiókkal
+## Worker frissítése
 
 1. A GitHub repó Actions titkai között legyen `CLOUDFLARE_API_TOKEN`
    (Workers és D1 hozzáféréssel) és `CLOUDFLARE_ACCOUNT_ID`.
@@ -15,11 +15,9 @@ A működő, nyilvánosan megnyitott backend a meglévő Sites-projekt: `https:/
    idempotens sémával inicializálja, teszteli, majd telepíti a Workert.
 3. A telepítési napló által visszaadott `https://…workers.dev` URL-en
    ellenőrizd: `/api/health` → `{ "status":"ok", "storage":"ready" }`.
-4. A `tarsas/kozos-kviz/index.html` `head` részébe add hozzá ezt a sort
-   a **ténylegesen telepített** Worker URL-jével:
-
-   `<meta name="quiz-api-origin" content="https://YOUR-WORKER.workers.dev">`
-
+4. Másik Cloudflare-fiók vagy `workers.dev` aldomain esetén frissítsd az API eredetét a
+   `shared/core/room-client.mjs`, a `tarsas/kozos-kviz/index.html` és a gyökér
+   `index.html` CSP beállításában.
 5. A commit GitHub Pages publikálása után két külön telefonról ellenőrizd
    a szobalétrehozást és a csatlakozást.
 

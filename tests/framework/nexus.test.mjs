@@ -5,11 +5,11 @@ import {cover,covers} from '../../shared/runtime/covers.mjs';
 import {additions} from '../../shared/runtime/ultimate.mjs';
 import {feedback,releaseFeedback} from '../../shared/runtime/ui.mjs';
 
-test('Nexus – 44 külön borító, aréna és páros nyitókép',()=>{
+test('Nexus – 47 külön borító, aréna és páros nyitókép',()=>{
  const games=JSON.parse(readFileSync('shared/data/games.json'));
  const ids=[...games,...additions].map(g=>g.id).concat('pair-banner');
  assert.deepEqual([...covers].sort(),ids.sort());
- assert.equal(new Set(ids.map(cover)).size,46);
+ assert.equal(new Set(ids.map(cover)).size,47);
  assert.equal(cover('missing'),'');
  const names=['faces','deck-0','deck-1','deck-2','deck-3','deck-4'];
  let total=0;
