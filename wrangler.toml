@@ -1,0 +1,10 @@
+# Static site only. The quiz Worker has its own config in tarsas/kozos-kviz.
+name = "tarsasest"
+compatibility_date = "2026-01-01"
+
+[build]
+command = "python3 scripts/build.py --base /"
+
+[assets]
+directory = "./dist"
+html_handling = "auto-trailing-slash"

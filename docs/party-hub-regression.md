@@ -22,3 +22,5 @@ A test:catalog része a theme-bridge.cjs. Három natív nézetben és tizenkét 
 ## Nexus 3.0.1 ellenőrzés
 
 A portál mind a 20 verziózott belépőfájljának szerepelnie kell a v86 offline listában. Az Activity Live kliens a művelet alatt letiltja a gombokat. Az öt böngészős próba minden passznál ellenőrzi a szerver válaszát, az új kártyát és a TV-n megjelenő köreredményt. Az első kör időre jár le, a többit az előadó zárja le.
+
+A gyökérben lévő wrangler.toml a tarsasest statikus előnézetét a dist könyvtárból szolgálja ki. A GitHub Pages továbbra is a /tarsasest/ útvonalat használja. A külön kvízszerver és az Activity API telepítése nincs ebben a csomagban.
