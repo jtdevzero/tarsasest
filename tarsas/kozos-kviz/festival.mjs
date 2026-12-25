@@ -84,6 +84,7 @@ const mystery=[
 ];
 const sounds=['Kávéfőző','Vihar','Béka','Gőzmozdony','Macska','Mentőautó','Ajtócsengő','Porszívó','Galamb','Kakukkos óra','Szél','Szúnyog','Lovaskocsi','Farkas','Elefánt','Dobpergés'];
 sounds.push('Mennydörgés','Harang','Kutyaugatás','Lónyerítés','Kacsa','Kígyó sziszegése','Csecsemősírás','Nevetés','Tüsszentés','Kézi fűrész','Kalapács','Papírtépés','Eső az ablakon','Hajszárító','Mikrohullámú sütő','Vonat','Repülőgép','Helikopter','Motorbicikli','Kerékpárcsengő','Kosárlabda pattogása','Focilabda rúgása','Tűzropogás','Jégkocka pohárban','Kulcscsomó','Lépcső nyikorgása','Tintahal fröccsenése','Harkály kopogása','Pulyka','Bagoly huhogása');
+sounds.push('Cipzár','Ketyegő óra','Szélcsengő','Gőzölgő teáskanna','Elektromos fogkefe','Tűzijáték','Botmixer','Padlórecsegés','Esőcsatorna','Fütyülő bíró','Tépőzár','Pattogó kukorica','Dugóhúzás','Tekeredő redőny','Gördeszka','Légkalapács','Autóriasztó','Ébresztőóra','Üveggolyó gurulása','Kézszárító');
 const tale=[
  ['Ki indult útnak?','Egy álmos róka','Egy üvegember','Egy bohóc','Egy nyugdíjas sárkány'],
  ['Hol kezdődött a kaland?','egy felhővárosban','egy óriás zsebében','a Holdon','az éjféli vásárban'],
@@ -92,11 +93,62 @@ const tale=[
  ['Milyen akadály várta őket?','egy kacagó hegy','egy eltévedt folyó','egy végtelen lépcső','egy titkos kapu'],
  ['Hogyan jutottak át?','énekelve','hátrafelé sétálva','egy kívánsággal','egy vicc segítségével'],
  ['Mi volt a jutalmuk?','egy doboz napfény','három szabadnap','egy új otthon','egy repülő kert'],
- ['Mi lett a vége?','hazatértek','zenekart alapítottak','újra útnak indultak','meghívtak mindenkit vacsorára']
+ ['Mihez kezdtek ezután?','hazatértek','zenekart alapítottak','újra útnak indultak','meghívtak mindenkit vacsorára']
 ];
+mystery.push(...[
+  'A bross megkerült, de a doboz kulcsa eltűnt. Csak az ügyelő és a súgó járt bent. A súgó végig a kamerába nézett, mindkét kezében könyvvel. Ki vihette ki kézben a kulcsot?|Az ügyelő|A súgó|A szerelő|A jegyszedő',
+  'Az ügyelő 20:18-kor indult el, hat perc múlva ért a büfébe. Mikor érkezett meg?|20:24|20:12|20:22|20:26',
+  'A kulcsot egy zöld kabát zsebébe csúsztatták. A 12-es és a 14-es kabát zöld, de a 12-esnek nincs zsebe. Melyiket vizsgálod meg?|14|12|13|15',
+  'A zsebben széttépett jegy lapul. A keresett sor kettővel a 23. sor előtt van. Melyik sorba mész?|21|20|22|23',
+  'Az ülés alján nyíl mutat balra. A székszámok balról jobbra nőnek egyesével. Hová jutsz a 16-osból három székkel balra?|13|19|12|14',
+  'Egy órát találsz. Pontosan kilenc percet siet, és 20:40-et mutat. Mennyi a pontos idő?|20:31|20:49|20:39|20:29',
+  'Egy cetlin ez áll: „A kulcs ott van, ahol az előadás hangerejét szabályozzák.” Hová indulsz?|Hangpult|Jelmeztár|Nézőtér|Pénztár',
+  'A pult négy kapcsolója közül a két szélső piros. A keresett kapcsoló a bal szélső jobb oldali szomszédja. Balról hányadik?|Második|Első|Harmadik|Negyedik',
+  'A felvételen előbb taps, aztán csengő, végül ajtócsapódás hallatszik. Mi előzte meg közvetlenül az ajtócsapódást?|Csengő|Taps|Fütty|Kopogás',
+  'A zár három számjegye különböző. Az első 4, az utolsó 2, az összegük 13. Mi a kód?|472|462|482|742',
+  'A szekrényben három mappa van. A kék a piros alatt, a piros a fehér alatt fekszik. Melyik van középen?|Piros|Kék|Fehér|Egyik sem',
+  'Egy név tükörírással szerepel a lapon. A betűk sorrendje A R Ó N. Kié a név visszafelé olvasva?|Nóra|Áron|Róna|Nóri',
+  'Nóra szerint a pótkulcs a második emelet felett két szinttel van. Melyik emeletre mész?|Negyedik|Első|Harmadik|Ötödik',
+  'A folyosón egyetlen páratlan számú ajtó nyitott. Melyik lehet az?|37|32|34|38',
+  'Az ajtó mögött két cipőnyom van. Az egyik sima, a másik csillagos. A sima később keletkezett. Melyik volt ott előbb?|A csillagos|A sima|Egyszerre keletkeztek|Nem dönthető el',
+  'A cipőtárban a csillagos cipők mind feketék, de csak egy fekete pár fűzős. A nyomban fűződarab maradt. Mit keresel?|Fekete fűzős cipőt|Fehér csizmát|Fekete papucsot|Barna szandált',
+  'A cipőben egy számla van. Három azonos árú elem együtt 960 forintba került. Mennyi volt egy elem?|320 Ft|310 Ft|360 Ft|480 Ft',
+  'Az elemek egy lámpába valók. A lámpa öt másodpercenként villan, először a nulladik másodpercben. Mikor villan negyedszer?|15 mp|20 mp|10 mp|25 mp',
+  'A fényben felirat látszik: „Minden második betűt olvass a másodiktól!” Mit ad az A K B E C R D T sor?|KERT|ABCD|KÉP|TEREM',
+  'A kertben a szökőkúttól északra nézel. Jobbra fordulsz, majd még egyszer jobbra. Merre nézel?|Délre|Keletre|Északra|Nyugatra',
+  'Négy láda áll sorban. A nyitott láda a jobb szélsőtől balra a második. Balról hányadik?|Második|Első|Harmadik|Negyedik',
+  'A ládában három kulcs van. A réz rövidebb az ezüstnél, a vas hosszabb az ezüstnél. Melyik a legrövidebb?|A réz|A vas|Az ezüst|Mind egyforma',
+  'A rézkulcs címkéje szerint a hozzá tartozó zár száma egyszerre osztható hárommal és öttel. Melyik zárat próbálod?|45|35|27|22',
+  'A zár mögött a keresett kulcs és egy átvételi lap van. A kulcsot kizárólag a doboz tulajdonosa veheti át. A doboz Éváé. Kinek adod?|Évának|Nórának|Az ügyelőnek|A súgónak'
+].map(line=>line.split('|')));
+tale.push(...[
+  'Egy híd eltűnt a ködben. Hogyan kelnek át?|tutajt építettek|átúsztak|átugrották a folyót|kompot hívtak',
+  'Egy holló levelet hoz. Mit tesznek?|felbontották a levelet|választ írtak|elrejtették a borítékot|megkeresték a feladót',
+  'Kialszanak a csillagok. Mivel világítanak?|lámpást gyújtottak|szentjánosbogarakat hívtak|fényt kértek a Holdtól|tábortüzet raktak',
+  'Egy óriás sír. Hogyan vigasztalják meg?|meséltek neki|meghallgatták|sütit vittek neki|megölelték',
+  'Elveszett az útjelző. Kit követnek?|egy rókát követtek|a postással mentek|a fecskék után eredtek|egy csigára bízták magukat',
+  'Hó borítja a völgyet. Hogyan haladnak tovább?|szánra ültek|hótalpat kötöttek|alagutat ástak|síelni kezdtek',
+  'Kinyílik egy kincsesláda. Mit visznek el?|egy órát választottak|aranyat vittek el|eltettek egy gyöngyöt|üres kézzel távoztak',
+  'A város elfelejtett nevetni. Mit találnak ki?|bábszínházat rendeztek|bukfenceztek|tréfákat meséltek|versenyt grimaszoltak',
+  'A tenger egy üveget sodor partra. Mi a terv?|kihalászták az üveget|visszadobták|átadták a kapitánynak|kiállították a múzeumban',
+  'Vihar közeleg. Hol várják ki?|barlangba bújtak|fogadóba mentek|sátrat vertek|egy várban húzódtak meg',
+  'Egy macska elállja az utat. Mivel csalogatják el?|labdát gurítottak|halat kínáltak|fonalat húztak|egérhangot utánoztak',
+  'Éjfélt üt az óra. Mit kívánnak?|békét kívántak|szárnyakat kértek|nyarat kívántak|még egy órát kértek',
+  'Egy tó tükrében másik világ látszik. Mit tesznek?|beugrottak a tóba|kavicsot dobtak bele|lerajzolták a látványt|továbbmentek',
+  'Bálra hívják őket. Minek öltöznek?|kalóznak öltöztek|tündérnek álltak|lovagi páncélt húztak|bagolymaszkot vettek fel',
+  'A kertben egyetlen mag maradt. Mi lesz vele?|elültették|elajándékozták|eltették tavaszra|odaadták egy madárnak',
+  'Egy sárkány főzni tanul. Mit készítenek együtt?|levest főztek|kenyeret sütöttek|fagylaltot kevertek|palacsintát sütöttek',
+  'A szél elfújja a térképet. Hogyan tájékozódnak?|iránytűt kerestek|a Napot figyelték|útbaigazítást kértek|emlékezetből haladtak',
+  'Egy király próbára teszi őket. Mit vállalnak?|kiálltak párbajra|találós kérdést kértek|verset mondtak|futóversenyre neveztek',
+  'Megáll az idő. Hogyan indítják újra?|felhúzták az órát|tapsoltak|megfordították a homokórát|visszaszámoltak tíztől',
+  'Egy hajó indul. Hová kérnek jegyet?|északra indultak|egy szigetre hajóztak|a kikötőben maradtak|a világ végéig utaztak',
+  'Ünnepet rendeznek nekik. Mivel köszönik meg?|dalt írtak|fát ültettek|ajándékot osztottak|lakomát adtak',
+  'Hogyan őrzik meg a kaland emlékét?|könyvet írtak róla|szobrot faragtak|képet festettek|elmesélték a gyerekeknek'
+].map(line=>line.split('|')));
+
 export function narrative(a){
- const opening=[a[0],a[1]&&'útnak indult '+a[1]+'.',a[2]&&'Talált '+a[2]+'.',a[3]&&'Vele tartott '+a[3]+'.',a[4]&&'Útjukat állta '+a[4]+'.',a[5]&&'Átjutottak '+a[5]+'.',a[6]&&'Jutalmuk '+a[6]+' lett.',a[7]&&'Végül '+a[7]+'.'].filter(Boolean);
- return [...opening,...a.slice(8).map((beat,i)=>`A történet ${i+1}. új fordulatában ${beat}.`)].join(' ');
+ const opening=[a[0],a[1]&&'útnak indult '+a[1]+'.',a[2]&&'Talált '+a[2]+'.',a[3]&&'Vele tartott '+a[3]+'.',a[4]&&'Útjukat állta '+a[4]+'.',a[5]&&'Átjutottak '+a[5]+'.',a[6]&&'Jutalmuk '+a[6]+' lett.',a[7]&&'Ezután '+a[7]+'.'].filter(Boolean);
+ return [...opening,...a.slice(8).map(beat=>beat[0].toLocaleUpperCase('hu')+beat.slice(1)+'.')].join(' ');
 }
 export function festivalDeck(game,random=Math.random,count=8){
  count=Math.max(1,Math.min(30,Number.isInteger(count)?count:8));
@@ -135,7 +187,7 @@ export function festivalDeck(game,random=Math.random,count=8){
  });
  if(game==='echo')return pick(sounds,Math.min(count,sounds.length)).map(word=>card('Melyik hangot utánozza az előadó?',options(word,sounds)));
  let list={vault:locks,casebook:mystery,tale}[game];
- if(list&&list.length<count){
+ if(game==='vault'&&list.length<count){
    const extras=[];
    for(let i=0;extras.length<count-list.length;i++){
      if(game==='vault'){
@@ -146,19 +198,10 @@ export function festivalDeck(game,random=Math.random,count=8){
        else if(type===3){const answer=String((n+1)*5);extras.push([`Zár ${i+7}: a lámpa 5 másodpercenként villan. Az első a 0. másodpercben volt. Mikor jön a ${n+2}. villanás?`,answer,String((n+2)*5),String(n*5),String((n+3)*5)]);}
        else if(type===4){const answer=String(n*3);extras.push([`Zár ${i+7}: az első három fogaskerék ${n}, ${n*2}, ${n*3} fogú. Hány fogú a negyedik, ha az első három lépésben mindig ${n}-nel nő a szám?`,String(n*4),String(n*3),String(n*5),String(n*4+1)]);}
        else {const dirs=['Észak','Kelet','Dél','Nyugat'],start=i%4,answer=dirs[(start+1)%4];extras.push([`Zár ${i+7}: ${dirs[start]} felől nézve fordulj jobbra 90°. Merre nézel?`,answer,dirs[start],dirs[(start+2)%4],dirs[(start+3)%4]]);}
-     }else if(game==='casebook'){
-       const suspects=['Éva','Pál','Nóra','Imre','Dóri','Áron','Zsófi','Gergő'],traits=['csíkos kabát','piros sál','ezüst gyűrű','sáros cipő','kék kesztyű','esernyő','színházi jegy','festékes ujj'];
-       const answer=suspects[i%suspects.length],trait=traits[i%traits.length];
-       const candidates=suspects.filter(n=>n!==answer),start=(i*3)%candidates.length,distractors=Array.from({length:3},(_,j)=>candidates[(start+j)%candidates.length]);
-       extras.push([`Ügy ${i+7}: a kamera egy ${trait} viselőjét mutatta a folyosón. Kit kerestek?`,answer,...distractors]);
-     }else{
-       const beats=['egy rejtett térképet','egy különös üzenetet','egy új útitársat','egy titkos ajtót','egy elveszett emléket','egy beszélő tárgyat','egy váratlan vendéget','egy nehéz döntést'];
-       const choices=['egy bátor döntéssel','egy furfangos tervvel','segítséget kérve','egy közös dallal'];
-       extras.push([`A mese ${i+9}. fordulata: hogyan reagáltok, amikor felbukkan ${beats[i%beats.length]}?`,...choices.map((v,j)=>j===i%choices.length?v+' · '+(i+1):v)]);
      }
    }
    list=[...list,...extras];
  }
  if(!list)throw Error('Ismeretlen játékmód.');
- return list.map(([q,...a])=>card(q,a));
+ return list.slice(0,count).map(([q,...a])=>card(q,a));
 }

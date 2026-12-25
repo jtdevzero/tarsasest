@@ -25,7 +25,7 @@ const base=process.env.CLUB_TEST_URL||'http://127.0.0.1:3101/club/';
   await tv.locator('#room-form [type=submit]').click();
   const code=(await tv.locator('.room-code').innerText()).trim();
   await fits(tv);
-  await tv.setViewportSize({width:1440,height:900});
+  await tv.setViewportSize({width:1920,height:1080});
   const guests=[];
   for(const name of ['Anna','Béla','Cili']){
     const p=await page(guests.length?390:320);guests.push(p);
@@ -45,7 +45,7 @@ const base=process.env.CLUB_TEST_URL||'http://127.0.0.1:3101/club/';
   await tv.locator('[data-action=start]').click();
   await guests[0].locator('.game-answer').first().waitFor();
   await fits(guests[0]);
-  for(let i=0;i<8;i++){
+  for(let i=0;i<10;i++){
    await tv.locator('[data-action=reveal]').click();
    await tv.locator('[data-action=next]').click();
   }
@@ -68,7 +68,7 @@ const base=process.env.CLUB_TEST_URL||'http://127.0.0.1:3101/club/';
    await fits(p);
   }
   assert.deepEqual(errors,[]);
-  console.log('Party Hub: TV + 3 telefon, szavazás, csapatok, 8+10 kör, újratöltés és díjátadó OK');
+  console.log('Party Hub: TV + 3 telefon, szavazás, csapatok, 10+10 kör, újratöltés és díjátadó OK');
  }catch(e){console.error(errors);for(const c of browser.contexts())for(const p of c.pages())console.log(p.url().split('#').pop(),(await p.locator('body').innerText()).slice(0,320));throw e;}
  finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

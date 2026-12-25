@@ -20,22 +20,22 @@ const clean = text => String(text ?? '').replace(/\s+/g, ' ').trim();
 const key = text => clean(text).toLocaleLowerCase('hu').replace(/[.!?,;:„”"'’\-–]/g, '').replace(/\s+/g, ' ').trim();
 function seeded(seed) { let h = 2166136261; for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => { h += 0x6D2B79F5; let t = h; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
-export function partySpec(game, random = Math.random) {
+export function partySpec(game, random = Math.random, count) {
   if (!Object.hasOwn(PARTY_GAMES, game)) throw Error('Ismeretlen társasjáték.');
   let steps;
-  if (game === 'likely') steps = shuffle(LIKELY.map((_, i) => i), random).slice(0, 8).map(p => ({t: 'vote', p}));
-  else if (game === 'bid') steps = shuffle(BID.map((_, i) => i), random).slice(0, 6).map(b => ({t: 'number', b}));
-  else if (game === 'draw') steps = shuffle(DRAW.map((_, i) => i), random).slice(0, 8).map((w, d) => ({t: 'draw', w, d}));
+  if (game === 'likely') steps = shuffle(LIKELY.map((_, i) => i), random).slice(0, count ?? 8).map(p => ({t: 'vote', p}));
+  else if (game === 'bid') steps = shuffle(BID.map((_, i) => i), random).slice(0, count ?? 6).map(b => ({t: 'number', b}));
+  else if (game === 'draw') steps = shuffle(DRAW.map((_, i) => i), random).slice(0, count ?? 8).map((w, d) => ({t: 'draw', w, d}));
   else if (game === 'race') {
-    const pool = []; for (let i = 0; i < 4; i++) pool.push(...bankRound({kind: 'quiz', timeLimit: 15}).refs);
-    steps = shuffle([...new Set(pool)].filter(ref => !bankQuestion(ref)?.image), random).slice(0, 10).map(q => ({t: 'race', q}));
-    if (steps.length < 10) throw Error('Ehhez a játékhoz most nincs elég kérdés.');
+    const pool = []; for (let i = 0; i < 4; i++) pool.push(...bankRound({kind: "quiz", count:20, timeLimit: 15}).refs);
+    steps = shuffle([...new Set(pool)].filter(ref => !bankQuestion(ref)?.image), random).slice(0, count ?? 10).map(q => ({t: 'race', q}));
+    if (steps.length < (count ?? 10)) throw Error('Ehhez a játékhoz most nincs elég kérdés.');
   } else {
     const pool = [];
-    for (const category of BLUFF_SOURCES) { try { pool.push(...bankRound({kind: 'quiz', category, timeLimit: 30}).refs); } catch { /* hiányzó kategória nem akadály */ } }
+    for (const category of BLUFF_SOURCES) { try { pool.push(...bankRound({kind: "quiz", count:20, category, timeLimit: 30}).refs); } catch { /* hiányzó kategória nem akadály */ } }
     const usable = [...new Set(pool)].filter(ref => { const q = bankQuestion(ref); return q && !q.image && clean(q.a[q.correct]).length <= 48 && clean(q.q).length <= 140; });
-    if (usable.length < 5) throw Error('Ehhez a játékhoz most nincs elég kérdés.');
-    steps = shuffle(usable, random).slice(0, 5).flatMap(q => [{t: 'write', q}, {t: 'pick', q}]);
+    if (usable.length < (count ?? 5)) throw Error('Ehhez a játékhoz most nincs elég kérdés.');
+    steps = shuffle(usable, random).slice(0, count ?? 5).flatMap(q => [{t: 'write', q}, {t: 'pick', q}]);
   }
   return {version: 2, source: 'party', kind: 'party', scoring: 'party', party: game, title: PARTY_GAMES[game], refs: steps, durationMs: 0};
 }

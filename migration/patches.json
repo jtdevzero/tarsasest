@@ -25,9 +25,9 @@
   },
   {
     "path": "tarsas/kozos-kviz/worker.js",
-    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba. Választható csavarok: lopós kör, egyszeri duplázó joker, dupla finálé (séma nélkül, a szoba leírójában). Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül. Választható csapatmód közös pályával (2–4 csapat). Egy szobában minden figura egyszer szerepel: foglalt választás helyett az első szabad jár. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban. 1.4–1.5: Party Hub, játékok közti szobaváltás nélkül, csapatok, szavazás és összetett pontozás. Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok. 3.1: Party Hub 10/20/30 kérdéses játékhossz, Emoji-rejtély gépelős online mód és szerveroldali ellenőrzés.",
+    "reason": "6. fázis: képességjelzett, nem versenyző TV-szerep és házigazdai, adatmegőrző/idempotens szobalezárás. Régi szobák és kliensek kompatibilisek; nincs séma- vagy éles adatváltozás. Azonos szobás est, szerepátadás, várólista és kávéházi pontozás. Kvízaréna: semleges portrénév a szobákban, lejárat utáni automatikus felfedés, lejárt szobák takarítása, memóriás GET-kéréskorlát, klienssel azonos avatársorrend, 12 új klubfigura. Ha minden játékos válaszolt, automatikus felfedés és 3 mp utáni automatikus továbblépés; megismételt válasz nem hiba. Választható csavarok: lopós kör, egyszeri duplázó joker, dupla finálé (séma nélkül, a szoba leírójában). Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül. Választható csapatmód közös pályával (2–4 csapat). Egy szobában minden figura egyszer szerepel: foglalt választás helyett az első szabad jár. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban. 1.4–1.5: Party Hub, játékok közti szobaváltás nélkül, csapatok, szavazás és összetett pontozás. Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok. 3.1: Party Hub 10/20/30 kérdéses játékhossz, Emoji-rejtély gépelős online mód és szerveroldali ellenőrzés. Party Hub: egységes 10/20/30 kör, nyolcportrés kivétellel.",
     "before": "331e52347b8e1608eaaced232b1058818b16c9514ce53c054066d96445eacc49",
-    "after": "1b260dc1887123c9a414215bd41abedeb8612b4f247727164e4b595a52058e86"
+    "after": "bf3fc7f1f3ec37378ab79ad30111dbd67f75b819b0a3ea2a27b6870ee6136563"
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",
@@ -104,8 +104,8 @@
   {
     "path": "tarsas/kozos-kviz/room-bank.mjs",
     "before": "f17f13860f0c9684bafff955ee6c5f417768ea1f965599fcf6f0da6ee2c80695",
-    "reason": "7–12. fázis: játéktípusonként elkülönített kategória-metaadat; régi kliensek mezői változatlanok. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak",
-    "after": "b414e30839b694d972d5415437eb7b0a538986a04edd9d9e84d9d2b8f426e31a"
+    "reason": "7–12. fázis: játéktípusonként elkülönített kategória-metaadat; régi kliensek mezői változatlanok. Választható kvízhossz (8/12/16/20) és témánkénti készletméret a katalógusban.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Party Hub: egységes 10/20/30 kör, nyolcportrés kivétellel.",
+    "after": "6faffbb56798cf717013e656d6399d0f65fcbc1f74cedecbfa1689f6dc5d85f0"
   },
   {
     "path": "tarsas/kozos-kviz/managed/bundle.mjs",
