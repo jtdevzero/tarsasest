@@ -34,8 +34,8 @@ test('mobile melody playback unlocks audio on the tap and requests iOS playback 
 
 test('emoji rejtvény: híres magyar és nemzetközi filmcímek is bekerülnek a pakliba',()=>{
   const answers=rebusFilms.map(([,title])=>title);
-  assert.match(festival.rebus[2],/300 filmes/);
-  assert.equal(rebusFilms.length,300);
-  assert.equal(new Set(rebusFilms.map(([,title])=>title)).size,300);
+  assert.match(festival.rebus[2],/1000 filmes/);
+  assert.equal(rebusFilms.length,1000);
+  assert.equal(new Set(rebusFilms.map(([,title])=>title)).size,1000);
   for(const title of ['Rocky','Lúdas Matyi','Coco','Mission: Impossible'])assert.ok(answers.includes(title),title);
 });

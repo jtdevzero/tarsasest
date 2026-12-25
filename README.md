@@ -1,8 +1,10 @@
-# Társasest · Nexus 3.0
+# Társasest · Nexus 4.0
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
-**Projektállapot – karbantartás.** A 3.0 funkciófejlesztése lezárult. A szerverfrissítés és a fizikai eszközpróbák külön követendők. [Kiadási jegyzetek és ismert korlátok](docs/releases/v3.0.0.md) · [Játékklub](https://jtdevzero.github.io/tarsasest/)
+[Nexus 4.0 – új játékok, pontozás és telepítés](docs/nexus4.md) · [Játékklub](https://jtdevzero.github.io/tarsasest/)
+
+Az alábbiak a korábbi kiadások fejlesztési jegyzetei.
 
 ## Mi működik ebben a fázisban?
 
