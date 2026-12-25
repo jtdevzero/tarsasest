@@ -1,9 +1,7 @@
 /* A közös alkalmazás és a natív játékképernyők megosztott tokenjei. */
 :root {
   color-scheme: only light; /* a böngésző kényszerített sötétítése ne írja felül a krémszínű világos témát */
-  --canvas:#f5efe5; --surface:#fffaf2; --surface-alt:#eae2f6;
-  --ink:#2c213a; --muted:#64586d; --line:#b8a8c5;
-  --accent:#6335d3; --on-accent:#ffffff; --highlight:#f9cc49;
+  --highlight:var(--nx-highlight,#f9cc49);
   --on-highlight:#302137; --positive:#176841; --danger:#ad1744;
   --red:#cc1648; --blue:#2355d9; --yellow:#ffda3d; --violet:#7039ce;
   --focus:#1854ca; --shadow:0 12px 34px #38203c12;
@@ -16,22 +14,13 @@
 }
 [data-theme="dark"] {
   color-scheme:only dark;
-  --canvas:#20182e; --surface:#30243f; --surface-alt:#40314f;
-  --ink:#fff7ed; --muted:#d1c2dd; --line:#806b94;
-  --accent:#c7aaff; --on-accent:#281141; --highlight:#ffda64;
+  --highlight:var(--nx-highlight,#ffd166);
   --on-highlight:#302137; --positive:#a2efbc; --danger:#ffa6bd;
   --focus:#ffdf83; --shadow:0 12px 34px #10091e30;
 }
-[data-brand="pair"] {
-  --canvas:#fff0e7; --surface:#fff9f1; --surface-alt:#f6dfd8;
-  --ink:#452432; --muted:#79505e; --line:#c69a9d;
-  --accent:#a72d4a; --on-accent:#fff9f1; --highlight:#f9c29b;
-  --on-highlight:#452432;
-}
-[data-theme="dark"] [data-brand="pair"] {
-  --canvas:#301b2a; --surface:#422636; --surface-alt:#573244;
-  --ink:#fff2e8; --muted:#e5bfcc; --line:#aa7c91;
-  --accent:#ffb1ba; --on-accent:#492032; --highlight:#f5bf96;
-  --on-highlight:#452432;
+:root{
+  --canvas:var(--nx-bg);--surface:var(--nx-panel);--surface-alt:var(--nx-raised);
+  --ink:var(--nx-text);--muted:var(--nx-muted);--line:var(--nx-line);
+  --accent:var(--nx-accent);--on-accent:var(--nx-on);--focus:var(--nx-focus)
 }
 @media(prefers-reduced-motion:reduce) { :root { --motion-fast:0ms; --motion-normal:0ms; } }

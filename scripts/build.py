@@ -28,12 +28,32 @@ try:
             target = stage / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             data = file.read_bytes()
+            # Az önálló játékok saját offline scope-ja is megkapja a klub stílusait.
+            if relative.as_posix() in ('tarsas/activity18/sw.js', 'tarsas/homlok/service-worker.js'):
+                files = ['../../shared/ui/legacy.css', '../../shared/ui/palette.css',
+                         '../../parliamo/fonts/fonts.css', '../../parliamo/fonts/figtree-latin.woff2',
+                         '../../parliamo/fonts/figtree-latin-ext.woff2']
+                marker = b"'../theme.js?v=66'"
+                assert marker in data
+                data = data.replace(marker, (json.dumps(files)[1:-1] + ', ').encode() + marker, 1)
+                data = data.replace(b'homlok-v9', b'homlok-v10').replace(b'2026-11-29-theme-2', b'nexus-theme-3')
+            if relative.as_posix() == 'assets/party-premium.css':
+                data = data.replace(b"@import url('../tarsas/family-theme.css?v=1');", b'')
             if file.suffix == '.html':
                 back = posixpath.relpath('tarsas', relative.parent.as_posix()).rstrip('/') + '/'
                 data = data.replace(b'https://jtdevzero.github.io/onismeret/tarsas/', back.encode())
-                if relative.as_posix() in ['tarsas/index.html', 'paros/index.html']:
+                if relative.parts[0] in ('tarsas', 'paros'):
                     prefix = posixpath.relpath('shared', relative.parent.as_posix())
-                    bridge = f'<link rel="stylesheet" href="{prefix}/ui/legacy.css"><script type="module" src="{prefix}/runtime/legacy-navigation.mjs"></script>'
+                    family = 'pair' if relative.parts[0] == 'paros' else 'club'
+                    if relative.as_posix() == 'tarsas/atkozott/index.html':
+                        data = data.replace(b'<head>', b'<head><link rel="stylesheet" href="../family-theme.css?v=1">')
+                    if relative.as_posix() == 'tarsas/party18/index.html':
+                        family = 'party18'
+                        data = data.replace(b'</head>', b'<script src="../theme.js?v=85"></script></head>')
+                    data = data.replace(b'<html ', f'<html data-nexus="{family}" '.encode(), 1)
+                    bridge = f'<link rel="stylesheet" href="{prefix}/../parliamo/fonts/fonts.css"><link rel="stylesheet" href="{prefix}/ui/palette.css"><link rel="stylesheet" href="{prefix}/ui/legacy.css">'
+                    if relative.as_posix() in ('tarsas/index.html', 'paros/index.html'):
+                        bridge += f'<script type="module" src="{prefix}/runtime/legacy-navigation.mjs"></script>'
                     data = data.replace(b'</head>', bridge.encode() + b'</head>')
             target.write_bytes(data)
     # A natív játékalap zárt statikus függőséghalmaza. Nincs API, token vagy személyes adat.

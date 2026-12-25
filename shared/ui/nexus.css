@@ -1,8 +1,3 @@
-:root[data-theme=dark]:not([data-palette=sea],[data-palette=ember]){
-  --canvas:#080b18;--surface:#14182e;--surface-alt:#252044;--ink:#f5f7ff;
-  --line:#787aa0;--accent:#c5a5ff;--on-accent:#170d30;--muted:#c0c3da;
-  --highlight:#ffd166;--focus:#00e5ff
-}
 .brand span{background:linear-gradient(145deg,#af76ff,#5a1dd1);color:white;box-shadow:0 0 20px #8954ff54}
 .topbar .version{display:block;margin-right:auto;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 [data-theme=dark] .version{color:#ffd166}
@@ -14,7 +9,7 @@
 .nx-dice{grid-column:2;grid-row:1/3;width:100%;mix-blend-mode:screen;mask-image:radial-gradient(ellipse,#000 54%,transparent 72%)}
 .nx-actions{align-self:start;display:grid;gap:12px;margin-top:22px}
 .nx-actions>*,.nx-feature a,.nx-menu a{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px;border-radius:16px;text-decoration:none;font-weight:800;line-height:1.2;min-height:52px}
-.nx-cta, .evening .primary, .local-stage [data-turn="start"], .game-setup #room-form button.primary{color:white;background:linear-gradient(165deg,#8842ee,#6317d1);border:1px solid #c897ff;box-shadow:0 5px 25px #6300db55}
+.nx-cta, .nx-pair.hero .primary, .evening .primary, .local-stage [data-turn="start"], .game-setup #room-form button.primary{color:white;background:var(--nx-action);border:1px solid #c897ff;box-shadow:var(--nx-glow)}
 .nx-actions button{font-size:clamp(1.35rem,3vw,2rem);min-height:62px}
 .nx-join{border:2px solid #cc9bff;background:#130f2b}
 .nx-actions .nx-plan{justify-content:space-between;background:#21203b;color:#ffe399}
@@ -59,7 +54,7 @@
  .nav a{padding:5px 0;gap:3px}
  .nav svg{display:block;width:21px;height:21px}
 }
-#shell[data-brand=club] :is(h1,.premiere strong){font-family:var(--font-body);font-weight:850}
+#shell[data-brand] :is(h1,.premiere strong){font-family:var(--font-body);font-weight:850}
 
 /* Insets prevent adjacent artwork bleeding through on fractional pixel boundaries. */
 .nx-cover{width:100%;aspect-ratio:1.6;background-size:406% 323%;background-position:var(--x) var(--y);flex:none}
@@ -74,17 +69,15 @@
 .ticket .nx-cover{border-radius:16px}
 .grid .card,.festival-grid .ticket{box-shadow:0 12px 32px #08032024}
 .grid .card:hover,.grid .card:focus-visible{border-color:var(--accent)}
-[data-theme=dark] #shell[data-brand=pair]{--canvas:#1b0816;--surface:#321428;--accent:#ffc0b7;--highlight:#ffd6a8;--line:#b47c94}
-.nx-pair{background:#300a19}
+.nx-pair{background:#0b0b23}
 .nx-pair .nx-cover{position:absolute;width:60%;right:0;top:50%;transform:translateY(-50%);z-index:-2}
-.nx-pair.hero:after{background:linear-gradient(90deg,#300a19 40%,transparent 80%)}
-.nx-pair .primary{background:#ffcfb0;color:#490f27}
-.pair-question-card,.pair-play .panel{border:1px solid var(--line);box-shadow:inset 0 0 56px #ff94671c,0 16px 38px #33031724}
+.nx-pair.hero:after{background:linear-gradient(90deg,#0b0b23 40%,transparent 80%)}
+.pair-question-card,.pair-play .panel{border:1px solid var(--line);box-shadow:inset 0 0 56px #8954ff1c,0 16px 38px #08032024}
 @media(max-width:740px){
  .nx-pair .nx-cover{width:100%;top:0;transform:none}
  .nx-pair.hero{padding-top:38%;align-items:end}
- .nx-pair.hero:after{background:linear-gradient(0deg,#300a19 40%,transparent 85%)}
- .nx-pair .hero-copy{width:100%;background:linear-gradient(transparent,#300a19 32%)}
+ .nx-pair.hero:after{background:linear-gradient(0deg,#0b0b23 40%,transparent 85%)}
+ .nx-pair .hero-copy{width:100%;background:linear-gradient(transparent,#0b0b23 32%)}
 }
 #shell .room-avatar{background-image:url(nexus/faces.webp);background-size:600% 400%;border-radius:50%;box-shadow:0 0 0 2px var(--surface),0 0 0 3px var(--accent)}
 .room-avatar.avatar-0{background-position:0% calc(100% * 0 / 3)}

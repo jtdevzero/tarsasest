@@ -1,0 +1,19 @@
+/* A klub és az önálló játékok közös alapszínei. */
+:root {
+ --nx-bg:#f5efe5; --nx-panel:#fffaf2; --nx-raised:#eae2f6;
+ --nx-text:#2c213a; --nx-muted:#64586d; --nx-line:#9383a8;
+ --nx-accent:#6335d3; --nx-on:#fff; --nx-focus:#1854ca;
+ --nx-action:linear-gradient(165deg,#8040e2,#6317d1);
+ --nx-glow:0 5px 25px #6300db55;
+}
+:root[data-theme=dark] {
+ --nx-bg:#080b18; --nx-panel:#14182e; --nx-raised:#252044;
+ --nx-text:#f5f7ff; --nx-muted:#c0c3da; --nx-line:#787aa0;
+ --nx-accent:#c5a5ff; --nx-on:#170d30; --nx-focus:#00e5ff;
+}
+:root[data-palette=sea]{--nx-accent:#00665f;--nx-bg:#eaf6ef;--nx-panel:#f9fff9;--nx-raised:#cfebe4;--nx-text:#132f32;--nx-muted:#415b5e;--nx-highlight:#ffcf68;--nx-on:#fff}
+:root[data-palette=sea][data-theme=dark]{--nx-accent:#65efce;--nx-on:#072b2e;--nx-bg:#081e25;--nx-panel:#10333a;--nx-raised:#1d4650;--nx-text:#eefffa;--nx-muted:#bfd5d8}
+:root[data-palette=ember]{--nx-accent:#9f3025;--nx-bg:#ffefe0;--nx-panel:#fffbf6;--nx-raised:#ffe0cc;--nx-text:#381c23;--nx-muted:#734449;--nx-highlight:#ffce71;--nx-on:white}
+:root[data-palette=ember][data-theme=dark]{--nx-accent:#ffaf83;--nx-on:#361223;--nx-bg:#2a121d;--nx-panel:#3e1a25;--nx-raised:#582c36;--nx-text:#fff7ed;--nx-muted:#ffd8c1}
+:root[data-palette=sea]{--nx-action:linear-gradient(165deg,#00665f,#004349);--nx-glow:0 5px 25px #00665f33}
+:root[data-palette=ember]{--nx-action:linear-gradient(165deg,#a12c2b,#6f1931);--nx-glow:0 5px 25px #9f302533}

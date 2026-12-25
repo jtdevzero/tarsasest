@@ -50,14 +50,14 @@
   {
     "path": "paros/sw.js",
     "before": "63bd57e2673419eb02b7cef1c2a2f2ab82c769d254ba807238e2ed2b139e8693",
-    "reason": "7–12. fázis: v47, témaréteg/fontok/adapter cache, futó privát játékot nem megszakító aktiválás. v47: rendezett játéklista (címkék, egységes kártyák, teljes leírás).",
-    "after": "31d5166f62cc71af12bccb2ec758f18149409b160c504b9ee5a3401d6bbbc359"
+    "reason": "7–12. fázis: v47, témaréteg/fontok/adapter cache, futó privát játékot nem megszakító aktiválás. v47: rendezett játéklista (címkék, egységes kártyák, teljes leírás). Nexus közös paletta, sötét alapbeállítás és offline tématámogatás.",
+    "after": "e5904bb44c370ab9876c71862b62586e748e09c1eaaf5fb7f45bd90ec853d426"
   },
   {
     "path": "tarsas/sw.js",
     "before": "51377758135da2b3f8ba577fee8196ef2caac97835168dbdddcd67e52e194105",
-    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai. v75: a javított kvízbank offline frissítése. A portál belépő erőforrásainak verziója szintén v75. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat. Öt forrásolt kérdéspontosítás; v82 offline változat. Öt forrásolt kérdéspontosítás; v83 offline változat. Öt ismétlődő tény helyett új feladvány; v84 offline változat. Az utolsó öt nyitott tétel javítása; v85 offline változat.",
-    "after": "af1b6ff08d7e528222c01e778d646a0e4a5cce169c1ed9f9739f74d6c1c93f41"
+    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai. v75: a javított kvízbank offline frissítése. A portál belépő erőforrásainak verziója szintén v75. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat. Öt forrásolt kérdéspontosítás; v82 offline változat. Öt forrásolt kérdéspontosítás; v83 offline változat. Öt ismétlődő tény helyett új feladvány; v84 offline változat. Az utolsó öt nyitott tétel javítása; v85 offline változat. Nexus közös paletta, sötét alapbeállítás és offline tématámogatás.",
+    "after": "577a691a159f8693a29472bd51cfd100265e3f45658d6a8cbc88789ceb386f1e"
   },
   {
     "path": "tarsas/theme.css",
@@ -98,8 +98,8 @@
   {
     "path": "tarsas/theme.js",
     "before": "d1d33f784aab1c92a08b05dd1faae0b431184ab23edc48f15f3fdfefcdaeb66b",
-    "reason": "7–12. fázis: natív és adapteres krém/padlizsán böngészőszín egységesítése.",
-    "after": "9531b0fa21d399d3951e066539ae71f023f7c8521de32be95f440bcad073702f"
+    "reason": "7–12. fázis: natív és adapteres krém/padlizsán böngészőszín egységesítése. Nexus közös paletta, sötét alapbeállítás és offline tématámogatás.",
+    "after": "d90368da29c57439e2abe3731564922bd5beaa7e6ddfe9be7ed7c0de755b412b"
   },
   {
     "path": "tarsas/kozos-kviz/room-bank.mjs",

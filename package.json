@@ -21,7 +21,7 @@
     "test:performance": "node tests/framework/performance.cjs",
     "test:online": "node tests/framework/online-browser.cjs",
     "test:arena": "node tests/framework/arena-playthrough.cjs",
-    "test:catalog": "node tests/framework/legacy-browser.cjs && node tests/framework/family-browser.cjs",
+    "test:catalog": "node tests/framework/legacy-browser.cjs && node tests/framework/family-browser.cjs && node tests/framework/theme-bridge.cjs",
     "audit:questions": "node scripts/audit-quiz-bank.mjs",
     "test:activity-board": "node tests/framework/activity-board-browser.cjs",
     "test:activity-extra": "node tests/framework/activity-extra-browser.cjs",
