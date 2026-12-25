@@ -18,3 +18,7 @@ A főoldal, katalógus, esttervező és történetindító 360 × 800 és 1920 �
 A Páros est és a külön megnyíló játékok a klub három palettáját használják. A közös színeket a shared/ui/palette.css tartalmazza. A régi belépési pontokhoz a build relatív útvonalon kapcsolja hozzá a betűket, a palettát és a shared/ui/legacy.css fájlt. Az importált játéklapok saját navigációja, illusztrációi és játék közbeni jelzései megmaradtak. Mentett választás hiányában az alapértelmezett téma sötét.
 
 A test:catalog része a theme-bridge.cjs. Három natív nézetben és tizenkét önálló belépési ponton ellenőrzi a palettaváltozók egyezését és a mobilos szélességet. Az offline gyorsítótár verziója a társasjátékoknál 86, a páros felületen 48. A korábbi lapok bezárása után az új verzió a szokásos frissítési ciklusban aktiválódik.
+
+## Nexus 3.0.1 ellenőrzés
+
+A portál mind a 20 verziózott belépőfájljának szerepelnie kell a v86 offline listában. Az Activity Live kliens a művelet alatt letiltja a gombokat. Az öt böngészős próba minden passznál ellenőrzi a szerver válaszát, az új kártyát és a TV-n megjelenő köreredményt. Az első kör időre jár le, a többit az előadó zárja le.

@@ -49,7 +49,7 @@ try:
                         data = data.replace(b'<head>', b'<head><link rel="stylesheet" href="../family-theme.css?v=1">')
                     if relative.as_posix() == 'tarsas/party18/index.html':
                         family = 'party18'
-                        data = data.replace(b'</head>', b'<script src="../theme.js?v=85"></script></head>')
+                        data = data.replace(b'</head>', b'<script src="../theme.js?v=86"></script></head>')
                     data = data.replace(b'<html ', f'<html data-nexus="{family}" '.encode(), 1)
                     bridge = f'<link rel="stylesheet" href="{prefix}/../parliamo/fonts/fonts.css"><link rel="stylesheet" href="{prefix}/ui/palette.css"><link rel="stylesheet" href="{prefix}/ui/legacy.css">'
                     if relative.as_posix() in ('tarsas/index.html', 'paros/index.html'):

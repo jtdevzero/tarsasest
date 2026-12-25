@@ -56,8 +56,8 @@
   {
     "path": "tarsas/sw.js",
     "before": "51377758135da2b3f8ba577fee8196ef2caac97835168dbdddcd67e52e194105",
-    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai. v75: a javított kvízbank offline frissítése. A portál belépő erőforrásainak verziója szintén v75. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat. Öt forrásolt kérdéspontosítás; v82 offline változat. Öt forrásolt kérdéspontosítás; v83 offline változat. Öt ismétlődő tény helyett új feladvány; v84 offline változat. Az utolsó öt nyitott tétel javítása; v85 offline változat. Nexus közös paletta, sötét alapbeállítás és offline tématámogatás.",
-    "after": "577a691a159f8693a29472bd51cfd100265e3f45658d6a8cbc88789ceb386f1e"
+    "reason": "7–12. fázis: v74, közös dokumentumadapter és kosárkihívás offline erőforrásai. v75: a javított kvízbank offline frissítése. A portál belépő erőforrásainak verziója szintén v75. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat. Öt forrásolt kérdéspontosítás; v82 offline változat. Öt forrásolt kérdéspontosítás; v83 offline változat. Öt ismétlődő tény helyett új feladvány; v84 offline változat. Az utolsó öt nyitott tétel javítása; v85 offline változat. Nexus közös paletta, sötét alapbeállítás és offline tématámogatás. A portál és az offline erőforrások egységesen a v86 verziót használják.",
+    "after": "65c67268c342137d4f6593190b97505e7f877a2778c40919625ee5fd0e9685cc"
   },
   {
     "path": "tarsas/theme.css",
@@ -92,8 +92,8 @@
   {
     "path": "tarsas/index.html",
     "before": "dd9b61cce33faa535dc754eee9b27b25b8b6a7413a03785d6b6d8b07dfd39a0e",
-    "reason": "7–12. fázis: v74 portálbelépők és egyező offline cache-verzió. v75: a portál belépő erőforrásai egyeznek az offline cache verziójával. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat. Öt forrásolt kérdéspontosítás; v82 offline változat. Öt forrásolt kérdéspontosítás; v83 offline változat. Öt ismétlődő tény helyett új feladvány; v84 offline változat. Az utolsó öt nyitott tétel javítása; v85 offline változat.",
-    "after": "6b70ae2841de48b9965df2a22de46bf8aee9f1d4255d84d1abd79ec9cebf3b09"
+    "reason": "7–12. fázis: v74 portálbelépők és egyező offline cache-verzió. v75: a portál belépő erőforrásai egyeznek az offline cache verziójával. Következő tartalmi átvétel és v76 offline verzió. 01. válaszellenőrzési csomag; v77 offline változat. 03. válaszellenőrzési csomag és v78 offline változat. 04. válaszellenőrzési csomag; v79 offline változat. Négy forrásolt kérdéspontosítás; v80 offline változat. Hat forrásolt kérdéspontosítás; v81 offline változat. Öt forrásolt kérdéspontosítás; v82 offline változat. Öt forrásolt kérdéspontosítás; v83 offline változat. Öt ismétlődő tény helyett új feladvány; v84 offline változat. Az utolsó öt nyitott tétel javítása; v85 offline változat. A portál és az offline erőforrások egységesen a v86 verziót használják.",
+    "after": "bf33bf29b5a5e28339df91ac56bd576e76161e3016dba3837e3d789a3ad7911a"
   },
   {
     "path": "tarsas/theme.js",
