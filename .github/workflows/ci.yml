@@ -32,6 +32,10 @@ jobs:
       - run: npm run test:paros
       - name: Build előnézete
         run: python3 -m http.server 3000 --bind 127.0.0.1 --directory dist > /tmp/tarsasest-preview.log 2>&1 &
+      - name: Kép, hang, rezgési hívás és időalapú pontozás
+        env:
+          TARSAS_TEST_ORIGIN: http://127.0.0.1:3000
+        run: node tarsas/tests/visual-feedback-flow.cjs
       - run: npm run test:browser
       - run: npm run test:ultimate
       - run: npm run test:load
@@ -41,10 +45,25 @@ jobs:
       - run: npm run audit:questions
       - run: npm run test:online
       - run: npm run test:arena
-      - name: Kép, hang, rezgési hívás és időalapú pontozás
-        env:
-          TARSAS_TEST_ORIGIN: http://127.0.0.1:3000
-        run: node tarsas/tests/visual-feedback-flow.cjs
+      - name: Képernyőképek
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tarsasest-qa
+          path: test-artifacts/
+          if-no-files-found: warn
+
+  multiplayer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
       - name: Activity Live és öt online partijáték végigjátszása
         env:
           CLUB_TEST_URL: http://127.0.0.1:3101/club/
@@ -70,14 +89,32 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: tarsasest-qa
+          name: tarsasest-multiplayer-qa
           path: test-artifacts/
           if-no-files-found: warn
 
-  # One release only. Subsequent main pushes cannot match this predecessor.
+  static-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Cloudflare statikus csomag ellenőrzése feltöltés nélkül
+        run: |
+          npx --yes wrangler@4.152.0 deploy --dry-run
+          test -s dist/index.html
+          test -s dist/tarsas/index.html
+          test -s dist/paros/index.html
+          test ! -e dist/backends
+
+  # Publish this verified upgrade once, without reissuing the 3.0 tag.
   nexus-pages:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == 'd4c76aaeca3980e2c459096c3645c9c00addf193' && startsWith(github.event.head_commit.message, 'Nexus v3.0.0')
-    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before == '89de2077c46baed8e56c41378ed47d5224579444' && startsWith(github.event.head_commit.message, 'Nexus v3.0.1')
+    needs: [verify, multiplayer, static-preview]
     runs-on: ubuntu-24.04
     permissions:
       contents: read
@@ -100,19 +137,3 @@ jobs:
           path: dist
       - id: deployment
         uses: actions/deploy-pages@v4
-
-  nexus-release:
-    needs: nexus-pages
-    runs-on: ubuntu-24.04
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - name: Nexus v3.0.0
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release create v3.0.0 --target "$GITHUB_SHA" --title "Társasest Nexus 3.0" --notes-file docs/releases/v3.0.0.md
-          gh release view v3.0.0 --json url,tagName,isDraft

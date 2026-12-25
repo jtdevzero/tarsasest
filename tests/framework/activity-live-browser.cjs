@@ -105,7 +105,18 @@ const { chromium } = require('playwright');
         });
         assert.equal(result.status(), 409);
       }
-      await action(presenter, 'pass').click();
+      const [passed] = await Promise.all([
+        presenter.waitForResponse((r) => r.url().endsWith('/pass') && r.request().method() === 'POST'),
+        action(presenter, 'pass').click(),
+      ]);
+      assert.equal(passed.status(), 200);
+      const turn = await passed.json();
+      assert.equal(turn.hits, 1);
+      assert.equal(turn.passes, 1);
+      await presenter.waitForFunction(
+        (card) => document.querySelector('.card')?.innerText === card,
+        turn.card,
+      );
       if (i === 0)
         await tv
           .getByRole('heading', { name: 'Kör vége' })

@@ -1,15 +1,76 @@
-/* Only the full-document club/pair headers; active standalone games keep their measured viewport. */
+
+/* A játéktábla, a kvízválaszok és a visszajelzések saját színei megmaradnak. */
+html[data-nexus][data-theme] {
+ --club-bg:var(--nx-bg);--club-surface:var(--nx-panel);--club-raised:var(--nx-raised);
+ --club-ink:var(--nx-text);--club-muted:var(--nx-muted);--club-line:var(--nx-line);
+ --club-accent:var(--nx-accent);--club-button:var(--nx-accent);
+ --club-button-ink:var(--nx-on);--club-focus:var(--nx-focus);
+ background-color:var(--nx-bg);color:var(--nx-text);
+}
+html[data-nexus][data-theme] body {font-family:Figtree,system-ui,sans-serif}
+html[data-nexus][data-theme] :is(button,input,select,textarea):not(.icon){font-family:inherit}
+html[data-nexus][data-theme] :is(.btn.primary,button.primary):not(:disabled) {
+ background:var(--nx-action);color:white;border-color:#c897ff;
+ border-radius:12px;box-shadow:var(--nx-glow);
+}
+html[data-nexus] :is(button,a,input,select,textarea):focus-visible{outline:3px solid var(--nx-focus);outline-offset:3px}
+html[data-nexus][data-theme]:is([data-nexus=pair],[data-nexus=party18]){
+ --bg:var(--nx-bg);--panel:var(--nx-panel);--raised:var(--nx-raised);--panel2:var(--nx-raised);
+ --text:var(--nx-text);--muted:var(--nx-muted);--line:var(--nx-line);
+ --accent:var(--nx-accent);--rose:var(--nx-accent);--on-accent:var(--nx-on);
+ --premium-focus:var(--nx-focus);--focus:var(--nx-focus);--pink:var(--nx-accent)
+}
+html[data-nexus=party18] body{background:var(--nx-bg)}
+html[data-nexus=party18] .topbar{flex-wrap:wrap}
+html[data-nexus=party18] :is(.hero,.prompt-card,.notice,.field input,.theme-toggle){
+ background:var(--nx-panel);color:var(--nx-text);border-color:var(--nx-line)
+}
+html[data-nexus=party18] :is(.brand,.topbar a,footer a,.quiet,.age-badge,.badge,.check,footer){color:var(--nx-text)}
+html[data-nexus=party18] .theme-toggle{border-radius:12px;min-width:44px;min-height:44px;font-size:22px}
+html[data-nexus=party18][data-theme=light] .error{color:#ad1744}
 header.top{flex-wrap:wrap;gap:8px}
 header.top .brand{min-width:0;overflow-wrap:anywhere}
 header.top .club-return{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:8px 10px;border:1px solid var(--club-line,var(--line));border-radius:12px;background:var(--club-raised,var(--raised,var(--panel)));color:var(--club-ink,var(--text));font:700 14px Figtree,system-ui,sans-serif;text-decoration:none}
 header.top .club-return:focus-visible{outline:3px solid var(--club-focus,var(--premium-focus));outline-offset:3px}
-html[data-nexus=club][data-theme=dark]{
- --club-bg:#080b18;--club-surface:#14182e;--club-raised:#252044;--club-ink:#f5f7ff;
- --club-accent:#c5a5ff;--club-button:#c5a5ff;--club-button-ink:#170d30;--club-focus:#00e5ff;
+
+/* Belépőképernyők – a fotó és a játéklogó a saját helyén marad. */
+html[data-nexus] body[data-view=home] .launchpad {
+ background:#0b0b23; border-color:#453873; color:#f5f7ff;
 }
-html[data-nexus=pair][data-theme=dark]{
- --bg:#1b0816;--panel:#321428;--raised:#532038;--line:#b47c94;
- --accent:#ffc0b7;--rose:#ffc0b7;--on-accent:#492032;
+html[data-nexus] body[data-view=home] .launchpad::before {
+ background:linear-gradient(100deg,#0b0b23f5 20%,#201345aa),url('../../tarsas/images/club-hero-v2.webp') center/cover;
 }
-html[data-nexus] header.top .club-return{box-shadow:inset 0 -3px 0 #20042124}
-html[data-nexus] button:active{filter:brightness(.93)}
+html[data-nexus] body[data-view=home] .launchpad :is(h2,h3,em),
+html[data-nexus=pair] main .hero h1 {
+ font-family:Figtree,system-ui,sans-serif;font-style:normal;font-weight:800;letter-spacing:-.04em
+}
+html[data-nexus] .launchpad .launchpad-copy :is(h2,p,.launch-eyebrow),
+html[data-nexus] .arena-hero .hero-copy :is(h1,p,.eyebrow){color:#f5f7ff}
+html[data-nexus] .launchpad h2 em,html[data-nexus] .arena-hero h1 em{color:#ffd166}
+html[data-nexus] .launchpad .launch-join,html[data-nexus] .launchpad .launch-online{
+ background:#14182e;color:#f5f7ff;border-color:#787aa0
+}
+html[data-nexus] .launchpad .launch-join :is(h3,label,p){color:#f5f7ff}
+html[data-nexus][data-theme] body :is(.launch-main,.launch-join button,.hero-start,.start-button,.button-primary),
+html[data-nexus][data-theme] .arena-hero .btn.primary {
+ background:var(--nx-action);color:white;border-color:#c897ff;box-shadow:var(--nx-glow);border-radius:12px
+}
+@media(max-width:440px){
+ html[data-nexus=pair] header.top{gap:5px}
+ html[data-nexus=pair] header.top :is(.club-return,.theme-toggle,button){padding-inline:7px}
+ html[data-nexus=party18] .topbar{gap:6px}
+}
+@media(max-width:440px){
+ html[data-nexus=pair] header.top{padding:10px 12px}
+ html[data-nexus=pair] header.top .brand{gap:5px;font-size:17px}
+ html[data-nexus=pair] header.top .settings-link{font-size:13px;padding:0 6px;border-radius:12px}
+ html[data-nexus=pair] header.top .pair-mark{display:none}
+}
+html[data-nexus=pair] .games .game{transition-property:border-color,box-shadow}
+@media(max-width:440px){
+ html[data-nexus=pair] main :is(h1,h2,.btn,.panel,.card,.game,.choices,.actions){
+   min-width:0;max-width:100%;overflow-wrap:anywhere
+ }
+}
+/* A kártyák felirata és háttere ugyanazon képkockán váltson témát. */
+html[data-nexus=pair] .games .game > *{transition-duration:0s!important}

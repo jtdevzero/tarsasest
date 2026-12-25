@@ -142,6 +142,9 @@ async function send(action, data = {}) {
     return;
   }
   busy = true;
+  // Prevent a second tap (especially End after Pass) before the new revision arrives.
+  const pending = board.querySelectorAll('button:enabled');
+  for (const control of pending) control.disabled = true;
   const revision = state?.revision;
   try {
     if (action === 'create' || action === 'join') {
@@ -165,6 +168,8 @@ async function send(action, data = {}) {
     notice.textContent = e.message;
   } finally {
     busy = false;
+    for (const control of pending) if (control.isConnected) control.disabled = false;
+    tick();
   }
 }
 function tick() {
