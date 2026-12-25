@@ -519,7 +519,7 @@ function hubPack(game,owner,hub,generation,displayHostId){
   if(game==='derby'&&!hub.count)hub.count=2;
   const pack=Object.hasOwn(festival,game)?
     {version:2,source:'festival',kind:game,scoring:'time1000',durationMs:30000,title:festival[game][0],refs:festivalDeck(game,Math.random,hub.rounds||10)}:
-    Object.hasOwn(PARTY_GAMES,game)?partySpec(game):bankRound(settings);
+    Object.hasOwn(PARTY_GAMES,game)?partySpec(game,Math.random,settings.count):bankRound(settings,true);
   return {...pack,owner,displayHostId,settings,generation,serial:0,upcoming:[],queue:[],again:[],
     hub:{...hub,game,votes:{}}};
 }

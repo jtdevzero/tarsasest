@@ -13,11 +13,11 @@ export function hubSetup(config,catalog,busy,notice){
  const supported=catalog?.features?.hub&&(!config.playlist.some(id=>Object.hasOwn(festival,id))||catalog.features.ultimate);
  return `<div class="game-flow">${header('Party Hub')}<section class="game-setup"><div class="night">
  <span class="eyebrow">Egy szoba · Egy bajnokság</span><h1>Az egész este együtt.</h1>
- <ol>${config.playlist.map(id=>'<li>'+names[id]+'</li>').join('')}</ol></div>
+ <ol>${config.playlist.map(id=>'<li>'+names[id]+(id==='picture'?' · fix 8 portré':'')+'</li>').join('')}</ol></div>
  ${notice}${busy?'<p role="status">A szobaszerver ellenőrzése…</p>':supported?`
  <form id="room-form" data-join="false" class="panel stack">
  <label class="field">${tv?'A kijelző neve':'Játékosneved'}<input name="name" required maxlength="24" value="${tv?'TV':''}"></label>
- ${config.playlist.some(id=>Object.hasOwn(festival,id))?`<label class="field">Feladványok játékonként<select name="hubRounds">${[10,20,30].map(n=>`<option value="${n}" ${Number(config.rounds||10)===n?'selected':''}>${n} feladvány</option>`).join('')}</select></label>`:''}
+ ${config.playlist.some(id=>id!=='picture')?`<label class="field">Feladványok játékonként<select name="hubRounds">${[10,20,30].map(n=>`<option value="${n}" ${Number(config.rounds||10)===n?'selected':''}>${n} feladvány</option>`).join('')}</select></label>`:''}
  ${config.playlist.includes('rebus')?`<label class="field">Emoji-rejtély nehézsége<select name="rebusMode"><option value="choice">Négy válaszlehetőség</option><option value="typed">Teljes cím begépelése</option></select></label>`:''}
  <p>${tv?'A TV vezeti a játékot. A játékosok telefonon csatlakoznak.':'Házigazdaként te is versenyzel.'}</p>
  <button type="submit" class="primary">Közös szoba létrehozása</button></form>`:
@@ -36,7 +36,7 @@ export function hubPanel(s){
  const leaders=h.standings.filter(p=>p.points===h.standings[0].points);
  const top=h.teamScores.filter(t=>t.points===h.teamScores[0].points);
  const plan=h.plan.slice(finished?1:0);
- return `<section class="hub-box"><span class="eyebrow">Party Hub · ${n} / 12 befejezett játék · ${h.rounds||10} feladvány játékonként</span>
+ return `<section class="hub-box"><span class="eyebrow">Party Hub · ${n} / 12 befejezett játék · ${h.game==="picture"?8:h.rounds||10} feladvány ebben a játékban</span>
  ${awards?`<div class="night"><h2>🏆 Az est bajnoka${leaders.length>1?'i':''}</h2><p>${leaders.map(p=>esc(p.name)).join(' · ')}</p>
  ${top.length?'<p>Győztes csapat · '+top.map(t=>teams[t.index]).join(' · ')+'</p>':''}</div>`:`
  <h2>${finished?'Mi legyen a következő?':names[h.game]}</h2>

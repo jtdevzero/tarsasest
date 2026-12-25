@@ -33,6 +33,29 @@ try {
       assert.equal(state.question.correct, undefined);
     }));
   }
+  // Full game, including a reconnect between rounds using the same session.
+  for (let round=0; round<10; round++) {
+    const current=await request(room,players[0]);
+    assert.equal(current.round,round);
+    assert.equal(current.status,'question');
+    await Promise.all(players.map((p,i)=>request(room+'/answer',p,{
+      round,generation:0,choice:i%4
+    })));
+    const reveal=await request(room,tv);
+    assert.equal(reveal.status,'reveal');
+    assert.equal(reveal.countAnswered,players.length);
+    const next=await request(room+'/next',tv,{round,generation:0});
+    assert.equal(next.status,round===9?'finished':'question');
+  }
+  const result=await request(room,tv);
+  assert.equal(result.hub.history.length,1);
+  assert.ok(result.players.some(p=>p.score>0));
+  for (const screen of await Promise.all(players.map(p=>request(room,p)))) {
+    assert.equal(screen.status,'finished');
+    const scores=players=>players.map(({id,score})=>({id,score}));
+    assert.equal(screen.players.filter(p=>p.isYou).length,1);
+    assert.deepEqual(scores(screen.players),scores(result.players));
+  }
   times.sort((a,b) => a-b);
   console.log('24 játékos + TV, %d kérés, helyi p95 %d ms', times.length, Math.ceil(times[Math.ceil(times.length*.95)-1]));
 } finally {

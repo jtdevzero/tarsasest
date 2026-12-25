@@ -1,0 +1,14 @@
+# Party Hub – játékhossz és többkészülékes ellenőrzés
+
+A Party Hubban a kiválasztott 10, 20 vagy 30 feladat a játékok közötti váltáskor is érvényes. A képes játék a rendelkezésre álló nyolc portrét használja. A Hazugságvadász írási és választási szakasza egy feladatnak számít. A külön indított, korábbi szobatípusok alapbeállításai megmaradtak.
+
+## Ellenőrzés
+
+- Az npm test ellenőrzi a vegyes listák tényleges pakliméretét, a nyomozás és a történet 30 eltérő jelenetét.
+- Az npm run test:load helyi HTTP és SQLite környezetben TV-vel és 24 játékossal végigvisz tíz kört. A záró rangsort azonosító és pontszám szerint hasonlítja össze. A mért időt a párhuzamos terhelés befolyásolja.
+- A tests/framework/hub-browser.cjs három önálló telefonos munkamenettel, Full HD kijelzővel, újratöltéssel és játékváltással vizsgálja a közös estét.
+- A böngészős teszt emulált nézeteket használ. Fizikai TV, iOS Safari és éles hálózat külön ellenőrzést igényel.
+
+## Megjelenés
+
+A főoldal, katalógus, esttervező és történetindító 360 × 800 és 1920 × 1080 méretben közös tipográfiát, navigációt és kártyastílust használ. Az esttervező, a szobanyitás és a helyi játékindítás fő gombja a kiemelt játék lila színátmenetét kapta. A páros felület saját színvilága megmaradt.

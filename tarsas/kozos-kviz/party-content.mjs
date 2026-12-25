@@ -61,3 +61,36 @@ export const BID = [
 ];
 // Rajzolós szavak: hétköznapi, jól rajzolható fogalmak.
 export const DRAW = ['bicikli','esernyő','elefánt','torta','vonat','kaktusz','gitár','napszemüveg','hóember','léghajó','csiga','világítótorony','pizza','sárkány','fogkefe','horgony','zsiráf','korona','bőrönd','teknős','rakéta','lufi','létra','szemüveg','hamburger','vitorlás','kulcs','pók','ejtőernyő','fagylalt','vár','béka','olló','lámpa','polip','dob','sátor','répa','bagoly','híd'];
+BID.push(
+ ['Hány perc van három teljes hétben?',30240,'perc'],
+ ['Hány kis kockából épül fel egy 12 × 12 × 12-es tömör kocka?',1728,'db'],
+ ['Hány kézfogás történik, ha 25 vendég mindegyike egyszer kezet fog mindenki mással?',300,'db'],
+ ['Hány métert tesz meg egy kerék 750 fordulattal, ha a kerülete 210 cm?',1575,'m']
+);
+DRAW.push(
+ 'búvár','iránytű','hinta','kenguru','bumeráng','kandalló','hajszárító','szélmalom','robot','sündisznó',
+ 'palacsinta','talicska','ananász','horgászbot','kukorica','roller','csizma','hegedű','gördeszka','homokóra',
+ 'távcső','vulkán','vízesés','pingvin','űrhajós','méhkas','hópehely','kalapács','akvárium','pálmafa'
+);
+LIKELY.push(
+ 'Ki rendezne bajnokságot a mosogatásból?',
+ 'Ki építene párnákból erődöt egy esős délutánon?',
+ 'Ki indulna el egy utazásra csak egy hátizsákkal?',
+ 'Ki ismerné fel a többieket a lépteikről?',
+ 'Ki alapítana klubot egyetlen taggal?',
+ 'Ki tanítana trükköket egy aranyhalnak?',
+ 'Ki találna titkos átjárót egy múzeumban?',
+ 'Ki készítene táblázatot a közös nyaralásról?',
+ 'Ki érkezne jelmezben egy hétköznapi vacsorára?',
+ 'Ki adna interjút egy utcai riporternek?',
+ 'Ki köszönne vissza egy hangosbemondónak?',
+ 'Ki találna fel új társasjátékot egy vonatúton?',
+ 'Ki nyitna könyvesboltot egy lakókocsiban?',
+ 'Ki tudna egy percig rímekben beszélni?',
+ 'Ki szerezne barátokat egy liftben?',
+ 'Ki készítene családfát a kedvenc sorozatához?',
+ 'Ki szerelne össze egy polcot útmutató nélkül?',
+ 'Ki vinne társasjátékot egy lakatlan szigetre?',
+ 'Ki rendezne filmfesztivált a nappaliban?',
+ 'Ki tudna pusztán kézjelekkel pizzát rendelni?'
+);

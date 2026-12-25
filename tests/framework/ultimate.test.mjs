@@ -91,3 +91,27 @@ test('Ultimate – tíz egymást követő játék, titkos hang, történet és c
    if(game==='derby')assert.equal(state.hub.teamScores.length,2);
  }
 });
+
+test('Vegyes bajnokságban a választott hossz a tényleges feladványok száma', async t=>{
+ const db=quizDB();t.after(()=>db.sqlite.close());
+ for(const rounds of [10,20,30])for(const game of ['bid','draw','bluff','likely','race','quiz','picture']){
+   const response=await handle(new Request('https://local.test/api/rooms',{method:'POST',body:JSON.stringify({
+     name:'TV',mode:'stage',hostRole:'display',source:'bank',kind:'quiz',hub:true,playlist:[game,'atlas'],rounds
+   })}),{DB:db},Date.now());
+   const {code,error}=await response.json();
+   assert.ok(code,error);
+   const spec=JSON.parse(db.sqlite.prepare('select question_order from rooms where code=?').get(code).question_order);
+   const tasks=spec.refs.filter(step=>step.t!=='pick');
+   assert.equal(tasks.length,game==='picture'?8:rounds,game);
+   assert.equal(new Set(tasks.map(x=>x.q??x.p??x.w??x.b??x)).size,tasks.length);
+ }
+});
+
+test('Nyomozás és történet – 30 eltérő jelenet, sorszámmal jelölt válaszok nélkül',()=>{
+ for(const id of ['casebook','tale']){
+   const cards=festivalDeck(id,Math.random,30);
+   assert.equal(new Set(cards.map(c=>c.q.replace(/\d+/g,''))).size,30);
+   assert.ok(cards.every(c=>c.a.every(a=>!a.includes(' · '))));
+   for(const count of [10,20])assert.deepEqual(festivalDeck(id,Math.random,count).map(c=>c.q),cards.slice(0,count).map(c=>c.q));
+ }
+});
