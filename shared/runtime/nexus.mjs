@@ -17,7 +17,8 @@ export function nexusHome(room) {
     <a class="nx-host" href="#play-online">${room?'Szoba megnyitása':'Szobát indítok'} <span aria-hidden="true">→</span></a>
     <a class="nx-cup" href="#arena">Kvízaréna</a>
     <a class="nx-love" href="#pair">Páros est</a>
-  </section>`;
+  </section>
+  <div class="duo4"><a href="#activity"><b>Activity</b><span>Egyszerű szavak · egy telefon →</span></a><a href="#league"><b>Esti bajnokság</b><span>Profilok, pontok és trófeák →</span></a></div>`;
 }
 
 export const featured = `<section class="nx-feature">

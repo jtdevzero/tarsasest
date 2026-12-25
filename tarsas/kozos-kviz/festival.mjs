@@ -1,8 +1,8 @@
 // Shared, self-contained game decks. Only a public prompt is sent to online players.
-import {topMovies,movieEmoji} from './film-pool.mjs';
+import {cinemaCards,bonusCards} from './film-pool.mjs';
 export const festival={
  melody:['Zenefelismerő','♫','Ismerd fel a dallamot a lejátszott hangokból.'],
- rebus:['Emoji rejtély','☀','14 magyar szólás és 300 filmes emoji-feladvány, választható betűtippekkel.'],
+ rebus:['Emoji rejtély','☀','1000 filmes rejtvény, sorozatok, játékok, hírességek, magyar retró és szólások.'],
  era:['Idővonal','◷','Keresd a legkorábbi vagy legkésőbbi eseményt.'],
  atlas:['Földrajzi kaland','◎','Utazz városról városra földrajzi nyomok alapján.'],
  vault:['Szabadulószoba','⚿','Hat zár választ el a világítótorony kijáratától.'],
@@ -19,30 +19,35 @@ const songs=[
  ['London Bridge','GAGFED EFG DEF'],['Mary Had a Little Lamb','EDCDEEE DDD EGG']
 ];
 const emoji=[
+ ['🐦✋🌳','Jobb ma egy veréb, mint holnap egy túzok'],['🐴🦵4','A lónak négy lába van, mégis megbotlik'],
+ ['🤫🥇','Hallgatni arany'],['🐶🗣🚫🦷','Amelyik kutya ugat, az nem harap'],
+ ['🐦🪶👨🤝','Madarat tolláról, embert barátjáról'],['⏰💰','Az idő pénz'],
+ ['🐌💧🏝','Lassú víz partot mos'],['🌅🪙','Ki korán kel, aranyat lel'],
+ ['👀🚫❤️🚫','Amit a szem nem lát, a szív nem fájlal'],['🌧️💨🧥','Eső után köpönyeg'],
+ ['🪨🪨🏰','Sok kicsi sokra megy'],['🛏️😴','Ki mint veti ágyát, úgy alussza álmát'],
+ ['🐺🌲🗣','Farkast emleget'],['🐇🐇🏃','Két nyulat kerget'],
+ ['🌳👀🚫🌲','Nem látja a fától az erdőt'],['👅🦴🚫','A nyelv nem csont'],
+
  ['🌧️🌧️☔','Szakad az eső'],['🪲➡️🐘','Bolhából elefántot csinál'],['🐟💧','Él, mint hal a vízben'],
  ['🧊❤️','Jégszívű'],['🐴🦷🔍','Ajándék lónak ne nézd a fogát'],['🐈🛍️','Zsákbamacska'],
  ['🌳🍎⬇️','Nem esik messze az alma a fájától'],['🪡🌾🔍','Tűt keres a szénakazalban'],
  ['🦉🐦👀','Bagoly mondja verébnek'],['🐶🥓🚫','Kutyából nem lesz szalonna'],
  ['☀️🌻','Napraforgó'],['❄️👨🥕','Hóember'],['🐊💧','Krokodilkönnyek'],['👂➡️👂','Egyik fülén be, a másikon ki']
 ];
-const films=[
- ['🚢🧊🌊','Titanic'],['👦🏠🎄🪤','Reszkessetek, betörők!'],['🦁👑🌅','Az oroszlánkirály'],
- ['🐠🔎🌊','Némó nyomában'],['🧸🤠🚀','Toy Story'],['🟢👹🏰🫏','Shrek'],
- ['🏠🎈👴🏻☁️','Fel!'],['🦖🚙🌴','Jurassic Park'],['🦈🌊🏖️','A cápa'],
- ['🚗⏰⚡','Vissza a jövőbe'],['💊🕶️💻','Mátrix'],['🌌⚔️🤖','Star Wars'],
- ['⚡🧙🏻‍♂️🦉🏰','Harry Potter'],['💍🧝🏻‍♂️🌋','A Gyűrűk Ura'],['🏴‍☠️💀🚢','A Karib-tenger kalózai'],
- ['🎭🕶️💣🏃','Mission: Impossible'],['🤖🔴👁️','Terminátor'],['👽🚀🌑','A nyolcadik utas: a Halál'],
- ['👻🚫🪤','Szellemirtók'],['🥊🏃‍♂️🏆','Rocky'],['✈️🕶️🏐','Top Gun'],
- ['💃🕺🍉🎶','Dirty Dancing'],['💗👱‍♀️👠','Barbie'],['⚛️💥🎩','Oppenheimer'],
- ['🏜️🪱🌕','Dűne'],['🚀🪐⏳','Csillagok között'],['🌀🛌🪙','Eredet'],
- ['💀🎸🌼','Coco'],['🐀👨‍🍳🍲','L’ecsó'],['🐼🥋🍜','Kung Fu Panda'],
- ['🌊🛶🐓','Vaiana'],['🏠🕯️🌺','Encanto'],['🧜‍♀️🐚🌊','A kis hableány'],
- ['🌹🫖🕯️🏰','A szépség és a szörnyeteg'],['🐱🕵️‍♂️🧀','Macskafogó'],
- ['🪿⚖️👊','Lúdas Matyi'],['🍉🕵️‍♂️🚬','A tanú'],['🐯🚚🥤','Üvegtigris'],
- ['🚇🎫🌃','Kontroll'],['🎬🇭🇺✈️','Valami Amerika']
-];
-const titleKey=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('hu').replace(/[^a-z0-9]/g,'');
-export const rebusFilms=Object.freeze([...films,...topMovies.map(title=>[movieEmoji(title),title]).filter(([,title])=>!films.some(([,known])=>titleKey(known)===titleKey(title)))].slice(0,300));
+export const rebusFilms=Object.freeze(cinemaCards.map(([q,t])=>[q,t]));
+export const allRebus=[...cinemaCards,...bonusCards,...emoji.map(([q,t])=>[q,t,'szolas'])];
+export const rebusLabels={alap:'Közönségkedvenc',klasszikus:'Filmtörténet',mozi:'Mozi',magyar:'Magyar film',mese:'Animáció',hos:'Képregényfilm',akcio:'Akció',kaland:'Kaland és sci-fi',sorozat:'Sorozat',jatekok:'Videójáték',hires:'Híres ember',retro:'Magyar retró',szolas:'Szólás vagy szófordulat'};
+export function selectRebus(category='mix',history=[],count=10,random=Math.random){
+ const pool=category==='mix'?allRebus:category==='film'?cinemaCards:allRebus.filter(row=>row[2]===category);
+ if(!pool.length)throw Error('Ismeretlen témakör');
+ const last=new Map(history.map((q,i)=>[q,i]));
+ const unseen=pool.filter(([q])=>!last.has(q));
+ for(let i=unseen.length-1;i>0;i--){
+  const j=Math.floor(random()*(i+1));[unseen[i],unseen[j]]=[unseen[j],unseen[i]];
+ }
+ const seen=pool.filter(([q])=>last.has(q)).sort((a,b)=>last.get(a[0])-last.get(b[0]));
+ return [...unseen,...seen].slice(0,Math.min(30,count));
+}
 const eras=['A gízai nagy piramis építése','Az első feljegyzett ókori olimpia','A Colosseum megnyitása','A magyar honfoglalás','Az Aranybulla kiadása','A mohácsi csata','A Lánchíd átadása','Budapest egyesítése','Az első újkori olimpia','Az első motoros Wright-repülés','Az első ember az űrben','Az első holdra lépés','A berlini fal leomlása','Magyarország EU-csatlakozása','A Római Birodalom bukása','A Magna Carta kiadása','Konstantinápoly elfoglalása','Amerika első európai elérése','A reformáció kezdete','Az angol polgárháború kezdete','Az Egyesült Államok függetlensége','A francia forradalom kezdete','A gőzmozdony első útja','A telefon szabadalmaztatása','Az Eiffel-torony átadása','Az első világháború kezdete','A második világháború vége','Az ENSZ megalakulása','Az első emberes űrrepülés','Az internet nyilvános elindulása'];
 const cities=[
  ['A Tejo torkolatánál sárga villamos vár.','Lisszabon'],['Az Akropolisz tövében jársz.','Athén'],
@@ -150,7 +155,7 @@ export function narrative(a){
  const opening=[a[0],a[1]&&'útnak indult '+a[1]+'.',a[2]&&'Talált '+a[2]+'.',a[3]&&'Vele tartott '+a[3]+'.',a[4]&&'Útjukat állta '+a[4]+'.',a[5]&&'Átjutottak '+a[5]+'.',a[6]&&'Jutalmuk '+a[6]+' lett.',a[7]&&'Ezután '+a[7]+'.'].filter(Boolean);
  return [...opening,...a.slice(8).map(beat=>beat[0].toLocaleUpperCase('hu')+beat.slice(1)+'.')].join(' ');
 }
-export function festivalDeck(game,random=Math.random,count=8){
+export function festivalDeck(game,random=Math.random,count=8,settings={}){
  count=Math.max(1,Math.min(30,Number.isInteger(count)?count:8));
  const mix=list=>{const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
  const pick=(list,n=4)=>mix(list).slice(0,n);
@@ -171,11 +176,13 @@ export function festivalDeck(game,random=Math.random,count=8){
    for(let octave=1;expanded.length<count;octave++)for(const [title,notes] of songs){if(expanded.length>=count)break;expanded.push([title+' · '+octave+'. hangfekvés',shift(notes,octave)]);}
    return mix(expanded).slice(0,count).map(([title,notes])=>card('Melyik dallamot hallod?',options(title,expanded.map(s=>s[0])),{notes}));
  }
- if(game==='rebus'||game==='atlas'){
-   const pool=game==='rebus'?[...emoji,...rebusFilms]:cities;
-   const expanded=pool;
-   return pick(expanded,Math.min(count,expanded.length)).map(([q,a])=>card(q,options(a,pool.map(v=>v[1]))));
+ if(game==='rebus'){
+   return selectRebus(settings.category,settings.history,count,random).map(([q,a,kind])=>{
+     const choices=options(a,allRebus.filter(row=>row[2]===kind).map(row=>row[1]));
+     return card(q,choices);
+   });
  }
+ if(game==='atlas')return pick(cities,count).map(([q,a])=>card(q,options(a,cities.map(v=>v[1]))));
  if(game==='era')return Array.from({length:count},(_,i)=>{
    const items=Array.from({length:4},(_,j)=>eras[(i*7+j*5)%eras.length]).sort((a,b)=>eras.indexOf(a)-eras.indexOf(b));
    return card(`${i+1}. idővonal · ${i%2?'Melyik történt legkésőbb?':'Melyik történt legkorábban?'}`,i%2?items.reverse():items);

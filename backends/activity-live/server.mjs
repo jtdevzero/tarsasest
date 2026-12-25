@@ -1,5 +1,6 @@
 import { openRooms } from './store.mjs';
 import { createHash, randomBytes, randomInt } from 'node:crypto';
+import { easyCards } from './easy.mjs';
 import { cards } from './cards.mjs';
 
 const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -15,7 +16,7 @@ const fail = (message, status = 409) => reply({ error: message }, status);
 function draw(room) {
   const mode = room.mode;
   if (!room.bags[mode].length) {
-    room.bags[mode] = cards[mode].filter((word) => word !== room.card);
+    room.bags[mode] = (room.easy ? easyCards : cards)[mode].filter((word) => word !== room.card);
   }
   const bag = room.bags[mode];
   return bag.splice(randomInt(bag.length), 1)[0];
@@ -127,7 +128,10 @@ export function createActivityAPI({
         (![2, 3, 4].includes(count) || ![30, 45, 60].includes(duration))
       )
         return fail('Érvénytelen csapatszám vagy köridő.', 400);
+      if (data.level !== undefined && !['normal','easy'].includes(data.level))
+        return fail('Ismeretlen nehézség.',400);
       const room = {
+        easy: data.level === 'easy',
         board,
         count,
         seconds: duration,

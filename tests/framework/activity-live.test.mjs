@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { createActivityAPI } from '../../backends/activity-live/server.mjs';
 import { cards } from '../../backends/activity-live/cards.mjs';
 
-test('Activity Live: külön szerepek, kártyacsere, egyszeri pont és lejárat', async () => {
+import {easyCards} from '../../backends/activity-live/easy.mjs';
+for (const level of ['normal','easy']) test(level+' · Activity Live: külön szerepek, kártyacsere, egyszeri pont és lejárat', async () => {
   let time = 100000;
   const api = createActivityAPI({ now: () => time });
   async function call(path, token, body) {
@@ -19,7 +20,7 @@ test('Activity Live: külön szerepek, kártyacsere, egyszeri pont és lejárat'
     );
     return { status: response.status, data: await response.json() };
   }
-  const tv = (await call('', null, {})).data;
+  const tv = (await call('', null, {level})).data;
   const path = '/' + tv.code;
   const phones = [];
   for (const name of ['Egy', 'Kettő', 'Három', 'Négy']) {
@@ -32,7 +33,7 @@ test('Activity Live: külön szerepek, kártyacsere, egyszeri pont és lejárat'
   const first = (
     await call(path + '/begin', phones[0], { revision: ready.revision })
   ).data;
-  assert(cards.mime.includes(first.card));
+  assert((level==='easy'?easyCards:cards).mime.includes(first.card));
   const guests = [tv.token, ...phones.slice(1)];
   for (const token of guests) {
     const snapshot = (await call(path, token)).data;

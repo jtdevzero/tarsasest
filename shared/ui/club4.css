@@ -1,0 +1,36 @@
+.duo4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:20px auto}
+.duo4 a,.stage4{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 94% -20%,color-mix(in srgb,var(--nx-accent) 24%,transparent),transparent 65%),var(--nx-panel);border:1px solid var(--nx-line);border-radius:24px;padding:clamp(18px,3vw,34px);color:var(--nx-text);overflow-wrap:anywhere}
+.duo4 a{display:grid;gap:8px;text-decoration:none}
+.duo4 a:after,.stage4:after{content:"";position:absolute;z-index:-1;top:-86px;right:-60px;width:175px;height:175px;border:1px solid var(--nx-accent);border-radius:42%;box-shadow:0 0 0 14px #9371ff15,0 0 0 32px #9371ff10,0 0 0 58px #9371ff0b;transform:rotate(32deg)}
+.duo4 b{font-size:clamp(1.35rem,3vw,2.1rem);letter-spacing:-.04em}
+.duo4 a:focus-visible,.v4 :focus-visible{outline:3px solid var(--nx-focus);outline-offset:3px}
+.v4{display:grid;gap:18px;max-width:900px;margin-inline:auto;overflow-wrap:anywhere}
+.v4 :is(input,select,button,form,label,div,section),.ultimate .field select{min-width:0;max-width:100%;box-sizing:border-box}
+.v4 .field{display:grid;gap:8px;margin-block:16px}
+.v4 :is(input,select){width:100%;padding:12px;border-radius:12px;color:var(--nx-text);background:var(--nx-bg);border:1px solid var(--nx-line);font:inherit}
+.v4 h1{font-size:clamp(2rem,6vw,4rem);line-height:1.04}
+.v4 :is(summary,button){min-height:44px;cursor:pointer}
+.v4 summary{margin:18px 0 0}
+#remaining{display:block;font-size:2rem;margin:20px auto;font-variant-numeric:tabular-nums}
+.scores4{list-style:none;padding:0;display:grid;gap:10px}
+.scores4 li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 12px;padding:14px;border:1px solid var(--nx-line);background:var(--nx-bg);border-radius:16px}
+.scores4 small{grid-column:2/-1;font-size:.75em}
+.scores4 li:first-child{border-color:var(--nx-accent);box-shadow:var(--nx-glow)}
+.scores4 strong{font-variant-numeric:tabular-nums}
+.tv4{position:fixed;inset:0;background:var(--nx-bg);color:var(--nx-text);overflow:auto;z-index:3000;font-size:clamp(1rem,2.6vw,3rem);padding:4vw;max-width:none;align-content:start;margin:0}
+.tv4 .stage4{overflow:visible}
+.tv4 .stage4:after{display:none}
+.v4 .row,.stage4 .row{display:flex;flex-wrap:wrap;gap:12px}
+.tv4 h1{font-size:clamp(2rem,5vw,7rem)}
+.v4 [role=status]:empty{display:none}
+@keyframes arrive4{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes glint4{0%,32%{transform:translateX(-150%) skewX(-18deg)}80%,100%{transform:translateX(160%) skewX(-18deg)}}
+@media(prefers-reduced-motion:no-preference){
+ html:not([data-motion=still]) :is(.stage4,.award,.scores4 li){animation:arrive4 .32s ease-out both}
+ html:not([data-motion=still]) :is(.ticket,.card,.duo4 a){transition:transform .22s}
+ html:not([data-motion=still]) :is(.ticket,.card,.duo4 a):is(:hover,:focus-within){transform:translateY(-3px)}
+ html:not([data-motion=still]) :is(.card,.ticket) .nx-cover{position:relative;overflow:hidden}
+ html:not([data-motion=still]) :is(.card,.ticket):is(:hover,:focus-within) .nx-cover:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 15%,#fff5,transparent 85%);animation:glint4 1s both;pointer-events:none}
+ html:not([data-motion=still]) .duo4 a:hover:after{transform:rotate(64deg);transition:transform .7s ease}
+}
+@media(display-mode:standalone){.v4{padding-bottom:max(24px,env(safe-area-inset-bottom))}}

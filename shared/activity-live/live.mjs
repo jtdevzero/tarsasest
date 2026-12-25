@@ -19,7 +19,7 @@ try {
 const button = (id, label) =>
   `<button type="button" data-action="${id}">${label}</button>`;
 function entry() {
-  board.innerHTML = `<h1>Activity Live</h1><p><a href="#belepes">Belépés telefonról ↓</a></p><p>A TV mutatja a táblát. A titkos feladványt csak az előadó telefonja kapja meg.</p>${setup()}${button('create', 'Szobát nyitok a TV-n')}<form id="belepes"><h2>Belépés telefonról</h2><label>Szobakód<input name="code" maxlength="6" minlength="6" required autocapitalize="characters"></label><label>Játékosnév<input name="name" maxlength="24" required autocomplete="nickname"></label><button type="submit">Csatlakozom</button></form>`;
+  board.innerHTML = `<h1>Activity Live</h1><p><a href="#belepes">Belépés telefonról ↓</a></p><p>A TV mutatja a táblát. A titkos feladványt csak az előadó telefonja kapja meg.</p><label>Feladványok<select id="activity-level"><option value="normal">Eredeti</option><option value="easy">Egyszerű · rövid szavak és mozdulatok</option></select></label>${setup()}${button('create', 'Szobát nyitok a TV-n')}<form id="belepes"><h2>Belépés telefonról</h2><label>Szobakód<input name="code" maxlength="6" minlength="6" required autocapitalize="characters"></label><label>Játékosnév<input name="name" maxlength="24" required autocomplete="nickname"></label><button type="submit">Csatlakozom</button></form>`;
 }
 function scoreboard(s) {
   return (
@@ -152,7 +152,7 @@ async function send(action, data = {}) {
         action === 'create'
           ? ''
           : '/' + encodeURIComponent(data.code) + '/join',
-        data,
+        action === 'create' ? {...data,level:board.querySelector('#activity-level').value} : data,
       );
       session = result;
       try {
@@ -224,7 +224,10 @@ document.addEventListener('visibilitychange', () => {
     refresh();
   }
 });
-if (session) {
+if (location.hostname.endsWith('.github.io')) {
+  session=null;
+  board.innerHTML='<h1>Activity</h1><p>A TV-s szobákhoz külön szerver szükséges. Egy telefonon itt is játszhattok, időkorlát nélkül is.</p><a href="../../#activity">Egytelefonos Activity indítása</a>';
+} else if (session) {
   board.textContent = 'Kapcsolódás a szobához…';
   refresh();
 } else entry();

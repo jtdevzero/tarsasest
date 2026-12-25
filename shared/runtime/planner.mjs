@@ -11,17 +11,17 @@ const styles={
 const groups={family:'melody rebus atlas codes bomb act estimate quickfive arcade story quiz picture party:draw party:race',
  friends:'echo derby impostor likely bluff never party:likely party:bluff party:bid',
  work:'casebook recall era codes act taboo wave scale quiz picture party:bid party:draw',
- pair:'closer radar match memories future honest bucket'};
+ pair:'pair-quiz closer radar match memories future honest bucket'};
 const active='echo act homlok activity18 taboo bomb'.split(' ');
 const cooperative='vault tale casebook codes act taboo homlok story closer memories future bucket party:draw'.split(' ');
 const has=(list,id)=>list?.split(' ').includes(id);
 export function suggest(games,p,favorites=[],offset=0){
-  const ranked=games.filter(g=>g.product!=='arena'&&g.minPlayers<=p.players&&g.maxPlayers>=p.players
+  const ranked=games.filter(g=>g.product!=='arena'&&(g.product!=='pair'||p.group==='pair')&&g.minPlayers<=p.players&&g.maxPlayers>=p.players
     &&g.minutes<=p.minutes&&(!g.adult||p.adult&&p.group!=='family')
     &&(g.festival?(p.device!=='one'||p.players<=8||['tale','vault','casebook','derby'].includes(g.festival)):p.device==='one'?!g.kind:g.kind&&g.kind!=='poll')
     &&(!p.only||favorites.includes(g.id)))
   .map((g,i)=>{
-    const id=g.festival||g.kind||g.id,why=[];
+    const id=g.festival||g.kind||(g.product==='pair'&&g.id==='quiz'?'pair-quiz':g.id),why=[];
     if(has(styles[p.mood],id))why.push('hangulat');
     if(has(groups[p.group],id))why.push('társaság');
     if(p.activity==='move'&&active.includes(id)||p.activity==='sit'&&!active.includes(id))why.push('aktivitás');
