@@ -1,9 +1,9 @@
 [
   {
     "path": "tarsas/tests/visual-feedback-flow.cjs",
-    "reason": "QA-01: 30 mp-es körben rögzített 7,5 mp válaszidő = 750 pont; 4 válasz/fő = 3000. Külön teszteredet támogatása.",
+    "reason": "QA-01: 30 mp-es körben rögzített 7,5 mp válaszidő = 750 pont; 4 válasz/fő = 3000. Külön teszteredet támogatása. Nexus: sötét alapbeállítás és mindkét témaváltás megőrzése újratöltéskor.",
     "before": "e943fdfed96baa0bda6726d5375609aac1d9dac8186ad1ecf7ca50d34f86314c",
-    "after": "492683d83b6a419e318f45701cd26d7f3e6dbcc47940e198468196207f425fa4"
+    "after": "b1187797d3e1c1596f6c69a12e7faa8acd651c28f4a9f6458127e455b258e5be"
   },
   {
     "path": "tarsas/harry-potter/tests/online.test.cjs",
