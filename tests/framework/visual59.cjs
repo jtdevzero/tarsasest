@@ -1,5 +1,5 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
-const routes=['#home','#games','#activity','#league','#party5','#ultimate','#arena','#adult','#settings',...('rebus melody atlas era casebook vault echo tale derby recall'.split(' ').map(x=>'#solo/'+x)),...require('../../shared/data/games.json').map(x=>x.href)];
+const routes=['#table','#escape',...Array.from({length:8},(_,i)=>'#table/'+i),'#home','#games','#activity','#league','#party5','#ultimate','#arena','#adult','#settings',...('rebus melody atlas era casebook vault echo tale derby recall'.split(' ').map(x=>'#solo/'+x)),...require('../../shared/data/games.json').map(x=>x.href)];
 module.exports=async browser=>{
  const root='test-artifacts/design';fs.mkdirSync(root,{recursive:true});
  const issues=[],preview=await browser.newPage({viewport:{width:720,height:Math.ceil(routes.length/6)*230}});
