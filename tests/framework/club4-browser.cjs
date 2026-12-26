@@ -17,13 +17,18 @@ const assert=require('node:assert/strict');
    await fits();
    assert(await p.evaluate(()=>{
     const rect=s=>document.querySelector(s).getBoundingClientRect();
-    return rect('.nav').bottom<=rect('#query').top &&
+    return rect('.nav').bottom<=innerHeight && rect('.nav').top>=rect('#shell').bottom && rect('.nav').top>innerHeight-100 &&
      rect('#query').width>=rect('.filters').width-1 &&
      rect('#results').top-rect('#count + a').bottom>=15 &&
      (innerWidth>520||rect('#results .card').width>=rect('#results').width-1);
    }), 'Játéktár '+width);
    await p.locator('#results .card').last().scrollIntoViewIfNeeded();
-   assert(await p.evaluate(()=>document.querySelector('.nav').getBoundingClientRect().bottom<=0));
+   assert(await p.evaluate(()=>{
+    const nav=document.querySelector('.nav').getBoundingClientRect();
+    const card=[...document.querySelectorAll('#results .card')].at(-1).getBoundingClientRect();
+    return nav.bottom<=innerHeight && nav.top>innerHeight-100 && card.bottom<=nav.top &&
+     document.querySelector('#shell').scrollTop>0 && document.querySelectorAll('.nav a').length===6;
+   }), 'Alsó menü '+width);
   }
   await p.setViewportSize({width:320,height:680});
   await p.goto(base+'#activity');await p.locator('#level').waitFor();
@@ -102,13 +107,18 @@ const assert=require('node:assert/strict');
    await fits();
    assert(await p.evaluate(()=>{
     const rect=s=>document.querySelector(s).getBoundingClientRect();
-    return rect('.nav').bottom<=rect('#query').top &&
+    return rect('.nav').bottom<=innerHeight && rect('.nav').top>=rect('#shell').bottom && rect('.nav').top>innerHeight-100 &&
      rect('#query').width>=rect('.filters').width-1 &&
      rect('#results').top-rect('#count + a').bottom>=15 &&
      (innerWidth>520||rect('#results .card').width>=rect('#results').width-1);
    }), 'Játéktár '+width);
    await p.locator('#results .card').last().scrollIntoViewIfNeeded();
-   assert(await p.evaluate(()=>document.querySelector('.nav').getBoundingClientRect().bottom<=0));
+   assert(await p.evaluate(()=>{
+    const nav=document.querySelector('.nav').getBoundingClientRect();
+    const card=[...document.querySelectorAll('#results .card')].at(-1).getBoundingClientRect();
+    return nav.bottom<=innerHeight && nav.top>innerHeight-100 && card.bottom<=nav.top &&
+     document.querySelector('#shell').scrollTop>0 && document.querySelectorAll('.nav a').length===6;
+   }), 'Alsó menü '+width);
   }
   await p.setViewportSize({width:320,height:680});
   await p.goto(base+'#activity');await p.locator('#level').selectOption('own');
