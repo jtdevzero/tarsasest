@@ -525,3 +525,18 @@ main p:not([class]){font-size:max(14px,1em)!important}
 .mode-options label{font-size:12px!important}
 /* A díszítő kártyarajz ne lógjon ki keskeny kijelzőn. */
 .hero-art{max-width:100%;overflow:hidden}
+
+/* Nexus – Éjfél után */
+html[data-theme=dark] body:has(#lobby.page){--tarsas-night:#080b18;--tarsas-gold:#ffd166;--tarsas-surface:#14182e;--tarsas-surface-2:#252044;--tarsas-border:#63558a;background:radial-gradient(ellipse at top,#29134e,transparent 680px),#080b18}
+#lobby .hero-grid{background:radial-gradient(ellipse at 82% 35%,#5822a5,transparent 62%),#0e0b26;color:#faf7ff;border:1px solid #644796;border-radius:28px;padding:clamp(18px,4vw,48px);overflow:hidden}
+#lobby .hero-title{color:#fff;font-size:clamp(2.5rem,5.6vw,4.7rem);letter-spacing:-.055em}
+#lobby .hero-title span{color:#d3afff}
+#lobby .hero-lead,#lobby .hero-facts{color:#e0d9fa}
+#lobby .hero-copy .eyebrow{color:#ffd166}
+#lobby .art-card{color:#211737;border:1px solid #ffffff73;box-shadow:0 12px 32px #09022188}
+#lobby .card-talk{background:linear-gradient(145deg,#ffe087,#ffac57);color:#25183d}
+html[data-theme=dark] body:has(#lobby.page) .panel{background:linear-gradient(150deg,#241a43,#12142c 78%);border-color:#554675}
+body:has(#lobby.page) .button-primary{background:linear-gradient(165deg,#8040e2,#6317d1);color:white;border:1px solid #c897ff;box-shadow:0 5px 25px #6300db55}
+body:has(#lobby.page) .button-primary:hover{background:#6020bb}
+body:has(#lobby.page) .prompt-card{background:radial-gradient(ellipse at top,#59279f,transparent 90%),#100d2b;color:white;border:1px solid #9966e7;box-shadow:0 8px 26px #09022155}
+body:has(#lobby.page) .prompt-card :is(.prompt-meta,.prompt-theme){color:#ffe09b}
