@@ -85,3 +85,26 @@
 html[data-quality=eco] *,html[data-quality=eco] *:before,html[data-quality=eco] *:after{animation:none!important;transition:none!important;backdrop-filter:none!important}
 html[data-quality=eco] .nx-start:before{display:none}
 html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
+
+/* Mobil játéktár: a menü a tartalommal együtt gördül. */
+#count + a.secondary{display:flex;width:fit-content;max-width:100%;margin:10px 0 20px}
+@media(max-width:900px){
+ #shell:has(#results) .nav{position:static;margin:10px auto 20px;max-width:100%;grid-template-columns:repeat(6,minmax(0,1fr))}
+ #shell:has(#results){padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+ #content:has(#results) .filters label{min-width:0;align-content:end}
+ #content:has(#results) .filters :is(input,select){width:100%;min-width:0;height:48px;font-size:16px}
+ #content:has(#results) .filters label:has(#query),#content:has(#results) .filters label:has([data-filter=type]){grid-column:1/-1}
+ #content:has(#results) .filters{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}
+ #content:has(#results) .catalog-extra{grid-column:1/-1}
+ #results .card-body{overflow-wrap:anywhere;min-width:0}
+}
+@media(max-width:520px){
+ #results.grid{grid-template-columns:minmax(0,1fr);gap:18px}
+ #results .card-body{padding:16px}
+ #results .card h3{font-size:20px}
+ #results .card p{font-size:15px}
+ #results .card .meta{font-size:13px}
+ #shell:has(#results) .nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+ #shell:has(#results) .nav a{font-size:12px}
+ #content:has(#results) .catalog-extra .filters{grid-template-columns:minmax(0,1fr)}
+}

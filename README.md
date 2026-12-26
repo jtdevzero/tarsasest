@@ -150,3 +150,6 @@ A rajztábla megnyitása eltávolítja a szót. A rajz, a saját pakli és a fé
 Az 5.4–5.7 funkciók elé hozott vizuális kiadás. A klub és a játékoldalak a közös palettát használják. A játékok kiemelőszíne az azonosítóból származik. A Beállítások → Stúdió → Grafika energiatakarékos módja kikapcsolja a klub animációit és egyszerűsíti az árnyékokat. Az önálló játékok saját játékmeneti animációit megtartjuk. Az Activity kockája a dobás eredményét jeleníti meg, a szám szövegként is látszik.
 
 Ellenőrzés: node --test tests/framework/board53.test.mjs, majd a builddel futó club4-browser.cjs és ultimate-browser.cjs (mobil, offline, energiatakarékos mód).
+
+### 5.8.1 · Mobil játéktár
+A játéktár menüje 900 px-ig együtt gördül az oldallal. A kereső teljes sort kap, 520 px-ig a játékok egy oszlopban látszanak. A club4-browser.cjs hat szélességen ellenőrzi a térközöket és a navigációt.
