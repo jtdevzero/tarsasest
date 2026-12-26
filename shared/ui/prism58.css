@@ -1,0 +1,87 @@
+/* Nexus 5.8 • a kártyák tónusa szűrés után is a játékot követi */
+#content,.card[data-game],.ticket{
+ --ray:hsl(var(--tone,267) 92% 70%);
+ --edge:color-mix(in srgb,var(--ray) 43%,var(--nx-line));
+ --aura:color-mix(in srgb,var(--ray) 15%,transparent);
+ --depth:inset 0 1px #ffffff20,0 12px 30px #06041922;
+}
+[data-theme=dark] body{
+ background:radial-gradient(ellipse at 12% 0%,#6746f527,transparent 55%),
+ radial-gradient(ellipse at 90% 16%,#14ccec12,transparent 50%),var(--nx-bg);
+ background-size:100% 100vh;background-repeat:no-repeat
+}
+.topbar .brand span{border-radius:35% 50% 35% 50%;background:linear-gradient(135deg,#18dee5,#773cea 55%,#d02693);box-shadow:inset 0 1px 2px #fff9,0 4px 20px #8241fa55}
+.nav a[aria-current=page]{box-shadow:inset 0 -3px var(--nx-accent);background:color-mix(in srgb,var(--nx-accent) 13%,var(--nx-panel));color:var(--nx-text)}
+.nx-start,.nx-act .act-intro,.nx-feature{
+ position:relative;isolation:isolate;overflow:hidden;
+ background:radial-gradient(ellipse at 78% 40%,#57269a88,transparent 57%),radial-gradient(ellipse at 0 120%,#00627c99,transparent 52%),#0c0924;
+ border:1px solid #7361b7;box-shadow:inset 0 1px #e3dcff44,0 15px 40px #09031e36
+}
+.nx-start:before,.nx-act .act-intro:before{
+ content:"";position:absolute;inset:-12%;z-index:-1;pointer-events:none;
+ background:radial-gradient(circle,#fff9 1px,transparent 1.5px) 5px 25px/103px 87px,
+ radial-gradient(circle,#99faff77 1px,transparent 2px) 0 0/157px 141px,
+ repeating-radial-gradient(ellipse at 72% 48%,transparent 0 8%,#bb9aff2b 8.1% 8.24%,transparent 8.4% 12%);
+ mask-image:linear-gradient(100deg,transparent 12%,black 79%)
+}
+.nx-start h1,.nx-act .act-intro h1{color:#fff;text-shadow:0 6px 26px #ab75ff55}
+.nx-start .nx-cta{box-shadow:inset 0 2px #fff8,0 4px 0 #b77604,0 10px 24px #ffae0036;background:linear-gradient(115deg,#fff1ad,#ffc13c);color:#251331}
+.nx-menu a,.duo4 a,.nx-actions>*{border:1px solid #ffffff36;box-shadow:inset 0 1px #fff2,0 6px 18px #09051b24}
+#content :is(.card[data-game],.ticket,.game-setup,.room-stage,.stage4,.local-stage .panel,.pair-question-card,.studio,.hub-box){
+ background:linear-gradient(145deg,var(--aura),transparent 54%),var(--nx-panel);
+ color:var(--nx-text);border-color:var(--edge);box-shadow:var(--depth)
+}
+.grid .card[data-game],.festival-grid .ticket{border-radius:22px;overflow:hidden}
+.grid .card[data-game] .card-body{border-top:3px solid var(--ray)}
+.card[data-game] .launch,.ticket .badge{font-weight:800;letter-spacing:.015em}
+#content :is(.primary,.secondary,.game-answer,.answer-grid button){border-radius:15px;min-height:44px}
+#content :is(.field select,.field input,.field textarea,.studio select){border-radius:13px;border-color:var(--edge)}
+#content :is(button,a,select,input,textarea):focus-visible{outline:3px solid var(--nx-focus);outline-offset:3px}
+#content :is(.game-timer,.room-code,.scores4 strong,.act-score b,#remaining){font-variant-numeric:tabular-nums;letter-spacing:.025em}
+#content :is(.game-timer,#remaining).urgent{color:var(--danger)}
+.nx-act .act-intro em{color:#7bffdf}
+.nx-act .variant53 label:has(:checked){box-shadow:inset 0 0 0 2px #fff6,var(--nx-glow)}
+.act-score span{border:1px solid currentColor;box-shadow:inset 0 -5px #0002}
+.nx-act #secret53{border:1px solid var(--edge);padding:clamp(16px,4vw,44px) 8px;border-radius:20px;box-shadow:var(--depth);background:linear-gradient(120deg,var(--aura),transparent),var(--nx-bg);color:var(--nx-text);text-wrap:balance}
+#remaining[data-clock=true]{display:grid;gap:7px;justify-items:center}
+#remaining[data-clock=true]:after{content:"";height:6px;border-radius:8px;width:100%;background:currentColor;transform:scaleX(var(--left,1));transform-origin:left}
+.track53{padding:7px;border-radius:18px;background:#0a0920;box-shadow:0 0 0 1px #76669a,0 10px 26px #0003}
+.track53>div{box-shadow:inset 0 2px #fff2,inset 0 -4px #0003;position:relative;font-variant-numeric:tabular-nums}
+.track53>div:is(:first-child,:last-child){grid-template-columns:1fr;color:#ffe9a7;background:#533016;border-color:#ffc045}
+.track53>div:first-child b{display:none}
+.track53>div.aim53{z-index:1;box-shadow:inset 0 0 14px #ffe39460,0 0 20px #ffc63b88}
+.die53{perspective:480px;gap:24px;padding:13px 0}
+.cube58{position:relative;width:52px;height:52px;flex:none;transform-style:preserve-3d;transform:rotateX(-14deg) rotateY(-19deg)}
+.cube58 i{position:absolute;inset:0;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:6px;place-items:center;background:linear-gradient(135deg,#fff,#bfbaff);border-radius:9px;box-shadow:inset 0 0 0 1px #9b94e2;transform:var(--spin,rotateY(0deg)) translateZ(26px);backface-visibility:hidden}
+.cube58 u{width:9px;height:9px;border-radius:50%;background:#291164;box-shadow:inset 1px 2px 3px #040222}
+.cube58 i:nth-child(2){--spin:rotateY(180deg)}
+.cube58 i:nth-child(3){--spin:rotateY(90deg);background:#9588da}
+.cube58 i:nth-child(4){--spin:rotateY(-90deg)}
+.cube58 i:nth-child(5){--spin:rotateX(90deg)}
+.cube58 i:nth-child(6){--spin:rotateX(-90deg)}
+.tv4{background:radial-gradient(ellipse at 50% 0,var(--aura),transparent 70%),var(--nx-bg)}
+.scores4 li{border-inline-start:5px solid var(--edge)}
+.scores4 li:first-child,.nx-act .stage4.end,.podium .place-1 .podium-step{border-color:#e4ac39;box-shadow:inset 0 0 32px #ffb5261a,0 6px 24px #b881251a}
+.tv4 .scores4 strong{font-size:1.45em}
+.tv4 .scores4 li{background:linear-gradient(105deg,var(--aura),transparent),var(--nx-bg)}
+@keyframes orbit58{to{transform:translate3d(4%,3%,0) rotate(5deg)}}
+@keyframes roll58{from{transform:translateY(-9px) rotateX(-374deg) rotateY(-559deg)}}
+@media(prefers-reduced-motion:no-preference){
+ html:not([data-motion=still],[data-quality=eco]) .nx-start:before{animation:orbit58 17s ease-in-out alternate infinite}
+ html:not([data-motion=still],[data-quality=eco]) .cube58{animation:roll58 .68s cubic-bezier(.16,.76,.25,1)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ html:not([data-motion=still],[data-quality=eco]) #content :is(.card[data-game],.ticket,.duo4 a){transition:transform .23s,box-shadow .23s}
+ html:not([data-motion=still],[data-quality=eco]) #content :is(.card[data-game],.ticket,.duo4 a):hover{transform:perspective(920px) translateY(-5px) rotateX(3deg) rotateY(-2deg);box-shadow:0 13px 30px var(--aura),0 0 0 2px var(--ray)}
+}
+@media(max-width:440px){
+ .track53{gap:4px;padding:5px}
+ .track53>div{padding:3px 1px;font-size:.82rem}
+ .track53 span{font-size:11px;white-space:nowrap}
+ .nx-act .stage4{gap:14px}
+ .nx-act .stage4:has(.track53){padding:12px}
+ .nx-act .stage4:has(.track53) .act-score span{padding:7px}
+}
+html[data-quality=eco] *,html[data-quality=eco] *:before,html[data-quality=eco] *:after{animation:none!important;transition:none!important;backdrop-filter:none!important}
+html[data-quality=eco] .nx-start:before{display:none}
+html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}

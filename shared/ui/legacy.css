@@ -74,3 +74,45 @@ html[data-nexus=pair] .games .game{transition-property:border-color,box-shadow}
 }
 /* A kártyák felirata és háttere ugyanazon képkockán váltson témát. */
 html[data-nexus=pair] .games .game > *{transition-duration:0s!important}
+
+/* A játékok saját válasz- és csapatszínei elsőbbséget kapnak. */
+html[data-nexus]{
+ --beam58:hsl(var(--tone,267) 87% 68%);
+ --wash58:color-mix(in srgb,var(--beam58) 14%,transparent);
+ --line58:color-mix(in srgb,var(--beam58) 55%,var(--nx-line))
+}
+html[data-nexus] body :is(.site-header,.game-header,.game-topline,.arena-header,.parent-navigation){
+ border-color:var(--line58)
+}
+html[data-nexus] :is(.setup-panel,.game-panel,.games .game,.info-panel,.lobby-panel,.challenge-card,.arena-hero,.launchpad){
+ border-color:var(--line58);border-radius:22px;box-shadow:inset 0 1px #fff2,0 10px 24px #08032024
+}
+html[data-nexus] :is(.scoreboard,.timer,.final-score,.score-value,.round-label){font-variant-numeric:tabular-nums}
+html[data-nexus] :is(.btn,.button,.club-return,.theme-toggle):focus-visible{outline:3px solid var(--nx-focus);outline-offset:3px}
+html[data-nexus] body:has(#age-consent):has(.hero-art){
+ background:radial-gradient(ellipse at 87% 5%,var(--wash58),transparent 40%),var(--nx-bg);color:var(--nx-text)
+}
+html[data-nexus] #lobby:has(#age-consent) .hero-grid{
+ background:radial-gradient(ellipse at 82% 55%,#7b2459,transparent 55%),linear-gradient(125deg,#100b2b,#271147);
+ border-radius:26px;box-shadow:inset 0 0 0 1px #c389e7;padding:clamp(16px,3vw,38px);overflow:hidden
+}
+html[data-nexus] #lobby:has(#age-consent) .hero-copy :is(h1,p,.eyebrow,.hero-facts,.hero-footnote){color:#fff3ff}
+html[data-nexus] #lobby:has(#age-consent) .hero-title :is(em,span){color:#ffaad7}
+html[data-nexus] #lobby:has(#age-consent) .hero-title{font-size:clamp(2rem,5vw,4.4rem);letter-spacing:-.045em;overflow-wrap:anywhere}
+html[data-nexus] #lobby:has(#age-consent) .art-card{border:1px solid #fff9;box-shadow:inset 0 2px #fff6,0 8px 0 #20073466,0 22px 40px #09011e66}
+html[data-nexus] #lobby:has(#age-consent) :is(.mode-options label,.level-option):has(:checked){box-shadow:inset 0 0 0 2px var(--beam58)}
+html[data-nexus] body:has(#age-consent) #game-content :is(.team-score.is-current,.final-score:first-child){border-color:var(--beam58);box-shadow:inset 0 -3px var(--beam58),0 0 18px var(--wash58)}
+html[data-nexus] body:has(#age-consent) #game-content .prompt-card{border-radius:22px;box-shadow:inset 0 0 0 2px #fff7,0 6px 0 #85399e,0 14px 28px var(--wash58)}
+html[data-nexus] body:has(#age-consent) .timer{border-bottom:3px solid var(--line58);padding-bottom:8px}
+@media(min-width:761px) and (max-width:1070px){
+ html[data-nexus] #lobby:has(#age-consent) .hero-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+ html[data-nexus] #lobby:has(#age-consent) .hero-grid{grid-template-columns:minmax(0,1fr)}
+ html[data-nexus] #lobby:has(#age-consent) .hero-copy{min-width:0;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){
+ html[data-nexus]:not([data-quality=eco],[data-motion=still]) .hero-art:hover .art-card{translate:0 -6px;transition:translate .24s}
+}
+html[data-nexus]:is([data-quality=eco],[data-motion=still]) :is(.art-card,.orbit,.art-spark,.brand-symbol,.hero-art,.games .game){animation:none!important;transition:none!important}
+html[data-nexus][data-quality=eco] :is(.panel,.art-card,.games .game){backdrop-filter:none!important;box-shadow:none!important}

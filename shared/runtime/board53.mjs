@@ -46,3 +46,11 @@ export function sketch(root){
  };
  root.querySelector('[data-clear53]').onclick=()=>{active=null;strokes=[];ctx.clearRect(0,0,canvas.width,canvas.height)};
 }
+
+// A látható szemek száma mindig a kisorsolt érték, a dobás csak megjelenítés.
+export function cube(value){
+ const dots=['','5','19','159','1379','13579','134679'];
+ const side=n=>'<i>'+[...dots[n]].map(p=>'<u style="grid-area:'+Math.ceil(p/3)+'/'+((p-1)%3+1)+'"></u>').join('')+'</i>';
+ const next=Math.min(value,7-value)%3+1,other=next%3+1;
+ return '<span class="cube58" aria-hidden="true">'+[value,7-value,next,7-next,other,7-other].map(side).join('')+'</span>';
+}
