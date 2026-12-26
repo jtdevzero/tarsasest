@@ -25,7 +25,7 @@ export function director(root,signal){
  function draw(){
   const first=queue[0];
   root.innerHTML=`<section class="section v4 conductor ${tv?'tv5':''}"><div class="row"><a href="#home">← Klub</a><a href="#league">Kupa és TV-pontok</a>${button('tv',tv?'Kezelőnézet':'TV-nézet')}</div>
-  <div class="stage4"><span class="eyebrow">Nexus 5.0 · Játékmester</span><h1>${first?'Következik':'Milyen legyen az este?'}</h1>
+  <div class="stage4"><span class="eyebrow">Nexus 5.3 · Játékmester</span><h1>${first?'Következik':'Milyen legyen az este?'}</h1>
   ${first?`<article class="spot5">${cover(first==='activity'?'act':'fest-'+first)}<div><h2>${ids[first]}</h2><p>${esc(roster().join(' · '))||'Adjátok körbe a telefont.'}</p><a class="primary" href="${link(first)}">Indítás</a></div></article>
   <p>${queue.length} játék van hátra. A játék végén térjetek vissza ide, és jelöljétek késznek.</p>
   ${button('done','Kész · következő játék')} ${queue.length>1?button('skip','Tegyük a végére'):''}

@@ -1,3 +1,4 @@
+import {board,roll,face,move,done,modeAt,sketch} from './board53.mjs';
 import {partyNext,get,recent} from './party5.mjs';
 import {recordScores} from './league.mjs';
 import {cover} from './covers.mjs';
@@ -15,14 +16,46 @@ export const packs={
   draw:'vízesés|iránytű|mozdony|mentőautó|kötélhíd|forgószél|mézeskalács|tengeralattjáró|fényképezőgép|kukoricás|földgömb|ejtőernyő|hőlégballon|gyalogosátkelő|napfogyatkozás|kaktusz|jéghegy|közlekedési lámpa|szélmalom|papagáj|kincses sziget|világítótorony|virágcsokor|felvonó|forró csoki|tábortűz|madárijesztő|távcső|focipálya|sárkányhajó|vonat a hídon|fagylaltos kocsi|lakókocsi|havas vulkán|szélkakas|gördeszkás béka|kalóztérkép|felnyíló híd|szivárványos esernyő|horgászó medve|barlangrajz|gólyafészek|buszmegálló|robotkutya|hajótörött|tükörtojás|teknős hátizsákkal|zongorabillentyűzet|kétpúpú teve|futópad|méhkas|sárkányeregetés|pálmafa hóban|vízimalom|csigalépcső|roncsautó|csillagvizsgáló|fejjel lefelé lógó denevér|erdei faház|körhinta'
  }
 };
-const combine=(a,b)=>a.split('|').flatMap(x=>b.split('|').map(y=>x+' '+y));
 const add=(level,key,list)=>{packs[level][key]+='|'+list.join('|')};
 add('easy','mime','nyújtózkodás|guggolás|súgás|nyelvöltés|lábujjhegyen járás|pacsizás|prüszkölés|hajvágás|borotva tisztítása|törölközés|arcfestés|szemcseppentés|szappanozás|körömvágás|fogöblítés|köhögés|könyöklés|sapkaigazítás|szalutálás|meghajlás|menetelés|ugróiskola|távolugrás|magasugrás|fekvőtámasz|felülés|kézilabdázás|görkorizás|bowlingozás|szörfözés|súrolókefe használata|korongozás|bábozás|gyurmázás|hímzés|horgolás|kötögetés|varrás|szeletelés|dagasztás|habverés|tálalás|hámozás|fagyizás|kóstolás|mosás|teregetés|zoknihúzás|szobafestés|pázsitlocsolás|ültetés|szüretelés|fűrészelés|csavarozás|szerelés|csomagküldés|ajtónyitás|kopogás|függönyhúzás|csengetés|kulcsfordítás|liftezés|taxileintés|pakolás|tankolás|motorozás|vitorlázás|hegymászás|sétálás|kutyaugatás|szárnycsapkodás|csipegetés|mézgyűjtés|vágtázás|rágcsálás|bólogatás|fejrázás|öklözés|pohárköszöntő|kínálás|tüsszentés elfojtása|karmesterkedés|furulyázás|trombitálás|rajzolás|írás|radírozás'.split('|'));
 add('easy','talk','kifutó|villamos|pénztárca|pénz|telefon|hűtő|szekrény|asztal|paplan|takaró|só|bors|liszt|cukor|hagyma|uborka|eper|szilva|őszibarack|leves|sütőtök|kolbász|jég|homokozó|álom|szülinap|naptár|király|királynő|rendőr|orvos|tanár|sofőr|kertész|fodrász|boltos|postás|cirkusz|mozi|színház|víziló|majom|orrszarvú|nyúl|róka|farkas|kecske|malac|borjú|tehén|liba|szamár|oroszlán|mézeskalácsfigura|patkó|baba|pelenka|cumisüveg|függöny|folyosó|tornaterem|játszótér|járda|garázs|állatkert|terasz|erkély|lift|vonatsín|motor|járat|füzet|tolltartó|vonalzó|ecset|ragasztó|tévé|billentyűzet|rádió|mozdonyvezető|hídpillér|kanyar|kirándulás|szünet|vasárnap|reggel|nyár'.split('|'));
 add('easy','draw','pálmafa|kör|négyzet|téglalap|téglafal|hófelhő|villám|csillagszóró|szemöldök|fül|orr|száj|láb|ujj|köröm|haj|bajusz|szakáll|szalmakalap|kesztyű|nadrág|póló|szoknya|ruha|öv|csat|nyakkendő|masni|szalag|nyalóka|fánk|keksz|kenyér|táblacsoki|ananász|narancs|citrom|málna|borsó|paprika|paradicsom|padlizsán|krumpli|tányér|lábas|serpenyő|üveg|pohár|kancsó|teáskanna|váza|kanna|fogkefe|fogas|zuhany|kád|léggömbcsokor|hintaágy|hóemberkalap|csónak|mentőöv|vitorla|bicikli|traktor|teherautó|helikopter|házikó kerítéssel|sámli|kanapé|ágyikó|járóka|bölcső|lakat|csavar|szög|kalapács|ásó|gereblye|lánc|focilabda|kocka|dominó|sakkfigura|gitár|zongora|furulya|mikrofon'.split('|'));
-add('normal','mime',combine('ásító|mérges|fütyülő|lopakodó|nevető|didergő|tüsszögő|nagyképű|csukladozó|ugráló|sántikáló|szomjas','pincér|balett-táncos|kertész|rendőr|karmester|fogorvos|bokszoló|űrhajós|fodrász'));
-add('normal','talk',combine('titkos|hajnali|váratlan|vasárnapi|téli|nyári|erdei|éjszakai|iskolai|családi|városi|falusi','kirándulás|találkozó|verseny|ünnepség|próba|előadás|vásár|vendégség|kaland'));
-add('normal','draw',combine('szemüveges|szárnyas|pöttyös|kalapos|csíkos|koronás|bajuszos|háromszemű|szakállas|masnis|alvó|mosolygó','hóember|csiga|polip|kaktusz|robot|bálna|sárkány|gomba|elefánt'));
+add('normal','mime',`szemüveg keresése a homlokon|szélben újságolvasás|lábujjhegyen lopakodás|spárgázó kapus|buborékfújás rágógumival|cipőbe szorult kavics|sárkányt eregető nagypapa|csomagtartóba préselt bőrönd|szelfi egy zsiráffal
+kártyavár összeomlása|homokvárat elmosó hullám|hajvágás tükör nélkül|zseblámpás nyomozás|egykezes tojástörés|szálka kihúzása|palackposta kihalászása|éneklés a zuhany alatt|gombostű keresése a szőnyegen
+két kutya egy pórázon|elakadt lemezjátszó|pattogó kukorica|csúszkálás zokniban|elromlott forgóajtó|túl magas polc|golfütés mellé|sátrat bontó vihar|elejtett születésnapi torta
+görcs a lábban|elefánt a porcelánboltban|mágneshorgászat|karácsonyfa befaragása|tűzoltó a rúdon|mozgólépcső rossz irányban|párás szemüveg törölgetése|hajó billegése|szilvás gombóc gyúrása
+súgás vizsgán|eltűnő tinta|futópadon telefonálás|forró leves fújása|szélvédő jégtelenítése|paplanhuzat cseréje|karnyújtásnyi távirányító|szoruló befőttesüveg|pórul járt bűvészinas
+kismadár etetése|párnacsata az ágyon|zongora felcipelése|futás pocsolyák között|krokodil fogmosása|mezítláb a kavicson|elszabadult kerti slag|barlangi tapogatózás|szoborrá dermedés
+túlterhelt bevásárlókocsi|görkorcsolyás kutyasétáltatás|csomóra kötött fülhallgató|lufira ülés|kötélen leereszkedés|jégtáblán egyensúlyozás|tűzrakás két bottal|víz alatti fényképezés|ajtónyitás teli kézzel
+ragasztószalag végének keresése|csúszda tetején meggondolod magad|lovagi párbaj|ébresztés tollpihével|alkudozás a piacon|díjátvétel könnyek között|túlfújt gumicsónak|göröngyös buszozás|álló taps
+függőágyból kiszállás|egér a nadrágszárban|sátorban öltözés|süteménylopás lábujjhegyen|focibíró piros lappal|vízisíelés kezdőknek|leszakadt kilincs|ostorcsattogtatás|tévedésből felvett kabát
+mentőmellény felvétele|hólabda elől elhajlás|sátorcipzár keresése|csőtörés a mosogató alatt|durranó pezsgő bontása|tányérpörgetés|megfordult esernyő|leégés a strandon|saját árnyéktól megijedés
+lemerült robot|széken hintázás|túl hosszú spagetti|elrontott tánclépés|tollaslabda a fán|gombóc a torokban|két kézzel zsonglőrködés|célfotós befutó|buszjegy lyukasztása
+lepke befogása|fáról szedett cseresznye|kínos kézfogás|feszülő cipőfűző|pukkanó szappanbuborék|hálózsákba bújás|súlytalanságban fogmosás|esőben térképolvasás|légpárnás matrac felfújása`.trim().split(/[|\n]/));
+add('normal','talk',`mosolyszünet|szélhámos|szemfényvesztés|bűnbak|kiskapu|vakvágány|zsákutca|láthatatlan tinta|féltékenység
+patthelyzet|időkapszula|árnyjáték|térképjel|közvélemény|szerencsehozó kabala|nézőpont|türelmi idő|felhőkarcoló
+körforgalom|cserbenhagyás|szellemhajó|önarckép|fényév|fényképalbum|levegővétel|álruhás király|könyvmoly
+vakmerőség|szállóige|örökmozgó|lélekjelenlét|első benyomás|katasztrófafilm|töréspont|visszajátszás|mérföldkő
+második esély|időeltolódás|idegenvezető|színfalak mögött|forgatókönyv|környezetvédelem|futótűz|nagyító alá vesz|világpremier
+irányváltás|sakk-matt|főpróba|bemelegítés|közös nevező|baklövés|néma csend|szívesség|tartalékterv
+repülő üzemmód|gyalogtúra|találmány|szóbeszéd|hamisítvány|kakukktojás|hajszálpontosság|szerepcsere|optikai csalódás
+közönségkedvenc|vándorserleg|győzelmi kör|lakatlan sziget|éjszakai műszak|vesztegzár|kísértetkastély|árnyoldal|borítékolható eredmény
+végállomás|utcazenész|kívánságlista|trónörökös|párhuzamos világ|árverés|árapály|gólyatábor|kerekasztal
+pihenőnap|büszkeség|tombola|borravaló|pletykafészek|bűvésztrükk|útlevél-ellenőrzés|színvak|távmunka
+könyvjelző|díszvendég|napforduló|hangulatjel|vészkijárat|időzített bomba|gondolatolvasás|döntetlen|léghajó
+szabadtéri mozi|földrengés|dobpergés|villámcsapás|légvonal|társasági élet|sárkányrepülés|lelkiismeret|lakásavató`.trim().split(/[|\n]/));
+add('normal','draw',`macska az akváriumban|hajó a palackban|kígyóbűvölő|holdjáró|mézeskalács házikó|fészek a kéményen|esőben ázó hóember|ablakban ülő cica|útkereszteződés
+sündisznó almával|felhők fölötti vár|műhold|lyukas zokni|kutya a holdon|buborékfújó hal|kirakós hiányzó darabbal|kidőlt fa|papírhajó a tóban
+kincsesláda a víz alatt|biciklis postás|zár a szíven|halacska koronával|óriáskerék|pókhálós padlás|sárkány a toronyban|hegymászó kötéllel|felhőből hulló pénz
+kapus a hálóban|békakirály|kétfejű sárkány|csúszós út tábla|csónak a híd alatt|pizzafutár|vakondtúrás|boszorkányüst|napernyős strand
+lufikkal repülő ház|kettétört ceruza|egér a sajtban|vonat az alagútban|teherautó létrával|napszemüveges ananász|robot a töltőn|vitorlás naplementében|kenguru az erszényében kicsinyével
+méhek a virág körül|repülő szőnyeg|kutyaház csonttal|egyensúlyozó artista|kártyavár|fejjel lefelé álló ház|vulkánkitörés|tojásból kibújó csibe|szellem a lepedő alatt
+félig teli pohár|esernyő alatt két ember|halászháló|árbócon lobogó kalózzászló|pingvin a jégtáblán|csillagkép|ugró delfin|távcsöves kalóz|torta gyertyákkal
+fa mögül kikukucskáló róka|óriáslábnyom|pálmafa alatti függőágy|kalapos napocska|elfújt gyertya|zuhanyzó elefánt|fejhallgatós teknős|kalitkából szabaduló madár|cipősdoboz
+kacsacsalád a tavon|háromágú szigony|jégkunyhó|csörgő ébresztőóra|mérleghinta|létrán mászó tűzoltó|félszemű óriás|űrállomás|kenyérpirítóból kiugró pirítós
+célkereszt|szalagos ajándékdoboz|üveggolyó|dombtetőn álló kápolna|kutyaszán|szélben hajló fa|kerékpárkosár virággal|világító lámpás|esőcsepp a levélen
+hajszárító|vízzel teli csizma|tűpárna|görbe tükör|szélzsák|ablaktörlő|hosszú nyakú dinoszaurusz|kéményseprő a tetőn|lovaskocsi
+félbevágott görögdinnye|kompátkelő|korcsolyázó hóember|szivárvány végén arany|törött szív|űrhajós a zászlóval|gombaház|körbefutó vasút|bálnából spriccelő víz`.trim().split(/[|\n]/));
 export const methods={mime:'Mutogasd!',talk:'Írd körül!',draw:'Rajzold le!'};
 const size=level=>Object.values(packs[level]).reduce((total,words)=>total+words.split('|').length,0);
 export function parsePack(raw){
@@ -45,6 +78,7 @@ export function hand(level,mode,n,custom=[],history=[]){
  });
 }
 export function activity(root,signal){
+ let race=false,die=0,mode,bags;
  let deck=[],turn=0,scores,names,seconds,deadline,timer,phase,level,raw="";
  const btn=(k,label)=>'<button type="button" class="'+(k==='skip'?'secondary':'primary')+'" data-act="'+k+'">'+label+'</button>';
  function paint(body){
@@ -54,7 +88,9 @@ export function activity(root,signal){
  function setup(){
   phase='setup';
   paint(`<header class="act-intro"><div><span class="eyebrow">Egy telefon · két csapat</span><h1>Activity <em>zsebben</em></h1>
-   <p>Mutogass, magyarázz vagy rajzolj! Minden találat egy pontot ér. A rajzoláshoz készítsetek papírt.</p></div>${cover('act')}</header>
+   <p>Mutogass, magyarázz vagy rajzolj! Gyors módban a találat egy pont. Rajzolhatsz a képernyőre vagy papírra.</p></div>${cover('act')}</header>
+   <fieldset class="variant53"><legend>Játékmód</legend><label><input type="radio" name="variant53" value="fast" checked> Gyors játék</label><label><input type="radio" name="variant53" value="race"> ⚄ Táblás verseny</label></fieldset>
+   <p id="rules53" hidden>Találatkor annyit léptek, amennyit dobtatok. Passznál maradtok. Váltakozó módban a célmező választ feladatot. ✋ Mutogatás · … Körülírás · ✎ Rajz. Váltakozó módban a 24-es célmező rajzos. Mindkét csapat ugyanannyiszor kerül sorra. A célban vagy a lapok elfogytával a messzebb jutó csapat nyer.</p>
    <div class="act-grid">
    <label class="field">Pakli<select id="level"><option value="easy">Egyszerű · ${size('easy')} lap</option><option value="normal">Haladó · ${size('normal')} feladvány</option><option value="own">Saját pakli</option></select></label>
    <label class="field">Feladat<select id="method"><option value="mix">Váltakozó</option>${Object.entries(methods).map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')}</select></label>
@@ -67,6 +103,11 @@ export function activity(root,signal){
  const scoresHTML=()=>'<div class="act-score">'+names.map((n,i)=>`<span>${esc(n)} <b>${scores[i]}</b></span>`).join('')+'</div>';
  const progress=()=>`<div class="act-progress">${turn+1}. / ${deck.length} <progress aria-label="Feladvány" value="${turn+1}" max="${deck.length}"></progress></div>`;
  function pass(){
+  die=0;
+  if(race){
+   phase='roll';
+   return paint(`${scoresHTML()}${progress()}<strong>${esc(names[turn%2])} dob</strong>${btn('roll','Dobás')}${board(scores,null,mode)}`);
+  }
   phase='pass';
   paint(`${scoresHTML()}${progress()}<h2>${esc(names[turn%2])}</h2><p>Most csak az előadó nézzen ide!</p>${btn('show','Mutasd a kártyát')}`);
  }
@@ -74,11 +115,12 @@ export function activity(root,signal){
   if(phase!=='reveal')return;
   clearInterval(timer);phase='result';
   const late=seconds && Date.now()>=deadline;
-  if(hit&&!late)scores[turn%2]++;
+  if(hit&&!late)scores[turn%2]=race?move(scores[turn%2],die,true):scores[turn%2]+1;
   const answer=deck[turn++][1];
-  paint(`<p>${late?'Lejárt az idő':hit?'Találat!':'Passz'}</p><h2>${esc(answer)}</h2>${scoresHTML()}${btn('next',turn===deck.length?'Eredmény':'Következő csapat')}`);
+  paint(`<p>${late?'Lejárt az idő':hit?'Találat!':'Passz'}</p><h2>${esc(answer)}</h2>${scoresHTML()}${btn('next',done(turn,deck.length,scores)?'Eredmény':'Következő csapat')}`);
  }
  root.addEventListener('change',e=>{
+  if(e.target.name==='variant53')root.querySelector('#rules53').hidden=e.target.value!=='race';
   if(e.target.id==='level')root.querySelector('#own5').hidden=e.target.value!=='own';
  },{signal});
  root.addEventListener('click',async e=>{
@@ -101,18 +143,33 @@ export function activity(root,signal){
    level=val('level');raw=val('words5');seconds=+val('duration');
    try{
     if(names[0].toLocaleLowerCase('hu')===names[1].toLocaleLowerCase('hu'))throw Error('Adjatok különböző csapatneveket.');
-    deck=hand(level,val('method'),+val('howmany'),level==='own'?parsePack(raw):[],get('seen.activity'));pass()
+    mode=val('method');race=root.querySelector('[name=variant53]:checked').value==='race';
+    const count=+val('howmany'),history=get('seen.activity');
+    deck=hand(level,mode,count,level==='own'?parsePack(raw):[],history);
+    if(race&&mode==='mix'&&level!=='own')bags=Object.fromEntries(Object.keys(methods).map(m=>[m,hand(level,m,count,[],history)]));
+    pass()
    }catch(err){root.querySelector('[role=status]').textContent=err.message}
+  }else if(k==='roll'&&phase==='roll'){
+   phase='pass';die=roll();
+   const target=move(scores[turn%2],die,true),task=mode==='mix'?modeAt(target):mode;
+   if(mode==='mix')deck[turn]=level==='own'?[task,deck[turn][1]]:bags[task].shift();
+   paint(`<div class="die53"><b aria-hidden="true">${face(die)}</b><div>${esc(names[turn%2])} · ${die} → ${target}. mező<br>${methods[task]}</div></div>${btn('show','Mutasd a kártyát')}<small>Csak az előadó nézzen ide!</small>${board(scores,target,mode)}`);
   }else if(k==='show'&&phase==='pass'){
    phase='reveal';deadline=Date.now()+seconds*1000;
    const [method,word]=deck[turn];if(level!=='own')recent('activity',[word]);
-   paint(`${progress()}<span class="eyebrow">${methods[method]}</span><h1>${esc(word)}</h1><p>${{mime:'Hang nélkül!',talk:'A szó részeit se mondd ki!',draw:'Betűk és számok nélkül!'}[method]}</p><strong id="remaining">${seconds?seconds+' mp':'Nincs időkorlát'}</strong><div class="row">${btn('hit','Találat +1')}${btn('skip','Passz')}</div>`);
+   paint(`${progress()}<span class="eyebrow">${methods[method]}</span><h1 id="secret53">${esc(word)}</h1>${method==='draw'?btn('sketch','Rajztábla · szó elrejtése'):''}<p>${{mime:'Hang nélkül!',talk:'A szó részeit se mondd ki!',draw:'Betűk és számok nélkül!'}[method]}</p><strong id="remaining">${seconds?seconds+' mp':'Nincs időkorlát'}</strong><div class="row">${btn('hit',race?'Találat · '+die:'Találat +1')}${btn('skip','Passz')}</div>`);
    if(seconds)timer=setInterval(()=>{const left=Math.ceil((deadline-Date.now())/1000);if(left<=0)resolve(false);else root.querySelector('#remaining').textContent=left+' mp'},200);
+  }else if(k==='sketch'&&phase==='reveal'){
+   const word=root.querySelector('#secret53');
+   if(!word)return;
+   word.remove();
+   e.target.closest('button').outerHTML='<div class="pad53"><canvas width="960" height="720" aria-label="Rajzfelület"></canvas><div class="row"><button class="secondary" data-undo53>Visszavonás</button><button class="secondary" data-clear53>Törlés</button></div></div>';
+   sketch(root);root.querySelector('canvas').scrollIntoView({block:'center'});
   }else if(k==='hit'||k==='skip')resolve(k==='hit');
   else if(k==='next'&&phase==='result'){
-   if(turn<deck.length)return pass();
-   phase='end';const recorded=recordScores('Activity',names,scores);paint(`<h1>${scores[0]===scores[1]?'Döntetlen!':esc(names[+(scores[1]>scores[0])])+' nyert!'}</h1>${scoresHTML()}${recorded?'<a href="#league">Eredmény a kupában</a>':''}${partyNext('activity')}${btn('again','Új játék')}`);
-  }else if(k==='again')setup();
+   if(!done(turn,deck.length,scores))return pass();
+   phase='end';const recorded=recordScores(race?'Activity Ultimate':'Activity',names,scores);paint(`<h1>${scores[0]===scores[1]?'Döntetlen!':esc(names[+(scores[1]>scores[0])])+' nyert!'}</h1>${scoresHTML()}${recorded?'<a href="#league">Eredmény a kupában</a>':''}${partyNext('activity')}${btn('again','Új játék')}`);
+  }else if(k==='again'&&phase==='end')setup();
  },{signal});
  signal.addEventListener('abort',()=>clearInterval(timer),{once:true});setup();
 }
