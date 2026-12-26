@@ -80,7 +80,7 @@ export function localGame(root,id,signal){
  function show(html){
    root.innerHTML=`<section class="section ultimate local-stage play5 game5-${id}"><div class="row"><a href="#ultimate">← Játékok</a><span class="eyebrow">${game.title} · ${round==null?'':Math.min(round+1,deck.length)+' / '+deck.length}</span></div>
     <div class="panel" tabindex="-1">${round!=null&&round<deck.length&&stage!=='end'?`<progress class="bar5" aria-label="Játékmenet" value="${round+1}" max="${deck.length}"></progress>${map(prompt())}`:''}${html}</div></section>`;
-   root.querySelector('.panel').focus({preventScroll:true});window.scrollTo(0,0);
+   root.querySelector('.panel').focus({preventScroll:true});root.closest('#shell')?.scrollTo(0,0);window.scrollTo(0,0);
  }
  const nameFields=count=>Array.from({length:count},(_,i)=>`<label class="field">${i+1}. játékos neve<input type="text" data-player-name="${i}" maxlength="20" autocomplete="off" placeholder="${i+1}. játékos" value="${esc(draftNames[i]||'')}"></label>`).join('');
  function setup(){
