@@ -116,3 +116,14 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
  #shell:has(#results) .nav a{font-size:clamp(9px,2.52vw,11px);letter-spacing:-.025em}
  #content:has(#results) .catalog-extra .filters{grid-template-columns:minmax(0,1fr)}
 }
+
+.case54{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;overflow-wrap:anywhere}
+.quest5 .case54 svg{max-height:122px}
+.case54 ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr));gap:8px;list-style:none;padding:0;margin:0}
+.case54 li{display:grid;padding:9px;gap:3px;border-radius:4px 12px 4px 4px;color:#271931;background:#ffe5a8;border-top:3px solid #fe7a86}
+.case54 li:nth-child(even){background:#b4f1ed;border-color:#1cb1b2}
+.case54 details{border-radius:12px;background:#14112e;color:#fff;border:1px solid #9381bd}
+.case54 details[open]{border-color:#69e8dc}
+.case54 summary{min-height:44px;font-weight:800}
+.game5-casebook .quest5 .case54 :is(p,h3){color:#f7f2ff;margin:0}
+.case54 details p{padding:0 12px 14px}

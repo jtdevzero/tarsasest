@@ -58,3 +58,26 @@ test('Csak közös kupák és valós holtversenyek számítanak',()=>{
  const a={name:'A',points:10,wins:2},b={name:'B',points:10,wins:1};
  assert.deepEqual(duel([[a],[a,b],[a,{...b,wins:2}],[b,{...a,points:8}]],'A','B'),[1,1,1]);
 });
+
+import {prepareCases,dossier} from '../../shared/runtime/dossier54.mjs';
+test('Kihallgatás – 20 ügy, négy vallomás, egyező bizonyítékok',()=>{
+ const cameras=new Set();
+ const art=new Set();
+ for(let mission=0;mission<files.length;mission++){
+  const cards=prepareCases(festivalDeck('casebook',Math.random,30,{mission}),files);
+  for(let n=0;n<30;n+=10){
+   const c=cards[n+5],who=c.a[c.correct],interview=c.dossier.interview;
+   assert.equal(interview.lines.size,4);
+   assert.equal(cards[n+9].a[cards[n+9].correct],who);
+   assert.ok(!cards[n+4].q.includes(who));
+   assert.ok(c.a.every(a=>interview.lines.get(a)));
+   assert.equal(dossier(c,['nyom'],String).split('<summary>').length,5);
+   cameras.add(interview.camera);
+   assert.match(c.dossier.drawing,/^M/);art.add(c.dossier.drawing);
+  }
+ }
+ assert.equal(cameras.size,20);
+ assert.equal(art.size,20);
+ const classic=festivalDeck('casebook',Math.random,10,{mission:'classic'});
+ assert.ok(prepareCases(classic,files).every(c=>!c.dossier));
+});
