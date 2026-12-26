@@ -25,6 +25,30 @@ const assert=require('node:assert/strict');
    await act(i%2?'skip':'hit');await act('next');
   }
   assert.match(await p.locator('.stage4 h1').innerText(),/Narancs/);
+  await act('again');
+  await p.locator('[name=variant53][value=race]').check();
+  await p.selectOption('#method','draw');await p.selectOption('#duration','0');
+  await act('start');await fits();
+  assert.equal(await p.locator('.track53>div').count(),25);
+  for(let round=0;round<10;round++){
+   await act('roll');await fits();
+   assert.equal(await p.locator('.aim53').count(),1);
+   await act('show');
+   if(!round){
+    await act('sketch');await fits();
+    assert.equal(await p.locator('#secret53').count(),0);
+    const canvas=p.locator('.pad53 canvas');await canvas.scrollIntoViewIfNeeded();
+    const box=await canvas.boundingBox();
+    const ink=()=>canvas.evaluate(c=>c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(x=>x));
+    for(const action of ['undo','clear']){
+     await p.mouse.move(box.x+10,box.y+10);await p.mouse.down();
+     await p.mouse.move(box.x+70,box.y+50,{steps:6});await p.mouse.up();
+     assert(await ink());await p.locator('[data-'+action+'53]').click();assert(!await ink());
+    }
+   }
+   await act(round===0?'hit':'skip');await act('next');
+  }
+  assert.match(await p.locator('.stage4 h1').innerText(),/Narancs/);
   await p.goto(base+'#league');await p.locator('#enroll4 input').fill('Anna, Dénes');
   await p.locator('#enroll4 button').click();
   await p.locator('summary').first().click();await p.locator('[name=p0]').fill('2');

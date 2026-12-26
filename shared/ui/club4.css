@@ -108,3 +108,23 @@
 .conductor .spot5 .nx-cover{background-color:var(--nx-raised)}
 .nx-act .stage4:focus:not(:focus-visible){outline:none}
 @media(max-width:480px){.play5 .answer-grid:not(.letter-grid){grid-template-columns:1fr}.play5 .answer-grid:not(.letter-grid) button{min-height:54px}.play5 .panel h2{font-size:clamp(1.2rem,5.3vw,1.5rem);line-height:1.24}}
+
+.nx-act .variant53{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;min-width:0}
+.variant53 legend{font-weight:750;margin-bottom:8px}
+.variant53 label{cursor:pointer;flex:1 1 190px;display:flex;align-items:center;gap:10px;background:var(--nx-bg);border-radius:16px;padding:14px;border:1px solid var(--nx-line)}
+.variant53 label:has(:checked){background:var(--nx-action);color:white;box-shadow:var(--nx-glow)}
+.nx-act .variant53 input{width:20px;min-height:20px;margin:0;accent-color:#6335d3}
+.track53{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;width:min(100%,510px);margin:auto}
+.track53>div{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:4px;line-height:1.05;min-height:50px;border-radius:12px;background:#31205c;color:#eee4ff;border:1px solid #7956bd}
+.track53 [data-kind=draw]{background:#113d41;color:#9ffbe7;border-color:#1b817c}
+.track53 [data-kind=mime]{background:#512145;color:#ffceeb;border-color:#993d7a}
+.track53 span{grid-column:1/-1;font-size:clamp(12px,3vw,18px);min-height:1.1em}
+.track53 .aim53{outline:3px solid #ffd166;box-shadow:0 0 20px #ffae3566}
+.die53{display:flex;align-items:center;justify-content:center;gap:16px;font-weight:800}
+.die53 b{font-size:4rem;line-height:1;color:var(--nx-accent)}
+.pad53 canvas{display:block;width:min(100%,65vh);aspect-ratio:4/3;margin:0 auto 10px;background:#fffdf6;border-radius:14px;touch-action:none;cursor:crosshair;outline:1px solid var(--nx-line)}
+.nx-act .stage4:has(canvas){gap:10px}
+.nx-act .pad53 button{min-height:44px}
+.nx-act .stage4{grid-template-columns:minmax(0,1fr)}
+@media(prefers-reduced-motion:no-preference){html:not([data-motion=still]) .die53 b{animation:dice53 .45s ease-out}}
+@keyframes dice53{from{transform:rotate(-160deg) scale(.5)}to{transform:none}}

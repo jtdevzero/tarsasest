@@ -1,4 +1,4 @@
-# Társasest · Nexus 5.0 · Party Edition
+# Társasest · Nexus 5.3 · Party Edition
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
@@ -138,3 +138,9 @@ Az Ultimate helyi játékaiban 15 tízzáras szoba, 20 új nyomozás és a klass
 A földrajzi pakli 40 városi nyomot és 460 hely–ország kérdést tartalmaz. Az idővonal 100 történelmi eseményét 100 amerikai mozibemutató és 300 díjazás egészíti ki. Forrásadatok a [Vega filmadatokból](https://github.com/vega/vega-datasets/blob/main/data/movies.json) és a [TidyTuesday Nobel-összesítéséből](https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-05-14). Az összehasonlítás alapja az év, egy kérdésben négy különböző év szerepel.
 
 Az új modulok a shared/ könyvtárból automatikusan bekerülnek a verziózott offline csomagba. Az Éjfél után saját gyorsítótárral működik az első online betöltése után. A Pages kiadása nem telepít szobaszervert vagy Workert. A teljes ellenőrzés része az npm test és a tests/framework/club4-browser.cjs.
+
+## 5.1–5.3 · Activity Ultimate
+
+A [helyi Activity](https://jtdevzero.github.io/tarsasest/#activity) gyors és táblás módot kínál. A 24 lépéses pályán a két csapat felváltva dob. A jelölt mezőre csak találatkor lépnek. A célt elérve a megkezdett forduló végigmegy. Ha elfogytak a kártyák, a megtett távolság dönt. A célon túldobás 24-et ér. A fix feladattípus felülírja a mező típusát.
+
+A rajztábla megnyitása eltávolítja a szót. A rajz, a saját pakli és a félbehagyott táblás kör nem kerül tartós tárba. A 324 kombinált haladó lap helyét egyenként írt feladványok vették át. Mindhárom módban 167 könnyű és 168 haladó lap van. A teljes, offline böngészős próba a club4-browser.cjs része. A külön Activity Live szerver változatlan.
