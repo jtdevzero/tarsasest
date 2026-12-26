@@ -32,6 +32,8 @@ const assert=require('node:assert/strict');
   assert.equal(await p.locator('.track53>div').count(),25);
   for(let round=0;round<10;round++){
    await act('roll');await fits();
+   assert.equal(await p.locator(".cube58 i").count(),6);
+   assert.equal(await p.locator(".cube58").evaluate(el=>getComputedStyle(el).animationName),"none");
    assert.equal(await p.locator('.aim53').count(),1);
    await act('show');
    if(!round){

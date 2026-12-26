@@ -1,4 +1,4 @@
-# Társasest · Nexus 5.3 · Party Edition
+# Társasest · Nexus 5.8 · Party Edition
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
@@ -144,3 +144,9 @@ Az új modulok a shared/ könyvtárból automatikusan bekerülnek a verziózott 
 A [helyi Activity](https://jtdevzero.github.io/tarsasest/#activity) gyors és táblás módot kínál. A 24 lépéses pályán a két csapat felváltva dob. A jelölt mezőre csak találatkor lépnek. A célt elérve a megkezdett forduló végigmegy. Ha elfogytak a kártyák, a megtett távolság dönt. A célon túldobás 24-et ér. A fix feladattípus felülírja a mező típusát.
 
 A rajztábla megnyitása eltávolítja a szót. A rajz, a saját pakli és a félbehagyott táblás kör nem kerül tartós tárba. A 324 kombinált haladó lap helyét egyenként írt feladványok vették át. Mindhárom módban 167 könnyű és 168 haladó lap van. A teljes, offline böngészős próba a club4-browser.cjs része. A külön Activity Live szerver változatlan.
+
+## 5.8 · Nexus megjelenés
+
+Az 5.4–5.7 funkciók elé hozott vizuális kiadás. A klub és a játékoldalak a közös palettát használják. A játékok kiemelőszíne az azonosítóból származik. A Beállítások → Stúdió → Grafika energiatakarékos módja kikapcsolja a klub animációit és egyszerűsíti az árnyékokat. Az önálló játékok saját játékmeneti animációit megtartjuk. Az Activity kockája a dobás eredményét jeleníti meg, a szám szövegként is látszik.
+
+Ellenőrzés: node --test tests/framework/board53.test.mjs, majd a builddel futó club4-browser.cjs és ultimate-browser.cjs (mobil, offline, energiatakarékos mód).

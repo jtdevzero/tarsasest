@@ -24,3 +24,18 @@ test('Pálya, jelölés, feladateloszlás és fix feladat',()=>{
   assert.equal(board([1,1],null,k).split('data-kind="'+k+'"').length,26);
  }
 });
+
+import {cube} from '../../shared/runtime/board53.mjs';
+import {hue} from '../../shared/runtime/prism58.mjs';
+test('Nexus 5.8 • ugyanaz a szín a polcon és játék közben',()=>{
+ for(const id of ['melody','rebus','atlas','casebook'])assert.equal(hue('fest-'+id),hue('solo/'+id));
+ assert.notEqual(hue('activity'),hue('activity18'));
+});
+test('Nexus 5.8 • a kocka elülső lapja mutatja a dobást',()=>{
+ for(let d=1;d<=6;d++){
+  const faces=[...cube(d).matchAll(/<i>(.*?)<\/i>/g)].map(m=>m[1].split('<u ').length-1);
+  assert.equal(faces[0],d);
+  for(let i=0;i<6;i+=2)assert.equal(faces[i]+faces[i+1],7);
+  assert.deepEqual(faces.sort(),[1,2,3,4,5,6]);
+ }
+});

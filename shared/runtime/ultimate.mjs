@@ -1,3 +1,4 @@
+import {hue} from './prism58.mjs';
 import {partyNext,get,recent} from './party5.mjs';
 import {rooms,files} from './adventure5.mjs';
 import {melodies} from '../../tarsas/kozos-kviz/festival.mjs';
@@ -42,7 +43,7 @@ export function collection(){
  return `<section class="section ultimate"><div class="marquee"><span class="eyebrow">ULTIMATE · 10 JÁTÉK</span>
  <h1>Ma tiétek a színpad.</h1><p>Adjatok körbe egy telefont, vagy játsszatok saját kijelzőn egy közös szobában.</p>
  <div class="row"><a class="primary" href="#party5">Játékmester</a><a class="secondary" href="#league">Esti bajnokság</a><a class="primary" href="#planner">Esttervező</a><a class="secondary" href="#settings">Megjelenés</a></div></div>
- <div class="festival-grid">${additions.map((g,i)=>`<article class="ticket">${cover(g.id)}
+ <div class="festival-grid">${additions.map((g,i)=>`<article class="ticket" style="--tone:${hue(g.id)}">${cover(g.id)}
  <div><h2>${g.title}</h2><p>${g.description}</p><small>${g.minPlayers}–24 fő · kb. ${g.minutes} perc</small>
  <div class="row"><a class="primary" href="#solo/${g.festival}">Egy telefon</a><a class="secondary" href="#hub/phones/${g.festival}">Online</a><a class="secondary" href="#hub/stage/${g.festival}">TV</a></div></div></article>`).join('')}</div></section>`;
 }
@@ -209,7 +210,7 @@ export function localGame(root,id,signal){
 export function initStudio(){
  const html=document.documentElement;
  const set=(name,value)=>{html.dataset[name]=value;try{localStorage.setItem('tarsasest.'+name,value);}catch{}};
- try{for(const name of ['palette','motion'])html.dataset[name]=localStorage.getItem('tarsasest.'+name)||'';}catch{}
+ try{for(const name of ['palette','motion','quality'])html.dataset[name]=localStorage.getItem('tarsasest.'+name)||'';}catch{}
  document.addEventListener('change',e=>{if(e.target.dataset.style)set(e.target.dataset.style,e.target.value);});
  let install;
  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();install=e;const b=document.querySelector('#install-app');if(b)b.hidden=false;});
@@ -218,6 +219,7 @@ export function initStudio(){
    const event=install;install=null;e.target.hidden=true;await event.prompt();
  });
  return ()=>`<section class="panel studio"><h2>Stúdió</h2><label>Színvilág<select data-style="palette">${[['','Nexus'],['sea','Lagúna'],['ember','Naplemente']].map(([v,t])=>`<option value="${v}" ${html.dataset.palette===v?'selected':''}>${t}</option>`).join('')}</select></label>
+ <label>Grafika<select data-style="quality"><option value="">Teljes</option><option value="eco" ${html.dataset.quality==='eco'?'selected':''}>Energiatakarékos</option></select></label>
  <label>Mozgás<select data-style="motion"><option value="">Rendszer szerint</option><option value="still" ${html.dataset.motion==='still'?'selected':''}>Csökkentett</option></select></label>
  <button id="install-app" class="primary" ${install?'':'hidden'}>Alkalmazás telepítése</button>
  <p>iPhone-on a Safari megosztás menüjében válaszd a Főképernyőhöz adást. Az első online betöltés után a tíz Ultimate játékot egy telefonon offline is indíthatod.</p><a href="#ultimate">Offline játéktár →</a></section>`;
