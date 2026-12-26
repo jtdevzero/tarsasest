@@ -63,3 +63,11 @@ for (const level of ['normal','easy']) test(level+' · Activity Live: külön sz
   assert.equal(Object.hasOwn(ended, 'card'), false);
   assert.deepEqual(ended.scores, [1, 0]);
 });
+test('Activity Live – mindkét módban 54 könnyű és 48 normál feladat',()=>{
+ const all=[];
+ for(const mode of ['mime','talk']){
+  assert.equal(easyCards[mode].length,54);assert.equal(cards[mode].length,48);
+  all.push(...easyCards[mode],...cards[mode]);
+ }
+ assert.equal(new Set(all.map(word=>word.trim().toLocaleLowerCase('hu'))).size,204);
+});

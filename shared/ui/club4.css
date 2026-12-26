@@ -34,3 +34,32 @@
  html:not([data-motion=still]) .duo4 a:hover:after{transform:rotate(64deg);transition:transform .7s ease}
 }
 @media(display-mode:standalone){.v4{padding-bottom:max(24px,env(safe-area-inset-bottom))}}
+
+/* Activity */
+.nx-act .stage4{padding:clamp(16px,3vw,30px);text-align:center;display:grid;gap:20px;align-content:center;min-height:320px}
+.nx-act .stage4.setup{text-align:left}
+.nx-act .act-intro{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:18px;border-radius:20px;padding:clamp(16px,3vw,28px);background:radial-gradient(ellipse at 86% 40%,#53219e,transparent 58%),#0e0b26;border:1px solid #644796;color:#fff}
+.nx-act .act-intro h1,.nx-act .act-intro p{color:inherit;margin:10px 0 0}
+.nx-act .act-intro em{color:#d3afff;font-style:normal}
+.nx-act .act-intro .eyebrow{color:#ffd166}
+.nx-act .nx-cover{border-radius:18px;transform:rotate(4deg);box-shadow:0 12px 32px #0007,0 0 0 1px #ffffff42}
+.nx-act .act-grid,.act-score{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.nx-act .field{margin:0;font-weight:700}
+.nx-act :is(input,select){min-height:48px;font-size:1rem;font-weight:500}
+.nx-act button{min-height:52px;font-weight:800;justify-content:center;flex:1}
+.nx-act .primary{background:var(--nx-action);color:white;box-shadow:var(--nx-glow);border:1px solid #c897ff}
+.nx-act .row{display:flex;gap:12px;flex-wrap:wrap}
+.act-score span{border-radius:16px;background:#3c1b15;color:#ffbb83;padding:12px;font-weight:700}
+.act-score span+span{background:#102451;color:#8fdcff}
+.act-score b{display:block;font-size:2rem;color:white}
+.act-progress{display:flex;align-items:center;gap:14px;font-variant-numeric:tabular-nums}
+.act-progress progress{flex:1;min-width:0;height:12px;accent-color:var(--nx-accent)}
+.nx-act .reveal h1,.nx-act .stage4 h2{margin:0;padding:clamp(20px,5vw,48px) 12px;font-size:clamp(1.9rem,5vw,3.8rem);border-radius:20px;background:radial-gradient(ellipse at top,#59279f,transparent 90%),#100d2b;color:#fff;border:1px solid #9966e7;line-height:1.12}
+.nx-act #remaining{font-size:1.55rem;font-variant-numeric:tabular-nums;color:var(--nx-accent)}
+.nx-act .stage4:not(.setup) p{margin:0}
+@media(max-width:680px){
+ .nx-act .act-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+ .nx-act .act-intro{display:block;position:relative;overflow:hidden;isolation:isolate}
+ .nx-act .nx-cover{position:absolute;z-index:-1;right:-5%;bottom:0;width:85%;opacity:.23;transform:rotate(-8deg)}
+ .nx-act .act-intro p{font-size:.94rem}
+}

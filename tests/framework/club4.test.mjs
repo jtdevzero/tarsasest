@@ -5,7 +5,7 @@ import {normal,solved} from '../../shared/runtime/ultimate.mjs';
 import {suggest} from '../../shared/runtime/planner.mjs';
 import {readFileSync} from 'node:fs';
 import {standings} from '../../shared/runtime/league.mjs';
-import {hand,methods} from '../../shared/runtime/activity-table.mjs';
+import {hand,methods,packs} from '../../shared/runtime/activity-table.mjs';
 
 test('minden feladvány megoldható az ábécével, a számok eleve láthatók',()=>{
  assert.equal(allRebus.length,1150);
@@ -46,4 +46,13 @@ test('Activity egy telefonon, minden mód külön ismétlődés nélkül',()=>{
 test('bajnokság: holtversenyben több győztes kör',()=>{
  const result=standings({names:['A','B'],rounds:[{points:[1,0]},{points:[1,0]},{points:[0,2]}]});
  assert.deepEqual(result.map(r=>[r.name,r.points,r.wins]),[['A',2,2],['B',2,1]]);
+});
+test('Activity – a két pakli diszjunkt és minden feladattípus egyformán gyakori',()=>{
+ const all=[];
+ for(const [level,count] of [['easy',80],['normal',60]])for(const mode of Object.keys(methods)){
+  const words=packs[level][mode].split('|');
+  assert.equal(words.length,count);
+  all.push(...words.map(word=>word.trim().toLocaleLowerCase('hu')));
+ }
+ assert(!all.includes(''));assert.equal(new Set(all).size,420);
 });

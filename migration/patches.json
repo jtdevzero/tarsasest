@@ -172,5 +172,53 @@
     "reason": "A bővített 300 filmes feladványpakli beemelése a Worker bundle-be, hogy a telepített online szolgáltatás is ugyanazt a forráscsomagot használja.",
     "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
     "after": "8f3c9b4ca037a1685bcd311fccd956b3fd5a18b41b19c78fcea7e3d8684204ae"
+  },
+  {
+    "path": "tarsas/activity18/README.md",
+    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "before": "243ab80001ced8a99f616340bb7d7594477ef8b5c50261173c27b8767978d078",
+    "after": "2189d15bb50e636af282e219f2bbd577017955fe3801141b4b2a607ec6500394"
+  },
+  {
+    "path": "tarsas/activity18/difficulty.js",
+    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "before": "e55010d7f5d04653b1865b443a8c036d28cf1cc479191e614d1de52108cebc12",
+    "after": "f4e746baaa34c2c63c1f2fa74af06f3fc1231294388f9c497f967ce5467fa337"
+  },
+  {
+    "path": "tarsas/activity18/index.html",
+    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "before": "eecfda2d6071f695fad45898bc184dd4f5bf950afa93d2eefd10d02171c6b492",
+    "after": "7048abfddda11796627f35d5126bb64cc172c647a16c208325f249dca62e84b0"
+  },
+  {
+    "path": "tarsas/activity18/prompt-metadata.js",
+    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "before": "08559e98cde292eec55cdef282540e321a393c1b96f44c72668a787503136e62",
+    "after": "9664dda7faafc740af2f3c098179e4065e1d63f71b043f9552e1890d4711dea6"
+  },
+  {
+    "path": "tarsas/activity18/prompts.js",
+    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "before": "e6e9cabbdb8dd0c9848f4b9a503ebd1b8d41a3f806048a4acc5d03df6c8c3685",
+    "after": "fecdb007671d09993640935ed00312eacb5c6efb1e5e6a982e130dc3dd0bea04"
+  },
+  {
+    "path": "tarsas/activity18/styles.css",
+    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "before": "a8eeeeea1c1281412c8a10e42929cac0612c97cb761b8a47e3fa631100d106fb",
+    "after": "1ee094a11d667fa8c37e0b069dde149bcccd3d238766b885a9d8eb13a45c705a"
+  },
+  {
+    "path": "tarsas/activity18/sw.js",
+    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "before": "e0156f9a69d798b30d0d379a820083a7af725f82ac5d84d6486547d68d57586b",
+    "after": "323f797a30b27907b5387cbd3c9592a09c1b7336349cd7f2080d850d48964df9"
+  },
+  {
+    "path": "tarsas/activity18/tests/game.test.js",
+    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "before": "235c7b5996b639ad918be9030243624a3c749e1a9c14e77f54c530f0965a0b12",
+    "after": "dae20d5485f7395d3a56bf4e4cb76a41f38017097adfc738153238454dbc3d21"
   }
 ]
