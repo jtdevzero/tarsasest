@@ -166,7 +166,6 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
 @media(max-width:900px){
  body:not(.in-game) #shell .nav svg{display:block;width:21px;height:21px}
  body:not(.in-game) #shell .nav a{font-size:clamp(9px,2.52vw,12px);letter-spacing:-.025em}
- body:not(.in-game) #shell main{min-height:0}
  .home59 .quick-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
  .home59 .quick-picks button{white-space:normal;overflow-wrap:anywhere;padding:8px 4px;line-height:1.25}
 }
