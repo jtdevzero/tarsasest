@@ -157,7 +157,7 @@ export function activity(root,signal){
   }else if(k==='show'&&phase==='pass'){
    phase='reveal';deadline=Date.now()+seconds*1000;
    const [method,word]=deck[turn];if(level!=='own')recent('activity',[word]);
-   paint(`${progress()}<span class="eyebrow">${methods[method]}</span><h1 id="secret53">${esc(word)}</h1>${method==='draw'?btn('Rajztábla · szó elrejtése','sketch'):''}<p>${{mime:'Hang nélkül!',talk:'A szó részeit se mondd ki!',draw:'Betűk és számok nélkül!'}[method]}</p><strong id="remaining">${seconds?seconds+' mp':'Nincs időkorlát'}</strong><div class="row">${btn('hit',race?'Találat · '+die:'Találat +1')}${btn('skip','Passz')}</div>`);
+   paint(`${progress()}<span class="eyebrow">${methods[method]}</span><h1 id="secret53">${esc(word)}</h1>${method==='draw'?btn('sketch','Rajztábla · szó elrejtése'):''}<p>${{mime:'Hang nélkül!',talk:'A szó részeit se mondd ki!',draw:'Betűk és számok nélkül!'}[method]}</p><strong id="remaining">${seconds?seconds+' mp':'Nincs időkorlát'}</strong><div class="row">${btn('hit',race?'Találat · '+die:'Találat +1')}${btn('skip','Passz')}</div>`);
    if(seconds)timer=setInterval(()=>{const left=Math.ceil((deadline-Date.now())/1000);if(left<=0)resolve(false);else root.querySelector('#remaining').textContent=left+' mp'},200);
   }else if(k==='sketch'&&phase==='reveal'){
    const word=root.querySelector('#secret53');
