@@ -31,9 +31,9 @@
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",
-    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok. 3.1: Party Hub 10/20/30 kérdéses játékhossz, Emoji-rejtély gépelős online mód és szerveroldali ellenőrzés.",
+    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok. 3.1: Party Hub 10/20/30 kérdéses játékhossz, Emoji-rejtély gépelős online mód és szerveroldali ellenőrzés. Nexus 5.0 – az önálló szobacsomag tartalmazza a három új feladványmodult is.",
     "before": "3546c1757a3f8d0354abf65c12e512654d5da22b9c33ea29dff564d1e90c59d7",
-    "after": "34d9e9e90fbd3cb578f3c78abd0217e303e6aa4187906c93d989dde9e67cc75c"
+    "after": "9f156882076f379b7f9e029863acab9744755fa4cbb0cd60b1ed8063a4e7d4c4"
   },
   {
     "path": "tarsas/kozos-kviz/managed/README.md",
@@ -108,12 +108,6 @@
     "after": "6faffbb56798cf717013e656d6399d0f65fcbc1f74cedecbfa1689f6dc5d85f0"
   },
   {
-    "path": "tarsas/kozos-kviz/managed/bundle.mjs",
-    "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
-    "reason": "12. fázis: ugyanazon Site /club/ frontend-csomagja; könyvtárindex, SVG/font/manifest MIME, régi gyökér és API megőrzése. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok.",
-    "after": "6642f24758ffdd7d40abb2d3233af9774be1ccbcba03548e183357bc78a0f273"
-  },
-  {
     "path": "tarsas/kozos-kviz/bank/questions.mjs",
     "before": "f821cbee1f5b1de2927ab554d1eb13aef769524f1983e30cea6709219d8fb2d5",
     "after": "b21ec138a38f58f6c1da5435323692e62143f04285f7d025d4045fd6d8835769",
@@ -169,9 +163,9 @@
   },
   {
     "path": "tarsas/kozos-kviz/managed/bundle.mjs",
-    "reason": "A bővített 300 filmes feladványpakli beemelése a Worker bundle-be, hogy a telepített online szolgáltatás is ugyanazt a forráscsomagot használja.",
+    "reason": "A bővített 300 filmes feladványpakli beemelése a Worker bundle-be, hogy a telepített online szolgáltatás is ugyanazt a forráscsomagot használja. Nexus 5.0 – az önálló szobacsomag tartalmazza a három új feladványmodult is.",
     "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
-    "after": "8f3c9b4ca037a1685bcd311fccd956b3fd5a18b41b19c78fcea7e3d8684204ae"
+    "after": "e7982ae64ae2a6e86fdcf32fa3961371bc4dfe0a7eda69c07b3c55faadc482a2"
   },
   {
     "path": "tarsas/activity18/README.md",

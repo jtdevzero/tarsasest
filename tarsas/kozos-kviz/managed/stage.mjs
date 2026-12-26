@@ -3,6 +3,10 @@ const base=fileURLToPath(new URL('../',import.meta.url)),site=process.argv[2];if
 const m=JSON.parse(read(path.join(site,'.openai/hosting.json')));if(m.project_id!=='appgprj_6b0c142de9588191abe81a532f5c2af1'||m.d1!=='DB')throw Error('Nem a meglévő Site vagy DB-kötés.');
 const put=(from,to)=>{mkdirSync(path.dirname(to),{recursive:true});copyFileSync(from,to)};
 for(const f of ['worker.js','festival.mjs','film-pool.mjs','party.mjs','party-content.mjs','scoring.mjs','room-bank.mjs','bank.mjs','question-copy.mjs','pictures.mjs','questions.js','schema.sql','schema-deploy.sql','0001_avatars.sql','test.mjs','managed.test.mjs','managed/catalog.mjs','managed/legacy-packs.json','bank/questions.mjs','bank-plus.mjs','bank/wikidata.mjs'])put(path.join(base,f),path.join(site,'runtime',f));
+// The isolated package has its own runtime root, independent of the Pages build.
+for(const f of ['world5.mjs','packs5.mjs','adventure5.mjs'])put(path.join(base,'../../shared/runtime',f),path.join(site,'runtime',f));
+const festivalFile=path.join(site,'runtime/festival.mjs');
+write(festivalFile,read(festivalFile,'utf8').replaceAll("from '../../shared/runtime/","from './"));
 for(const f of ['scoring.mjs','index.html','helyi.html','kerdesek.html','app.js','style.css','quiz-theme.css','play-screen.css','room-screen.css','local-app.mjs','local-logic.mjs','local-sessions.mjs','bank.mjs','bank-browser.mjs','question-copy.mjs','pictures.mjs','questions.js','bank/questions.mjs'])put(path.join(base,f),path.join(site,'public',f));
 for(const f of ['theme.js','theme.css','signals.js'])put(path.join(base,'..',f),path.join(site,'public',f));
 cpSync(path.join(base,'images'),path.join(site,'public/images'),{recursive:true});put(path.join(base,'../images/club-avatars-v2.webp'),path.join(site,'public/images/club-avatars-v2.webp'));
