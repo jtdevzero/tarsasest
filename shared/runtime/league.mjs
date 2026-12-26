@@ -50,7 +50,7 @@ export function league(root,signal){
  window.addEventListener('storage',e=>{if(e.key===key){cup=load();draw()}},{signal});
 
  let tv=false;
- const button=(act,txt,cls='secondary')=>`<button class="${cls}" data-cup="${act}">${txt}</button>`;
+ const button=(act,txt,cls='secondary')=>`<button type="button" class="${cls}" data-cup="${act}">${txt}</button>`;
  function draw(){
   const rows=standings(cup);
   const hall=cup.records.slice().sort((a,b)=>b.cups-a.cups||b.points-a.points);
