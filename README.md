@@ -153,3 +153,6 @@ Ellenőrzés: node --test tests/framework/board53.test.mjs, majd a builddel fut�
 
 ### 5.8.1 · Mobil játéktár
 A játéktár menüje 900 px-ig együtt gördül az oldallal. A kereső teljes sort kap, 520 px-ig a játékok egy oszlopban látszanak. A club4-browser.cjs hat szélességen ellenőrzi a térközöket és a navigációt.
+
+### 5.8.2 · Rögzített alsó menü
+A játéktár mobilon külön görgethető a hatgombos menü felett. A menü alatti távolság követi a készülék biztonsági margóját. A böngészőteszt az utolsó kártyáig görgetve is ellenőrzi a menüsáv helyét.
