@@ -1,4 +1,4 @@
-# Társasest · Nexus 5.8 · Party Edition
+# Társasest · Nexus 6.0 · Party Edition
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
@@ -166,3 +166,13 @@ A #solo/casebook húsz beépített ügyéhez külön tárgyrajz és négy vallom
 Az Activity egy helyről indítható. A Gyors játék és a Táblás verseny mellett az Activity 18+ külön, saját korhatár-ellenőrzéssel nyílik. A Live hivatkozás GitHub Pagesen nem jelenik meg. A szervezési lehetőségek közös blokkba kerültek. Telefonon a kezdőlap a rögzített menü fölött görgethető.
 
 Mobilos elrendezési ellenőrzés: a club4-browser.cjs 9 kluboldalt vizsgál 11 szélességen (320–900 px, fekvő nézettel). A menüsor helyét, a belső vízszintes túlcsordulást és a kezdőlap, illetve az Activity fő vezérlőinek átfedését méri. A színkontrasztot és a világos/sötét témát a browser.cjs külön vizsgálja.
+
+### 5.9 · Vizuális ellenőrzés
+A visual59.cjs az összes katalóguscímet, a klub fő oldalait és a tíz Ultimate indítóképernyőt öt képernyőméreten fényképezi. A test-artifacts/design mappában a routes.json adja a képek sorrendjét. A teszt ellenőrzi a vízszintes túlcsordulást és a menü helyét.
+
+## 6.0 · Egytelefonos est
+
+- A #escape útvonalon 15 szobában lehet tárgyakat keresni, párosítani és használni. Három segítség és két befejezés érhető el. A korábbi tízállomásos játék a #solo/vault címen marad.
+- A #table nyolc új játékot kínál egy eszközön. A válaszok és a rajzok csak memóriában élnek, a játékból kilépve elvesznek.
+- A Beállításokban kapcsolható a helyben szintetizált kíséret. Alapból néma, gombnyomásra indul a két új modulban. A háttérbe tett oldal leállítja a zenét. A hangerő az új kíséretet és a közös hangjelzéseket szabályozza.
+- Az új modulok igény szerint töltődnek be. A six-browser.cjs offline végigjátszást végez, a six.test.mjs a szabályokat ellenőrzi. Az audit az új indítóoldalakat is tartalmazza.

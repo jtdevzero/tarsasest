@@ -24,6 +24,8 @@ export function nexusHome(room,live=false) {
       ${live?'<a class="live59" href="shared/activity-live/">Activity Live megnyitása</a>':''}
     </div>
     <a href="#ultimate">${cover('fest-casebook')}<span><b>10 játék offline</b>Nyomozás, rejtvények és kalandok</span></a>
+    <a href="#table">${cover('wave')}<span><b>8 asztali játék</b>Vaklicit, Rajztelefon és társai</span></a>
+    <a href="#escape">${cover('fest-vault')}<span><b>Tárgyvadászat</b>15 szoba · Keresd a kijáratot!</span></a>
   </div>
   <section class="night59">
     <h2>Az este szervezése</h2>

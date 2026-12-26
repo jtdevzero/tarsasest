@@ -1,3 +1,4 @@
+import {volume} from './sound6.mjs';
 import {updateThemeColor} from '../core/theme.mjs';
 export const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const button=(label,action,kind='primary',attrs='')=>`<button type="button" class="${kind}" data-action="${action}" ${attrs}>${esc(label)}</button>`;
@@ -22,17 +23,17 @@ export function releaseFeedback(){for(const o of oscillators)try{o.stop();}catch
 export function feedback(kind='tap',options=null){
   const settings=preferences(options);
   if(settings?.haptic)try{navigator.vibrate?.(kind==='end'?[30,50,30]:12);}catch{}
-  if(!settings?.sound)return;
+  if(!settings?.sound||volume()===0)return;
   try{
     const ctx=prepareFeedback(settings);
     if(!ctx)return;
     const notes=kind==='end'?[523,659,784,1047]:kind==='correct'?[659,988]:kind==='miss'?[392,330]:[560];
     notes.forEach((hz,i)=>{
       const start=ctx.currentTime+i*.085, tone=ctx.createOscillator(), gain=ctx.createGain();
-      tone.type='sine';
+      tone.type=typeof location!=='undefined'&&location.hash==='#escape'?'triangle':'sine';
       tone.frequency.value=hz;
       gain.gain.setValueAtTime(.001,start);
-      gain.gain.linearRampToValueAtTime(.035,start+.012);
+      gain.gain.linearRampToValueAtTime(.035*volume(),start+.012);
       gain.gain.exponentialRampToValueAtTime(.001,start+.19);
       tone.connect(gain);gain.connect(ctx.destination);
       oscillators.add(tone);
