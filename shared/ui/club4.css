@@ -63,3 +63,48 @@
  .nx-act .nx-cover{position:absolute;z-index:-1;right:-5%;bottom:0;width:85%;opacity:.23;transform:rotate(-8deg)}
  .nx-act .act-intro p{font-size:.94rem}
 }
+
+/* Party Edition */
+.v4 textarea{display:block;width:100%;padding:14px;border:1px solid var(--nx-line);border-radius:16px;background:var(--nx-bg);color:var(--nx-text);font:inherit;resize:vertical}
+.v4 [role=status]:empty{display:none}
+.v4 .secondary{overflow-wrap:anywhere;white-space:normal}
+.conductor .stage4{background:radial-gradient(ellipse at top right,#7431ae50,transparent 58%),var(--nx-panel)}
+.spot5,.rivals5{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:18px;margin-block:20px}
+.spot5 .nx-cover{border-radius:20px;box-shadow:0 12px 30px #11002c48}
+.spot5 h2,.rivals5 h3{font-size:clamp(1.5rem,4vw,2.4rem);line-height:1.04;margin:0}
+.rivals5 :is(h3,p,strong){grid-column:1/-1;margin:0}
+.queue5{padding-inline-start:1.5em}
+.queue5 li{padding-block:10px;border-bottom:1px solid var(--nx-line)}
+.tv5{position:fixed;inset:0;background:var(--nx-bg);z-index:3000;max-width:none;overflow:auto;padding:4vw;font-size:clamp(20px,2.4vw,48px)}
+.tv5 .stage4{overflow:visible}
+.tv5 h2{font-size:1.65em}
+.play5{--scene5:#9050ed}
+.game5-echo{--scene5:#ed508b}.game5-melody{--scene5:#8766ff}.game5-rebus{--scene5:#ff9a38}.game5-era{--scene5:#b79448}.game5-atlas{--scene5:#12bba5}.game5-vault{--scene5:#2094e7}.game5-casebook{--scene5:#e64644}.game5-tale{--scene5:#d65fec}.game5-derby{--scene5:#576cf3}.game5-recall{--scene5:#44bc78}
+.play5 .panel{position:relative;isolation:isolate;border-top:3px solid var(--scene5);overflow-wrap:anywhere;perspective:1000px}
+.play5 .panel:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 75% 0%,color-mix(in srgb,var(--scene5) 18%,transparent),transparent 56%);border-radius:inherit;background-size:145% 125%}
+.play5 .panel .row{flex-wrap:wrap}
+.play5 .panel :is(button,select){max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere}
+.play5 .panel select{width:100%;padding:12px}
+.bar5{display:block;width:100%;height:9px;accent-color:var(--scene5);margin:0 0 16px}
+.quest5{padding:14px 18px;background:linear-gradient(125deg,#181334,#3b2060);border-radius:18px;color:#fff;text-align:left;margin-bottom:16px}
+.quest5 svg{display:block;width:100%;max-height:80px;color:#b29fe4}
+.quest5 summary{cursor:pointer;padding:10px}
+.play5 .award{border:1px solid #ffc852;background:radial-gradient(ellipse at 50% 140%,#a45613,transparent 62%),#200e47}
+@keyframes aurora5{to{background-position:100% 58%}}
+@keyframes flip5{from{transform:perspective(850px) rotateY(-26deg) translateY(8px);opacity:.2}to{transform:none;opacity:1}}
+@keyframes trophy5{from{transform:scale(.88) translateY(12px)}to{transform:scale(1)}}
+@keyframes tick5{from{transform:scale(.97)}50%{transform:scale(1.04)}to{transform:scale(.97)}}
+@media(prefers-reduced-motion:no-preference){
+ html:not([data-motion=still]) .play5 .panel:before{animation:aurora5 8s ease-in-out infinite alternate}
+ html:not([data-motion=still]) :is(.play5 .panel,.nx-act .reveal h1,.quest5){animation:flip5 .32s ease-out}
+ html:not([data-motion=still]) :is(.play5 .award,.nx-act .end h1,.tv4 .scores4 li:first-child){animation:trophy5 .6s cubic-bezier(.16,1.5,.4,1)}
+ html:not([data-motion=still]) :is(#remaining,#echo-time){animation:tick5 1s ease-in-out infinite}
+}
+@media(max-width:620px){.spot5,.rivals5{grid-template-columns:minmax(0,1fr)}.rivals5{gap:6px}.tv5 .stage4{min-height:max-content}}
+.play5 .answer-grid{width:100%;margin-inline:0}
+.play5 .answer-grid button{margin:0}
+.play5 .panel .letter-grid{margin-inline:auto}
+.conductor .stage4 button{margin:4px 2px}
+.conductor .spot5 .nx-cover{background-color:var(--nx-raised)}
+.nx-act .stage4:focus:not(:focus-visible){outline:none}
+@media(max-width:480px){.play5 .answer-grid:not(.letter-grid){grid-template-columns:1fr}.play5 .answer-grid:not(.letter-grid) button{min-height:54px}.play5 .panel h2{font-size:clamp(1.2rem,5.3vw,1.5rem);line-height:1.24}}

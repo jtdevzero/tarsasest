@@ -21,12 +21,12 @@ function playing(changes = {}, prompts = PROMPTS) {
 }
 
 test('prompt packs have unique cards and mixed intensity includes milder packs without intimate cards', () => {
-  assert.equal(PROMPTS.length, 960);
-  assert.equal(new Set(PROMPTS.map(p => p.id)).size, 960);
-  assert.equal(new Set(PROMPTS.map(p => p.text)).size, 960);
-  assert.equal(eligiblePrompts(PROMPTS, 'warm').length, 90);
-  assert.equal(eligiblePrompts(PROMPTS, 'spicy').length, 300);
-  assert.equal(eligiblePrompts(PROMPTS, 'bold').length, 510);
+  assert.equal(PROMPTS.length, 1500);
+  assert.equal(new Set(PROMPTS.map(p => p.id)).size, 1500);
+  assert.equal(new Set(PROMPTS.map(p => p.text)).size, 1500);
+  assert.equal(eligiblePrompts(PROMPTS, 'warm').length, 180);
+  assert.equal(eligiblePrompts(PROMPTS, 'spicy').length, 570);
+  assert.equal(eligiblePrompts(PROMPTS, 'bold').length, 960);
   assert.ok(eligiblePrompts(PROMPTS, 'bold', 'mixed').every(p => ['warm', 'spicy', 'bold'].includes(p.level)));
   assert.ok(game({ level: 'warm' }).deck.every(p => p.level === 'warm'));
 });
@@ -34,7 +34,7 @@ test('prompt packs have unique cards and mixed intensity includes milder packs w
 test('dedicated spicy, intimate, and creative packs contain only their cards regardless of mixed intensity', () => {
   for (const level of ['warm', 'spicy', 'bold']) {
     const spicy = eligiblePrompts(PROMPTS, level, 'spicy');
-    assert.equal(spicy.length, 420);
+    assert.equal(spicy.length, 780);
     assert.ok(spicy.every(p => ['spicy', 'bold'].includes(p.level)));
     const intimate = eligiblePrompts(PROMPTS, level, 'intimate');
     assert.equal(intimate.length, 300);
@@ -42,7 +42,7 @@ test('dedicated spicy, intimate, and creative packs contain only their cards reg
     const spicyIds = new Set(spicy.map(p => p.id));
     assert.ok(intimate.every(p => !spicyIds.has(p.id)));
     const creative = eligiblePrompts(PROMPTS, level, 'creative');
-    assert.equal(creative.length, 150);
+    assert.equal(creative.length, 240);
     assert.ok(creative.every(p => p.level === 'creative'));
     assert.ok(creative.every(p => !spicyIds.has(p.id)));
   }
@@ -57,7 +57,7 @@ test('new games preserve the requested pack and shuffle only that pack into thei
   }
   const legacy = game();
   assert.equal(legacy.config.pack, 'mixed');
-  assert.equal(legacy.deck.length, 300);
+  assert.equal(legacy.deck.length, 570);
 });
 
 test('unknown packs are rejected during creation and saved-game restoration', () => {

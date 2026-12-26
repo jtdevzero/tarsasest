@@ -1,3 +1,4 @@
+import {extra} from './difficulty.js';
 import { PROMPT_METADATA } from './prompt-metadata.js';
 
 export const LEVELS = [
@@ -1006,4 +1007,4 @@ export const PROMPTS = Object.entries(DECKS).flatMap(([level, texts]) =>
     const id = `${level}-${String(index + 1).padStart(3, '0')}`;
     return { id, text, level, ...PROMPT_METADATA[id] };
   }),
-);
+).concat(extra);

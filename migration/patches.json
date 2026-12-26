@@ -31,9 +31,9 @@
   },
   {
     "path": "tarsas/kozos-kviz/managed/stage.mjs",
-    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok. 3.1: Party Hub 10/20/30 kérdéses játékhossz, Emoji-rejtély gépelős online mód és szerveroldali ellenőrzés.",
+    "reason": "6–12. fázis: újrepo-provenance és hash-ellenőrzött /club/ build opcionális stagingje; azonos Site/DB és változatlan journal. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok. 3.1: Party Hub 10/20/30 kérdéses játékhossz, Emoji-rejtély gépelős online mód és szerveroldali ellenőrzés. Nexus 5.0 – az önálló szobacsomag tartalmazza a három új feladványmodult is.",
     "before": "3546c1757a3f8d0354abf65c12e512654d5da22b9c33ea29dff564d1e90c59d7",
-    "after": "34d9e9e90fbd3cb578f3c78abd0217e303e6aa4187906c93d989dde9e67cc75c"
+    "after": "9f156882076f379b7f9e029863acab9744755fa4cbb0cd60b1ed8063a4e7d4c4"
   },
   {
     "path": "tarsas/kozos-kviz/managed/README.md",
@@ -108,12 +108,6 @@
     "after": "6faffbb56798cf717013e656d6399d0f65fcbc1f74cedecbfa1689f6dc5d85f0"
   },
   {
-    "path": "tarsas/kozos-kviz/managed/bundle.mjs",
-    "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
-    "reason": "12. fázis: ugyanazon Site /club/ frontend-csomagja; könyvtárindex, SVG/font/manifest MIME, régi gyökér és API megőrzése. Társasjáték-szobák (party.mjs): Ki a legvalószínűbb, Hazugságvadász, Licit-kvíz, Rajzolj és találd ki; séma nélkül.; Wikidata (CC0) bővítőcsomag a szobás kvízhez: a katalógus és a szobák a bővített bankból dolgoznak Ultimate 2.0: tíz új játékmód és a szervercsomag részeként kiadott feladatok.",
-    "after": "6642f24758ffdd7d40abb2d3233af9774be1ccbcba03548e183357bc78a0f273"
-  },
-  {
     "path": "tarsas/kozos-kviz/bank/questions.mjs",
     "before": "f821cbee1f5b1de2927ab554d1eb13aef769524f1983e30cea6709219d8fb2d5",
     "after": "b21ec138a38f58f6c1da5435323692e62143f04285f7d025d4045fd6d8835769",
@@ -169,56 +163,56 @@
   },
   {
     "path": "tarsas/kozos-kviz/managed/bundle.mjs",
-    "reason": "A bővített 300 filmes feladványpakli beemelése a Worker bundle-be, hogy a telepített online szolgáltatás is ugyanazt a forráscsomagot használja.",
+    "reason": "A bővített 300 filmes feladványpakli beemelése a Worker bundle-be, hogy a telepített online szolgáltatás is ugyanazt a forráscsomagot használja. Nexus 5.0 – az önálló szobacsomag tartalmazza a három új feladványmodult is.",
     "before": "5a41152700cd46f3e94ee3ce9062a4c466d15a07a56b704f191a75b64c9a50d2",
-    "after": "8f3c9b4ca037a1685bcd311fccd956b3fd5a18b41b19c78fcea7e3d8684204ae"
+    "after": "e7982ae64ae2a6e86fdcf32fa3961371bc4dfe0a7eda69c07b3c55faadc482a2"
   },
   {
     "path": "tarsas/activity18/README.md",
-    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
     "before": "243ab80001ced8a99f616340bb7d7594477ef8b5c50261173c27b8767978d078",
-    "after": "2189d15bb50e636af282e219f2bbd577017955fe3801141b4b2a607ec6500394"
+    "after": "fbcc8fdbcaacce0e386a6b7e8e28e298cefe204266251a0e1884748ca75d2545"
   },
   {
     "path": "tarsas/activity18/difficulty.js",
-    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
     "before": "e55010d7f5d04653b1865b443a8c036d28cf1cc479191e614d1de52108cebc12",
-    "after": "f4e746baaa34c2c63c1f2fa74af06f3fc1231294388f9c497f967ce5467fa337"
+    "after": "32a8e805e4ef922706ebb90b1864cafaa5e6c9834794f257a790d192a054b557"
   },
   {
     "path": "tarsas/activity18/index.html",
-    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
     "before": "eecfda2d6071f695fad45898bc184dd4f5bf950afa93d2eefd10d02171c6b492",
-    "after": "7048abfddda11796627f35d5126bb64cc172c647a16c208325f249dca62e84b0"
+    "after": "ad7bb768da2d8d1065818c894028a783f800ba08c9d1402ac900c69c11aee3d8"
   },
   {
     "path": "tarsas/activity18/prompt-metadata.js",
-    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
     "before": "08559e98cde292eec55cdef282540e321a393c1b96f44c72668a787503136e62",
     "after": "9664dda7faafc740af2f3c098179e4065e1d63f71b043f9552e1890d4711dea6"
   },
   {
     "path": "tarsas/activity18/prompts.js",
-    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
     "before": "e6e9cabbdb8dd0c9848f4b9a503ebd1b8d41a3f806048a4acc5d03df6c8c3685",
-    "after": "fecdb007671d09993640935ed00312eacb5c6efb1e5e6a982e130dc3dd0bea04"
+    "after": "ee3df83c21ccfd8f25a515d5511279549b51d141ae7d28fc64d3b21a01ef0d8f"
   },
   {
     "path": "tarsas/activity18/styles.css",
-    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
     "before": "a8eeeeea1c1281412c8a10e42929cac0612c97cb761b8a47e3fa631100d106fb",
     "after": "1ee094a11d667fa8c37e0b069dde149bcccd3d238766b885a9d8eb13a45c705a"
   },
   {
     "path": "tarsas/activity18/sw.js",
-    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
     "before": "e0156f9a69d798b30d0d379a820083a7af725f82ac5d84d6486547d68d57586b",
-    "after": "323f797a30b27907b5387cbd3c9592a09c1b7336349cd7f2080d850d48964df9"
+    "after": "81a52bdf4b4ff04225b0c50d58ad96548d7a7c0c4f69077ae31275c3b2185bca"
   },
   {
     "path": "tarsas/activity18/tests/game.test.js",
-    "reason": "Nexus Activity – 120 új lap, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
     "before": "235c7b5996b639ad918be9030243624a3c749e1a9c14e77f54c530f0965a0b12",
-    "after": "dae20d5485f7395d3a56bf4e4cb76a41f38017097adfc738153238454dbc3d21"
+    "after": "ff5252ca0b046e99c92c297e30e1c19ffaa91c3cb4f6e46bb6d95bcddeb49052"
   }
 ]

@@ -8,8 +8,8 @@ import {standings} from '../../shared/runtime/league.mjs';
 import {hand,methods,packs} from '../../shared/runtime/activity-table.mjs';
 
 test('minden feladvány megoldható az ábécével, a számok eleve láthatók',()=>{
- assert.equal(allRebus.length,1150);
- assert.equal(new Set(allRebus.map(([q])=>q.replace(/[\uFE0F\s]/gu,''))).size,1150);
+ assert.equal(allRebus.length,2500);
+ assert.equal(new Set(allRebus.map(([q])=>q.replace(/[\uFE0F\s]/gu,''))).size,2500);
  const alphabet=new Set('abcdefghijklmnopqrstuvwxyz');
  for(const [q,title] of allRebus){
   assert.ok(q&&normal(title).length>0,title);
@@ -49,10 +49,10 @@ test('bajnokság: holtversenyben több győztes kör',()=>{
 });
 test('Activity – a két pakli diszjunkt és minden feladattípus egyformán gyakori',()=>{
  const all=[];
- for(const [level,count] of [['easy',80],['normal',60]])for(const mode of Object.keys(methods)){
+ for(const [level,count] of [['easy',167],['normal',168]])for(const mode of Object.keys(methods)){
   const words=packs[level][mode].split('|');
   assert.equal(words.length,count);
   all.push(...words.map(word=>word.trim().toLocaleLowerCase('hu')));
  }
- assert(!all.includes(''));assert.equal(new Set(all).size,420);
+ assert(!all.includes(''));assert.equal(new Set(all).size,1005);
 });

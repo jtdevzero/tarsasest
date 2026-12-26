@@ -1,4 +1,4 @@
-# Társasest · Nexus 4.0
+# Társasest · Nexus 5.0 · Party Edition
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
@@ -126,3 +126,15 @@ A 30 társas és 14 páros játék, valamint a nyolc online mód azonosító ala
 A közös kijelzőn legalább 1000 képpont szélességtől egymás mellett látható a meghívó és a játékoslista. Az időzített kvíz utolsó öt másodpercét külön szín jelzi. A hangjelzések a Beállításokban kapcsolhatók be. A páros játékok személyes válaszai továbbra is csak memóriában maradnak. A saját oldalon futó régi játékok szabályai és egyedi felületei megmaradtak, a közös társas és páros dokumentum a Nexus színeit használja sötét módban.
 
 A 3.0 a felület neve. A kiadás külön művelet. A böngészős ellenőrzés Chromiumot használ, fizikai telefonon és TV-n külön érdemes kipróbálni a QR-olvasást, hangot és a teljes képernyőt.
+
+## Nexus 5.0 · Party Edition
+
+A Játékmester (#party5) négy tematikus, szerkeszthető sorrendet kínál. A műsorvezető lépteti a sort, a játékok a saját indítóképernyőjükre nyílnak. A kupa (#league) azonos névsor esetén átveszi az egyéni eredményeket és a kétcsapatos Activity pontjait. Nyolc korábbi névsor és az utolsó ötven lezárt kupa sorrendje helyben marad, a törlés a profiloknál érhető el. A TV nézet ugyanazon böngészőprofil másik lapjának mentéseit is követi.
+
+A két helyi Activity 1005 és 1500 lapot kínál, az utóbbiban 540 új, szabály szerint párosított szókapcsolattal. A saját lapok soronként írhatók be vagy illeszthetők be, és csak kérésre exportálódnak. A saját szöveg kimarad az ismétlődést szűrő előzményekből.
+
+Az Ultimate helyi játékaiban 15 tízzáras szoba, 20 új nyomozás és a klasszikus ügy, 200 történetkártya, 300 hang, 100 dallam és 2500 emoji van. Az új képes jelenetek 45 szereplőt és 30 cselekvést párosítanak. A szobák közös logikai feladattípusokat, a nyomozások kevert tanúlistát és helyszíni nyomokat használnak. A dallamokat meghallgatással lehet összevetni. A 92 új, saját dallam a meglévő Web Audio hangszeren szólal meg. A kért segítség az első felfedett betűnél, illetve a választós kizárásnál nullázza az adott kör pontértékét. Az automatikus segítség ingyenes.
+
+A földrajzi pakli 40 városi nyomot és 460 hely–ország kérdést tartalmaz. Az idővonal 100 történelmi eseményét 100 amerikai mozibemutató és 300 díjazás egészíti ki. Forrásadatok a [Vega filmadatokból](https://github.com/vega/vega-datasets/blob/main/data/movies.json) és a [TidyTuesday Nobel-összesítéséből](https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-05-14). Az összehasonlítás alapja az év, egy kérdésben négy különböző év szerepel.
+
+Az új modulok a shared/ könyvtárból automatikusan bekerülnek a verziózott offline csomagba. Az Éjfél után saját gyorsítótárral működik az első online betöltése után. A Pages kiadása nem telepít szobaszervert vagy Workert. A teljes ellenőrzés része az npm test és a tests/framework/club4-browser.cjs.

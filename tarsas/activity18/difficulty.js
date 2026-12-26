@@ -39,6 +39,20 @@ const RATINGS = {
   }
 };
 
+// Minden sor 9 jelző és 10 hozzá illő főnév. A sorazonosítók a mentések részei.
+const sets=[
+ ['warm','party','easy','Táncoló|Bajuszos|Kalapos|Álmos|Fütyülő|Nevető|Szemüveges|Mérges|Kócos','ceremóniamester|vacsoravendég|színész|trombitás|szakács|dobos|pultos|énekesnő|zenész|fotós'],
+ ['spicy','dating','medium','Filmszerű|Elrontott|Éjféli|Kései|Ünnepi|Elhalasztott|Hajnali|Képzeletbeli|Felejthetetlen','vakrandi|szerelmi vallomás|kézfogás|búcsúcsók|flört|ölelés|bemutatkozás|kacsintás|randevú|lánykérés'],
+ ['spicy','dating','easy','Piros|Pöttyös|Csíkos|Virágos|Rózsaszín|Elveszett|Aranyszínű|Szívecskés|Összegyűrt','randiruha|csokornyakkendő|meghívó|szalvéta|masni|szerelmeslevél|ajándéktasak|boríték|névjegykártya|randiing'],
+ ['bold','bedroom','easy','Csipkés|Selyemfényű|Leopárdmintás|Szaténhatású|Pihepuha|Átlátszó|Szakadt|Neonrózsaszín|Illatos','hálóing|pizsamanadrág|köntös|szemkötő|ágynemű|alsónadrág|harisnya|párnahuzat|ágytakaró|hálóruha'],
+ ['bold','bedroom','hard','Túlbonyolított|Kalandos|Félbeszakított|Elfeledett|Furcsa|Titkos|Zajos|Elkapkodott|Képzeletbeli','nászéjszaka|csábítás|szerelmi jelenet|hálóruhabemutató|szerepjáték|páros masszázs|éjszakai kaland|párnacsata|szállodai találka|romantikus fürdő'],
+ ['creative','absurd','medium','Vitorlázó|Zsonglőrködő|Palacsintasütő|Súlyemelő|Bicikliző|Síugró|Csellózó|Festőművész|Csizmás','polip|jégcsap|uborka|földönkívüli|kenyérpirító|lajhár|sárgarépa|hód|víziló|csontváz']
+];
+export const extra=sets.flatMap(([level,theme,difficulty,a,b],k)=>a.split('|').flatMap((prefix,i)=>b.split('|').map((noun,j)=>({
+ id:'night-'+k+'-'+i+'-'+j,level,difficulty,text:prefix+' '+noun,themes:[theme],
+ modes:difficulty==='hard'?['describe','mime']:['describe','mime','draw']
+}))));
+
 export const BUILTIN_DIFFICULTIES = Object.freeze(Object.fromEntries(
   Object.entries(RATINGS).flatMap(([deck, rating]) => {
     const easy = new Set(rating.easy);
@@ -47,7 +61,7 @@ export const BUILTIN_DIFFICULTIES = Object.freeze(Object.fromEntries(
       `${deck}-${String(index + 1).padStart(3, '0')}`,
       easy.has(index + 1) ? 'easy' : hard.has(index + 1) ? 'hard' : 'medium'
     ]);
-  })
+  }).concat(extra.map(card=>[card.id,card.difficulty]))
 ));
 
 export function getDifficulty(prompt) {
