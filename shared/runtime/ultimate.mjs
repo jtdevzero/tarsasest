@@ -1,3 +1,6 @@
+import {partyNext,get,recent} from './party5.mjs';
+import {rooms,files} from './adventure5.mjs';
+import {melodies} from '../../tarsas/kozos-kviz/festival.mjs';
 import {roster,recordScores} from './league.mjs';
 import {festival,festivalDeck,narrative,rebusLabels,allRebus} from '../../tarsas/kozos-kviz/festival.mjs';
 import {cover} from './covers.mjs';
@@ -24,7 +27,7 @@ export async function playNotes(notes){
   // Awaiting resume first can lose that activation in mobile WebViews.
   const resumed=audio.state==='running'?null:audio.resume();
   stopNotes();
-  const pitch={C:0,D:2,E:4,F:5,G:7,A:9,B:11,c:12,d:14};
+  const pitch={C:0,D:2,E:4,F:5,G:7,A:9,B:11,c:12,d:14,e:16};
   [...notes].forEach((ch,i)=>{
     if(!Object.hasOwn(pitch,ch))return;
     const start=audio.currentTime+i*.24,osc=audio.createOscillator(),gain=audio.createGain();
@@ -38,7 +41,7 @@ export async function playNotes(notes){
 export function collection(){
  return `<section class="section ultimate"><div class="marquee"><span class="eyebrow">ULTIMATE · 10 JÁTÉK</span>
  <h1>Ma tiétek a színpad.</h1><p>Adjatok körbe egy telefont, vagy játsszatok saját kijelzőn egy közös szobában.</p>
- <div class="row"><a class="secondary" href="#league">Esti bajnokság</a><a class="primary" href="#planner">Esttervező</a><a class="secondary" href="#settings">Megjelenés</a></div></div>
+ <div class="row"><a class="primary" href="#party5">Játékmester</a><a class="secondary" href="#league">Esti bajnokság</a><a class="primary" href="#planner">Esttervező</a><a class="secondary" href="#settings">Megjelenés</a></div></div>
  <div class="festival-grid">${additions.map((g,i)=>`<article class="ticket">${cover(g.id)}
  <div><h2>${g.title}</h2><p>${g.description}</p><small>${g.minPlayers}–24 fő · kb. ${g.minutes} perc</small>
  <div class="row"><a class="primary" href="#solo/${g.festival}">Egy telefon</a><a class="secondary" href="#hub/phones/${g.festival}">Online</a><a class="secondary" href="#hub/stage/${g.festival}">TV</a></div></div></article>`).join('')}</div></section>`;
@@ -53,14 +56,28 @@ export function localGame(root,id,signal){
  if(!game){location.hash='ultimate';return;}
  let deck,round,points,story,stage,clock,party,playerNames=[],draftNames=roster(),attempts,seconds,deadline,feedback,hangman=false,guesses=new Set(),misses=0,sessionLength=10,category="mix",hints=0,mode="choice",limit=6;
  const cooperative=['vault','casebook'].includes(id),team=id==='derby',tale=id==='tale';
+ let assists=[],removed=[],paid=false,adaptive=true,traces=[],mistakes=0;
  const prompt=()=>deck[round];
+ const missionBank=id==='vault'?rooms:files;
+ const recordHint=()=>{
+  const item=prompt(),wrong=item.a.map((_,i)=>i).filter(i=>i!==item.correct&&!removed.includes(i));
+  removed.push(wrong[Math.floor(Math.random()*wrong.length)]);
+ };
+ const map=item=>item?.scene?`<div class="quest5"><strong>${esc(item.scene)}</strong>
+ <svg role="img" aria-label="Állomás ${item.step+1} a tízből" viewBox="0 0 360 56"><path d="M18 34 Q54 0 90 30 T162 30 T234 30 T306 30 L342 14" stroke="currentColor" fill="none" stroke-dasharray="4 4"/>
+ ${[34,16,30,44,30,16,30,44,30,14].map((y,i)=>`<circle cx="${18+i*36}" cy="${y}" r="${i===item.step?12:6}" fill="${i===item.step?'#ffd166':i<item.step?'#64edc8':'#9689bf'}"/>`).join('')}</svg>
+ ${traces.length?`<details><summary>${id==='vault'?'Megoldott zárak':'Bizonyítékok'} · ${traces.length}</summary><ol>${traces.map(t=>'<li>'+esc(t)+'</li>').join('')}</ol></details>`:''}</div>`:'';
+
  const btn=(text,cmd,css='primary')=>`<button type="button" class="${css}" data-turn="${cmd}">${esc(text)}</button>`;
  const labels=()=>Array.from({length:team?2:party},(_,i)=>team?['Korall','Indigó'][i]:(playerNames[i]||((i+1)+'. játékos')));
  const scoreboard=()=>cooperative?`<p>Hátralévő hibalehetőség · ${attempts}</p>`:tale?'':`<div class="row">${labels().map((n,i)=>`<span class="badge">${esc(n)} · ${points[i]}</span>`).join('')}</div>`;
- const next=()=>{guesses.clear();misses=0;hints=0;round++;if(round===deck.length||attempts===0)return finish();stage='pass';show(`<h2>${tale||cooperative?'Következő állomás':esc(labels()[round%points.length])}</h2><p>${id==='echo'?'Csak az előadó nézze a titkos szót!':tale?'Döntsetek közösen, majd mondjatok egy mondatot.':cooperative?'Egyeztessetek, mielőtt válaszoltok.':'Most te jössz. Készen állsz?'}</p>${btn('Indulhat','go')}`);};
+ const next=()=>{guesses.clear();misses=0;hints=0;round++;if(round===deck.length||attempts===0)return finish();removed=[];paid=false;
+ if(prompt().step===0)traces=[];
+ if(adaptive&&!cooperative&&!tale&&!hangman&&id!=='echo'&&assists[round%points.length]>=2)recordHint();
+ stage='pass';show(`<h2>${tale||cooperative?'Következő állomás':esc(labels()[round%points.length])}</h2><p>${id==='echo'?'Csak az előadó nézze a titkos szót!':tale?'Döntsetek közösen, majd mondjatok egy mondatot.':cooperative?'Egyeztessetek, mielőtt válaszoltok.':'Most te jössz. Készen állsz?'}</p>${btn('Indulhat','go')}`);};
  function show(html){
-   root.innerHTML=`<section class="section ultimate local-stage"><div class="row"><a href="#ultimate">← Játékok</a><span class="eyebrow">${game.title} · ${round==null?'':Math.min(round+1,deck.length)+' / '+deck.length}</span></div>
-    <div class="panel" tabindex="-1">${html}</div></section>`;
+   root.innerHTML=`<section class="section ultimate local-stage play5 game5-${id}"><div class="row"><a href="#ultimate">← Játékok</a><span class="eyebrow">${game.title} · ${round==null?'':Math.min(round+1,deck.length)+' / '+deck.length}</span></div>
+    <div class="panel" tabindex="-1">${round!=null&&round<deck.length&&stage!=='end'?`<progress class="bar5" aria-label="Játékmenet" value="${round+1}" max="${deck.length}"></progress>${map(prompt())}`:''}${html}</div></section>`;
    root.querySelector('.panel').focus({preventScroll:true});window.scrollTo(0,0);
  }
  const nameFields=count=>Array.from({length:count},(_,i)=>`<label class="field">${i+1}. játékos neve<input type="text" data-player-name="${i}" maxlength="20" autocomplete="off" placeholder="${i+1}. játékos" value="${esc(draftNames[i]||'')}"></label>`).join('');
@@ -69,6 +86,9 @@ export function localGame(root,id,signal){
    const participantCount=party||Math.min(8,Math.max(draftNames.length,game.minPlayers));
    show(`${cover(game.id)}<h1>${game.title}</h1><p>${game.description}</p>
    <p>${cooperative?'Közös küldetés. Három hibáig próbálkozhattok.':tale?'Az utolsó döntés után olvassátok fel a saját meséteket.':team?'Alkossatok két csapatot. Felváltva jöttök, minden találat 1 pont.':id==='echo'?'Az előadó csak hangokkal segíthet. Sikeres megfejtésnél ő kap pontot.':'Játékonként egy pont jár minden helyes válaszért. A körökben felváltva válaszoltok.'}</p>
+   ${cooperative?`<label class="field">Küldetés<select id="mission5"><option value="auto">Következő új kaland</option>${missionBank.map(([symbol,name],i)=>`<option value="${i}">${symbol} ${name}</option>`).join('')}<option value="classic">Klasszikus · ${id==='vault'?'Világítótorony':'Színház'}</option></select></label><p>10 kérdés egy fejezet. Hosszabb játékban új helyszínre léptek.</p>`:''}
+   ${id==='era'?'<label class="field">Korszakok<select id="era5"><option value="">Minden téma</option><option>történelem</option><option>film</option><option>Nobel</option></select></label>':''}
+   ${!cooperative&&!tale&&id!=='echo'?'<label class="field">Segítség<select id="adapt5"><option value="yes">Alkalmazkodó · két hiba után egy rossz válasz kiesik</option><option value="no">Állandó nehézség</option></select></label><small>Választós módban két egymást követő hibától a következő találatig. Kért segítséggel a kör 0 pontot ér.</small>':''}
    <label class="field">Feladványok száma<select id="session-length">${[10,20,30].map(n=>`<option value="${n}" ${sessionLength===n?'selected':''}>${n} feladvány</option>`).join('')}</select></label>
    ${id==='rebus'?`<label class="field">Pakli<select id="rebus-pack">${Object.entries({mix:'Minden téma',film:'Összes film · 1000',...rebusLabels}).map(([k,t])=>'<option value="'+k+'" '+(category===k?'selected':'')+'>'+t+'</option>').join('')}</select></label>
    <label class="field">Nehézség<select id="rebus-mode"><option value="choice">Négy válaszlehetőség</option><option value="letters">Betűtippek · 6 hibalehetőség</option><option value="expert">Profi · 4 hiba, segítség nélkül</option></select></label>
@@ -92,14 +112,19 @@ export function localGame(root,id,signal){
    if(id==='rebus' && !guesses.size && !hints)remember(item.q);
    const masked=hangman&&id==='rebus';
    const board=masked?`<p class="hangman-word" aria-label="Megfejtés betűhelyei">${[...target].map(char=>normal(char)?guesses.has(normal(char))?esc(char):'<span aria-hidden="true">_</span>':esc(char)).join(' ')}</p><p class="muted">Hibák: ${misses} / ${limit}</p><div class="answer-grid letter-grid" aria-label="Betűtippek">${[...'abcdefghijklmnopqrstuvwxyz'].map(letter=>`<button type="button" class="secondary" data-turn="letter-${letter}" ${guesses.has(letter)?'disabled aria-pressed="true"':''}>${letter}</button>`).join('')}</div>`:
-     `<div class="answer-grid">${item.a.map((a,i)=>btn(a,'pick'+i,'secondary')).join('')}</div>`;
+     `<div class="answer-grid">${item.a.map((a,i)=>removed.includes(i)?'<span aria-label="Kizárt válasz">—</span>':btn(a,'pick'+i,'secondary')).join('')}</div>`;
    show(`${tale?'<p>'+esc(narrative(story))+'</p>':''}<h2>${esc(item.q)}</h2>
    ${item.notes?btn('▶ Dallam lejátszása','listen','secondary')+'<p role="status"></p>':''}
-   ${masked&&mode!=='expert'?`<p aria-live="polite">${hints?rebusLabels[allRebus.find(r=>r[0]===item.q)?.[2]]||'Rejtvény':''}</p>${hints<3?btn(hints?'Fedj fel egy betűt':'Segítség · témakör','hint','secondary'):''}`:''}
+   ${masked&&mode!=='expert'?`<p aria-live="polite">${hints?rebusLabels[allRebus.find(r=>r[0]===item.q)?.[2]]||'Rejtvény':''}</p>${hints<3?btn(hints?'Betű · 0 pontos kör':'Segítség · témakör','hint','secondary'):''}`:''}
+   ${item.notes?'<p>Hallgasd össze a mintát a válaszokkal.</p><div class="row">'+item.a.map((a,i)=>btn('♫ '+a,'sound'+i,'secondary')).join('')+'</div>':''}
+   ${!masked&&!tale&&!cooperative&&removed.length<2?btn('Egy válasz kizárása · 0 pontos kör','narrow','secondary'):''}
+   ${paid||masked&&hints>1?'<p>Gyakorlókör · nem jár pont.</p>':removed.length?'<p>Automatikus könnyítés · a pont jár.</p>':''}
    ${board}${scoreboard()}`);
  }
  function go(){
    const item=prompt();
+   if(item.seenId)recent(id,[item.seenId]);
+   if(item.events)recent(id,item.events);
    if(id==='echo'){
      stage='secret';show(`<p>Utánozd ezt a hangot</p><h2>${esc(item.a[item.correct])}</h2>${btn('Elrejtem · 30 mp indul','hide')}`);
    }else if(item.sequence){
@@ -109,19 +134,24 @@ export function localGame(root,id,signal){
  }
  function reveal(ok){
    clearInterval(clock);stopNotes();const item=prompt();
-   if(!tale&&ok)points[round%points.length]++;
+   const seat=round%points.length;
+   assists[seat]=ok?0:(assists[seat]||0)+1;
+   if(!tale&&ok&&!paid&&!(hangman&&hints>1))points[seat]++;
+   if(cooperative&&!ok)mistakes++;
+   if(cooperative&&ok)traces.push(item.a[item.correct]);
    if(cooperative&&!ok)attempts--;
    stage='result';cue(tale?'tap':ok?'correct':'miss');
    const retry=cooperative&&!ok&&attempts>0;
    feedback=tale?narrative(story):retry?'Próbáljátok újra!':(ok?'Találat! ':'A megoldás · ')+item.a[item.correct];
-   show(`<h2 aria-live="polite">${esc(feedback)}</h2>${scoreboard()}${btn(retry?'Új próbálkozás':round+1>=deck.length||!attempts?'Eredmény':'Következő',retry?'retry':'next')}`);
+   show(`<h2 aria-live="polite">${esc(feedback)}</h2>${item.dates?'<p>'+esc(item.dates)+'</p>':''}${ok&&item.ending?'<p>'+esc(item.ending)+'</p>':''}${scoreboard()}${btn(retry?'Új próbálkozás':round+1>=deck.length||!attempts?'Eredmény':'Következő',retry?'retry':'next')}`);
  }
  function finish(){
    stage='end';cue('end');
    const recorded=!tale&&!team&&!cooperative&&recordScores(game.title,labels(),points);const best=Math.max(...points);
-   const title=tale?'A mi mesénk':cooperative?attempts?(id==='vault'?'Kijutottatok!':'Az ékszer előkerült!'):'Ezúttal nem sikerült.':labels().filter((_,i)=>points[i]===best).join(' · ');
+   const title=tale?'A mi mesénk':cooperative?attempts?(id==='vault'?'Kijutottatok!':'Ügy lezárva!'):'Ezúttal nem sikerült.':labels().filter((_,i)=>points[i]===best).join(' · ');
    show(`<div class="marquee award"><span class="eyebrow">Döntő · ${game.title}</span><h2>${esc(title)}</h2>${tale?'<p>'+esc(narrative(story))+'</p>':''}</div>
-    ${scoreboard()}${recorded?'<p><a href="#league">Pontok hozzáadva · Kupa megnyitása →</a></p>':''}${btn('Új játék','again')} <a class="secondary" href="#ultimate">Másik játék</a>`);
+    ${cooperative?'<p>'+(!attempts?'Az idő előtti lezárás után újra próbálkozhattok.':mistakes===0?'Hibátlan küldetés · arany minősítés':'Küldetés teljesítve · '+mistakes+' hibával')+'</p>':''}
+    ${partyNext(id)}${scoreboard()}${recorded?'<p><a href="#league">Pontok hozzáadva · Kupa megnyitása →</a></p>':''}${btn('Új játék','again')} <a class="secondary" href="#ultimate">Másik játék</a>`);
  }
  root.addEventListener('click',async e=>{
    const cmd=e.target.closest('[data-turn]')?.dataset.turn;if(!cmd)return;
@@ -130,7 +160,9 @@ export function localGame(root,id,signal){
      playerNames=Array.from({length:party},(_,i)=>root.querySelector(`[data-player-name="${i}"]`)?.value.trim().slice(0,20)||((i+1)+'. játékos'));
      sessionLength=Number(root.querySelector('#session-length')?.value||8);mode=root.querySelector('#rebus-mode')?.value||'choice';hangman=mode!=='choice';limit=mode==='expert'?4:6;
      category=root.querySelector('#rebus-pack')?.value||'mix';
-     points=labels().map(()=>0);deck=festivalDeck(id,Math.random,sessionLength,{category,history:id==='rebus'?seen():[]});round=-1;story=[];attempts=3;
+     adaptive=root.querySelector('#adapt5')?.value==='yes';assists=[];mistakes=0;traces=[];
+     const mission=root.querySelector('#mission5')?.value,era=root.querySelector('#era5')?.value;
+     points=labels().map(()=>0);deck=festivalDeck(id,Math.random,sessionLength,{category,history:id==='rebus'?seen():get('seen.'+id),mission,era,adventure:true});round=-1;story=[];attempts=3;
      recordLaunch(game.id);return next();
    }
    if(cmd==='go'&&stage==='pass'||cmd==='retry'&&stage==='result')return go();
@@ -140,8 +172,10 @@ export function localGame(root,id,signal){
      clock=setInterval(()=>{seconds=Math.ceil((deadline-Date.now())/1000);if(seconds<=0)return reveal(false);root.querySelector('#echo-time').textContent=seconds;},200);return;
    }
    if(stage==='echo'&&['hit','pass'].includes(cmd))return reveal(cmd==='hit'&&Date.now()<deadline);
-   if(stage==='answer'&&cmd==='listen'){
-     try{await playNotes(prompt().notes);}catch(err){const msg=root.querySelector('[role=status]');if(msg)msg.textContent=err.message;}return;
+   if(stage==='answer'&&cmd==='narrow'&&!hangman&&removed.length<2){paid=true;recordHint();return ask()}
+   if(stage==='answer'&&(cmd==='listen'||cmd.startsWith('sound'))){
+     const item=prompt(),sample=cmd==='listen'?item.notes:melodies.find(row=>row[0]===item.a[+cmd.slice(5)])?.[1];
+     try{await playNotes(sample);}catch(err){const msg=root.querySelector('[role=status]');if(msg)msg.textContent=err.message;}return;
    }
    if(stage==='answer'&&cmd==='hint'&&hangman&&mode!=='expert'&&hints<3){
      const item=prompt(),target=item.a[item.correct];

@@ -12,7 +12,7 @@ const assert=require('node:assert/strict');
   const turn=k=>p.locator('[data-turn="'+k+'"]').click();
   await p.goto(base+'#activity');await p.locator('#level').waitFor();
   assert.equal(await p.locator('#level').inputValue(),'easy');await fits();
-  assert.match(await p.locator('#level').innerText(),/240.*180/s);
+  assert.match(await p.locator('#level').innerText(),/501.*504/s);
   for(const width of [390,800,1280,320]){
    await p.setViewportSize({width,height:740});await fits();
   }
@@ -36,15 +36,29 @@ const assert=require('node:assert/strict');
   await turn('start');await turn('go');await turn('hint');await turn('hint');
   assert.equal(await p.locator('.letter-grid button:disabled').count(),1);await fits();
   await p.goto(base+'#solo/atlas');await turn('start');
-  for(let i=0;i<10;i++){await turn('go');await turn('pick0');await turn('next');}
+  for(let i=0;i<10;i++){await turn('go');await p.locator('[data-turn^=pick]').first().click();await turn('next');}
   await p.locator('.local-stage a[href="#league"]').click();
   await p.locator('[data-cup=close]').click();await p.locator('[data-cup=tv]').click();
   await p.setViewportSize({width:1920,height:1080});await p.locator('.tv4').waitFor();await fits();
   assert.equal(await p.locator('.scores4 li').count(),2);assert.deepEqual(errors,[]);
+  await p.goto(base+'#party5');
+  await p.locator('#theme5').selectOption('crime');
+  await p.locator('[data-host=roll]').click();await fits();
+  assert.equal(await p.locator('.queue5 li').count(),3);
+  await p.reload();await p.locator('[data-host=done]').click();
+  assert.equal(await p.locator('.queue5 li').count(),2);
+  await p.goto(base+'#solo/vault');await p.locator('#mission5').selectOption('14');
+  await turn('start');await turn('go');await fits();
+  assert.match(await p.locator('.quest5').innerText(),/Lávabarlang/);
+  await p.goto(base+'#activity');await p.locator('#level').selectOption('own');
+  await p.locator('#words5').fill(Array.from({length:10},(_,i)=>'<b>Lap</b>'+i).join('\n'));
+  await act('start');await act('show');
+  assert.equal(await p.locator('.stage4 h1 b').count(),0);
+  assert.match(await p.locator('.stage4 h1').innerText(),/<b>Lap/);
   await p.context().setOffline(false);
   await p.goto(base+'tarsas/activity18/');
   await p.locator('#pack').waitFor();
-  assert.equal(await p.locator('#prompt-count').innerText(),'960');
+  assert.equal(await p.locator('#prompt-count').innerText(),'1500');
   for(const width of [1280,800,390,320]){
    await p.setViewportSize({width,height:740});await fits();
   }

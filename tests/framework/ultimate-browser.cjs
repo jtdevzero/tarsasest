@@ -33,8 +33,8 @@ const base=process.env.FRAMEWORK_BASE||'http://127.0.0.1:3000/';
      if(hash.endsWith('echo')){await tap('hide');await tap('hit');}
      else{
        if(hash.endsWith('melody'))await tap('listen');
-       await page.locator('[data-turn=pick0]').waitFor();await fits();
-       await tap('pick0');if(hash.endsWith('melody'))assert.ok((await page.locator('.badge').allTextContents()).some(text=>text.includes('Anna <b>')));assert.equal(await page.locator('.badge b').count(),0);
+       await page.locator('[data-turn^=pick]').first().waitFor();await fits();
+       await page.locator('[data-turn^=pick]').first().click();if(hash.endsWith('melody'))assert.ok((await page.locator('.badge').allTextContents()).some(text=>text.includes('Anna <b>')));assert.equal(await page.locator('.badge b').count(),0);
      }
      if(await page.locator('[data-turn=next]').count())await tap('next');
    }

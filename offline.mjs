@@ -1,5 +1,5 @@
 const status=document.querySelector('#offline-status');
-const readyText='Offline használható az Activity egy telefonon, a kupa, a tíz Ultimate játék, a helyi kvíz és két páros alapjáték.';
+const readyText='Offline használható a Játékmester, az Activity egy telefonon, a kupa, a tíz Ultimate játék, a helyi kvíz és két páros alapjáték.';
 async function register(){
  if(!('serviceWorker' in navigator)||!isSecureContext){status.textContent='Az offline letöltéshez biztonságos kapcsolat kell.';return;}
  try{

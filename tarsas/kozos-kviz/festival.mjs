@@ -1,12 +1,15 @@
+import {atlas,timeline} from '../../shared/runtime/world5.mjs';
+import {scenes,miniatures,noises} from '../../shared/runtime/packs5.mjs';
+import {rooms,files,chamber,investigation,episodes} from '../../shared/runtime/adventure5.mjs';
 // Shared, self-contained game decks. Only a public prompt is sent to online players.
 import {cinemaCards,bonusCards} from './film-pool.mjs';
 export const festival={
- melody:['Zenefelismerő','♫','Ismerd fel a dallamot a lejátszott hangokból.'],
- rebus:['Emoji rejtély','☀','1000 filmes rejtvény, sorozatok, játékok, hírességek, magyar retró és szólások.'],
+ melody:['Zenefelismerő','♫','100 dallam. Hallgasd meg a mintát, majd keresd meg a hozzá illő hangkártyát!'],
+ rebus:['Emoji rejtély','☀','2500 fejtörő, köztük 1000 filmes rejtvény, képes jelenetek, sorozatok, játékok, hírességek, magyar retró és szólások.'],
  era:['Idővonal','◷','Keresd a legkorábbi vagy legkésőbbi eseményt.'],
  atlas:['Földrajzi kaland','◎','Utazz városról városra földrajzi nyomok alapján.'],
- vault:['Szabadulószoba','⚿','Hat zár választ el a világítótorony kijáratától.'],
- casebook:['Nyomozós est','◈','Kövesd az eltűnt ékszer útját a színházban.'],
+ vault:['Szabadulószoba','⚿','15 helyszín, szobánként 10 zár. Találjátok meg a kijáratot!'],
+ casebook:['Nyomozós est','◈','20 új ügy és a klasszikus színházi rejtély. Kövessétek a bizonyítékokat!'],
  echo:['Hangutánzó','≋','Csak hangokkal segíts a többieknek kitalálni a feladványt.'],
  tale:['Közös történet','✎','Alkossatok mesét közös döntésekből.'],
  recall:['Memóriabajnokság','✧','Jegyezd meg a sorrendet, mielőtt eltűnik.'],
@@ -35,8 +38,8 @@ const emoji=[
  ['☀️🌻','Napraforgó'],['❄️👨🥕','Hóember'],['🐊💧','Krokodilkönnyek'],['👂➡️👂','Egyik fülén be, a másikon ki']
 ];
 export const rebusFilms=Object.freeze(cinemaCards.map(([q,t])=>[q,t]));
-export const allRebus=[...cinemaCards,...bonusCards,...emoji.map(([q,t])=>[q,t,'szolas'])];
-export const rebusLabels={alap:'Közönségkedvenc',klasszikus:'Filmtörténet',mozi:'Mozi',magyar:'Magyar film',mese:'Animáció',hos:'Képregényfilm',akcio:'Akció',kaland:'Kaland és sci-fi',sorozat:'Sorozat',jatekok:'Videójáték',hires:'Híres ember',retro:'Magyar retró',szolas:'Szólás vagy szófordulat'};
+export const allRebus=[...cinemaCards,...bonusCards,...scenes,...emoji.map(([q,t])=>[q,t,'szolas'])];
+export const rebusLabels={jelenet:'Képes jelenetek',alap:'Közönségkedvenc',klasszikus:'Filmtörténet',mozi:'Mozi',magyar:'Magyar film',mese:'Animáció',hos:'Képregényfilm',akcio:'Akció',kaland:'Kaland és sci-fi',sorozat:'Sorozat',jatekok:'Videójáték',hires:'Híres ember',retro:'Magyar retró',szolas:'Szólás vagy szófordulat'};
 export function selectRebus(category='mix',history=[],count=10,random=Math.random){
  const pool=category==='mix'?allRebus:category==='film'?cinemaCards:allRebus.filter(row=>row[2]===category);
  if(!pool.length)throw Error('Ismeretlen témakör');
@@ -48,7 +51,6 @@ export function selectRebus(category='mix',history=[],count=10,random=Math.rando
  const seen=pool.filter(([q])=>last.has(q)).sort((a,b)=>last.get(a[0])-last.get(b[0]));
  return [...unseen,...seen].slice(0,Math.min(30,count));
 }
-const eras=['A gízai nagy piramis építése','Az első feljegyzett ókori olimpia','A Colosseum megnyitása','A magyar honfoglalás','Az Aranybulla kiadása','A mohácsi csata','A Lánchíd átadása','Budapest egyesítése','Az első újkori olimpia','Az első motoros Wright-repülés','Az első ember az űrben','Az első holdra lépés','A berlini fal leomlása','Magyarország EU-csatlakozása','A Római Birodalom bukása','A Magna Carta kiadása','Konstantinápoly elfoglalása','Amerika első európai elérése','A reformáció kezdete','Az angol polgárháború kezdete','Az Egyesült Államok függetlensége','A francia forradalom kezdete','A gőzmozdony első útja','A telefon szabadalmaztatása','Az Eiffel-torony átadása','Az első világháború kezdete','A második világháború vége','Az ENSZ megalakulása','Az első emberes űrrepülés','Az internet nyilvános elindulása'];
 const cities=[
  ['A Tejo torkolatánál sárga villamos vár.','Lisszabon'],['Az Akropolisz tövében jársz.','Athén'],
  ['A Szajna partján állsz az Eiffel-toronynál.','Párizs'],['A Károly hídon kelsz át a Moldván.','Prága'],
@@ -151,6 +153,9 @@ tale.push(...[
   'Hogyan őrzik meg a kaland emlékét?|könyvet írtak róla|szobrot faragtak|képet festettek|elmesélték a gyerekeknek'
 ].map(line=>line.split('|')));
 
+export const melodies=[...songs,...miniatures];
+export const soundBank=[...new Map([...sounds,...noises].map(v=>[v.toLocaleLowerCase('hu'),v])).values()].slice(0,300);
+export const storySize=tale.length+episodes.length;
 export function narrative(a){
  const opening=[a[0],a[1]&&'útnak indult '+a[1]+'.',a[2]&&'Talált '+a[2]+'.',a[3]&&'Vele tartott '+a[3]+'.',a[4]&&'Útjukat állta '+a[4]+'.',a[5]&&'Átjutottak '+a[5]+'.',a[6]&&'Jutalmuk '+a[6]+' lett.',a[7]&&'Ezután '+a[7]+'.'].filter(Boolean);
  return [...opening,...a.slice(8).map(beat=>beat[0].toLocaleUpperCase('hu')+beat.slice(1)+'.')].join(' ');
@@ -159,6 +164,8 @@ export function festivalDeck(game,random=Math.random,count=8,settings={}){
  count=Math.max(1,Math.min(30,Number.isInteger(count)?count:8));
  const mix=list=>{const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
  const pick=(list,n=4)=>mix(list).slice(0,n);
+ const last=new Map((settings.history||[]).map((v,i)=>[v,i]));
+ const fresh=(items,key=x=>x)=>mix(items).sort((a,b)=>(last.get(key(a))??-1)-(last.get(key(b))??-1));
  const options=(correct,list)=>[correct,...pick([...new Set(list.filter(v=>v!==correct))],3)];
  const card=(q,choices,cue={})=>{
    const a=mix(choices);
@@ -169,12 +176,7 @@ export function festivalDeck(game,random=Math.random,count=8,settings={}){
    return Array.from({length:count},(_,i)=>{const g=games[i%games.length];return decks[g][used[g]++];});
  }
  if(game==='melody'){
-   const expanded=[...songs];
-   // The original eight tunes are kept intact; transposed versions add fresh
-   // listening prompts for longer sessions without repeating an exact clip.
-   const scale='CDEFGABcde',shift=(notes,steps)=>[...notes].map(ch=>{const i=scale.indexOf(ch);return i<0?ch:scale[(i+steps)%scale.length];}).join('');
-   for(let octave=1;expanded.length<count;octave++)for(const [title,notes] of songs){if(expanded.length>=count)break;expanded.push([title+' · '+octave+'. hangfekvés',shift(notes,octave)]);}
-   return mix(expanded).slice(0,count).map(([title,notes])=>card('Melyik dallamot hallod?',options(title,expanded.map(s=>s[0])),{notes}));
+   return fresh(melodies,x=>x[0]).slice(0,count).map(([title,notes])=>card('Melyik dallamot hallod?',options(title,melodies.map(s=>s[0])),{notes,seenId:title}));
  }
  if(game==='rebus'){
    return selectRebus(settings.category,settings.history,count,random).map(([q,a,kind])=>{
@@ -182,33 +184,58 @@ export function festivalDeck(game,random=Math.random,count=8,settings={}){
      return card(q,choices);
    });
  }
- if(game==='atlas')return pick(cities,count).map(([q,a])=>card(q,options(a,cities.map(v=>v[1]))));
- if(game==='era')return Array.from({length:count},(_,i)=>{
-   const items=Array.from({length:4},(_,j)=>eras[(i*7+j*5)%eras.length]).sort((a,b)=>eras.indexOf(a)-eras.indexOf(b));
-   return card(`${i+1}. idővonal · ${i%2?'Melyik történt legkésőbb?':'Melyik történt legkorábban?'}`,i%2?items.reverse():items);
- });
+ if(game==='atlas'){
+   const countries=[...new Set(atlas.map(x=>x[1]))];
+   const pool=[...cities.map(([q,a])=>[q,a,cities.map(x=>x[1])]),...atlas.map(([place,country])=>['Melyik országban található '+place+'?',country,countries])];
+   return fresh(pool,row=>row[0]).slice(0,count).map(([q,a,list])=>card(q,options(a,list),{seenId:q}));
+ }
+ if(game==='era'){
+   const pool=timeline.filter(x=>!settings.era||x[2]===settings.era);
+   const order=fresh(pool,x=>x[1]);
+   return Array.from({length:count},(_,i)=>{
+     const items=[order.shift()];
+     for(let j=0;items.length<4&&j<order.length;j++){
+       if(items.every(x=>x[0]!==order[j][0]))items.push(order[j]);
+     }
+     if(items.length<4)for(const x of mix(pool)){
+       if(items.every(t=>t[0]!==x[0]))items.push(x);
+       if(items.length===4)break;
+     }
+     for(const x of items.slice(1))order.push(...order.splice(order.indexOf(x),1));
+     order.push(items[0]);
+     items.sort((a,b)=>a[0]-b[0]);const latest=i%2;
+     const dates=items.map(([y,n])=>n+' ('+(y<0?'i. e. '+(-y):y)+')').join(' → ');
+     return card(`${i+1}. idővonal · Melyik történt leg${latest?'később':'korábban'}?`,(latest?items.reverse():items).map(x=>x[1]),{dates,events:items.map(x=>x[1])});
+   });
+ }
+ const sequences=new Set();
  if(game==='recall')return Array.from({length:count},(_,i)=>{
-   const symbols=['◆','●','▲','★','☀','☂','♫','♥','☾'],length=4+Math.floor(i/5),sequence=Array.from({length},(_,j)=>symbols[(i*2+j)%symbols.length]);
+   const symbols=['◆','●','▲','★','☀','☂','♫','♥','☾'],length=Math.min(9,4+Math.floor(i/5)+(settings.challenge||0)),sequence=mix(symbols).slice(0,length);
+   for(let j=1;sequences.has(sequence.join(''));j++){
+     const a=j%length,b=(a+1+Math.floor(j/length)%(length-1))%length;
+     [sequence[a],sequence[b]]=[sequence[b],sequence[a]];
+     if(j>24){sequence.splice(0,sequence.length,...Array.from({length},(_,k)=>symbols[(k+i)%9]));break;}
+   }
+   sequences.add(sequence.join(''));
    const pos=Math.floor(random()*sequence.length);
    return card('Mi volt a(z) '+(pos+1)+'. jel?',options(sequence[pos],sequence),{sequence});
  });
- if(game==='echo')return pick(sounds,Math.min(count,sounds.length)).map(word=>card('Melyik hangot utánozza az előadó?',options(word,sounds)));
- let list={vault:locks,casebook:mystery,tale}[game];
- if(game==='vault'&&list.length<count){
-   const extras=[];
-   for(let i=0;extras.length<count-list.length;i++){
-     if(game==='vault'){
-       const n=i+3,type=i%6;
-       if(type===0){const answer=String(n*4);extras.push([`Zár ${i+7}: mi következik? ${n}, ${n*2}, ${n*3}, …`,answer,String(n*3),String(n*5),String(n*4+2)]);}
-       else if(type===1){const answer=String(n*2-2);extras.push([`Zár ${i+7}: ${n} fokot fellépsz, majd 1-et vissza; ezt kétszer teszed. Hány fokkal vagy feljebb?`,answer,String(n*2),String(n),String(n*2-1)]);}
-       else if(type===2){const word=['KULCS','KAPU','FÉNY','KÓD','AJTÓ'][i%5],answer=[...word].reverse().join('');extras.push([`Zár ${i+7}: olvasd visszafelé a(z) ${word} szót!`,answer,word,word.slice(1)+word[0],word.slice(-1)+word.slice(0,-1)]);}
-       else if(type===3){const answer=String((n+1)*5);extras.push([`Zár ${i+7}: a lámpa 5 másodpercenként villan. Az első a 0. másodpercben volt. Mikor jön a ${n+2}. villanás?`,answer,String((n+2)*5),String(n*5),String((n+3)*5)]);}
-       else if(type===4){const answer=String(n*3);extras.push([`Zár ${i+7}: az első három fogaskerék ${n}, ${n*2}, ${n*3} fogú. Hány fogú a negyedik, ha az első három lépésben mindig ${n}-nel nő a szám?`,String(n*4),String(n*3),String(n*5),String(n*4+1)]);}
-       else {const dirs=['Észak','Kelet','Dél','Nyugat'],start=i%4,answer=dirs[(start+1)%4];extras.push([`Zár ${i+7}: ${dirs[start]} felől nézve fordulj jobbra 90°. Merre nézel?`,answer,dirs[start],dirs[(start+2)%4],dirs[(start+3)%4]]);}
-     }
-   }
-   list=[...list,...extras];
+ if(game==='echo')return fresh(soundBank).slice(0,count).map(word=>card('Melyik hangot utánozza az előadó?',options(word,soundBank),{seenId:word}));
+ if((game==='vault'||game==='casebook')&&settings.mission!=='classic'&&(game==='vault'||settings.mission!=null)){
+   const vault=game==='vault',bank=vault?rooms:files;
+   const order=fresh(bank.map((_,i)=>i),i=>bank[i][1]);
+   const selected=Number(settings.mission);
+   if(order.includes(selected))order.unshift(...order.splice(order.indexOf(selected),1));
+   return order.slice(0,Math.ceil(count/10)).flatMap(i=>vault?chamber(i):investigation(i,mix)).slice(0,count)
+    .map(({q,options,scene,step,ending})=>card(q,options,{scene,step,ending,seenId:scene}));
  }
+ if(game==='tale'&&settings.adventure){
+   const parts=[...tale.slice(0,8),...fresh([...tale.slice(8),...episodes],x=>x[0]).slice(0,Math.max(0,count-8))].slice(0,count);
+   // A korábbi nyolc nyitómondat továbbra is ugyanazt a nyelvtani szerkezetet használja.
+   return parts.map(([q,...a])=>card(q,a,{seenId:q}));
+ }
+ let list={vault:locks,casebook:mystery,tale}[game];
+ if(game==='vault'&&list.length<count)list=[...locks,...rooms.slice(0,3).flatMap((_,i)=>chamber(i).map(x=>[x.q,...x.options]))];
  if(!list)throw Error('Ismeretlen játékmód.');
  return list.slice(0,count).map(([q,...a])=>card(q,a));
 }

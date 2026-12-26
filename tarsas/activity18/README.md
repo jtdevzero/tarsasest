@@ -4,11 +4,11 @@ Magyar nyelvű, Activity-jellegű, egy közös eszközön játszható partiját�
 
 Játszható változat: https://jtdevzero.github.io/tarsasest/tarsas/activity18/
 
-- 960 egyedi, 2–3 szavas feladvány: 90 bemelegítő, 210 csípős, 210 merész, 300 külön szex témájú kifejezés és 150 kreatív, abszurd lap.
-- „Csak pikáns” pakli: 420 csípős és merész lap, bemelegítő feladványok nélkül. Ez az alapértelmezett pakli.
+- 1500 különböző, köztük 540 szókapcsolatokból összeállított feladvány: 180 bemelegítő, 390 csípős, 390 merész, 300 külön szex témájú kifejezés és 240 kreatív, abszurd lap.
+- „Csak pikáns” pakli: 780 csípős és merész lap, bemelegítő feladványok nélkül. Ez az alapértelmezett pakli.
 - „Szex témájú” pakli: 300 külön kifejezés intimitásról, vágyról, szexualitásról és védekezésről.
 - „Vegyes” pakli: három erősség; a magasabb szintek a lazább lapokat is tartalmazzák. A külön szex témájú lapok nem kerülnek bele.
-- „Abszurd éjszaka” pakli: 150 új lap képtelen szereplőkkel és helyzetekkel, például „Vámpír a véradáson”, „Adóellenőr a Holdon”.
+- „Abszurd éjszaka” pakli: 240 új lap képtelen szereplőkkel és helyzetekkel, például „Vámpír a véradáson”, „Adóellenőr a Holdon”.
 - Témaszűrők: buli és káosz, randi és flört, hálószobai humor, test és vágy, intim kellékek, védekezés és egészség, abszurd világ. Több kijelölésnél bármelyik választott témába illő lap bekerülhet.
 - Módhoz illő lapok: minden lap külön besorolást kapott körülíráshoz, mutogatáshoz és rajzoláshoz. A játék az aktuális típushoz megfelelő lapot választ; a többi lapot megőrzi későbbre. Ha nincs megfelelő lap egy kijelölt típushoz, a beállításoknál jelzi.
 - 2–6 csapat, 30/60/90 másodperces időkeret, csapatonként 3/5/8 kör.
@@ -17,7 +17,7 @@ Játszható változat: https://jtdevzero.github.io/tarsasest/tarsas/activity18/
 - Fordított Activity: a kijelölt játékos találgat, a saját csapat többi tagja együtt mutogat. A mutogatáshoz alkalmas lapokat használja; ezeken a lapokon a nyílt pontozás kikapcsol. Szerepcserekor külön felfedés védi a lapot a találgatók elől. A szerepátadás alatt az idő tovább telik.
 - Káoszkör: kapcsolható, módhoz illő extra szabály minden lapnál, például legfeljebb öt szó, ülve mutogatás vagy rajzolás ügyetlenebb kézzel. A szabály visszavonáskor és újratöltéskor is megmarad.
 - Kétlapos kihívás: két különböző, az aktuális módhoz illő lapot kell egy közös jelenetben vagy rajzban előadni. A teljes pár megfejtése 1 pont, passz 0; visszavonás és mentés mindkét lapot megőrzi. Legalább két megfelelő lap szükséges minden kijelölt módhoz.
-- Külön nehézségszűrés: mind a 960 lap önálló könnyű/közepes/nehéz besorolást kapott, a pikánsságtól függetlenül. A témaszűréssel együtt működik.
+- Külön nehézségszűrés: mind a 1500 lap önálló könnyű/közepes/nehéz besorolást kapott, a pikánsságtól függetlenül. A témaszűréssel együtt működik.
 - Saját pakli: 1–200 saját, soronként 2–8 szavas feladvány, választható módbesorolással és nehézséggel. Soronkénti felülírás: `Titkos randi | könnyű`. Helyi szerkesztőmentés, JSON-export/import és egyszerű szövegfájl-import. A folyamatban lévő játék és a visszavágó megőrzi az induláskori paklit.
 - Körülírás, mutogatás és rajzolás; alapból minden megfejtés vagy passz után vált a kijelölt típusok között. A körönkénti váltás külön választható.
 - Érintéses rajzvászon és a feladványt elrejtő csapatnézet.
