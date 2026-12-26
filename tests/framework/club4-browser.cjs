@@ -10,6 +10,22 @@ const assert=require('node:assert/strict');
   const fits=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),p.url());
   const act=k=>p.locator('[data-act="'+k+'"]').click();
   const turn=k=>p.locator('[data-turn="'+k+'"]').click();
+  await p.goto(base+'#games');
+  await p.locator('#results .card').first().waitFor();
+  for(const width of [320,375,390,430,520,768]){
+   await p.setViewportSize({width,height:740});
+   await fits();
+   assert(await p.evaluate(()=>{
+    const rect=s=>document.querySelector(s).getBoundingClientRect();
+    return rect('.nav').bottom<=rect('#query').top &&
+     rect('#query').width>=rect('.filters').width-1 &&
+     rect('#results').top-rect('#count + a').bottom>=15 &&
+     (innerWidth>520||rect('#results .card').width>=rect('#results').width-1);
+   }), 'Játéktár '+width);
+   await p.locator('#results .card').last().scrollIntoViewIfNeeded();
+   assert(await p.evaluate(()=>document.querySelector('.nav').getBoundingClientRect().bottom<=0));
+  }
+  await p.setViewportSize({width:320,height:680});
   await p.goto(base+'#activity');await p.locator('#level').waitFor();
   assert.equal(await p.locator('#level').inputValue(),'easy');await fits();
   assert.match(await p.locator('#level').innerText(),/501.*504/s);
@@ -79,6 +95,22 @@ const assert=require('node:assert/strict');
   await p.goto(base+'#solo/vault');await p.locator('#mission5').selectOption('14');
   await turn('start');await turn('go');await fits();
   assert.match(await p.locator('.quest5').innerText(),/Lávabarlang/);
+  await p.goto(base+'#games');
+  await p.locator('#results .card').first().waitFor();
+  for(const width of [320,375,390,430,520,768]){
+   await p.setViewportSize({width,height:740});
+   await fits();
+   assert(await p.evaluate(()=>{
+    const rect=s=>document.querySelector(s).getBoundingClientRect();
+    return rect('.nav').bottom<=rect('#query').top &&
+     rect('#query').width>=rect('.filters').width-1 &&
+     rect('#results').top-rect('#count + a').bottom>=15 &&
+     (innerWidth>520||rect('#results .card').width>=rect('#results').width-1);
+   }), 'Játéktár '+width);
+   await p.locator('#results .card').last().scrollIntoViewIfNeeded();
+   assert(await p.evaluate(()=>document.querySelector('.nav').getBoundingClientRect().bottom<=0));
+  }
+  await p.setViewportSize({width:320,height:680});
   await p.goto(base+'#activity');await p.locator('#level').selectOption('own');
   await p.locator('#words5').fill(Array.from({length:10},(_,i)=>'<b>Lap</b>'+i).join('\n'));
   await act('start');await act('show');
