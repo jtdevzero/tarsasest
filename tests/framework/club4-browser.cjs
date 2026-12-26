@@ -186,6 +186,7 @@ const assert=require('node:assert/strict');
   assert.equal(await p.locator('#prompt-word').count(),0);
   await p.locator('[data-action="reveal"]').click();
   assert(await p.locator('#prompt-word').innerText());await fits();assert.deepEqual(errors,[]);
+  await require('./visual59.cjs')(browser);
   console.log('Offline Activity, championship, persisted roster, hints and TV scoreboard OK');
  }finally{await browser.close()}
 })().catch(err=>{console.error(err);process.exitCode=1});

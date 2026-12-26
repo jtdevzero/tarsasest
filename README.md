@@ -166,3 +166,6 @@ A #solo/casebook húsz beépített ügyéhez külön tárgyrajz és négy vallom
 Az Activity egy helyről indítható. A Gyors játék és a Táblás verseny mellett az Activity 18+ külön, saját korhatár-ellenőrzéssel nyílik. A Live hivatkozás GitHub Pagesen nem jelenik meg. A szervezési lehetőségek közös blokkba kerültek. Telefonon a kezdőlap a rögzített menü fölött görgethető.
 
 Mobilos elrendezési ellenőrzés: a club4-browser.cjs 9 kluboldalt vizsgál 11 szélességen (320–900 px, fekvő nézettel). A menüsor helyét, a belső vízszintes túlcsordulást és a kezdőlap, illetve az Activity fő vezérlőinek átfedését méri. A színkontrasztot és a világos/sötét témát a browser.cjs külön vizsgálja.
+
+### 5.9 · Vizuális ellenőrzés
+A visual59.cjs az összes katalóguscímet, a klub fő oldalait és a tíz Ultimate indítóképernyőt öt képernyőméreten fényképezi. A test-artifacts/design mappában a routes.json adja a képek sorrendjét. A teszt ellenőrzi a vízszintes túlcsordulást és a menü helyét.
