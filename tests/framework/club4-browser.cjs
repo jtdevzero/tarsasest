@@ -10,6 +10,36 @@ const assert=require('node:assert/strict');
   const fits=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),p.url());
   const act=k=>p.locator('[data-act="'+k+'"]').click();
   const turn=k=>p.locator('[data-turn="'+k+'"]').click();
+  // Ne csak a dokumentum szélességét ellenőrizzük: a belső görgető
+  // elrejtheti a túlnyúlást, a rögzített menü pedig kitakarhat egy gombot.
+  for(const route of ['home','games','pair','arena','adult','players','settings','activity','ultimate']){
+   await p.goto(base+'#'+route);
+   await p.locator('#content h1').first().waitFor();
+   await p.evaluate(()=>document.fonts.ready);
+   for(const width of [320,375,390,430,520,521,700,701,768,844,900]){
+    await p.setViewportSize({width,height:width===844?390:740});
+    const defects=await p.evaluate(()=>{
+     const shell=document.querySelector('#shell'),nav=document.querySelector('.nav');
+     const errors=[],dock=nav.getBoundingClientRect();
+     if(shell.scrollWidth>shell.clientWidth+1)errors.push('belső túlcsordulás');
+     if(shell.getBoundingClientRect().bottom>dock.top||dock.bottom>innerHeight)errors.push('menü takarás');
+     const items=[...nav.querySelectorAll('a')].map(a=>a.getBoundingClientRect());
+     if(items.some(r=>r.height<44||r.top!==items[0].top||r.bottom>dock.bottom))errors.push('menü sortörés');
+     const controls=[...document.querySelectorAll('.home59 a,.home59 button,.nx-act .variant53 label,.nx-act .adult59')].filter(e=>e.getClientRects().length);
+     controls.forEach((a,i)=>{
+      const r=a.getBoundingClientRect();
+      if(r.left<0||r.right>innerWidth+1)errors.push('kilóg: '+a.innerText);
+      for(const b of controls.slice(i+1)){
+       const s=b.getBoundingClientRect();
+       if(Math.min(r.right,s.right)-Math.max(r.left,s.left)>1&&Math.min(r.bottom,s.bottom)-Math.max(r.top,s.top)>1)errors.push(a.innerText+' / '+b.innerText);
+      }
+     });
+     return errors;
+    });
+    assert.deepEqual(defects,[],route+' '+width+' '+defects.join(', '));
+   }
+  }
+  await p.setViewportSize({width:320,height:680});
   await p.goto(base+'#home');
   const family=p.locator('.home59 a[href="#activity"]');
   await family.waitFor();

@@ -86,20 +86,20 @@ html[data-quality=eco] *,html[data-quality=eco] *:before,html[data-quality=eco] 
 html[data-quality=eco] .nx-start:before{display:none}
 html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
 
-/* Mobil játéktár: a görgethető terület a rögzített menü felett ér véget. */
+/* Mobil klub: a görgethető terület a rögzített menü felett ér véget. */
 #count + a.secondary{display:flex;width:fit-content;max-width:100%;margin:10px 0 20px}
 @media(max-width:900px){
- #shell:has(#results,.home59){
+ body:not(.in-game) #shell{
   --dock-bottom:max(10px,env(safe-area-inset-bottom,0px));
   min-height:0;height:calc(100vh - 78px - var(--dock-bottom));
   height:calc(100dvh - 78px - var(--dock-bottom));
   overflow-y:auto;padding-bottom:20px;scroll-padding-block:12px
  }
- #shell:has(#results,.home59) .nav{
+ body:not(.in-game) #shell .nav{
   position:fixed;bottom:var(--dock-bottom);height:66px;margin:0;
   grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch
  }
- #shell:has(#results,.home59) .nav a{padding:4px 0;gap:2px;line-height:1.15;min-width:0}
+ body:not(.in-game) #shell .nav a{padding:4px 0;gap:2px;line-height:1.15;min-width:0}
  #content:has(#results) .filters label{min-width:0;align-content:end}
  #content:has(#results) .filters :is(input,select){width:100%;min-width:0;height:48px;font-size:16px}
  #content:has(#results) .filters label:has(#query),#content:has(#results) .filters label:has([data-filter=type]){grid-column:1/-1}
@@ -113,7 +113,7 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
  #results .card h3{font-size:20px}
  #results .card p{font-size:15px}
  #results .card .meta{font-size:13px}
- #shell:has(#results,.home59) .nav a{font-size:clamp(9px,2.52vw,11px);letter-spacing:-.025em}
+ body:not(.in-game) #shell .nav a{font-size:clamp(9px,2.52vw,11px);letter-spacing:-.025em}
  #content:has(#results) .catalog-extra .filters{grid-template-columns:minmax(0,1fr)}
 }
 
@@ -161,4 +161,18 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
  .shelf59 a:not(.live59){gap:10px;padding:10px}
  .shelf59 .nx-cover{width:30%}
  .night59>div{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:.88rem}
+}
+
+@media(max-width:900px){
+ body:not(.in-game) #shell .nav svg{display:block;width:21px;height:21px}
+ body:not(.in-game) #shell .nav a{font-size:clamp(9px,2.52vw,12px);letter-spacing:-.025em}
+ body:not(.in-game) #shell main{min-height:0}
+ .home59 .quick-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .home59 .quick-picks button{white-space:normal;overflow-wrap:anywhere;padding:8px 4px;line-height:1.25}
+}
+@media(max-width:520px){
+ #content .grid{grid-template-columns:minmax(0,1fr)}
+ .home59 .nx-menu h2{font-size:1.65rem}
+ .home59 .nx-menu .nx-party{gap:6px}
+ .home59 .nx-menu .nx-party span{padding:9px}
 }
