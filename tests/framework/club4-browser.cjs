@@ -10,6 +10,17 @@ const assert=require('node:assert/strict');
   const fits=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),p.url());
   const act=k=>p.locator('[data-act="'+k+'"]').click();
   const turn=k=>p.locator('[data-turn="'+k+'"]').click();
+  await p.goto(base+'#home');
+  const family=p.locator('.home59 a[href="#activity"]');
+  await family.waitFor();
+  assert.equal(await family.count(),1);
+  assert.equal(await p.locator('.home59 a[href="#planner"]').count(),1);
+  await p.locator('.home59 [data-quick=party]').scrollIntoViewIfNeeded();
+  assert(await p.evaluate(()=>document.querySelector('#shell').getBoundingClientRect().bottom<=document.querySelector('.nav').getBoundingClientRect().top));
+  await family.click();await p.locator('#level').waitFor();
+  assert.equal(await p.locator('.variant53 input').count(),2);
+  assert.equal(await p.locator('.adult59').getAttribute('href'),'tarsas/activity18/');
+  await fits();
   await p.goto(base+'#games');
   await p.locator('#results .card').first().waitFor();
   for(const width of [320,375,390,430,520,768]){

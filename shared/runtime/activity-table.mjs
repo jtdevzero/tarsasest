@@ -87,8 +87,9 @@ export function activity(root,signal){
  }
  function setup(){
   phase='setup';
-  paint(`<header class="act-intro"><div><span class="eyebrow">Egy telefon · két csapat</span><h1>Activity <em>zsebben</em></h1>
+  paint(`<header class="act-intro"><div><span class="eyebrow">Egy telefon · két csapat</span><h1>Activity</h1>
    <p>Mutogass, magyarázz vagy rajzolj! Gyors módban a találat egy pont. Rajzolhatsz a képernyőre vagy papírra.</p></div>${cover('act')}</header>
+   <a class="secondary adult59" href="tarsas/activity18/">Activity 18+ · Külön játék felnőtteknek →</a>
    <fieldset class="variant53"><legend>Játékmód</legend><label><input type="radio" name="variant53" value="fast" checked> Gyors játék</label><label><input type="radio" name="variant53" value="race"> ⚄ Táblás verseny</label></fieldset>
    <p id="rules53" hidden>Találatkor annyit léptek, amennyit dobtatok. Passznál maradtok. Váltakozó módban a célmező választ feladatot. ✋ Mutogatás · … Körülírás · ✎ Rajz. Váltakozó módban a 24-es célmező rajzos. Mindkét csapat ugyanannyiszor kerül sorra. A célban vagy a lapok elfogytával a messzebb jutó csapat nyer.</p>
    <div class="act-grid">

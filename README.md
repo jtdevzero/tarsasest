@@ -160,3 +160,7 @@ A játéktár mobilon külön görgethető a hatgombos menü felett. A menü ala
 ## 5.4 · Nyomozós est (az 5.8 után beépítve)
 
 A #solo/casebook húsz beépített ügyéhez külön tárgyrajz és négy vallomás tartozik. A megoldott nyomokat az ügy bizonyítéktáblája gyűjti. A hatodik állomáson a kamera helyszínét és az alibiket kell összevetni. A következő ügy üres táblával indul. A klasszikus színházi ügy változatlan. A klub az előrehozott Nexus 5.8 felületet használja.
+
+### 5.8.4 · Kezdőlap
+
+Az Activity egy helyről indítható. A Gyors játék és a Táblás verseny mellett az Activity 18+ külön, saját korhatár-ellenőrzéssel nyílik. A Live hivatkozás GitHub Pagesen nem jelenik meg. A szervezési lehetőségek közös blokkba kerültek. Telefonon a kezdőlap a rögzített menü fölött görgethető.

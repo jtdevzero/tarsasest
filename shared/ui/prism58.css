@@ -89,17 +89,17 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
 /* Mobil játéktár: a görgethető terület a rögzített menü felett ér véget. */
 #count + a.secondary{display:flex;width:fit-content;max-width:100%;margin:10px 0 20px}
 @media(max-width:900px){
- #shell:has(#results){
+ #shell:has(#results,.home59){
   --dock-bottom:max(10px,env(safe-area-inset-bottom,0px));
   min-height:0;height:calc(100vh - 78px - var(--dock-bottom));
   height:calc(100dvh - 78px - var(--dock-bottom));
   overflow-y:auto;padding-bottom:20px;scroll-padding-block:12px
  }
- #shell:has(#results) .nav{
+ #shell:has(#results,.home59) .nav{
   position:fixed;bottom:var(--dock-bottom);height:66px;margin:0;
   grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch
  }
- #shell:has(#results) .nav a{padding:4px 0;gap:2px;line-height:1.15;min-width:0}
+ #shell:has(#results,.home59) .nav a{padding:4px 0;gap:2px;line-height:1.15;min-width:0}
  #content:has(#results) .filters label{min-width:0;align-content:end}
  #content:has(#results) .filters :is(input,select){width:100%;min-width:0;height:48px;font-size:16px}
  #content:has(#results) .filters label:has(#query),#content:has(#results) .filters label:has([data-filter=type]){grid-column:1/-1}
@@ -113,7 +113,7 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
  #results .card h3{font-size:20px}
  #results .card p{font-size:15px}
  #results .card .meta{font-size:13px}
- #shell:has(#results) .nav a{font-size:clamp(9px,2.52vw,11px);letter-spacing:-.025em}
+ #shell:has(#results,.home59) .nav a{font-size:clamp(9px,2.52vw,11px);letter-spacing:-.025em}
  #content:has(#results) .catalog-extra .filters{grid-template-columns:minmax(0,1fr)}
 }
 
@@ -127,3 +127,38 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
 .case54 summary{min-height:44px;font-weight:800}
 .game5-casebook .quest5 .case54 :is(p,h3){color:#f7f2ff;margin:0}
 .case54 details p{padding:0 12px 14px}
+
+/* Kezdőlap: választás, játékmódok és szervezés */
+.home59 .nx-menu{margin-top:22px}
+.shelf59,.night59>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shelf59{margin:14px 0 24px}
+.shelf59>a,.family59,.night59 a{
+ border-radius:18px;border:1px solid var(--nx-line);background:var(--nx-panel);
+ color:var(--nx-text);overflow:hidden
+}
+.shelf59 a,.night59 a{text-decoration:none;font-weight:700;overflow-wrap:anywhere}
+.shelf59 a:not(.live59){display:flex;align-items:center;gap:14px;padding:12px}
+.shelf59 .nx-cover{width:34%;border-radius:11px}
+.shelf59 span{font-size:.88rem;color:var(--nx-muted)}
+.shelf59 b{display:block;color:var(--nx-text);font-size:1.26rem;margin-bottom:3px}
+.shelf59 .live59{display:block;padding:12px;border-top:1px solid var(--nx-line);color:var(--nx-accent)}
+.night59 h2{margin-bottom:12px;font:800 1.4rem/1.2 var(--font-body)}
+.night59>div{grid-template-columns:repeat(3,minmax(0,1fr))}
+.night59 a{display:grid;place-items:center;min-height:48px;padding:10px;text-align:center}
+.home59 :is(.night59,.shelf59) a:hover{background:var(--nx-raised)}
+.home59 .quick-picks{margin-block:18px}
+.nx-act .adult59{justify-self:start;white-space:normal;text-align:left;overflow-wrap:anywhere}
+@media(max-width:760px){
+ .home59 .nx-start{display:grid;grid-template-columns:1fr .85fr;grid-template-rows:auto auto;gap:10px;text-align:left;padding:16px}
+ .home59 .nx-start h1{font-size:clamp(1.7rem,7.8vw,3rem)}
+ .home59 .nx-dice{width:100%;grid-row:1;grid-column:2;margin:0}
+ .home59 .nx-actions{grid-column:1/-1;margin:0;width:100%}
+ .home59 .nx-actions button{min-height:48px;font-size:1.12rem}
+ .home59 .nx-menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .home59 .nx-menu .nx-party{grid-column:1/-1;min-height:120px}
+ .home59 .nx-menu :is(.nx-cup,.nx-love){aspect-ratio:1.65}
+ .shelf59{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:10px}
+ .shelf59 a:not(.live59){gap:10px;padding:10px}
+ .shelf59 .nx-cover{width:30%}
+ .night59>div{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:.88rem}
+}
