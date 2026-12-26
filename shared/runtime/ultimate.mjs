@@ -1,3 +1,4 @@
+import {prepareCases,dossier} from './dossier54.mjs';
 import {hue} from './prism58.mjs';
 import {partyNext,get,recent} from './party5.mjs';
 import {rooms,files} from './adventure5.mjs';
@@ -67,7 +68,7 @@ export function localGame(root,id,signal){
  const map=item=>item?.scene?`<div class="quest5"><strong>${esc(item.scene)}</strong>
  <svg role="img" aria-label="Állomás ${item.step+1} a tízből" viewBox="0 0 360 56"><path d="M18 34 Q54 0 90 30 T162 30 T234 30 T306 30 L342 14" stroke="currentColor" fill="none" stroke-dasharray="4 4"/>
  ${[34,16,30,44,30,16,30,44,30,14].map((y,i)=>`<circle cx="${18+i*36}" cy="${y}" r="${i===item.step?12:6}" fill="${i===item.step?'#ffd166':i<item.step?'#64edc8':'#9689bf'}"/>`).join('')}</svg>
- ${traces.length?`<details><summary>${id==='vault'?'Megoldott zárak':'Bizonyítékok'} · ${traces.length}</summary><ol>${traces.map(t=>'<li>'+esc(t)+'</li>').join('')}</ol></details>`:''}</div>`:'';
+ ${item.dossier?(stage==='answer'?dossier(item,traces,esc):''):traces.length?`<details><summary>${id==='vault'?'Megoldott zárak':'Bizonyítékok'} · ${traces.length}</summary><ol>${traces.map(t=>'<li>'+esc(t)+'</li>').join('')}</ol></details>`:''}</div>`:'';
 
  const btn=(text,cmd,css='primary')=>`<button type="button" class="${css}" data-turn="${cmd}">${esc(text)}</button>`;
  const labels=()=>Array.from({length:team?2:party},(_,i)=>team?['Korall','Indigó'][i]:(playerNames[i]||((i+1)+'. játékos')));
@@ -87,7 +88,7 @@ export function localGame(root,id,signal){
    const participantCount=party||Math.min(8,Math.max(draftNames.length,game.minPlayers));
    show(`${cover(game.id)}<h1>${game.title}</h1><p>${game.description}</p>
    <p>${cooperative?'Közös küldetés. Három hibáig próbálkozhattok.':tale?'Az utolsó döntés után olvassátok fel a saját meséteket.':team?'Alkossatok két csapatot. Felváltva jöttök, minden találat 1 pont.':id==='echo'?'Az előadó csak hangokkal segíthet. Sikeres megfejtésnél ő kap pontot.':'Játékonként egy pont jár minden helyes válaszért. A körökben felváltva válaszoltok.'}</p>
-   ${cooperative?`<label class="field">Küldetés<select id="mission5"><option value="auto">Következő új kaland</option>${missionBank.map(([symbol,name],i)=>`<option value="${i}">${symbol} ${name}</option>`).join('')}<option value="classic">Klasszikus · ${id==='vault'?'Világítótorony':'Színház'}</option></select></label><p>10 kérdés egy fejezet. Hosszabb játékban új helyszínre léptek.</p>`:''}
+   ${cooperative?`${id==='casebook'?'<p>A 20 ügyben gyűjts nyomokat a táblán, majd hasonlítsd össze a négy vallomást!</p>':''}<label class="field">Küldetés<select id="mission5"><option value="auto">Következő új kaland</option>${missionBank.map(([symbol,name],i)=>`<option value="${i}">${symbol} ${name}</option>`).join('')}<option value="classic">Klasszikus · ${id==='vault'?'Világítótorony':'Színház'}</option></select></label><p>10 kérdés egy fejezet. Hosszabb játékban új helyszínre léptek.</p>`:''}
    ${id==='era'?'<label class="field">Korszakok<select id="era5"><option value="">Minden téma</option><option>történelem</option><option>film</option><option>Nobel</option></select></label>':''}
    ${!cooperative&&!tale&&id!=='echo'?'<label class="field">Segítség<select id="adapt5"><option value="yes">Alkalmazkodó · két hiba után egy rossz válasz kiesik</option><option value="no">Állandó nehézség</option></select></label><small>Választós módban két egymást követő hibától a következő találatig. Kért segítséggel a kör 0 pontot ér.</small>':''}
    <label class="field">Feladványok száma<select id="session-length">${[10,20,30].map(n=>`<option value="${n}" ${sessionLength===n?'selected':''}>${n} feladvány</option>`).join('')}</select></label>
@@ -164,6 +165,7 @@ export function localGame(root,id,signal){
      adaptive=root.querySelector('#adapt5')?.value==='yes';assists=[];mistakes=0;traces=[];
      const mission=root.querySelector('#mission5')?.value,era=root.querySelector('#era5')?.value;
      points=labels().map(()=>0);deck=festivalDeck(id,Math.random,sessionLength,{category,history:id==='rebus'?seen():get('seen.'+id),mission,era,adventure:true});round=-1;story=[];attempts=3;
+     if(id==='casebook')prepareCases(deck,files);
      recordLaunch(game.id);return next();
    }
    if(cmd==='go'&&stage==='pass'||cmd==='retry'&&stage==='result')return go();

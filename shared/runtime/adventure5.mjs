@@ -67,7 +67,7 @@ export function investigation(i,shuffle){
  [`A ${job} ${h}:${t}-kor még látta a tárgyat. A riasztás ${d} perccel később indult. Hány perckor az órán belül?`,...digits(t+d)],
  [`A riasztó ${d+1} percet siet. A kijelző ${h}:${t+d+1}-et mutat. Mennyi a valódi percérték?`,...digits(t)],
  [`Csak a következő festék volt friss a kijáratnál – ${colors[0]}. A tettes rálépett. Milyen színt keress a cipőjén?`,...colors],
- [`A cipőfotón a ${colors[0]} folt mellett a ${badge[0]}-es szám látszik. Név, kabát, szám: ${ledger}. Kié a cipő?`,...names],
+ [`A cipőfotón a ${colors[0]} folt mellett egy szám helye látható. A másik három cipő száma: ${badge.slice(1).join(', ')}. Melyik hiányzik az 1–4 sorból?`,...badge.map(String)],
  [`${witness} és ${visitor} együtt voltak. ${guard} a kamerán látható. A névsor: ${shuffle(names).join(', ')}. Kinek nincs igazolt alibije?`,...names],
  [`A tettes a ${places[1]} után a ${places[2]} felé indult. Közben egyszer megállt. Sem a ${places[3]}, sem az út végpontjai nem lehettek a rejtekhely. Hol állt meg?`,...places],
  [`A ${places[0]} egyik rekeszén két számjegy van. Első a cipő száma (${badge[0]}), a második ennek duplája. Mi a kód?`,...digits(badge[0]*12)],
