@@ -1,4 +1,4 @@
-# Társasest · Nexus 7.0 · Party Edition
+# Társasest · Nexus 8.0 · Party Edition
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
@@ -187,3 +187,12 @@ A #seven központból elérhető nyolc stratégiai minijáték, a #space 40 lép
 A #profile az aktív helyi profilhoz írja a kalandok XP-jét. Az avatarok, szezonpontok és rekordok az adott böngészőben maradnak. A meghívott játékosokat a Játékosok névsora vagy az aktív bajnokság adja. Az Alvilág és A Tanács titkos fordulói nem mentődnek. Más új kalandok az adott eszközön folytathatók. A 6.0-s, átadással játszott játékok érzékeny válaszai továbbra is csak memóriában élnek.
 
 Ellenőrzés: node --test tests/framework/seven.test.mjs. A club4-browser.cjs az offline végigjátszást és a profil jóváírását a seven-browser.cjs segítségével ellenőrzi. Az új oldalak szerepelnek a visual59.cjs képernyőképes tesztjében.
+
+## Nexus 8.0 – a meglévő kalandok második rétege
+
+A #cases 30 külön jelentéssel és három ítélettel zárulhat. A #space 40 leletén öt szerszám és öt számítási szabály osztozik. A 7.0 mentett ügyek és szobák a régi megoldással fejezhetők be. A stratégiai asztalok új döntéseit a játékszabályok és a műveletgombok jelzik. A #profile naplója helyi, profilhoz kötött. Egy stratégiai pecsét végigjátszást jelez, vereséggel is jár. A titkos szerepek és szavazatok csak memóriában maradnak.
+
+A normál Activity két felső nehézségi szintjén 36 feladványt cseréltünk ki. A pakli nagy része továbbra is kombinációkból épül fel.
+
+Ellenőrzés: node --test tests/framework/{seven,eight,club4}.test.mjs és a club4-browser beépített offline útvonala. A megoldhatóságot ezek ellenőrzik, a nehézség és a játékidő értékeléséhez társas próba szükséges.
+

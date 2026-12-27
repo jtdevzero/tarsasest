@@ -6,6 +6,11 @@ const mix=(a,b)=>a.flatMap(x=>b.map(y=>x+' '+y));
 export const people=[...mix(traits,roles),...mix(words('arany|ezüst|piros|apró|óriási|csíkos|pöttyös|láthatatlan|repülő|varázslatos'),gear)];
 export const prompts=mix(words('régi|első|utolsó|elveszett|kedvenc|különleges|titkos|téli|nyári|furcsa|sikeres|meglepő|szokatlan|váratlan|emlékezetes|vidám|ünnepi|közös|családi|álombeli'),words('találkozás|utazás|vacsora|kirándulás|nyaralás|reggeli|ajándék|születésnap|ünnep|hétvége|fotó|moziélmény|kaland|buli|edzés|séta|játék|koncert|tábor|piknik|mese|emlék|döntés|kihívás|élmény|verseny|bemutató|felfedezés|próba|szereplés|meccs|történet|ötlet|tánc|dal|levél|üzenet|készülődés|vásárlás|kísérlet|program|hagyomány|vendégség|meglepetés|terv|szokás|álom|szerep|recept|főzés'));
 export const missions=mix(words('Mondd ki háromszor ezt a szót:|Mondass valakivel egy rímet erre:|Rajzold le szavak nélkül:|Mutogasd el:|Indíts beszélgetést erről:|Találj ki egy reklámszlogent ehhez:|Fogalmazz meg egy találós kérdést erről:|Találj ki egy filmcímet ezzel a szóval:|Kérj valakitől három asszociációt ehhez:|Súgd körbe ezt a szót:|Találj egy hasonló alakú tárgyat ehhez:|Adj ötletet egy jelmezhez ezzel a témával:|Mesélj el egy vicces álmot erről:|Érd el, hogy valaki lerajzolja ezt:|Kezdj egy közös mesét ezzel:|Találj ki egy becenevet ebből:|Kérj két jelzőt ehhez:|Találj ki egy új sportágat ezzel:|Magyarázd el egy szó nélkül, mire jó:|Csempészd bele egy kérdésbe ezt a szót:'),gear.slice(0,25));
+const curated={
+ mime:words('Kipattan a pezsgődugó, és leveri a csillárt|Zokniban próbálsz megállni a frissen felmosott padlón|Elkapod a csokrot, majd visszadobod|Egy forgóajtóban ragadsz a síléceiddel|A hátad közepét próbálod bekenni naptejjel|A szúnyog épp akkor hallgat el, amikor felkapcsolod a lámpát|Halkan bontasz ki egy zacskó chipset a moziban|Fotóhoz pózolsz, de videó készül|A szél kifordítja az ernyődet a buszmegállóban|Kihúzod az asztalterítőt a porcelán alól|A saját árnyékodtól ijedsz meg|Ébresztés nélkül próbálsz kimászni egy emeletes ágyból'),
+ talk:words('vihar előtti csend|két szék közül a pad alá esik|a bolhából elefántot csinál|kutyából nem lesz szalonna|falra hányt borsó|olaj a tűzre|dugába dől a terv|fél lábbal már az ajtóban|időhúzás|egy húron pendülnek|kényszerleszállás|csigalassúság'),
+ draw:words('világítótorony egy hógömbben|egy zongora billentyűiből épült lépcső|teáskannában úszó tengeralattjáró|fésűből készült kerítés|egy cipzárral szétnyitható hegy|napfogyatkozás egy macska szemében|szökőkút egy esernyő tetején|befőttesüvegbe zárt vihar|felfelé folyó homokóra|egy elefánt görkorcsolyán|pálmafa egy úszógumin|kaktusz téli kesztyűben')
+};
 export function extend(packs){
  const actions=words('zsonglőrködik|cipőt köt|fogalmazást ír|verekedést utánoz|szundikál|palacsintát süt|tornázik|sátrat ver|táncol|horgászik|sálat köt|hegedül|kerékpárt szerel|gitározik|tüsszent|fogmosást utánoz|bújócskázik|fát vág|kötelet húz|korcsolyázik|ablakot mos|evez|fényképez|búvárkodik|fut|teát főz|célba dob|pakol|úszik|telefonál|rajzol|kórust vezényel|könyvet olvas|lepkét kerget|kalapál');
  const places=words('a Holdon|a strandon|a színpadon|a hídon|a várban|egy hajón|a tetőn|az erdőben|az iskolában|a víz alatt|a parkban|a vonaton|a levegőben|egy szigeten|egy hegyen|egy autóban|a hóban|egy fa tetején|az állatkertben');
@@ -13,6 +18,7 @@ export function extend(packs){
   const order=items.map((_,k)=>items[(k*73)%665]);
   for(const [name,start,end] of [['hard',0,332],['extreme',332,665]]){
    packs[name]??={};packs[name][key]=order.slice(start,end).map(x=>name==='extreme'?x+({mime:' lassított felvételen',talk:' egy időutazáson',draw:' naplementében'}[key]):x).join('|');
+   const cards=packs[name][key].split('|');cards.splice(0,6,...curated[key].slice(start?6:0,start?12:6));packs[name][key]=cards.join('|');
   }
  }
 }

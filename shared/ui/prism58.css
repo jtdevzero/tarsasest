@@ -251,3 +251,34 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
 }
 @media(max-width:480px){.portraits7{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:1500px){.hub7{max-width:1120px;font-size:1.22rem}.hub7 .tiles6{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Nexus 8 · expedíciós napló és játéktáblák */
+.hub7 .stage7:has([data-seven=story0],[data-seven=gate0]),.tools8{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(204px,100%),1fr));gap:12px}
+.journal8{margin-block:12px 20px;border:1px solid var(--edge);background:var(--nx-panel);border-radius:18px;padding:14px 18px}
+.journal8 summary{font-weight:800;cursor:pointer}
+.journal8 progress{display:block;width:100%;margin:4px 0 12px;accent-color:var(--nx-accent)}
+.hub7 blockquote{margin:0;padding:16px;border-inline-start:4px solid var(--nx-accent);background:var(--nx-bg);line-height:1.55;border-radius:4px 14px 14px 4px}
+.hub7 :is(button,article,.stage7,.tools8,.grid7){min-width:0;overflow-wrap:anywhere}
+.hub7 .grid7{background:radial-gradient(ellipse at 50% 25%,#45386e,#12142e);border-radius:21px;padding:clamp(4px,2vw,18px);width:min(100%,600px);justify-self:center;box-shadow:inset 0 0 0 1px #9187c9}
+#content .grid7 button{color:#f4f3ff;background:linear-gradient(145deg,#424671,#202143);border:1px solid #8384bd;border-bottom:4px solid #10142d;min-height:44px}
+#content .grid7 button:nth-child(odd){background:linear-gradient(150deg,#1d5161,#142537)}
+#content .grid7 button:is(:hover,:focus-visible){outline:2px solid #ffd892;outline-offset:-2px}
+#content .grid7:not(.five7) button:nth-child(5),#content .five7 button:nth-child(13){background:radial-gradient(ellipse,#764890,#392756);border-color:#e2bf87}
+.stage7 .scene8{display:block;width:100%;height:auto;border-radius:18px;max-height:200px;background:#111429}
+@media(max-width:480px){
+ #content .portraits7{grid-template-columns:1fr}
+ #content .portraits7 article{grid-template-columns:66px minmax(0,1fr);align-items:center}
+ #content .portraits7 article :is(button,p){grid-column:1/-1;margin:0}
+ #content .five7 button{font-size:.87rem;padding:1px;border-radius:10px}
+ .tools8{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:no-preference){
+ html:not([data-motion=still],[data-quality=eco]) .scene8 .beam8{animation:swivel8 6s ease-in-out infinite alternate;transform-origin:50% 52%}
+ @keyframes swivel8{to{transform:rotate(14deg);opacity:.28}}
+}
+
+
+/* A kristály dekorációja forgatás közben sem foghatja el a gomb érintését. */
+.hub7 .gem7,.hub7 .gem7 i,.hub7 .viewport7,.hub7 .scene8{pointer-events:none}
+.hub7 .gem7{align-self:center;margin-block:8px}
+
