@@ -75,9 +75,14 @@ export function hand(level,mode,n,custom=[],history=[]){
  const keys=Object.keys(methods),own=shuffle(custom.slice());
  const pools=Object.fromEntries(keys.map(k=>[k,level==='own'?own:shuffle((level==='family'?packs.easy[k]+'|'+packs.normal[k]:packs[level][k]).split('|'))]));
  if(keys.some(k=>pools[k].length<n))throw Error('Legalább '+n+' különböző feladvány kell a kiválasztott játékhoz.');
+ const used=new Set();
  return Array.from({length:n},(_,i)=>{
   const k=mode==='mix'?keys[i%3]:mode;
-  return [k,pools[k].shift()];
+  const tokens=v=>v.toLocaleLowerCase('hu').split(/\s+/).slice(0,2);
+  const pool=pools[k];
+  const pos=['hard','extreme'].includes(level)?pool.findIndex(v=>(last.get(v)??-1)===(last.get(pool[0])??-1)&&tokens(v).every(t=>!used.has(t))):0;
+  const [word]=pool.splice(Math.max(0,pos),1);tokens(word).forEach(t=>used.add(t));
+  return [k,word];
  });
 }
 export function activity(root,signal){

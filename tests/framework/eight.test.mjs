@@ -1,3 +1,4 @@
+import {seals} from '../../shared/runtime/depth10.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {report,evidence,investigate} from '../../shared/runtime/cases7.mjs';
@@ -28,7 +29,7 @@ test('Térkapuk • rossz eszköz, zárt ajtó, megoldás mind a 40 helyszínen'
  for(let n=0;n<door;n++)act('right');
  act('turn');act('turn');for(let n=0;n<Math.floor(code/10);n++)act('dial0');for(let n=0;n<code%10;n++)act('dial1');
  act('tool'+(key+1)%5);act('open');assert.ok(!s.won);
- act('tool'+key);act('open');assert.ok(s.won);
+ act('tool'+key);act('open');assert.ok(s.inner);assert.ok(!s.won);act('num0');act('unlock');assert.ok(!s.won);for(const n of String(seals[i].value))act('num'+n);act('unlock');assert.ok(s.won);
  }
  assert.equal(items.size,40);
 });

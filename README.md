@@ -1,4 +1,4 @@
-# Társasest · Nexus 9.0 · Party Edition
+# Társasest · Nexus 10.0 · Party Edition
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
@@ -201,4 +201,12 @@ Ellenőrzés: node --test tests/framework/{seven,eight,club4}.test.mjs és a clu
 A #cases és #space elején külön gombbal indul a Mélységi csend és A köd tornya összefüggő rendezői változata. Az eredeti változatokkal közös a pecsét. A négy tanú, a két helyszín és az öt befejezés offline is elérhető. A #seven/2 első lépése előtt választható haladó piacon hat hír sorrendje változik, a kereslet befolyásolja a záróárat, és naponta változik a kezdő befektető.
 
 Tesztek a nine.test.mjs és seven-browser.cjs fájlban. Az illusztráció saját generált WebP-atlasz, külső képforrás nélkül.
+
+## Nexus 10.0 · Premium Edition
+
+A Kalandok és stratégia asztalain külön névhez tartozik az új helyi mentés. A név nélküli korábbi állás átvételéhez egyszer kérünk megerősítést. Az eredeti kulcs megmarad. A mentett történetet sikeres pontjóváírás után töröljük. Az Alvilág és A Tanács titkos fordulói csak memóriában futnak. A pontokat a közösen kezelt asztal aktív profilja kapja. Passzív teljesítésért a Birodalmak és a Tőzsdecápák nem ad pontot. Az Időhurok két hatkapcsolós szakaszból áll. Az Ostrom és a Hibátlan premier külön választható nehezítés.
+
+Az Ügytár harminc alapügyében külön tettesvallomások szerepelnek. A Századik oldal és a Fagyott ígéret rövid döntési változatban is indítható. A Térkapuk negyven műhelyét saját számrejtvény zárja, az expressz váltói és a csillagda gyűrűi külön is játszhatók. A 12 új illusztráció egy közös WebP képfájlban van. Az Activity felső nehézségein a húzás előnyben részesíti az eltérő szókezdetű lapokat.
+
+Fejlesztéshez lásd az AGENTS.md előírásait. A tests/framework/ten.test.mjs a profiltárolót, a pontozást, a történeteket és az új feladványokat ellenőrzi. Az offline végigjátszások a seven-browser.cjs fájlban vannak.
 

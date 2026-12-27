@@ -1,3 +1,4 @@
+import {seals} from './depth10.mjs';
 import {rooms} from './adventure5.mjs';
 import {feedback} from './ui.mjs';
 export const sites=[...rooms.map(([x,name])=>[x,name]),...('⚓ Szellemkomp|🪐 A Szaturnusz gyűrűje|🎨 Festőpadlás|🛸 Idegen állomás|🌲 A fák őre|💎 Kristálybánya|🌋 Tűztemplom|⚙️ A gépész titka|🏰 Északi torony|🐚 Korallpalota|🎥 Filmszalag|🗝️ Az elveszett széf|🌙 Holdkert|📡 Jeladó|🎪 Az illuzionista|🎹 Hangversenyterem|⏳ Homokvihar|🏔️ Hegyi bunker|🗿 Kőarcok|🌉 A híd alatt|🧊 Jégpalota|🥀 Tüskekastély|🛰️ Vészpálya|🔬 Az elhagyott labor|🧭 A végső expedíció').split('|').map(v=>[v.split(' ')[0],v.slice(v.indexOf(' ')+1)])];
@@ -8,6 +9,15 @@ export function lock(i){
 export function roomAction(s,key){
  if(/^(site|gate)/.test(key))return Object.assign(s,{deep:key.startsWith('gate'),site:+key.slice(4),wall:0,turn:0,zone:0,lamp:false,dials:[0,0],visited:[]});
  const {door}=lock(s.site),p=puzzle(s.site),code=s.deep?p.code:lock(s.site).code;
+ if(s.inner){
+ if(key==='erase')s.answer=s.answer.slice(0,-1);
+ if(/^num[0-9]$/.test(key)&&s.answer.length<2)s.answer+=key.at(-1);
+ if(key==='unlock'){
+ s.won=s.answer!==''&&Number(s.answer)===seals[s.site].value;
+ if(!s.won){s.answer='';s.note='A pecsét zárva maradt. Ellenőrizd a számolást.'}
+ }
+ return;
+ }
  if(key==='left'||key==='right')s.wall=(s.wall+(key==='left'?3:1))%4;
  if(key==='lamp')s.lamp=!s.lamp;
  if(key==='forward')s.zone=Math.min(2,s.zone+1);
@@ -20,6 +30,7 @@ export function roomAction(s,key){
  if(key.startsWith('tool')&&s.visited[(door+1)%4]&&s.visited[(door+2)%4]){
  s.fixed=+key.slice(4)===p.key;s.note=s.fixed?'A szerkezet kinyílt.':'A szerkezet nem reagál. Próbálj másik eszközt.';
  }
+ if(s.won&&s.deep){s.inner=true;s.won=false;s.answer='';s.note='';return}
  if(key==='open'&&!s.won)feedback('miss');
 }
 export function space(h){
@@ -27,6 +38,12 @@ export function space(h){
  if(s.site==null)return show('Térkapuk','40 kamarapálya. Fordulj a falakhoz, lépj közel, és lámpával keresd a rejtett jeleket.',sites.map(([x,n],k)=>b(x+' '+n,'gate'+k)).join(''));
  const [icon,name]=sites[s.site],{left,right,offset,door}=lock(s.site);
  if(s.won)return finish('Megnyílt a titkos átjáró',name+' · A zár kódja '+s.dials.join('')+'. '+(s.deep?'Megtalált lelet · '+puzzle(s.site).relic:''),100);
+ if(s.inner){
+ const item=seals[s.site];
+ return show(name,'Belső pecsét · '+puzzle(s.site).relic,`<blockquote>${item.question}</blockquote>
+ <h2 aria-live="polite">Megfejtés · ${s.answer||'–'}</h2><div class="grid7">${[1,2,3,4,5,6,7,8,9,0].map(n=>b(String(n),'num'+n)).join('')}${b('Törlés','erase')}${b('Nyitás','unlock',true)}</div>
+ <p role="status">${s.note}</p><details><summary>Rávezetés</summary><p>${item.hint}</p></details>`);
+ }
  const role=k=>(k+4-door)%4,labels=['Átjáró','Bal oldali jel','Jobb oldali jel','Kristály'],dir=['Észak','Kelet','Dél','Nyugat'];
  const known=k=>s.visited[(door+k)%4];
  const digit=k=>[icon,left,right,'◇'][role(k)];
