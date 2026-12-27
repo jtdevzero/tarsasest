@@ -1,0 +1,18 @@
+const words=s=>s.split('|');
+const roles=words('búvár|pilóta|szakács|lovag|kertész|tanár|festő|zenész|bohóc|kalóz|vadász|tűzoltó|bűvész|pincér|postás|táncos|fotós|fogorvos|fodrász|kapus|csillagász|főbíró|futár|mérnök|ügyvéd|matróz|pék|asztalos|király|hercegnő|kém|karmester|edző|tudós|színész|tolmács|titkár|kincskereső|régész|idegenvezető|szerelő|villanyszerelő|kalandor|katona|varázsló|űrhajós|hegymászó|zeneszerző|tengernagy|szobrász');
+const traits=words('kíváncsi|szórakozott|vakmerő|mogorva|félénk|türelmetlen|álmos|izgatott|éhes|titokzatos|büszke|vicces|híres|szerelmes|álmodozó|bátor|elszánt|feledékeny|precíz|rémült');
+const gear=words('esernyő|létra|lámpás|tükör|korona|kalap|szánkó|bőrönd|koffer|kulcs|szemüveg|óra|bicikli|sátor|hátizsák|palack|kard|dob|könyv|fényképezőgép|térkép|olló|gereblye|kanna|seprű|csengő|bögre|párna|tányér|cipő|ceruza|csizma|mikrofon|szék|asztal|gördeszka|toll|csónak|hegedű|gitár|doboz|fogkefe|fésű|telefon|labda|vödör|kanál|villa|zokni|ajtó');
+const mix=(a,b)=>a.flatMap(x=>b.map(y=>x+' '+y));
+export const people=[...mix(traits,roles),...mix(words('arany|ezüst|piros|apró|óriási|csíkos|pöttyös|láthatatlan|repülő|varázslatos'),gear)];
+export const prompts=mix(words('régi|első|utolsó|elveszett|kedvenc|különleges|titkos|téli|nyári|furcsa|sikeres|meglepő|szokatlan|váratlan|emlékezetes|vidám|ünnepi|közös|családi|álombeli'),words('találkozás|utazás|vacsora|kirándulás|nyaralás|reggeli|ajándék|születésnap|ünnep|hétvége|fotó|moziélmény|kaland|buli|edzés|séta|játék|koncert|tábor|piknik|mese|emlék|döntés|kihívás|élmény|verseny|bemutató|felfedezés|próba|szereplés|meccs|történet|ötlet|tánc|dal|levél|üzenet|készülődés|vásárlás|kísérlet|program|hagyomány|vendégség|meglepetés|terv|szokás|álom|szerep|recept|főzés'));
+export const missions=mix(words('Mondd ki háromszor ezt a szót:|Mondass valakivel egy rímet erre:|Rajzold le szavak nélkül:|Mutogasd el:|Indíts beszélgetést erről:|Találj ki egy reklámszlogent ehhez:|Fogalmazz meg egy találós kérdést erről:|Találj ki egy filmcímet ezzel a szóval:|Kérj valakitől három asszociációt ehhez:|Súgd körbe ezt a szót:|Találj egy hasonló alakú tárgyat ehhez:|Adj ötletet egy jelmezhez ezzel a témával:|Mesélj el egy vicces álmot erről:|Érd el, hogy valaki lerajzolja ezt:|Kezdj egy közös mesét ezzel:|Találj ki egy becenevet ebből:|Kérj két jelzőt ehhez:|Találj ki egy új sportágat ezzel:|Magyarázd el egy szó nélkül, mire jó:|Csempészd bele egy kérdésbe ezt a szót:'),gear.slice(0,25));
+export function extend(packs){
+ const actions=words('zsonglőrködik|cipőt köt|fogalmazást ír|verekedést utánoz|szundikál|palacsintát süt|tornázik|sátrat ver|táncol|horgászik|sálat köt|hegedül|kerékpárt szerel|gitározik|tüsszent|fogmosást utánoz|bújócskázik|fát vág|kötelet húz|korcsolyázik|ablakot mos|evez|fényképez|búvárkodik|fut|teát főz|célba dob|pakol|úszik|telefonál|rajzol|kórust vezényel|könyvet olvas|lepkét kerget|kalapál');
+ const places=words('a Holdon|a strandon|a színpadon|a hídon|a várban|egy hajón|a tetőn|az erdőben|az iskolában|a víz alatt|a parkban|a vonaton|a levegőben|egy szigeten|egy hegyen|egy autóban|a hóban|egy fa tetején|az állatkertben');
+ for(const [key,items] of Object.entries({mime:mix(roles.slice(0,19),actions),talk:mix(traits.slice(0,19),roles.slice(0,35)),draw:mix(gear.slice(0,35),places)})){
+  const order=items.map((_,k)=>items[(k*73)%665]);
+  for(const [name,start,end] of [['hard',0,332],['extreme',332,665]]){
+   packs[name]??={};packs[name][key]=order.slice(start,end).map(x=>name==='extreme'?x+({mime:' lassított felvételen',talk:' egy időutazáson',draw:' naplementében'}[key]):x).join('|');
+  }
+ }
+}

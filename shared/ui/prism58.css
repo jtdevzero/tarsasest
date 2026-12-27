@@ -206,3 +206,12 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
  html:not([data-motion=still],[data-quality=eco]) .six .panel:has(.loss6){animation:loss6 .3s ease-out}
 }
 @keyframes loss6{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.nx-act [data-team][hidden]{display:none}
+.nx-act :is(#steal7,#bonus7){width:20px;min-height:20px;vertical-align:middle}
+.nx-act .track53{transform:perspective(980px) rotateX(7deg);box-shadow:0 6px #372567,0 12px 24px #0005}
+.track53 span{display:flex;flex-wrap:wrap;justify-content:center;white-space:normal}
+.pawn7{font-style:normal;filter:drop-shadow(0 3px 1px #0009)}
+@media(prefers-reduced-motion:no-preference){
+ html:not([data-motion=still],[data-quality=eco]) .pawn7{animation:land7 .36s ease-out}
+}
+@keyframes land7{from{transform:translateY(-15px) scale(1.3)}}

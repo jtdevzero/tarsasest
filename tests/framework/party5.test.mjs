@@ -7,11 +7,11 @@ import {hand,parsePack} from '../../shared/runtime/activity-table.mjs';
 import {duel} from '../../shared/runtime/league.mjs';
 
 test('Party Edition – paklik és hangminták',()=>{
- assert.equal(new Set(melodies.map(m=>m[1])).size,100);
- assert.equal(new Set(melodies.map(m=>m[0])).size,100);
+ assert.equal(new Set(melodies.map(m=>m[1])).size,300);
+ assert.equal(new Set(melodies.map(m=>m[0])).size,300);
  assert.equal(soundBank.length,300);
  assert.equal(storySize,200);
- assert.equal(allRebus.length,2500);
+ assert.equal(allRebus.length,5000);
  assert.equal(new Set(atlas.map(x=>x[0])).size,460);
  assert.equal(new Set(timeline.map(x=>x[1])).size,500);
 });

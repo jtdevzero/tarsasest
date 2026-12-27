@@ -176,3 +176,6 @@ A visual59.cjs az összes katalóguscímet, a klub fő oldalait és a tíz Ultim
 - A #table nyolc új játékot kínál egy eszközön. A válaszok és a rajzok csak memóriában élnek, a játékból kilépve elvesznek.
 - A Beállításokban kapcsolható a helyben szintetizált kíséret. Alapból néma, gombnyomásra indul a két új modulban. A háttérbe tett oldal leállítja a zenét. A hangerő az új kíséretet és a közös hangjelzéseket szabályozza.
 - Az új modulok igény szerint töltődnek be. A six-browser.cjs offline végigjátszást végez, a six.test.mjs a szabályokat ellenőrzi. Az audit az új indítóoldalakat is tartalmazza.
+
+## 7.0 · Első szakasz
+Az Activity-játékok külön-külön 3000 kártyával, az Emoji rejtély 5000 képsorral, a hangfelismerő 300 saját mintával működik. A kiegészítések szerkesztett szókészletből kombinált jeleneteket is tartalmaznak. Az Activity egy telefonon 2–6 csapatot, négy nehézséget, gyerek- és családi módot, rablást és színes rajzot támogat.

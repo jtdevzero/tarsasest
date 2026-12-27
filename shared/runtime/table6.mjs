@@ -11,9 +11,7 @@ export const games6=[
  ['Túlélők','fest-vault',1,'Öt nap a szigeten. A készletek egyike sem fogyhat el. A döntéseket együtt hozzátok meg.'],
  ['Ki vagyok én?','homlok',2,'A többiek látják a nevet. Igen-nem kérdésekkel találd ki, ki vagy!']
 ];
-const prompts='vihar|nyaralás|buli|kaland|hétfő|nyár|erdő|gyerekkor|űrutazás|reggeli|strand|film|tavasz|iskola|tenger|szerencse|család|éjfél|sport|konyha'.split('|');
-const missions='Érd el, hogy valaki énekeljen.|Kezdeményezz egy közös tapsot.|Mondasd ki valakivel, hogy banán.|Vegyél rá valakit egy állathang utánzására.|Kérj valakitől egy találós kérdést.|Érd el, hogy ketten pacsizzanak.|Indíts beszélgetést a világűrről.|Mondass el egy gyerekkori emléket.|Érd el, hogy valaki fütyüljön.|Kérj három filmcímet.|Érd el, hogy valaki visszaszámoljon öttől.|Beszélj rá valakit egy bűvészmutatványra.'.split('|');
-const people='űrhajós|fogorvos|kalóz|szakács|kertész|bohóc|karmester|fáraó|lovag|tűzoltó|búvár|nyomozó|pilóta|királynő|horgász|varázsló|kapus|fényképész|régész|bűvész|csillagász|futár|munkanélküli sárkány|hóember|tükör|gitár|esernyő|hűtőszekrény|zseblámpa|gördeszka|mosógép|villamos|porszívó|szemüveg|óra|szobor'.split('|');
+import {people,prompts,missions} from './content7.mjs';
 export const days=[
  ['Vihar közeleg.',['Építs tetőt',-1,-1,3],['Gyűjts esővizet',3,0,-1]],
  ['A zátonyon halraj villan.',['Halássz',-1,4,-1],['Javítsd meg a hálót',0,-1,2]],
