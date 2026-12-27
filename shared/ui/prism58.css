@@ -460,3 +460,55 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
 .journey .expedition>div>section:has(.pilot){z-index:3}
 .journey .orbit>div:has(.pilot) sup{z-index:4}
 .journey .orbit>div:nth-child(2)>section:has(.pilot){bottom:65%}
+
+/* Hosszú verseny – görgethető terep */
+.nx-act .stage4.journey:has(.terrain) .expedition{overflow:auto;overscroll-behavior:contain;touch-action:pan-x pan-y;scrollbar-width:thin;aspect-ratio:1/1.1;max-height:53svh;display:block}
+.terrain{position:relative;margin:auto;isolation:isolate;overflow:hidden}
+.terrain.tilted{transform:perspective(2200px) rotateY(-12deg);transform-style:preserve-3d}
+.terrain>svg,.terrain .zones{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+.terrain .zones i{position:absolute;left:0;right:0;background:linear-gradient(#0003,transparent 20%,transparent 80%,#0004),var(--vista) center top/cover}
+.terrain>svg{filter:drop-shadow(0 5px 6px #110923aa)}
+.terrain>div{position:absolute;transform:translate(-50%,-50%);width:12.4%;aspect-ratio:1.28;display:grid;place-items:center;--base:#920e33;--rim:#ffdf91}
+.terrain>[data-kind=talk]{--base:#4e1988;--rim:#efaeff}
+.terrain>[data-kind=draw]{--base:#006062;--rim:#6ffffa}
+.terrain>div:has(.pilot){z-index:3}
+.terrain>div>strong{font-size:3cqw;color:white;box-shadow:0 2px 0 #79401a,0 4px 5px #0006;transform:rotateX(12deg);border-color:#ffe69d}
+.terrain>div>section:has(.pilot){display:flex;position:absolute;bottom:63%;font-size:4cqw;justify-content:center;gap:2px;pointer-events:none}
+.terrain>div>section:has(:nth-child(3)){font-size:2.65cqw}
+.terrain>div>section:has(:nth-child(4)){display:grid;grid-template-columns:repeat(3,auto);row-gap:1.9em}
+.terrain em{position:absolute;right:78%;top:0;background:#31154a;border:1px solid gold;padding:1px 3px;border-radius:20px;font:bold 11px system-ui;color:#fff4af;white-space:nowrap}
+.terrain>div.aim53{z-index:5}
+.terrain>div.aim53 strong{outline:2px solid white;box-shadow:0 0 6px 6px #ffae00,0 0 24px gold}
+.terrain>div:first-of-type strong,.terrain>div:last-child strong{background:#98510d}
+.nx-act .atlasTools{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;order:-1}
+.nx-act .atlasTools button{min-width:36px;min-height:40px;padding:4px 8px;font-size:13px;border:1px solid var(--trim);background:#121636;color:#fff;border-radius:12px}
+.nx-act .stage4.journey .saveState{width:93%;font-size:12px}
+.nx-act .stage4.journey.end:has(.podium53 strong){background:linear-gradient(#07072977,#050525db),var(--vista) top/cover;color:#fff}
+.nx-act #rules53:not([hidden]){display:grid;gap:12px}
+.nx-act .field[hidden]{display:none}
+@media(min-width:850px){.nx-act .stage4.journey:has(.terrain) .expedition{grid-row:1/10;max-height:72svh}}
+.nx-act .journey .terrain>div[data-kind]>strong{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;border:1.5px solid #ffdc92;background:radial-gradient(ellipse at 42% -20%,var(--rim),var(--base) 65%);box-shadow:inset 0 2px 2px #fff6,0 2px 0 #79401a,0 4px 5px #0006;transform:rotateX(12deg)}
+.nx-act .journey .terrain>div.aim53>strong{box-shadow:0 0 6px 6px #ffae00,0 0 24px gold}
+.nx-act .journey .terrain>div:first-of-type,.nx-act .journey .terrain>div:last-child{--base:#964210;--rim:#ffdf91}
+.nx-act .atlasTools button{white-space:nowrap;word-break:normal;overflow-wrap:normal;width:auto;min-width:max-content;min-height:44px}
+.nx-act .stage4.journey:has(.terrain) .atlasTools{width:100%;gap:3px}
+.nx-act .journey .terrain>div>section:has(.pilot){width:max-content;left:50%;transform:translateX(-50%)}
+.terrain .zones i{mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.terrain .zones{background:#241c3d}
+.terrain .zones i:first-child{mask-image:linear-gradient(transparent,#000 9%)}
+.terrain .zones i:last-child{mask-image:linear-gradient(#000 91%,transparent)}
+.terrain.tilted>div{transform:translate(-50%,-50%) translateZ(8px)}
+.terrain.tilted>div>section{transform-style:preserve-3d}
+.terrain.tilted>div>section .pilot{transform:translateZ(11px) rotateY(12deg)}
+.terrain.tilted>svg{transform:translateZ(4px)}
+@media(max-width:380px){.nx-act .atlasTools button{padding:3px 6px;font-size:12px}}
+.nx-act .journey .terrain>div[data-kind]{background:transparent;border:0;border-radius:50%;box-shadow:none}
+.nx-act .journey .mapTitle{font-size:clamp(15px,4.6vw,22px)}
+.nx-act .journey .terrain>div[data-kind].aim53{outline:0}
+.nx-act .stage4.journey:has(.terrain) .atlasTools button{flex:0 1 auto;padding-inline:clamp(4px,1.8vw,10px)}
+.terrain>div[data-kind] em{top:-31%;right:65%}
+.terrain>div[data-kind] sup{top:72%;left:68%}
+@keyframes arriveCup{from{transform:translateY(-28px) rotateY(-100deg) scale(.5)}to{transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ html:not([data-motion=still],[data-quality=eco]) .journey.end .podium53 svg{animation:arriveCup .9s ease-out both;width:100px;margin:20px auto}
+}

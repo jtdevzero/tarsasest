@@ -1,3 +1,4 @@
+import {special} from './expedition.mjs';
 export const finish=24;
 export const roll=(random=Math.random)=>1+Math.floor(random()*6);
 export const move=(pos,die,hit)=>Math.min(finish,pos+(hit?die:0));
@@ -51,15 +52,15 @@ const icons={
 export const emblem=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[k]}"/></svg>`;
 const colors=['#ff8722','#238cff','#22cb72','#be74ff','#ff3658','#ffdc28'];
 export const pawn=i=>`<i class="pilot" data-team-id="${i}" aria-hidden="true">${i+1}</i>`;
-export function board(scores,target,mode,bonus=false,world='castle'){
- if(!decks.has(world))decks.set(world,bridge(world));
+export function board(scores,target,mode,bonus=false,world='castle',end=24,events=false,scroll=false){
+ if(!scroll&&!decks.has(world))decks.set(world,bridge(world));
  return `<div class="track53 orbit expedition" aria-label="Versenypálya">
- <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${decks.get(world)}</svg>
- ${route.map((_,n)=>{
+ <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${scroll?'':decks.get(world)}</svg>
+ ${Array.from({length:end+1},(_,n)=>{
  const k=mode==='mix'?modeAt(n):mode;
  const crew=scores.map((v,i)=>v===n?pawn(i):'').join('');
- return `<div data-kind="${k}" class="${n===target?'aim53':''}" aria-label="${n===0?'Rajt':n+'. '+(n===24?'Cél':{talk:'Körülírás',mime:'Mutogatás',draw:'Rajzolás'}[k])}">
- <strong>${n?emblem(n===24?'cup':k):'Rajt'}</strong>${n?`<sup>${bonus&&n%5===0?'★':''}${n}</sup>`:''}<section>${crew}</section></div>`;
+ return `<div data-kind="${k}" class="${n===target?'aim53':''}" aria-label="${n===0?'Rajt':n+'. '+(n===end?'Cél':{talk:'Körülírás',mime:'Mutogatás',draw:'Rajzolás'}[k])}">
+ <strong>${n?emblem(n===end?'cup':k):'Rajt'}</strong>${n?`<sup>${bonus&&n%5===0?'★':''}${n}</sup>`:''}${events&&special(n,end)?`<em title="${special(n,end)}">${({'Bónusz':'+2','Párbaj':'VS','Csapda':'−2','Rövidítés':'+3','Ellenőrzőpont':'⚑'})[special(n,end)]}</em>`:''}<section>${crew}</section></div>`;
  }).join('')}</div>`;
 }
 export function travel(root,id,from,to){
@@ -123,6 +124,7 @@ export function cube(value){
 // A CSP miatt a dinamikus értékeket CSSOM-on keresztül állítjuk be.
 export function layout(root){
  root.querySelectorAll('.orbit>div').forEach((el,i)=>{
+  if(!route[i])return;
   el.style.left=route[i][0]+'%';el.style.top=route[i][1]+'%';
  });
  root.querySelectorAll('.pilot').forEach(el=>el.style.setProperty('--suit',colors[el.dataset.teamId]));

@@ -1,5 +1,6 @@
+import {lengths,title as titles,camera,jump,landing} from './expedition.mjs';
 import {extend} from './content7.mjs';
-import {bounce,layout,emblem,pawn,travel,board,roll,cube,move,done,modeAt,sketch} from './board53.mjs';
+import {bounce,layout,emblem,pawn,travel,board,roll,cube,modeAt,sketch} from './board53.mjs';
 import {partyNext,get,recent} from './party5.mjs';
 import {recordScores} from './league.mjs';
 import {cover} from './covers.mjs';
@@ -88,7 +89,35 @@ export function hand(level,mode,n,custom=[],history=[]){
 export function activity(root,signal){
  const team=['Narancs','Kék','Zöld','Lila','Piros','Sárga'];let steal,bonus;
  const worlds={castle:'Varázsbirodalom',island:'Kincses szigetek',space:'Galaktikus kaland'};
- let world='castle';
+ let world='castle',end=72,events=true,limited=false,zoom=1,view,step,focus=0;
+ const key='tarsasest.activity.expedition.v1';
+ function readSave(){
+  try{
+   const a=JSON.parse(localStorage.getItem(key));
+   if(!a||!lengths.includes(a.end)||!Object.hasOwn(worlds,a.world)||!['easy','normal','hard','extreme','family','kids','own'].includes(a.level)||!['mix','draw','mime','talk'].includes(a.mode)||![0,30,45,60].includes(a.seconds))return;
+   if(!Array.isArray(a.names)||a.names.length<2||a.names.length>6||!a.names.every(n=>typeof n==='string'&&n.length<=24)||!Array.isArray(a.scores)||a.scores.length!==a.names.length||!a.scores.every(n=>Number.isInteger(n)&&n>=0&&n<=a.end)||!Number.isSafeInteger(a.turn)||a.turn<0||a.turn>100000)return;
+   return a;
+  }catch{}
+ }
+ function save(){
+  const status=root.querySelector('.saveState');
+  try{
+   const data=JSON.stringify({world,end,events,mode,seconds,names,scores,turn,level,bonus,steal});
+   localStorage.setItem(key,data);
+   status.textContent=readSave()&&localStorage.getItem(key)===data?'Állás mentve ezen az eszközön.':'Sikertelen mentés.';
+  }catch{status.textContent='A böngésző nem engedi a mentést.'}
+ }
+ function refill(){
+  const custom=level==='own'?parsePack(raw):[];
+  if(level==='own'&&custom.length<10)throw Error('Legalább 10 különböző feladvány kell.');
+  const count=level==='own'?Math.min(30,custom.length):30;
+  const history=get('seen.activity');
+  deck=hand(level,mode,count,custom,history);
+  if(mode==='mix'&&level!=='own')bags=Object.fromEntries(Object.keys(methods).map(m=>[m,hand(level,m,count,[],history)]));
+ }
+ const finished=()=>race?(turn%names.length===0&&scores.includes(end))||(limited&&turn>=deck.length):turn>=deck.length;
+ const mapHTML=target=>board(scores,target,mode,bonus,world,end,events,!limited);
+
  let race=false,die=0,mode,bags;
  let deck=[],turn=0,scores,names,seconds,deadline,timer,phase,level,raw="";
  const btn=(k,label)=>'<button type="button" class="'+(k==='skip'?'secondary':'primary')+'" data-act="'+k+'">'+label+'</button>';
@@ -99,19 +128,29 @@ export function activity(root,signal){
    stage.classList.add(world,'journey');
    const map=stage.querySelector('.expedition');
    if(map){
+    if(!limited){
+     map.tabIndex=0;
+     map.insertAdjacentHTML('afterend','<nav class="atlasTools" aria-label="Pályanézet"><button data-lens="0.74">Távol</button><button data-lens="1">Alap</button><button data-lens="1.45">Közel</button><button data-lens="tilt">3D</button><button data-lens="home">Követés</button></nav>');
+    }
     const title=document.createElement('header');title.className='mapTitle';title.textContent=worlds[world];stage.prepend(title);
    }
   }
-  layout(root);bounce(root);root.querySelector('.stage4').focus();
+  layout(root);view=race&&!limited?camera(root,world,end,focus,zoom,z=>zoom=z):null;bounce(root);root.querySelector('.stage4').focus();
  }
  function setup(){
   phase='setup';
   paint(`<header class="act-intro"><div><span class="eyebrow">Egy telefon · 2–6 csapat</span><h1>Activity</h1>
    <p>Mutogass, magyarázz vagy rajzolj! Gyors módban a találat egy pont. Rajzolhatsz a képernyőre vagy papírra.</p></div>${cover('act')}</header>
    <a class="secondary adult59" href="tarsas/activity18/">Activity 18+ · Külön játék felnőtteknek →</a>
+   ${readSave()?btn('resume','Mentett verseny folytatása · '+readSave().end+' mező')+' <button data-act="forget" class="secondary">Mentés törlése</button>':''}
    <fieldset class="variant53"><legend>Játékmód</legend><label><input type="radio" name="variant53" value="fast" checked> Gyors játék</label><label><input type="radio" name="variant53" value="race"> ⚄ Táblás verseny</label></fieldset>
    <fieldset class="worlds" hidden><legend>Válassz pályát</legend>${Object.entries(worlds).map(([id,title])=>`<label class="${id}"><input type="radio" name="world" value="${id}" ${world===id?'checked':''}><span>${title}</span></label>`).join('')}</fieldset>
-   <p id="rules53"  hidden>Találatkor annyit léptek, amennyit dobtatok. Passznál maradtok. Váltakozó módban a célmező választ feladatot. ✋ Mutogatás · … Körülírás · ✎ Rajz. Váltakozó módban a 24-es célmező rajzos. Minden csapat ugyanannyiszor kerül sorra. A célban vagy a lapok elfogytával a messzebb jutó csapat nyer.</p>
+   <div id="rules53" hidden>
+   <label class="field">Pályahossz<select id="distance">${lengths.map((v,i)=>`<option value="${v}" ${v===72?'selected':''}>${titles[i]} · ${v} mező</option>`).join('')}</select></label>
+   <label><input id="events" type="checkbox" checked> Különleges mezők</label>
+   <p>Találatkor léptek. Bónusz +2, rövidítés +3. Csapdánál passz esetén két mezőt visszaléptek, legfeljebb az utolsó zászlóig. Párbajnál a soron következő csapat is tippelhet. Ha gyorsabb, egy mezőt lép helyettetek. A zászlók 16 mezőnként védenek.</p>
+   <p>Az első célba érés után minden csapat befejezi a kört. A pakli szükség esetén újrakeveredik. A térképet húzással járhatod be.</p>
+   <label><input id="limited" type="checkbox"> Rövidített verseny · 24 mező, feladványszám szerint</label></div>
    <div class="act-grid">
    <label class="field">Pakli<select id="level"><option value="easy">Egyszerű · ${size('easy')} lap</option><option value="normal">Haladó · ${size('normal')} feladvány</option><option value="hard">Nehéz · 996</option><option value="extreme">Extrém · 999</option><option value="kids">Gyerek · 501 egyszerű lap, idő nélkül</option><option value="family">Családi · egyszerű és haladó</option><option value="own">Saját pakli</option></select></label>
    <label class="field">Feladat<select id="method"><option value="mix">Váltakozó</option>${Object.entries(methods).map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')}</select></label>
@@ -126,12 +165,13 @@ export function activity(root,signal){
    <p>10–300 különböző sor. Megosztáshoz másold a szöveget, vagy mentsd el fájlba. A másik telefonon illeszd be ide.</p><button class="secondary" data-act="copy">Másolás</button> <button class="secondary" data-act="download">Mentés szövegfájlba</button></div><p role="status"></p>${btn('start','Kezdés')}`);
  }
  const scoresHTML=()=>'<div class="act-score">'+names.map((n,i)=>`<span>${pawn(i)} ${esc(n)} <b>${scores[i]}</b></span>`).join('')+'</div>';
- const progress=()=>`<div class="act-progress">${turn+1}. / ${deck.length} <progress aria-label="Feladvány" value="${turn+1}" max="${deck.length}"></progress></div>`;
+ const progress=()=>race&&!limited?`<small>${Math.floor(turn/names.length)+1}. kör · Cél: ${end}</small>`:`<div class="act-progress">${turn+1}. / ${deck.length} <progress aria-label="Feladvány" value="${turn+1}" max="${deck.length}"></progress></div>`;
  function pass(){
   die=0;
   if(race){
-   phase='roll';
-   return paint(`${scoresHTML()}${progress()}<strong>${esc(names[turn%names.length])} dob</strong>${btn('roll','Dobás')}${board(scores,null,mode,bonus,world)}`);
+   phase='roll';focus=scores[turn%names.length];
+   if(!limited&&turn&&turn%deck.length===0)refill();
+   return paint(`${scoresHTML()}${progress()}<strong>${esc(names[turn%names.length])} dob</strong>${btn('roll','Dobás')}${mapHTML(null)}${limited?'':'<button class="secondary" data-act="save">Állás mentése</button><small class="saveState" role="status">Egy mentés ezen az eszközön, csapatnevekkel. A korábbi mentést felülírja. A saját paklit újra meg kell adni.</small>'}`);
   }
   phase='pass';
   paint(`${scoresHTML()}${progress()}<h2>${esc(names[turn%names.length])}</h2><p>Most csak az előadó nézzen ide!</p>${btn('show','Mutasd a kártyát')}`);
@@ -140,25 +180,44 @@ export function activity(root,signal){
   if(phase!=='reveal')return;
   clearInterval(timer);phase='result';
   const late=seconds && Date.now()>=deadline;
-  if(steal&&!hit&&thief<0){
+  if(steal&&!hit&&thief<0&&!(race&&step.kind==='Párbaj')){
    phase='steal';paint('<h2>Rablás</h2><p>Melyik csapat találta ki?</p>'+names.map((n,i)=>i===turn%names.length?'':btn('take'+i,esc(n))).join('')+btn('take9','Senki'));return;
   }
-  const mover=thief>=0?thief:turn%names.length,origin=scores[mover];
-  if(thief>=0&&thief<names.length)scores[thief]=Math.min(race?24:Infinity,scores[thief]+1);
-  if(hit&&!late)scores[turn%names.length]=race?move(scores[turn%names.length],die+(bonus&&(scores[turn%names.length]+die)%5===0?1:0),true):scores[turn%names.length]+1;
-  const answer=deck[turn++][1];
-  paint(`<p>${late?'Lejárt az idő':hit?'Találat!':'Passz'}</p><h2>${esc(answer)}</h2>${scoresHTML()}${btn('next',done(turn,deck.length,scores)?'Eredmény':'Következő csapat')}${race?board(scores,scores[mover],mode,bonus,world):''}`);
-  if(race)travel(root,mover,origin,scores[mover]);
+  const mover=thief>=0&&thief<names.length?thief:turn%names.length,origin=scores[mover];
+  if(thief>=0&&thief<names.length)scores[thief]=Math.min(race?end:Infinity,scores[thief]+1);
+  if(hit&&!late)scores[mover]=race?step.success:scores[mover]+1;
+  else if(race&&step.kind==='Csapda')scores[turn%names.length]=step.failure;
+  focus=scores[mover];
+  const answer=deck[turn%deck.length][1];turn++;
+  paint(`<p>${thief>=0&&thief<names.length?esc(names[thief])+' +1':late?'Lejárt az idő':hit?'Találat!':'Passz'}</p><h2>${esc(answer)}</h2>${scoresHTML()}${btn('next',finished()?'Eredmény':'Következő csapat')}${race?mapHTML(scores[mover]):''}`);
+  if(race){if(limited)travel(root,mover,origin,scores[mover]);else jump(view,mover,origin,scores[mover])}
  }
  root.addEventListener('change',e=>{
   if(e.target.id==='teams7')root.querySelectorAll('[data-team]').forEach(label=>label.hidden=+label.dataset.team>=+e.target.value);
   if(e.target.id==='level')root.querySelector('#duration').disabled=e.target.value==='kids';
-  if(e.target.name==='variant53')root.querySelector('.worlds').hidden=root.querySelector('#rules53').hidden=e.target.value!=='race';
+  if(e.target.name==='variant53'||e.target.id==='limited'){
+   const quick=root.querySelector('[name=variant53]:checked').value!=='race',short=root.querySelector('#limited').checked;
+   root.querySelector('.worlds').hidden=root.querySelector('#rules53').hidden=quick;
+   root.querySelector('#howmany').closest('label').hidden=!quick&&!short;
+   root.querySelector('#distance').disabled=root.querySelector('#events').disabled=short;
+  }
   if(e.target.id==='level')root.querySelector('#own5').hidden=e.target.value!=='own';
  },{signal});
  root.addEventListener('click',async e=>{
   const k=e.target.closest('[data-act]')?.dataset.act;if(!k)return;
   const val=id=>root.querySelector('#'+id).value;
+  if(k==='save'&&phase==='roll'){save();return}
+  if(k==='forget'&&phase==='setup'){try{localStorage.removeItem(key);setup()}catch{root.querySelector('[role=status]').textContent='Nem sikerült törölni.'}return}
+  if(k==='resume'&&phase==='setup'){
+   const a=readSave();if(!a)return;
+   try{
+    ({world,end,events,mode,seconds,names,scores,turn,level,bonus,steal}=a);race=true;limited=false;
+    raw=val('words5');
+    if(level==='own')root.querySelector('#own5').hidden=false;
+    refill();pass();
+   }catch(err){root.querySelector('[role=status]').textContent=err.message}
+   return;
+  }
   if(phase==='setup'&&['copy','download'].includes(k)){
    const status=root.querySelector('[role=status]');raw=val('words5');
    try{
@@ -177,6 +236,8 @@ export function activity(root,signal){
    try{
     if(new Set(names.map(x=>x.toLocaleLowerCase('hu'))).size!==names.length)throw Error('Adjatok különböző csapatneveket.');
     world=root.querySelector('[name=world]:checked').value;mode=val('method');race=root.querySelector('[name=variant53]:checked').value==='race';
+    limited=root.querySelector('#limited').checked;end=limited?24:+val('distance');events=!limited&&root.querySelector('#events').checked;
+    if(race&&!limited){refill();pass();return}
     const count=Math.ceil(+val('howmany')/names.length)*names.length,history=get('seen.activity');
     deck=hand(level,mode,count,level==='own'?parsePack(raw):[],history);
     if(race&&mode==='mix'&&level!=='own')bags=Object.fromEntries(Object.keys(methods).map(m=>[m,hand(level,m,count,[],history)]));
@@ -184,12 +245,13 @@ export function activity(root,signal){
    }catch(err){root.querySelector('[role=status]').textContent=err.message}
   }else if(k==='roll'&&phase==='roll'){
    phase='pass';die=roll();
-   const target=move(scores[turn%names.length],die,true),task=mode==='mix'?modeAt(target):mode;
-   if(mode==='mix')deck[turn]=level==='own'?[task,deck[turn][1]]:bags[task].shift();
-   paint(`<div class="die53"><aside>${cube(die)}</aside><div>${esc(names[turn%names.length])} · ${die} → ${target}. mező<br>${methods[task]}</div></div>${btn('show','Mutasd a kártyát')}<small>Csak az előadó nézzen ide!</small>${scoresHTML()}${board(scores,target,mode,bonus,world)}`);
+   step=landing(scores[turn%names.length],die,end,events,bonus);focus=step.target;
+   const target=step.target,task=mode==='mix'?modeAt(target):mode;
+   if(mode==='mix')deck[turn%deck.length]=level==='own'?[task,deck[turn%deck.length][1]]:bags[task].shift();
+   paint(`<div class="die53"><aside>${cube(die)}</aside><div>${esc(names[turn%names.length])} · ${die} → ${target}. mező<br>${methods[task]}${step.kind==='Párbaj'?' · Párbaj: '+esc(names[(turn+1)%names.length]):step.kind?' · '+step.kind:''}</div></div>${btn('show','Mutasd a kártyát')}<small>Csak az előadó nézzen ide!</small>${scoresHTML()}${mapHTML(target)}`);
   }else if(k==='show'&&phase==='pass'){
    phase='reveal';deadline=Date.now()+seconds*1000;
-   const [method,word]=deck[turn];if(level!=='own')recent('activity',[word]);
+   const [method,word]=deck[turn%deck.length];if(level!=='own')recent('activity',[word]);
    paint(`${progress()}<span class="eyebrow">${methods[method]}</span><h1 id="secret53">${emblem(method)}${esc(word)}</h1>${method==='draw'?btn('sketch','Rajztábla · szó elrejtése'):''}<p>${{mime:'Hang nélkül!',talk:'A szó részeit se mondd ki!',draw:'Betűk és számok nélkül!'}[method]}</p><strong data-clock="${seconds>0}" id="remaining">${seconds?seconds+' mp':'Nincs időkorlát'}</strong><div class="row">${btn('hit',race?'Találat · '+die:'Találat +1')}${btn('skip','Passz')}</div>`);
    if(seconds)timer=setInterval(()=>{const left=Math.ceil((deadline-Date.now())/1000);if(left<=0)resolve(false);else {const clock=root.querySelector('#remaining');clock.textContent=left+' mp';clock.style.setProperty('--left',left/seconds);clock.classList.toggle('urgent',left<=5)}},200);
   }else if(k==='sketch'&&phase==='reveal'){
@@ -199,10 +261,18 @@ export function activity(root,signal){
    e.target.closest('button').outerHTML='<div class="pad53"><canvas width="960" height="720" aria-label="Rajzfelület"></canvas><div class="row"><label>Szín <input type="color" id="ink7" value="#19132d"></label><label>Vonal <select id="pen7"><option value="7">Vékony</option><option value="18">Vastag</option></select></label><button class="secondary" data-undo53>Visszavonás</button><button class="secondary" data-clear53>Törlés</button></div></div>';
    sketch(root);root.querySelector('canvas').scrollIntoView({block:'center'});
   }else if(phase==='steal'&&/^take[0-59]$/.test(k)){phase='reveal';resolve(false,+k.slice(-1))}
+  else if(k==='hit'&&phase==='reveal'&&race&&step.kind==='Párbaj'){
+   if(seconds&&Date.now()>=deadline){resolve(false);return}
+   clearInterval(timer);phase='duel';
+   const rival=(turn+1)%names.length;
+   paint('<h2>Ki mondta először?</h2>'+btn('won',esc(names[turn%names.length])+' · lépés')+btn('rival',esc(names[rival])+' · +1'));
+  }else if(phase==='duel'&&['won','rival'].includes(k)){
+   phase='reveal';deadline=Infinity;resolve(k==='won',k==='won'?-1:(turn+1)%names.length);
+  }
   else if(k==='hit'||k==='skip')resolve(k==='hit');
   else if(k==='next'&&phase==='result'){
-   if(!done(turn,deck.length,scores))return pass();
-   phase='end';const recorded=recordScores(race?'Activity Ultimate':'Activity',names,scores);paint(`<div class="podium53">${emblem('cup')}${'<i></i>'.repeat(32)}</div><h1>${scores.filter(x=>x===Math.max(...scores)).length>1?'Döntetlen!':esc(names[scores.indexOf(Math.max(...scores))])+' nyert!'}</h1>${scoresHTML()}${recorded?'<a href="#league">Eredmény a kupában</a>':''}${partyNext('activity')}${btn('again','Új játék')}`);
+   if(!finished())return pass();
+   phase='end';const recorded=recordScores(race?'Activity Ultimate':'Activity',names,scores);paint(`<div class="podium53">${race&&scores.includes(end)?'<strong>Célba érés · '+end+' mező</strong>':''}${emblem('cup')}${'<i></i>'.repeat(32)}</div><h1>${scores.filter(x=>x===Math.max(...scores)).length>1?'Döntetlen!':esc(names[scores.indexOf(Math.max(...scores))])+' nyert!'}</h1>${scoresHTML()}${recorded?'<a href="#league">Eredmény a kupában</a>':''}${partyNext('activity')}${btn('again','Új játék')}`);
   }else if(k==='again'&&phase==='end')setup();
  },{signal});
  signal.addEventListener('abort',()=>clearInterval(timer),{once:true});setup();
