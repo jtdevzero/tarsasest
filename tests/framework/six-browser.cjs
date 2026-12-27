@@ -11,7 +11,23 @@ module.exports=async(browser,base)=>{
  await p.context().setOffline(true);
  for(let i=0;i<8;i++){
   console.log('Asztali játék',i);
-  await p.goto(base+'#table/'+i);await submit();
+  await p.goto(base+'#table/'+i);
+  const art=p.locator('.six .deck-club');await art.waitFor();
+  assert.ok(await art.evaluate(async el=>{
+   const url=getComputedStyle(el).backgroundImage.match(/url\(["']?([^"')]+)/)?.[1];
+   if(!url)return false;
+   const img=new Image();img.src=url;await img.decode();return img.naturalWidth>=800;
+  }));
+  for(const width of [320,375,412,768,1366]){
+   await p.setViewportSize({width,height:812});
+   assert.ok(await p.evaluate(()=>document.querySelector('#shell').scrollWidth<=innerWidth+1),'width '+width+' table '+i);
+  }
+  await p.setViewportSize({width:375,height:812});
+  if(i===2){
+   await p.locator('[name=names]').fill('Kata & Ági, Bence');
+   await p.selectOption('[name=players]','2');await p.selectOption('[name=rounds]','10');
+  }
+  await submit();
   for(let turn=0;turn<65&&!await p.locator('.win6').count();turn++){
    const form=p.locator('.six form');
    if(await form.count()){
@@ -25,6 +41,7 @@ module.exports=async(browser,base)=>{
    else await hit();
   }
   assert.equal(await p.locator('.win6').count(),1);
+  if(i===2)assert.match(await p.locator('.six .panel').innerText(),/Kata & Ági · 10 pont.*Bence · 10 pont/);
   if(i===4)assert.equal(await p.locator('[data-picture]').count(),1);
  }
  await p.goto(base+'#escape');

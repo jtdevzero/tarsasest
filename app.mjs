@@ -77,7 +77,7 @@ function render(focus=false){delete document.documentElement.dataset.entry;epoch
  if(/^(seven(\/[0-7])?|profile|space|cases)$/.test(route)){
   gameController=new AbortController();
   const {signal}=gameController;
-  document.title='Nexus 10.0 · Kalandok';
+  document.title='Nexus 10.1 · Kalandok';
   content.innerHTML='<p>Készül a játékasztal…</p>';
   import('./shared/runtime/seven.mjs').then(({seven})=>{
    if(signal.aborted)return;

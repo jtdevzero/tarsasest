@@ -1,4 +1,4 @@
-# Társasest · Nexus 10.0 · Party Edition
+# Társasest · Nexus 10.1 · Party Edition
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
@@ -210,3 +210,8 @@ Az Ügytár harminc alapügyében külön tettesvallomások szerepelnek. A Száz
 
 Fejlesztéshez lásd az AGENTS.md előírásait. A tests/framework/ten.test.mjs a profiltárolót, a pontozást, a történeteket és az új feladványokat ellenőrzi. Az offline végigjátszások a seven-browser.cjs fájlban vannak.
 
+## Nexus 10.1 · Asztali játékok
+
+A nyolc asztal saját borítót kapott, a Pikáns körök, a Kvízaréna, a páros nyitókép és az Activity központ szintén. A névvel játszott hat asztal felajánlja a klub névsorát, a helyi módosítások csak az adott játékra érvényesek. Az Időutazó és a Túlélők közös feladvány. A Gondolatolvasóban 5, 10, 20 vagy 30 forduló választható.
+
+Az offline böngészőteszt mind a nyolc asztalt végigjátssza, öt szélességen ellenőrzi a kezdést, dekódolja a borítót és név szerint ellenőrzi a tízfordulós eredményt.
