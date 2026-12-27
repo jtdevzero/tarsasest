@@ -1,3 +1,4 @@
+import {alibis} from './depth10.mjs';
 export const cases=`Mélységi csend|akvárium|Leállt a korallmedence szivattyúja.|sós víz|a szűrőházban|Egy ritka kagylót akart átvinni a karanténból.|tépett uszony
 Századik oldal|nyomda|Kicserélték a regény utolsó oldalát.|lila nyomdafesték|a prés alatt|A szerző titkos dedikálását kereste.|elszakadt borító
 Fagyott ígéret|jégpálya|Eltűnt a döntő előtt az aranykorcsolya.|kék jégfesték|a pályagépnél|A talpba gravírozott nevet próbálta eltüntetni.|kioldott cipőfűző
@@ -41,8 +42,9 @@ export function evidence(i){
  const marks=[trace,'kavics','papírpor','szürke szösz'];
  const statements=who.map((name,k)=>{
  const j=(4+k-culprit)%4;
- return [name,j===0&&i<3?['A karanténkulcsot már reggel leadtam. A szűrőt ma nem is láttam.','Csak a borítókkal dolgozom. A préshez nem nyúltam.','A jégen sem jártam, egész nap a lelátón ültem.'][i]:j===0?'A riasztás előtt már elmentem.':j===1?'Végig a bejáratnál álltam.':j===2?'A folyosón vártam.':'A kijáratnál telefonáltam.',
- j===0&&i<3?['A kulcsnaplóban még nincs ott az aláírásom. A nedves kabát? Kint esett.','A festék a címlapról került rám. Igaz, az csak fekete volt.','A gépkezelő is láthatott. Vagyis láthatott volna, ha a lelátó felé néz.'][i]:j===0?'A belépőmet talán kölcsönadtam.':j===1?'A portás végig látott.':j===2?'A biztonsági őr mellettem állt.':'A hívás alatt a kapukamera rögzített.',
+ if(j===0)return [name,...alibis[i],'Kabátminta · '+trace];
+ return [name,j===1?'Végig a bejáratnál álltam.':j===2?'A folyosón vártam.':'A kijáratnál telefonáltam.',
+ j===1?'A portás végig látott.':j===2?'A biztonsági őr mellettem állt.':'A hívás alatt a kapukamera rögzített.',
  'Kabátminta · '+marks[j]];
  });
  const clues=[where+' · '+trace,'Korábbi leltár · '+decoy+' (tegnapi lelet)','A kapu '+hour+':'+(t-2)+' és '+hour+':'+(t+4)+' között zárva volt.','A riasztó '+hour+':'+t+'-kor jelzett.'];
