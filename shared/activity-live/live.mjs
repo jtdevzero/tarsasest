@@ -1,3 +1,4 @@
+import {joinCode,display,drawing,syncDrawing} from './studio.mjs';
 import { activityRequest } from './request.mjs';
 import { esc } from '../runtime/ui.mjs';
 
@@ -16,10 +17,16 @@ let session = null,
 try {
   session = JSON.parse(localStorage.getItem(key));
 } catch {}
+let incoming=new URLSearchParams(location.search).get('room');
+if(incoming&&incoming!==session?.code)session=null;
 const button = (id, label) =>
   `<button type="button" data-action="${id}">${label}</button>`;
 function entry() {
   board.innerHTML = `<h1>Activity Live</h1><p><a href="#belepes">Belépés telefonról ↓</a></p><p>A TV mutatja a táblát. A titkos feladványt csak az előadó telefonja kapja meg.</p><label>Feladványok<select id="activity-level"><option value="normal">Eredeti</option><option value="easy">Egyszerű · rövid szavak és mozdulatok</option></select></label>${setup()}${button('create', 'Szobát nyitok a TV-n')}<form id="belepes"><h2>Belépés telefonról</h2><label>Szobakód<input name="code" maxlength="6" minlength="6" required autocapitalize="characters"></label><label>Játékosnév<input name="name" maxlength="24" required autocomplete="nickname"></label><button type="submit">Csatlakozom</button></form>`;
+  if(/^[A-HJ-NP-Z2-9]{6}$/.test(incoming)){
+    board.querySelector('[name=code]').value=incoming;
+    board.querySelector('#belepes').scrollIntoView();
+  }
 }
 function scoreboard(s) {
   return (
@@ -80,6 +87,8 @@ function render() {
   if (s.phase === 'finished')
     content += button('newroom', 'Másik szobához lépek');
   board.innerHTML = content;
+  if(tv&&s.phase==='lobby')joinCode(board,s.code);
+  if(s.world){display(board,s);drawing(board,s,api)}
   if (focused) {
     const controls = [...board.querySelectorAll('button')];
     (controls.find((b) => b.dataset.action === focused) || controls[0])?.focus({
@@ -98,7 +107,11 @@ function accept(next) {
   resetRetry();
   if (state && next.revision < state.revision) return;
   clockOffset = next.serverTime - Date.now();
-  if (state && next.revision === state.revision && !redraw) return;
+  if (state && next.revision === state.revision && !redraw){
+    if(next.inkVersion>state.inkVersion){syncDrawing(board,next);state.inkVersion=next.inkVersion}
+    return;
+  }
+  if(next.presenter===next.you&&next.presenter!==state?.presenter&&['roll','ready'].includes(next.phase))navigator.vibrate?.([100,60,130]);
   redraw = false;
   state = next;
   render();
@@ -137,6 +150,7 @@ async function send(action, data = {}) {
     } catch {}
     session = null;
     state = null;
+    history.replaceState(null,'',location.pathname);incoming=null;
     notice.textContent = '';
     entry();
     return;
@@ -197,9 +211,12 @@ board.addEventListener('submit', (e) => {
 board.addEventListener('click', (e) => {
   const b = e.target.closest('[data-action]');
   if (!b) return;
-  if (b.dataset.action === 'boardroom') {
+  if(['minus','plus'].includes(b.dataset.action)){
+    send('adjust',{team:Number(b.dataset.team),delta:b.dataset.action==='minus'?-1:1});
+  }else if (b.dataset.action === 'boardroom') {
     send('create', {
       variant: 'board',
+      ...(board.querySelector('#distance').value==='18'?{}:{world:board.querySelector('#world').value,finish:Number(board.querySelector('#distance').value)}),
       count: Number(board.querySelector('#count').value),
       seconds: Number(board.querySelector('#seconds').value),
     });
@@ -224,15 +241,24 @@ document.addEventListener('visibilitychange', () => {
     refresh();
   }
 });
-if (location.hostname.endsWith('.github.io')) {
-  session=null;
-  board.innerHTML='<h1>Activity</h1><p>A TV-s szobákhoz külön szerver szükséges. Egy telefonon itt is játszhattok, időkorlát nélkül is.</p><a href="../../#activity">Egytelefonos Activity indítása</a>';
-} else if (session) {
+async function boot(){
+ if(location.hostname==='jtdevzero.github.io'){
+  try{
+   const r=await fetch('https://tarsasest-kozos-kviz.turcsanyijozsef1002.workers.dev/api/activity/health',{cache:'no-store',signal:AbortSignal.timeout(6000)});
+   if(!r.ok||(await r.json()).activity!==2)throw Error();
+  }catch{
+   board.innerHTML='<h1>Activity Live</h1><p>A szobaszerver most nem érhető el.</p><button id="retry">Újrapróbálás</button> <a href="../../#activity">Játék egy telefonon</a>';
+   board.querySelector('#retry').onclick=()=>location.reload();return;
+  }
+ }
+ if (session) {
   board.textContent = 'Kapcsolódás a szobához…';
   refresh();
 } else entry();
 setInterval(refresh, 800);
 setInterval(tick, 250);
+}
+boot();
 
 document.addEventListener('keydown', (e) => {
   if (

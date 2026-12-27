@@ -139,8 +139,14 @@ export function activity(root,signal){
  }
  function setup(){
   phase='setup';
+  if(location.hostname==='jtdevzero.github.io'){
+   fetch('https://tarsasest-kozos-kviz.turcsanyijozsef1002.workers.dev/api/activity/health',{cache:'no-store',signal}).then(r=>r.ok?r.json():null).then(info=>{
+    const a=root.querySelector('#liveActivity');if(a&&info?.activity===2)a.hidden=false;
+   }).catch(()=>{});
+  }else queueMicrotask(()=>root.querySelector('#liveActivity')?.removeAttribute('hidden'));
   paint(`<header class="act-intro"><div><span class="eyebrow">Egy telefon · 2–6 csapat</span><h1>Activity</h1>
    <p>Mutogass, magyarázz vagy rajzolj! Gyors módban a találat egy pont. Rajzolhatsz a képernyőre vagy papírra.</p></div>${cover('act')}</header>
+   <a class="secondary" id="liveActivity" href="shared/activity-live/" hidden>Activity Live · TV és telefonok →</a>
    <a class="secondary adult59" href="tarsas/activity18/">Activity 18+ · Külön játék felnőtteknek →</a>
    ${readSave()?btn('resume','Mentett verseny folytatása · '+readSave().end+' mező')+' <button data-act="forget" class="secondary">Mentés törlése</button>':''}
    <fieldset class="variant53"><legend>Játékmód</legend><label><input type="radio" name="variant53" value="fast" checked> Gyors játék</label><label><input type="radio" name="variant53" value="race"> ⚄ Táblás verseny</label></fieldset>

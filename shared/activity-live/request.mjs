@@ -3,7 +3,8 @@ export async function activityRequest(path, body, session, {fetcher = fetch, tim
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeout);
   try {
-    const response = await fetcher('/api/activity/rooms' + path, {
+    const origin=globalThis.location?.hostname==='jtdevzero.github.io'?'https://tarsasest-kozos-kviz.turcsanyijozsef1002.workers.dev':'';
+    const response = await fetcher(origin+'/api/activity/rooms' + path, {
       method: body ? 'POST' : 'GET',
       cache: 'no-store',
       redirect: 'error',

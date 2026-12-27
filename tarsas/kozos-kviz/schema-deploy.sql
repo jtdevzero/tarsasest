@@ -35,3 +35,8 @@ CREATE TABLE IF NOT EXISTS quiz_api_limits (
   expires_at INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS quiz_api_limits_expiry ON quiz_api_limits(expires_at);
+
+CREATE TABLE IF NOT EXISTS activity_live_v2 (
+ code TEXT PRIMARY KEY, expires INTEGER NOT NULL, version INTEGER NOT NULL, snapshot TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS activity_live_v2_expiry ON activity_live_v2(expires);

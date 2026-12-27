@@ -250,3 +250,30 @@ select {
     min-height: 3.6rem;
   }
 }
+body{background:radial-gradient(ellipse at top,#262452,#0c1022 75%);min-height:100vh}
+.scan{display:grid;justify-items:center;text-align:center}
+.scan svg{width:min(26vh,220px);height:auto;background:white;border-radius:12px}
+.p4{color:#ff8989}.p5{color:#ffe87c}
+#sketchLive{background:#fffcf5;width:100%;aspect-ratio:5/3;display:block;touch-action:none;border-radius:18px;margin-block:10px}
+.liveMap{grid-column:2;grid-row:1/9;min-width:0;text-align:center}
+.liveMap .orbit.track53.expedition{height:71vh;width:min(61vh,100%);aspect-ratio:auto;overflow:auto;scrollbar-width:thin;margin:auto;container-type:inline-size;display:block;padding:0}
+.liveMap .mapTitle{justify-content:center;padding:.3em}
+.liveMap .atlasTools{display:flex;margin-top:8px;gap:6px;justify-content:center}
+.liveMap .atlasTools button{font-size:16px;width:auto;padding:8px}
+.liveMap .terrain>div>strong svg{width:53%}
+.liveMap .terrain .pilot{position:relative}
+.liveMap .terrain>div>sup{position:absolute;background:#110d28;padding:1px 5px;border-radius:15px;color:#fff;font-size:clamp(12px,3cqw,20px)}
+.liveMap .terrain .aim53 strong{outline:4px solid gold}
+@media(min-width:950px){
+ body:has(.liveMap){max-width:96vw;padding:1vh 2vw;font-size:clamp(17px,2.4vh,30px)}
+ .game:has(.liveMap){display:grid;grid-template-columns:1fr 1fr;column-gap:2vw;align-content:start}
+ .game:has(.liveMap)>:not(.liveMap){grid-column:1;margin-block:.25em}
+ .game:has(.liveMap) h1{font-size:1.55em}
+ .game:has(.liveMap) .standings{font-size:.77em}
+ .game:has(.liveMap) #sketchLive{max-width:58vh;margin:auto}
+ .game:has(.liveMap) .controls button{font-size:.83em;padding:.35em}
+ body:has(.scan) .scan{float:right;width:30%}
+}
+.liveMap .terrain>div[data-kind] strong{font-size:clamp(14px,3cqw,20px)}
+.liveMap .terrain>div[data-kind] strong svg{max-height:85%}
+.liveMap .mapTitle{font-size:clamp(16px,2.7vh,32px)}

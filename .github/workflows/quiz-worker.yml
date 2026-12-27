@@ -1,16 +1,28 @@
 name: Társasest élő szobaszerver telepítése
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Társasest önálló repó – ellenőrzés']
+    types: [completed]
+    branches: [main]
 permissions:
   contents: read
 jobs:
   deploy:
+    # Release the approved Activity build once, after its main-branch CI.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       github.event.workflow_run.head_sha == github.sha &&
+       github.event.workflow_run.head_commit.message == 'Nexus v10.5 – Activity Live TV és telefonok, közös D1')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
-          node-version: 22
+          node-version: 24
       - name: Check account credentials
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -19,7 +31,7 @@ jobs:
           test -n "$CLOUDFLARE_API_TOKEN" || { echo '::error::CLOUDFLARE_API_TOKEN is missing'; exit 1; }
           test -n "$CLOUDFLARE_ACCOUNT_ID" || { echo '::error::CLOUDFLARE_ACCOUNT_ID is missing'; exit 1; }
       - name: Backend tests
-        run: node --test tarsas/kozos-kviz/test.mjs
+        run: node --test tarsas/kozos-kviz/test.mjs tests/framework/activity*.test.mjs
       - name: Install pinned deployment tooling
         run: npm install --no-save --no-package-lock wrangler@4.152.0
       - name: Find or create D1 and deploy

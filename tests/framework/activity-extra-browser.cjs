@@ -27,6 +27,7 @@ async function room(browser, { count, seconds, tvSize, problems, contexts }) {
   }
   const tv = await visit(tvSize);
   await tv.selectOption('#count', String(count));
+  await tv.selectOption('#distance','18');
   await tv.selectOption('#seconds', String(seconds));
   await act(tv, 'boardroom').click();
   const code = await tv.locator('#code').innerText();

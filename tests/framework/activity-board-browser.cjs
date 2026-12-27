@@ -55,6 +55,7 @@ async function match(browser, count) {
   try {
     const tv = await visit(true);
     await tv.selectOption('#count', String(count));
+  await tv.selectOption('#distance','18');
     await tv.selectOption('#seconds', '30');
     await action(tv, 'boardroom').click();
     const code = await tv.locator('#code').innerText();

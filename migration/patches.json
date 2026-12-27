@@ -214,5 +214,17 @@
     "reason": "Nexus 7.0 – Bővített 18+ paklik, kártyaszám és ellenőrzés.",
     "before": "235c7b5996b639ad918be9030243624a3c749e1a9c14e77f54c530f0965a0b12",
     "after": "485f1233380324769d8fa7274c8607925a7d907086760b86c49c1c87f3b1c271"
+  },
+  {
+    "path": "tarsas/kozos-kviz/schema-deploy.sql",
+    "reason": "Activity Live külön D1-tábla és közös Worker belépési pont.",
+    "before": "6d4a66568fb66f3483024e2dedd296496d761cacdca114a798c6809dfe1fe4bf",
+    "after": "75de0cc9f578361f7bc9d3c8d068934398f1c2a59a8e1f4e958012c29a383b91"
+  },
+  {
+    "path": "tarsas/kozos-kviz/wrangler.toml",
+    "reason": "Activity Live külön D1-tábla és közös Worker belépési pont.",
+    "before": "0655ffeb1f17b4ea0db15845428f612d342c855af06e5ba0407caa847f5b5da5",
+    "after": "e308984fe50ee03bcc73bbf7adbc69ea66250c617a71b1b519c0b3f5843dbe43"
   }
 ]
