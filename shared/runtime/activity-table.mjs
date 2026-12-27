@@ -1,5 +1,5 @@
 import {extend} from './content7.mjs';
-import {board,roll,cube,move,done,modeAt,sketch} from './board53.mjs';
+import {bounce,layout,emblem,pawn,travel,board,roll,cube,move,done,modeAt,sketch} from './board53.mjs';
 import {partyNext,get,recent} from './party5.mjs';
 import {recordScores} from './league.mjs';
 import {cover} from './covers.mjs';
@@ -92,7 +92,7 @@ export function activity(root,signal){
  const btn=(k,label)=>'<button type="button" class="'+(k==='skip'?'secondary':'primary')+'" data-act="'+k+'">'+label+'</button>';
  function paint(body){
   root.innerHTML='<section class="section v4 nx-act"><a href="#home">← Klub</a><div class="panel stage4 '+phase+'" tabindex="-1">'+body+'</div></section>';
-  root.querySelector('.stage4').focus();
+  layout(root);bounce(root);root.querySelector('.stage4').focus();
  }
  function setup(){
   phase='setup';
@@ -114,7 +114,7 @@ export function activity(root,signal){
    </div><div id="own5" hidden><label class="field">Soronként egy saját feladvány<textarea rows="6" maxlength="19800" id="words5">${esc(raw)}</textarea></label>
    <p>10–300 különböző sor. Megosztáshoz másold a szöveget, vagy mentsd el fájlba. A másik telefonon illeszd be ide.</p><button class="secondary" data-act="copy">Másolás</button> <button class="secondary" data-act="download">Mentés szövegfájlba</button></div><p role="status"></p>${btn('start','Kezdés')}`);
  }
- const scoresHTML=()=>'<div class="act-score">'+names.map((n,i)=>`<span>${["🟠","🔵","🟢","🟣","🔴","🟡"][i]} ${esc(n)} <b>${scores[i]}</b></span>`).join('')+'</div>';
+ const scoresHTML=()=>'<div class="act-score">'+names.map((n,i)=>`<span>${pawn(i)} ${esc(n)} <b>${scores[i]}</b></span>`).join('')+'</div>';
  const progress=()=>`<div class="act-progress">${turn+1}. / ${deck.length} <progress aria-label="Feladvány" value="${turn+1}" max="${deck.length}"></progress></div>`;
  function pass(){
   die=0;
@@ -132,10 +132,12 @@ export function activity(root,signal){
   if(steal&&!hit&&thief<0){
    phase='steal';paint('<h2>Rablás</h2><p>Melyik csapat találta ki?</p>'+names.map((n,i)=>i===turn%names.length?'':btn('take'+i,esc(n))).join('')+btn('take9','Senki'));return;
   }
+  const mover=thief>=0?thief:turn%names.length,origin=scores[mover];
   if(thief>=0&&thief<names.length)scores[thief]=Math.min(race?24:Infinity,scores[thief]+1);
   if(hit&&!late)scores[turn%names.length]=race?move(scores[turn%names.length],die+(bonus&&(scores[turn%names.length]+die)%5===0?1:0),true):scores[turn%names.length]+1;
   const answer=deck[turn++][1];
-  paint(`<p>${late?'Lejárt az idő':hit?'Találat!':'Passz'}</p><h2>${esc(answer)}</h2>${scoresHTML()}${btn('next',done(turn,deck.length,scores)?'Eredmény':'Következő csapat')}`);
+  paint(`<p>${late?'Lejárt az idő':hit?'Találat!':'Passz'}</p><h2>${esc(answer)}</h2>${scoresHTML()}${btn('next',done(turn,deck.length,scores)?'Eredmény':'Következő csapat')}${race?board(scores,scores[mover],mode,bonus):''}`);
+  if(race)travel(root,mover,origin,scores[mover]);
  }
  root.addEventListener('change',e=>{
   if(e.target.id==='teams7')root.querySelectorAll('[data-team]').forEach(label=>label.hidden=+label.dataset.team>=+e.target.value);
@@ -173,11 +175,11 @@ export function activity(root,signal){
    phase='pass';die=roll();
    const target=move(scores[turn%names.length],die,true),task=mode==='mix'?modeAt(target):mode;
    if(mode==='mix')deck[turn]=level==='own'?[task,deck[turn][1]]:bags[task].shift();
-   paint(`<div class="die53">${cube(die)}<div>${esc(names[turn%names.length])} · ${die} → ${target}. mező<br>${methods[task]}</div></div>${btn('show','Mutasd a kártyát')}<small>Csak az előadó nézzen ide!</small>${board(scores,target,mode,bonus)}`);
+   paint(`<div class="die53"><aside>${cube(die)}</aside><div>${esc(names[turn%names.length])} · ${die} → ${target}. mező<br>${methods[task]}</div></div>${btn('show','Mutasd a kártyát')}<small>Csak az előadó nézzen ide!</small>${scoresHTML()}${board(scores,target,mode,bonus)}`);
   }else if(k==='show'&&phase==='pass'){
    phase='reveal';deadline=Date.now()+seconds*1000;
    const [method,word]=deck[turn];if(level!=='own')recent('activity',[word]);
-   paint(`${progress()}<span class="eyebrow">${methods[method]}</span><h1 id="secret53">${esc(word)}</h1>${method==='draw'?btn('sketch','Rajztábla · szó elrejtése'):''}<p>${{mime:'Hang nélkül!',talk:'A szó részeit se mondd ki!',draw:'Betűk és számok nélkül!'}[method]}</p><strong data-clock="${seconds>0}" id="remaining">${seconds?seconds+' mp':'Nincs időkorlát'}</strong><div class="row">${btn('hit',race?'Találat · '+die:'Találat +1')}${btn('skip','Passz')}</div>`);
+   paint(`${progress()}<span class="eyebrow">${methods[method]}</span><h1 id="secret53">${emblem(method)}${esc(word)}</h1>${method==='draw'?btn('sketch','Rajztábla · szó elrejtése'):''}<p>${{mime:'Hang nélkül!',talk:'A szó részeit se mondd ki!',draw:'Betűk és számok nélkül!'}[method]}</p><strong data-clock="${seconds>0}" id="remaining">${seconds?seconds+' mp':'Nincs időkorlát'}</strong><div class="row">${btn('hit',race?'Találat · '+die:'Találat +1')}${btn('skip','Passz')}</div>`);
    if(seconds)timer=setInterval(()=>{const left=Math.ceil((deadline-Date.now())/1000);if(left<=0)resolve(false);else {const clock=root.querySelector('#remaining');clock.textContent=left+' mp';clock.style.setProperty('--left',left/seconds);clock.classList.toggle('urgent',left<=5)}},200);
   }else if(k==='sketch'&&phase==='reveal'){
    const word=root.querySelector('#secret53');
@@ -189,7 +191,7 @@ export function activity(root,signal){
   else if(k==='hit'||k==='skip')resolve(k==='hit');
   else if(k==='next'&&phase==='result'){
    if(!done(turn,deck.length,scores))return pass();
-   phase='end';const recorded=recordScores(race?'Activity Ultimate':'Activity',names,scores);paint(`<h1>${scores.filter(x=>x===Math.max(...scores)).length>1?'Döntetlen!':esc(names[scores.indexOf(Math.max(...scores))])+' nyert!'}</h1>${scoresHTML()}${recorded?'<a href="#league">Eredmény a kupában</a>':''}${partyNext('activity')}${btn('again','Új játék')}`);
+   phase='end';const recorded=recordScores(race?'Activity Ultimate':'Activity',names,scores);paint(`<div class="podium53">${emblem('cup')}${'<i></i>'.repeat(32)}</div><h1>${scores.filter(x=>x===Math.max(...scores)).length>1?'Döntetlen!':esc(names[scores.indexOf(Math.max(...scores))])+' nyert!'}</h1>${scoresHTML()}${recorded?'<a href="#league">Eredmény a kupában</a>':''}${partyNext('activity')}${btn('again','Új játék')}`);
   }else if(k==='again'&&phase==='end')setup();
  },{signal});
  signal.addEventListener('abort',()=>clearInterval(timer),{once:true});setup();

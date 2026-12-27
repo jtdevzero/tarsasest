@@ -337,3 +337,55 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
 .stage7>.tile10-11{background-position:99.6% 91%}
 @media(min-width:900px){.hub7 .stage7:has(>.painting10){max-width:740px;margin-inline:auto}}
 
+
+/* Activity – Csillagösvény */
+.nx-act .stage4:has(.orbit){gap:10px;padding:12px;background:linear-gradient(155deg,#1d2550,#100e28);grid-template-columns:minmax(0,1fr)}
+.nx-act .stage4:has(.orbit):after{display:none}
+.nx-act .orbit.track53{position:relative;display:block;aspect-ratio:1/1.09;width:min(100%,480px);padding:0;container-type:inline-size;overflow:hidden;background:radial-gradient(ellipse at 2% 92%,#136a94,transparent 44%),radial-gradient(ellipse at 90% 30%,#672990,transparent 53%),linear-gradient(145deg,#172858,#100e30 60%,#29255e)}
+.orbit>svg{width:100%;height:100%;position:absolute;inset:0}
+.nx-act .orbit.track53>div{--rim:#ff82b1;--base:#a01a64;position:absolute;transform:translate(-50%,-50%);width:14%;height:11%;min-height:0;padding:0;border:0;background:none;display:grid;grid-template-columns:1fr;place-items:center;box-shadow:none;color:white}
+.nx-act .orbit>[data-kind=talk]{--rim:#bf9bff!important;--base:#5421bd!important}
+.nx-act .orbit>[data-kind=draw]{--rim:#54ffec!important;--base:#006f80!important}
+.nx-act .orbit.track53>div:is(:nth-child(2),:last-child){--rim:#ffe194!important;--base:#a55005!important}
+.orbit>div>strong{display:grid;place-items:center;width:100%;height:100%;font-size:4cqw;border-radius:50%;background:radial-gradient(ellipse at 42% -20%,var(--rim),var(--base) 73%);border:1.5px solid var(--rim);box-shadow:inset 0 2px 2px #fff6,0 1.3cqw var(--base),0 1.6cqw var(--rim),0 2.6cqw 2cqw #070721cc;transform:perspective(200px) rotateX(17deg)}
+.orbit strong svg{width:54%;filter:drop-shadow(0 1px 1px #170c4b)}
+.orbit sup{position:absolute;top:66%;left:58%;border-radius:1em;background:#100e30;padding:2px 4px;font:bold clamp(10px,3.55cqw,16px)/1 system-ui;border:1px solid var(--rim)}
+.orbit>div.aim53 strong{outline:3px solid #fff8ac;box-shadow:0 0 5px 5px #ffb421,0 0 28px 8px #ffbd26}
+.orbit>div>section{position:absolute;bottom:80%;display:flex;justify-content:center;flex-wrap:wrap;width:125%;font-size:5cqw;pointer-events:none}
+.orbit section:has(:nth-child(4)){font-size:3.7cqw}
+.nx-act .pilot{position:relative;display:inline-grid;place-items:end center;width:1.02em;height:1.48em;border-radius:50% 50% 32% 32%;background:radial-gradient(circle at 30% 20%,white,var(--suit) 31%,#091835 115%);box-shadow:inset 0 0 0 1px #fff9,0 3px 4px #04062299;color:white;text-shadow:0 1px 3px black;font:bold 1em/1 system-ui;vertical-align:middle;-webkit-text-stroke:.04em #10132e}
+.pilot:before{content:'';position:absolute;top:-12%;width:112%;height:64%;border-radius:50%;background:radial-gradient(ellipse at 34% 30%,white 4%,transparent 16%),radial-gradient(ellipse at 55% 56%,#15204a 25%,#407aa7 43%,var(--suit) 47%,white 90%);box-shadow:0 1px 3px #0008}
+.die53 aside{display:flex;perspective:400px}
+#secret53 svg,.podium53 svg{display:block;width:60px;margin:0 auto 12px;color:#ffe197;filter:drop-shadow(0 4px 8px #ffa72b77)}
+.podium53 i{position:absolute;top:0;width:6px;height:12px;background:hsl(calc(var(--n)*73) 98% 70%);opacity:0;pointer-events:none}
+@keyframes turn53{from{transform:perspective(600px) rotateY(-85deg)}}
+@keyframes shower53{0%{opacity:1}100%{transform:translateY(600px) rotate(630deg);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+ html:not([data-motion=still],[data-quality=eco]) #secret53{animation:turn53 .35s ease-out}
+ html:not([data-motion=still],[data-quality=eco]) .podium53 i{animation:shower53 2s calc(mod(var(--n),7)*.1s) both}
+}
+@media(min-width:950px){
+ .nx-act .stage4:has(.orbit){grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-content:center;align-items:center;column-gap:24px}
+ .nx-act .stage4:has(.orbit)>:not(.orbit){grid-column:1}
+ .nx-act .stage4 .orbit{grid-area:1/2/6/3}
+}
+.nx-act .stage4:has(.orbit) .act-score{gap:6px;grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr))}
+.nx-act .stage4:has(.orbit) .act-score span{padding:7px 3px;font-size:.86rem}
+.nx-act .stage4:has(.orbit) .act-score b{display:inline;font-size:1rem;margin-left:4px}
+.nx-act .orbit .pilot:before{display:block}
+.orbit sup{white-space:nowrap;min-width:max-content;overflow-wrap:normal}
+.die53 .cube58{display:block;overflow:visible;transform-style:preserve-3d}
+.cube58 i:first-child{z-index:3}
+.home59 .nx-menu :is(.nx-cup,.nx-love){min-width:0;width:100%;height:auto;aspect-ratio:auto;min-height:155px}
+@media(max-width:700px){.home59 .nx-menu :is(.nx-cup,.nx-love){aspect-ratio:auto;min-height:clamp(100px,28vw,170px)}}
+.orbit>div:last-child>section{bottom:42%;right:95%;width:100%}
+.orbit section:has(:nth-child(4)){width:112%;line-height:1}
+.orbit .pilot{transform-style:preserve-3d;perspective:80px}
+.orbit .pilot:before{transform:translateZ(2px) rotateY(-12deg)}
+.orbit .pilot:after{content:'';position:absolute;inset:85% -13% -14%;border-radius:50%;background:var(--suit);box-shadow:0 2px 1px #05082b;transform:translateZ(-2px) rotateX(38deg)}
+.orbit>div:has(.pilot){z-index:2}
+.nx-act .stage4:has(.orbit) .act-score span:nth-child(n+3){color:#fff;background:#232447;border-color:#706f98}
+@media(min-height:780px) and (max-width:500px){
+ .nx-act .orbit.track53{aspect-ratio:1/1.22}
+ .nx-act .stage4:has(.orbit){gap:13px}
+}

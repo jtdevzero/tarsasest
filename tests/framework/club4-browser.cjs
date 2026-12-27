@@ -92,9 +92,11 @@ const assert=require('node:assert/strict');
   await p.selectOption('#method','draw');await p.selectOption('#duration','0');
   await act('start');await fits();
   assert.equal(await p.locator('.track53>div').count(),25);
+  assert.equal(await p.locator(".track53>div").evaluateAll(cells=>new Set(cells.map(c=>[c.offsetLeft,c.offsetTop].join(","))).size),25);
   for(let round=0;round<10;round++){
    await act('roll');await fits();
    assert.equal(await p.locator(".cube58 i").count(),6);
+   assert.equal(await p.locator(".cube58 i:first-child u").count(),Number((await p.locator(".die53").innerText()).match(/· (\d)/)[1]));
    assert.equal(await p.locator(".cube58").evaluate(el=>getComputedStyle(el).animationName),"none");
    assert.equal(await p.locator('.aim53').count(),1);
    await act('show');
