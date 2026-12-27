@@ -54,7 +54,7 @@ export function seven(root,route,signal){
  viewport.style.setProperty('--light',s.lamp?'1':'.48');
  viewport.querySelectorAll('.wall7').forEach((wall,k)=>wall.style.setProperty('--angle',k*90+'deg'));
  viewport.querySelector('.world7').style.transform=`translateZ(${s.zone*28}px) rotateY(${-90*s.wall}deg)`;
- const gem=root.querySelector('.gem7');if(gem)gem.style.transform=`perspective(300px) rotateY(${s.turn*90}deg)`;
+ const gem=root.querySelector('.gem7');if(gem)gem.style.transform=`perspective(300px) rotateY(${[0,76,180,284][s.turn]}deg)`;
  }
  }
  function finish(title,msg,xp){

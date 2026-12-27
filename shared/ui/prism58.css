@@ -277,3 +277,8 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
  @keyframes swivel8{to{transform:rotate(14deg);opacity:.28}}
 }
 
+
+/* A kristály dekorációja forgatás közben sem foghatja el a gomb érintését. */
+.hub7 .gem7,.hub7 .gem7 i,.hub7 .viewport7,.hub7 .scene8{pointer-events:none}
+.hub7 .gem7{align-self:center;margin-block:8px}
+
