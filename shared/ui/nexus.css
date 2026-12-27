@@ -58,6 +58,11 @@
 
 /* Insets prevent adjacent artwork bleeding through on fractional pixel boundaries. */
 .nx-cover{width:100%;aspect-ratio:1.6;background-size:406% 323%;background-position:var(--x) var(--y);flex:none}
+.deck-club{background-image:url(nexus/tables.webp)}
+.six .table-options{display:grid;gap:12px}
+.six .table-options input{min-width:0;width:100%}
+.six .table-options small{line-height:1.45}
+.six .panel:has([data-six]) :is(h2,p,strong){overflow-wrap:anywhere}
 .deck-0{background-image:url(nexus/deck-0.webp)}
 .deck-1{background-image:url(nexus/deck-1.webp)}
 .deck-2{background-image:url(nexus/deck-2.webp)}

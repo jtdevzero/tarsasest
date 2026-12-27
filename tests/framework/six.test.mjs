@@ -1,3 +1,4 @@
+import {cover,covers} from '../../shared/runtime/covers.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {games6,mix,days,auction,chronology} from '../../shared/runtime/table6.mjs';
@@ -10,6 +11,12 @@ test('Tárgyvadászat – 15 elérhető kód, egyedi eszközök',()=>{
  assert.equal(code,[c*(a+b),a*b+c,Number(String(a)+b)-c][i%3]);assert.ok(code>0);
  });
  assert.equal(devices.size,15);
+});
+test('Egyedi borítók, külön QR-kód és 18+ kép',()=>{
+ const ids=[...covers,...games6.map((_,i)=>'table-'+i),'activity-hub'];
+ assert.equal(new Set(ids.map(cover)).size,ids.length);
+ assert.match(cover('party18'),/deck-club/);
+ assert.equal(cover('table-8'),'');
 });
 test('Nyolc asztali játék, egyedi licit, időrend, túlélési útvonalak',()=>{
  assert.equal(games6.length,8);assert.equal(auction([9,9,3,2]),3);assert.equal(auction([1,1]),0);assert.deepEqual(mix([]),[]);
