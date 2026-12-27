@@ -63,7 +63,8 @@ module.exports=async(browser,base)=>{
  ['space',['railway','lever0','lever2','testline']],
  ['space',['stars','rotate0','rotate0','rotate0','rotate1','rotate1','rotate1','testline']]
  ]){
- await visit(route);await hit(actions[0]);await layout();
+ if(p.url().endsWith('#'+route))await hit('reset');else await visit(route);
+ await hit(actions[0]);await layout();
  for(const k of actions.slice(1))await hit(k);
  await finish();assert.match(await p.locator('.award7').innerText(),/120 XP/);
  }
