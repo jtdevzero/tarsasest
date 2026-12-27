@@ -1,0 +1,41 @@
+const assert=require('node:assert/strict');
+module.exports=async(browser,base)=>{
+ const p=await browser.newPage({viewport:{width:375,height:812},reducedMotion:'reduce'}),errors=[];
+ p.setDefaultTimeout(5000);p.on('pageerror',e=>errors.push(e.message));
+ const hit=k=>p.locator('[data-seven="'+k+'"]').click();
+ const visit=async r=>{await p.goto(base+'#'+r);await p.locator('.hub7 h1').waitFor()};
+ const finish=async()=>{await p.locator('.award7').waitFor();assert.ok(await p.evaluate(()=>document.querySelector('#shell').scrollWidth<=innerWidth+1))};
+ await visit('seven');
+ await p.waitForFunction(()=>navigator.serviceWorker.controller!==null,null,{timeout:60000});
+ await p.context().setOffline(true);
+ await visit('space');await hit('site0');await hit('forward');await hit('forward');await hit('lamp');
+ await p.reload();await p.locator('[data-seven=search]').waitFor();
+ for(const k of ['search','right','search','right','right','search','turn','turn','left','dial0','dial1','dial1','open'])await hit(k);
+ await finish();
+ await visit('cases');await hit('file0');
+ for(let i=0;i<4;i++)for(const prefix of ['find','ask','check','time'])await hit(prefix+i);
+ for(const k of ['clue0','coat1','link','blame1'])await hit(k);await finish();
+ const scripts=[
+ Array(12).fill('rest'),
+ [...Array(4).fill(['view','hide']).flat(),...Array(4).fill(['view','v1']).flat()],
+ Array(12).fill('rest'),
+ Array(6).fill('m0'),
+ ['m0','m1'],
+ [...Array(12)].flatMap((_,i)=>['view',i<4?'v0':'v1']),
+ ['m1','m23','m2','m22','m3','m21','m4','m20','m9','m15','m14','m10','m13','m11','m12'],
+ ['m2','m0','m1']
+ ];
+ for(const [id,script] of scripts.entries()){
+  await visit('seven/'+id);
+  for(const k of script){if(await p.locator('.award7').count())break;await hit(k)}
+  await finish();
+ }
+ await visit('profile');await p.locator('.profile7').first().waitFor();
+ assert.match(await p.locator('.profile7').first().innerText(),/10 játék/);
+ await p.goto(base+'#activity');await p.selectOption('#teams7','6');await p.selectOption('#level','kids');await p.check('#steal7');
+ const act=k=>p.locator('[data-act="'+k+'"]').click();
+ await act('start');await act('show');await act('skip');await act('take5');await act('next');
+ assert.equal(await p.locator('.act-score span').count(),6);
+ assert.match(await p.locator('.act-score span').last().innerText(),/1/);
+ assert.deepEqual(errors,[]);await p.close();
+};

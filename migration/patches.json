@@ -175,15 +175,15 @@
   },
   {
     "path": "tarsas/activity18/difficulty.js",
-    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 7.0 – Bővített 18+ paklik, kártyaszám és ellenőrzés.",
     "before": "e55010d7f5d04653b1865b443a8c036d28cf1cc479191e614d1de52108cebc12",
-    "after": "32a8e805e4ef922706ebb90b1864cafaa5e6c9834794f257a790d192a054b557"
+    "after": "614f1dde20b0cbb58a64967b9fa62fdb1c4a741f69dc7988f2bae8ce0248c2d9"
   },
   {
     "path": "tarsas/activity18/index.html",
-    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 7.0 – Bővített 18+ paklik, kártyaszám és ellenőrzés.",
     "before": "eecfda2d6071f695fad45898bc184dd4f5bf950afa93d2eefd10d02171c6b492",
-    "after": "ad7bb768da2d8d1065818c894028a783f800ba08c9d1402ac900c69c11aee3d8"
+    "after": "43cbb520d32ba6dc63f4c86650d26760eceab66e3e2e76ab729bf28dd5044ac5"
   },
   {
     "path": "tarsas/activity18/prompt-metadata.js",
@@ -211,8 +211,8 @@
   },
   {
     "path": "tarsas/activity18/tests/game.test.js",
-    "reason": "Nexus 5.0 – Activity paklik, besorolás, pakliméretek, felület, offline verzió és regressziós teszt.",
+    "reason": "Nexus 7.0 – Bővített 18+ paklik, kártyaszám és ellenőrzés.",
     "before": "235c7b5996b639ad918be9030243624a3c749e1a9c14e77f54c530f0965a0b12",
-    "after": "ff5252ca0b046e99c92c297e30e1c19ffaa91c3cb4f6e46bb6d95bcddeb49052"
+    "after": "485f1233380324769d8fa7274c8607925a7d907086760b86c49c1c87f3b1c271"
   }
 ]

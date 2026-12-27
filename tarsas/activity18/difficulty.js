@@ -48,6 +48,15 @@ const sets=[
  ['bold','bedroom','hard','Túlbonyolított|Kalandos|Félbeszakított|Elfeledett|Furcsa|Titkos|Zajos|Elkapkodott|Képzeletbeli','nászéjszaka|csábítás|szerelmi jelenet|hálóruhabemutató|szerepjáték|páros masszázs|éjszakai kaland|párnacsata|szállodai találka|romantikus fürdő'],
  ['creative','absurd','medium','Vitorlázó|Zsonglőrködő|Palacsintasütő|Súlyemelő|Bicikliző|Síugró|Csellózó|Festőművész|Csizmás','polip|jégcsap|uborka|földönkívüli|kenyérpirító|lajhár|sárgarépa|hód|víziló|csontváz']
 ];
+const roles7='pincér|zenész|szomszéd|sofőr|műsorvezető|színész|bűvész|séf|fotós|táncos|pilóta|titkár|virágárus|énekes|masszőr|pultos|lakótárs|vendég|szervező|idegenvezető';
+const scenes7=[
+ ['warm','party','easy','Tapsoló|Botladozó|Pohárköszöntőt mondó|Karaokézó|Horkoló|Tortázó|Kacsintó|Bólogató|Vihogó|Konfettit szóró|Koccintó|Pantomimező|Breakelő|Ünneplő|Pezsgőt bontó'],
+ ['spicy','dating','medium','Vakon randizó|Bókokat gyakorló|Rózsát rejtegető|Randevúról késő|Pironkodó|Szerelmet valló|Szívecskéket rajzoló|Összebújó|Csókot dobó|Flörtölő|Kézcsókot adó|Szerelmes verset író|Szerenádot adó|Gyűrűt kereső|Gyertyafényben vacsorázó'],
+ ['bold','bedroom','hard','Titkos randevút szervező|Szenvedélyesen tangózó|Hajnalban hazasurranó|Kulcslyukon át integető|Szállodai kulcsot kereső|Illatfelhőben érkező|Reggelig mulató|Rúzsfoltot takargató|Két udvarló közt őrlődő|Csábítóan pózoló|Álarcosbálon ismerkedő|Búcsúcsókot kérő|Eljegyzést színlelő|Rafináltan udvarló|Rossz ajtón kopogtató'],
+ ['intimate','bedroom','medium','Párnacsatázó|Köpenyben táncoló|Ágyba reggelit hozó|Habfürdőt készítő|Masszázst kérő|Fülbe súgó|Szaténpizsamás|Illóolajat választó|Paplanba burkolózó|Ágyon ugráló|Hálóingben sétáló|Éjjeliszekrényt szerelő|Pizsamapartit rendező|Rózsaszirmokat hintő|Gyertyát elfújó'],
+ ['creative','absurd','hard','Láthatatlan széken ülő|Holdon bulizó|Visszafelé sétáló|Álmában repülő|Óriáshörcsöggel versenyző|Léggömbön utazó|Kaktusszal vitázó|Sárkányt etető|Felhőt hajtogató|Marslakókat oktató|Időgépet javító|Jégen szörföző|Tortából előugró|Víz alatt fütyülő|Unikornist sétáltató']
+];
+for(const row of scenes7)sets.push([...row,roles7]);
 export const extra=sets.flatMap(([level,theme,difficulty,a,b],k)=>a.split('|').flatMap((prefix,i)=>b.split('|').map((noun,j)=>({
  id:'night-'+k+'-'+i+'-'+j,level,difficulty,text:prefix+' '+noun,themes:[theme],
  modes:difficulty==='hard'?['describe','mime']:['describe','mime','draw']

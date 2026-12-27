@@ -176,7 +176,7 @@ const assert=require('node:assert/strict');
   await p.context().setOffline(false);
   await p.goto(base+'tarsas/activity18/');
   await p.locator('#pack').waitFor();
-  assert.equal(await p.locator('#prompt-count').innerText(),'1500');
+  assert.equal(await p.locator('#prompt-count').innerText(),'3000');
   for(const width of [1280,800,390,320]){
    await p.setViewportSize({width,height:740});await fits();
   }
@@ -188,6 +188,7 @@ const assert=require('node:assert/strict');
   assert(await p.locator('#prompt-word').innerText());await fits();assert.deepEqual(errors,[]);
   await require('./visual59.cjs')(browser);
   await require('./six-browser.cjs')(browser,base);
+  await require('./seven-browser.cjs')(browser,base);
   console.log('Offline Activity, championship, persisted roster, hints and TV scoreboard OK');
  }finally{await browser.close()}
 })().catch(err=>{console.error(err);process.exitCode=1});

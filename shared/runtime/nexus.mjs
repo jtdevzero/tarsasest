@@ -25,7 +25,7 @@ export function nexusHome(room,live=false) {
     </div>
     <a href="#ultimate">${cover('fest-casebook')}<span><b>10 játék offline</b>Nyomozás, rejtvények és kalandok</span></a>
     <a href="#table">${cover('wave')}<span><b>8 asztali játék</b>Vaklicit, Rajztelefon és társai</span></a>
-    <a href="#escape">${cover('fest-vault')}<span><b>Tárgyvadászat</b>15 szoba · Keresd a kijáratot!</span></a>
+    <a href="#seven">${cover('fest-vault')}<span><b>Kalandok és stratégia</b>Térkapuk, ügytár és 8 stratégiai játék</span></a>
   </div>
   <section class="night59">
     <h2>Az este szervezése</h2>
