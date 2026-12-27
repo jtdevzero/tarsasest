@@ -5,7 +5,43 @@ export const done=(turn,length,scores)=>turn>=length||(turn%scores.length===0&&s
 export const modeAt=n=>['draw','mime','talk'][n%3];
 
 export const face=n=>'⚀⚁⚂⚃⚄⚅'[n-1];
-const route=[[14,89],[32,86],[51,88],[70,91],[87,84],[83,70],[65,69],[46,72],[27,70],[11,61],[19,49],[38,53],[56,56],[75,54],[89,44],[75,35],[56,39],[37,36],[18,33],[11,20],[27,12],[44,18],[61,22],[78,18],[90,8]];
+const route=[[15,94],[33,92],[51,89],[68,85],[81,79],[82,71],[69,66],[53,65],[37,67],[21,64],[13,56],[24,50],[40,49],[56,51],[72,52],[85,47],[81,40],[67,37],[52,37],[37,38],[24,34],[32,28],[46,26],[60,24],[74,21]];
+// Catmull–Rom bridge. Project the sides and stone courses from a raised deck.
+function bridge(world){
+ const palette={
+  castle:['#56354b','#bb8976','#ffe2ab','#eed1b7'],
+  space:['#0c182d','#4576a3','#96fbff','#c0d0e3'],
+  island:['#643119','#aa6633','#ffe38a','#f7c37a']
+ }[world];
+ const points=[];
+ for(let i=0;i<24;i++)for(let j=0;j<6;j++){
+  const t=j/6;
+  points.push([0,1].map(axis=>{
+   const [a,b,c,d]=[-1,0,1,2].map(k=>route[Math.max(0,Math.min(24,i+k))][axis]);
+   return (2*b+(c-a)*t+(2*a-5*b+4*c-d)*t*t+(3*b-a-3*c+d)*t*t*t)/2;
+  }));
+ }
+ points.push(route[24]);
+ const sections=points.map(([x,y],i)=>{
+  const a=points[Math.max(0,i-1)],b=points[Math.min(points.length-1,i+1)];
+  const angle=Math.atan2((b[1]-a[1])*1.9,b[0]-a[0]);
+  const w=6.9+y*.038;
+  return (s,z=0)=>[(x-s*w*Math.sin(angle)).toFixed(2),(y+s*w*Math.cos(angle)/1.9+z*w*.27).toFixed(2)].join(',');
+ });
+ let html='',sides='';
+ for(let i=sections.length-1;i>0;i--){
+  const p=sections[i],q=sections[i-1];
+  const face=(a,b,c,d,color)=>`<polygon points="${[a,b,c,d].join(' ')}" fill="${color}" stroke="${color}" stroke-width=".15"/>`;
+  if(i%18===0&&i!==144)sides+=face(p(-.34),p(.34),p(.34,4),p(-.34,4),palette[0]);
+  for(const s of [-1,1])sides+=face(p(s),q(s),q(s,1),p(s,1),palette[0]);
+  html+=face(p(-1),q(-1),q(1),p(1),palette[2]);
+  html+=face(p(-.94),q(-.94),q(.94),p(.94),palette[1]);
+  html+=face(p(-.87),q(-.87),q(.87),p(.87),palette[3]);
+  if(i%3===0)html+=`<line x1="${p(-.87).split(',')[0]}" y1="${p(-.87).split(',')[1]}" x2="${p(.87).split(',')[0]}" y2="${p(.87).split(',')[1]}" stroke="${palette[0]}" opacity=".35" stroke-width=".2"/>`;
+ }
+ return sides+html;
+}
+const decks=new Map();
 const icons={
  mime:'M12 7a3 3 0 1 0 0-6 3 3 0 1 0 0 6M2 5l5 6 5-2 5 2 5-6M12 9v6l-6 7m6-7 6 7',
  talk:'M9 17H5Q2 17 2 13V7Q2 3 6 3H18Q22 3 22 7V13Q22 17 18 17H15L9 22ZM7 9h10M7 13h5',
@@ -15,14 +51,10 @@ const icons={
 export const emblem=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[k]}"/></svg>`;
 const colors=['#ff8722','#238cff','#22cb72','#be74ff','#ff3658','#ffdc28'];
 export const pawn=i=>`<i class="pilot" data-team-id="${i}" aria-hidden="true">${i+1}</i>`;
-export function board(scores,target,mode,bonus=false){
- const path=route.map(p=>p.join(',')).join(' ');
- const stars=Array.from({length:95},(_,i)=>`<circle cx="${i*37%101}" cy="${i*i*17%103}" r="${.12+i%4*.06}" fill="#d2edff"/>`).join('');
- return `<div class="track53 orbit" aria-label="Versenypálya">
- <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
- ${stars}<defs><radialGradient id="moon53" cx=".28" cy=".2" r=".75"><stop stop-color="#ffe3a8"/><stop offset=".48" stop-color="#f08372"/><stop offset="1" stop-color="#561a75"/></radialGradient></defs>
- <g transform="translate(57 5) rotate(-17)"><circle r="8" fill="url(#moon53)"/><path d="M-8 -2C-35 3 35 3 8 -2" stroke="#ffd99b" stroke-width="1.3" fill="none"/></g>
- ${[2.9,1.6,.6].map((w,i)=>`<polyline points="${path}" fill="none" stroke="${['#23235d','#7470bc','#fff2c7'][i]}" stroke-width="${w}" stroke-dasharray="${i===2?'1 1':'none'}" stroke-linejoin="round"/>`).join('')}</svg>
+export function board(scores,target,mode,bonus=false,world='castle'){
+ if(!decks.has(world))decks.set(world,bridge(world));
+ return `<div class="track53 orbit expedition" aria-label="Versenypálya">
+ <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${decks.get(world)}</svg>
  ${route.map((_,n)=>{
  const k=mode==='mix'?modeAt(n):mode;
  const crew=scores.map((v,i)=>v===n?pawn(i):'').join('');

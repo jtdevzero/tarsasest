@@ -39,3 +39,15 @@ test('Nexus 5.8 • a kocka elülső lapja mutatja a dobást',()=>{
   assert.deepEqual(faces.sort(),[1,2,3,4,5,6]);
  }
 });
+
+test('Activity – mindhárom híd azonos szabályokat és eltérő anyagot kap',()=>{
+ const maps=['castle','island','space'].map(id=>board([0,2,2,9,23,24],4,'mix',true,id));
+ assert.equal(new Set(maps).size,3);
+ for(const map of maps){
+  assert.equal(map.match(/data-kind=/g).length,25);
+  assert.equal(map.match(/data-team-id=/g).length,6);
+  assert.match(map,/aim53" aria-label="4. Mutogatás/);
+  assert.equal(map.match(/★/g).length,4);
+  assert.doesNotMatch(map,/NaN|undefined/);
+ }
+});

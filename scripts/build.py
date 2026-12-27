@@ -28,6 +28,8 @@ try:
             target = stage / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             data = file.read_bytes()
+            if args.base == '/club/' and relative.parent == pathlib.Path('shared/ui') and file.name.startswith('world-') and file.suffix == '.webp':
+                data = (ROOT / 'scripts' / 'compact' / file.name).read_bytes()
             # Az önálló játékok saját offline scope-ja is megkapja a klub stílusait.
             if relative.as_posix() in ('tarsas/activity18/sw.js', 'tarsas/homlok/service-worker.js'):
                 files = ['../../shared/runtime/display58.js', '../../shared/ui/legacy.css', '../../shared/ui/palette.css',
