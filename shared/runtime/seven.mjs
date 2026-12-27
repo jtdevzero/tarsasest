@@ -50,7 +50,7 @@ export function seven(root,route,signal){
  function show(title,description,body){
  root.innerHTML=`<section class="section six hub7"><a href="${game||world||crime?'#seven':'#home'}">← ${game||world||crime?'Kalandok':'Klub'}</a>
  <h1>${esc(title)}</h1><p>${esc(description)}</p>${route==='profile'||route==='seven'||crime&&s.caseId==null||world&&s.site==null?journal():''}<div class="panel stage7">${game?painting(id):crime&&s.caseId!=null&&!s.chapter&&!s.extra?skyline(8):''}${crime&&s.caseId==null||world&&s.site==null?feature9(b,crime)+extras(b,crime):''}${body}</div>
- ${game||world||crime?'<div class="row">'+b('Újrakezdés','reset')+'<a href="#profile">Profil · '+esc(names[active])+'</a></div>':''}
+ ${(game||world||crime)&&!awarded?'<div class="row">'+b('Újrakezdés','reset')+'<a href="#profile">Profil · '+esc(names[active])+'</a></div>':''}
  <small role="status">${esc(note)}</small></section>`;
  const viewport=root.querySelector('.viewport7');
  if(viewport){
