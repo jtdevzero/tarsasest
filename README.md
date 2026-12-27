@@ -1,4 +1,4 @@
-# Társasest · Nexus 8.0 · Party Edition
+# Társasest · Nexus 9.0 · Party Edition
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
@@ -195,4 +195,10 @@ A #cases 30 külön jelentéssel és három ítélettel zárulhat. A #space 40 l
 A normál Activity két felső nehézségi szintjén 36 feladványt cseréltünk ki. A pakli nagy része továbbra is kombinációkból épül fel.
 
 Ellenőrzés: node --test tests/framework/{seven,eight,club4}.test.mjs és a club4-browser beépített offline útvonala. A megoldhatóságot ezek ellenőrzik, a nehézség és a játékidő értékeléséhez társas próba szükséges.
+
+## Nexus 9.0 · A hetes móló
+
+A #cases és #space elején külön gombbal indul a Mélységi csend és A köd tornya összefüggő rendezői változata. Az eredeti változatokkal közös a pecsét. A négy tanú, a két helyszín és az öt befejezés offline is elérhető. A #seven/2 első lépése előtt választható haladó piacon hat hír sorrendje változik, a kereslet befolyásolja a záróárat, és naponta változik a kezdő befektető.
+
+Tesztek a nine.test.mjs és seven-browser.cjs fájlban. Az illusztráció saját generált WebP-atlasz, külső képforrás nélkül.
 

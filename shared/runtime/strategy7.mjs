@@ -10,6 +10,21 @@ export const rules=[
  'Kooperatív filmes küldetés. Három jelenetre osszátok be a négy szakértőt. Egy csillagért egyszer visszahívhattok egy szakértőt. A csapatnak legalább hat csillag kell.'
 ];
 const policies=[[[1,-2],[-2,2]],[[2,-3],[-3,3]],[[1,-1],[-2,1]]];
+const news=[
+ ['A város napfarmot épít.',4,-3],
+ ['Éjszakai árufuvarozás indul.',-2,5],
+ ['Mindkét vállalat új megrendelést kap.',2,2],
+ ['Vihar rongálta meg a napelemeket.',-4,1],
+ ['Bezár az éjszakai kikötő.',1,-4],
+ ['Újranyílik a kereskedelmi út.',3,2]
+];
+function bulletin(s,b,t){
+ if(!s.market)return s.round===0?b('Haladó piac · hírek és kereslet','market'):'';
+ const day=Math.floor(s.round/2),[headline,x,y]=news[s.market[day]];
+ return '<blockquote>'+headline+'<br>Nap '+(x>0?'+':'')+x+' · Hold '+(y>0?'+':'')+y+'</blockquote><p>Minden vétel +1, minden eladás −1 az esti árváltozásban. A második játékos látja az első megbízását. Naponta cseréltek kezdést.</p><p>Mai kereslet · '+s.demand.join(' / ')+'</p>'+
+ '<details><summary>Piaci napló</summary>'+s.ledger.map((v,i)=>'<p>'+i+'. nap · '+v.join(' / ')+'</p>').join('')+'</details>';
+}
+function current(s){return s.round%2 ^ (s.market?Math.floor(s.round/2)%2:0)}
 const areas=['Kikötő','Kórház','Vízmű'];
 const votes=['Nyissuk meg a város kapuit!','Épüljön új híd!','Rendezzünk ünnepet!'];
 const jobs=['A maszkabál','A tükörfolyosó','A tetőkerti finálé'];
@@ -24,7 +39,7 @@ const winner=([a,b])=>a===b?'Döntetlen':(a>b?'Borostyán':'Türkiz')+' nyert';
 const team=i=>['Borostyán','Türkiz'][i];
 export function play(s,key){
  if(s.result)return;
- const t=s.round%2,a=+key.slice(1),kind=key[0];s.log='';
+ const t=current(s),a=+key.slice(1),kind=key[0];s.log='';
  switch(s.id){
  case 0:{
  if(key==='bank'){s.gold[t]+=2;s.peace=false;s.log='Az adó két aranyat hozott.'}
@@ -42,11 +57,20 @@ export function play(s,key){
  if(++s.round===8){const high=Math.max(...s.votes);end(s,(s.votes[s.spy]===high&&s.votes.filter(v=>v===high).length===1?'A nyomozók nyertek.':'A besúgó megmenekült.')+' A besúgó a(z) '+(s.spy+1)+'. játékos volt. Szavazatok: '+s.votes.join(' / '))}
  break;
  case 2:{
+ if(key==='market'&&!s.market&&!s.round){
+ s.market=[0,1,2,3,4,5];
+ for(let i=5;i>0;i--){const j=Math.floor(Math.random()*(i+1));[s.market[i],s.market[j]]=[s.market[j],s.market[i]]}
+ s.demand=[0,0];s.ledger=[s.prices.slice()];return;
+ }
  if(key==='bond'&&!s.contract[t]&&s.wallet[t]>=18){s.wallet[t]-=18;s.contract[t]=true}
- else if(kind==='b'&&s.wallet[t]>=s.prices[a]){s.stock[t][a]++;s.wallet[t]-=s.prices[a]}
- else if(kind==='s'&&s.stock[t][a]){s.stock[t][a]--;s.wallet[t]+=s.prices[a]}
+ else if(kind==='b'&&s.wallet[t]>=s.prices[a]){if(s.market)s.demand[a]++;s.stock[t][a]++;s.wallet[t]-=s.prices[a]}
+ else if(kind==='s'&&s.stock[t][a]){if(s.market)s.demand[a]--;s.stock[t][a]--;s.wallet[t]+=s.prices[a]}
  else if(key!=='rest'){s.log='Nincs fedezet vagy eladható részvény.';return}
- if(++s.round%2===0){s.prices=s.prices.map((v,k)=>Math.max(2,v+(k?[-3,5,1,-2,4,1]:[4,-1,3,2,-4,3])[s.round/2-1]));s.log='Új árfolyamok.'}
+ if(++s.round%2===0&&s.market){
+ const event=news[s.market[s.round/2-1]];
+ s.prices=s.prices.map((v,k)=>Math.max(2,v+event[k+1]+s.demand[k]));
+ s.ledger.push(s.prices.slice());s.demand=[0,0];s.log='Záróárak · '+s.prices.join(' / ');
+ }else if(s.round%2===0){s.prices=s.prices.map((v,k)=>Math.max(2,v+(k?[-3,5,1,-2,4,1]:[4,-1,3,2,-4,3])[s.round/2-1]));s.log='Új árfolyamok.'}
  if(s.round===12){const value=s.wallet.map((v,j)=>v+(s.contract[j]?23:0)+s.stock[j].reduce((z,x,k)=>z+x*s.prices[k],0));end(s,winner(value)+' · '+value.join(' / '))}
  break}
  case 3:{
@@ -79,13 +103,13 @@ export function play(s,key){
  }
 }
 export function strategy({s,show,finish,button:b}){
- const t=s.round%2,turn=team(t)+' következik',list=(a,k)=>a.map((v,i)=>b(v,k+i)).join('');
+ const t=current(s),turn=team(t)+' következik',list=(a,k)=>a.map((v,i)=>b(v,k+i)).join('');
  if(s.result)return finish(titles[s.id],s.result,s.xp);
  let html='';
  switch(s.id){
  case 0:html=turn+' · '+(12-s.round)+' lépés · 🟠 / 🔵<div class="grid7">'+list(s.land.map((v,i)=>[''+(i+1),'🟠','🔵'][v]+(s.fort[i]?' 🛡':i===4?' ★':'')),'m')+'</div>'+(s.pact[t]?b('Fegyverszünet','pact'):'')+'<p>Arany · '+s.gold.join(' / ')+'</p>'+b('Adószedés +2','bank')+(s.gold[t]>=2&&s.land[4]===t+1&&!s.fort[4]?b('Erőd −2','fort'):'')+b('Passz','rest');break;
  case 1:html='Játékos '+(1+s.round%4)+(s.visible?s.round<4?'<h2>'+(s.round===s.spy?'Te vagy a besúgó. Tereld másra a gyanút!':'Nyomozó vagy. A közös fedőhelyetek: '+s.hideout+'. Adj róla egy apró részletet, a nevet ne mondd ki!')+'</h2>'+b('Elrejtés','hide'):list([1,2,3,4].map(n=>n+'. játékosra szavazok'),'v'):b(s.round<4?'Titkos szerep':'Vita után szavazok','view'));break;
- case 2:html=turn+' · '+(1+Math.floor(s.round/2))+'. nap'+s.wallet.map((v,k)=>'<p>'+team(k)+' · '+v+' érme · Nap / Hold: '+s.stock[k].join(' / ')+'</p>').join('')+s.prices.map((v,k)=>'<div>'+['Nap','Hold'][k]+' · '+v+' érme '+b('Vétel','b'+k)+b('Eladás','s'+k)+'</div>').join('')+(!s.contract[t]?b('Kötvény · 18 most, 23 a végén','bond'):'Kötvény · 23')+b('Kivárok','rest');break;
+ case 2:html=turn+' · '+(1+Math.floor(s.round/2))+'. nap'+bulletin(s,b,t)+s.wallet.map((v,k)=>'<p>'+team(k)+' · '+v+' érme · Nap / Hold: '+s.stock[k].join(' / ')+'</p>').join('')+s.prices.map((v,k)=>'<div>'+['Nap','Hold'][k]+' · '+v+' érme '+b('Vétel','b'+k)+b('Eladás','s'+k)+'</div>').join('')+(!s.contract[t]?b('Kötvény · 18 most, 23 a végén','bond'):'Kötvény · 23')+b('Kivárok','rest');break;
  case 3:html='Veszély: '+areas[s.threat[s.round]]+' −3, '+areas[(s.threat[s.round]+1)%3]+' −1. Hová küldtök +2 erősítést?'+(s.rescue?b('Tartalék · mindenkinek +1','aid'):'')+(s.round<5?'<p>Következő célpont · '+areas[s.threat[s.round+1]]+'</p>':'')+list(areas.map((x,k)=>x+' · '+s.city[k]),'m');break;
  case 4:html='Hátralévő lépések: '+(8-s.round)+(!s.mirror?b('Sorrend megfordítása','mirror'):'')+list(s.lights.map((x,k)=>(k+1)+'. '+(x?'☀ Világos':'☾ Sötét')),'m');break;
  case 5:html=votes[Math.floor(s.round/4)]+'<p>Arany: '+s.budget+' · Bizalom: '+s.trust+'</p><p>Elutasítva / elfogadva (arany, bizalom) · '+policies[Math.floor(s.round/4)].map(x=>x.join(', ')).join(' / ')+'</p>Játékos '+(s.round%4+1)+(s.visible?list(['Nem','Igen'],'v'):b('Szavazás','view'));break;

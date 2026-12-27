@@ -282,3 +282,25 @@ html[data-quality=eco] #content :is(.card,.panel,.ticket){box-shadow:none}
 .hub7 .gem7,.hub7 .gem7 i,.hub7 .viewport7,.hub7 .scene8{pointer-events:none}
 .hub7 .gem7{align-self:center;margin-block:8px}
 
+
+/* A hetes móló */
+.feature9 {grid-column:1/-1;display:grid;gap:12px;padding-bottom:12px}
+.art9,.face9{background-image:url('./coast9.webp');background-repeat:no-repeat;border-radius:16px;box-shadow:inset 0 0 0 1px #daecff44}
+.art9{aspect-ratio:4.65;background-size:100% 310%;background-position:center top;width:100%}
+.tower9{background-position:center 50%}
+.face9{aspect-ratio:1.16;background-size:400% 310%;background-position:0 100%;width:min(100%,210px)}
+.f91{background-position:33.333% 100%}
+.f92{background-position:66.667% 100%}
+.f93{background-position:100% 100%}
+.witness9{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.witness9 article{background:var(--nx-bg);border-radius:20px;padding:14px;display:grid;gap:12px;align-content:start}
+.witness9 article :is(h3,p){margin:0}
+.hub7 .stage7:has(.art9) details{padding:14px;border:1px solid var(--edge);border-radius:14px}
+.hub7 .stage7:has(.art9) summary{cursor:pointer;font-weight:700}
+@media(max-width:600px){
+ .art9{aspect-ratio:2.55;background-size:183% 310%}
+ .tower9{background-position:27% 50%}
+ .witness9 article{grid-template-columns:84px minmax(0,1fr);align-items:center}
+ .witness9 article :is(button,p,blockquote){grid-column:1/-1}
+}
+

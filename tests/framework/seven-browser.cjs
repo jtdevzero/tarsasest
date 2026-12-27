@@ -44,6 +44,19 @@ module.exports=async(browser,base)=>{
  }
  await visit('profile');assert.match(await p.locator('.journal8 summary').innerText(),/10 \/ 78/);await p.locator('.profile7').first().waitFor();
  assert.match(await p.locator('.profile7').first().innerText(),/10 játék/);
+ await visit('cases');await hit('dive');await layout();
+ for(let i=0;i<4;i++){await hit('inspect'+i);await hit('hear'+i)}
+ await p.reload();await p.locator('[data-seven=press0]').waitFor();
+ for(const [i,n] of [0,3,2,0].entries()){await hit('evidence'+n);await hit('press'+i)}
+ for(const k of ['trial','answer01','answer12','answer20','accuse1','seal'])await hit(k);
+ await finish();assert.match(await p.locator('.award7').innerText(),/200 XP/);
+ await visit('space');await hit('tower');await layout();
+ for(const k of ['take0','take1','take2','fit0','fit1','fit0','fit2','pulse1','pulse0','pulse0','pulse1','flash','aim2','send'])await hit(k);
+ await finish();assert.match(await p.locator('.award7').innerText(),/200 XP/);
+ await visit('seven/2');await hit('market');await hit('b0');await layout();
+ const report=await p.locator('.stage7 blockquote').innerText();await p.reload();
+ assert.equal(await p.locator('.stage7 blockquote').innerText(),report);
+ for(let i=0;i<11;i++)await hit('rest');await finish();
  await p.goto(base+'#activity');await p.selectOption('#teams7','6');await p.selectOption('#level','kids');await p.check('#steal7');
  const act=k=>p.locator('[data-act="'+k+'"]').click();
  await act('start');await act('show');await act('skip');await act('take5');await act('next');

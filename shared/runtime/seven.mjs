@@ -1,3 +1,4 @@
+import {coast,coastMove,feature9} from './coast9.mjs';
 import {strategyStart,strategy,titles,rules,play} from './strategy7.mjs';
 import {space,roomAction} from './space7.mjs';
 import {detective,investigate,portrait} from './cases7.mjs';
@@ -45,7 +46,7 @@ export function seven(root,route,signal){
  const b=(label,k,on=false)=>'<button type="button" class="'+(on?'primary':'secondary')+'" data-seven="'+k+'">'+(/^(gate|story)/.test(k)&&crew[active].stamps.includes((world?'r':'c')+k.match(/\d+/)[0])?'✓ ':'')+esc(label)+'</button>';
  function show(title,description,body){
  root.innerHTML=`<section class="section six hub7"><a href="${game||world||crime?'#seven':'#home'}">← ${game||world||crime?'Kalandok':'Klub'}</a>
- <h1>${esc(title)}</h1><p>${esc(description)}</p>${route==='profile'||route==='seven'||crime&&s.caseId==null||world&&s.site==null?journal():''}<div class="panel stage7">${game||crime&&s.caseId!=null?skyline(game?id:8):''}${body}</div>
+ <h1>${esc(title)}</h1><p>${esc(description)}</p>${route==='profile'||route==='seven'||crime&&s.caseId==null||world&&s.site==null?journal():''}<div class="panel stage7">${game||crime&&s.caseId!=null&&!s.chapter?skyline(game?id:8):''}${crime&&s.caseId==null||world&&s.site==null?feature9(b,crime):''}${body}</div>
  ${game||world||crime?'<div class="row">'+b('Újrakezdés','reset')+'<a href="#profile">Profil · '+esc(names[active])+'</a></div>':''}
  <small role="status">${esc(note)}</small></section>`;
  const viewport=root.querySelector('.viewport7');
@@ -59,9 +60,9 @@ export function seven(root,route,signal){
  }
  function finish(title,msg,xp){
  const p=crew[active];
- if(!awarded){if((!crime||s.closed===1)&&!p.stamps.includes(stamp())){p.stamps.push(stamp());if(p.stamps.length%10===0){xp+=100;msg+=' · Fejezetbónusz +100 XP'}}p.xp+=xp;p.current+=xp;p.games++;p.best=Math.max(p.best,xp);awarded=true;
+ if(!awarded){if((!crime||s.closed===1)&&(!world||s.won!==2)&&!p.stamps.includes(stamp())){p.stamps.push(stamp());if(p.stamps.length%10===0){xp+=100;msg+=' · Fejezetbónusz +100 XP'}}p.xp+=xp;p.current+=xp;p.games++;p.best=Math.max(p.best,xp);awarded=true;
  note=save(key,data)?'A profil frissült.':'A profil ezen az eszközön nem menthető.';clear(store);feedback('end')}
- show(title,msg,'<div class="award7">'+portrait(p.avatar)+'<strong>'+esc(p.name)+' · +'+xp+' XP</strong><p>'+Math.floor(p.xp/300+1)+'. szint</p></div>'+b('Új játék','reset')+'<a class="secondary" href="#league">Bajnokság</a>');
+ show(title,msg,'<div class="award7">'+portrait(p.avatar)+'<strong>'+esc(p.name)+' · +'+xp+' XP</strong><p>'+Math.floor(p.xp/300+1)+'. szint</p></div>'+(s.chapter==='dive'?'<a class="primary" href="#space">Folytatás · A köd tornya</a>':'')+b('Új játék','reset')+'<a class="secondary" href="#league">Bajnokság</a>');
  }
  function profiles(){
  show('A társaság',season+' · Az aktív profil kapja a kalandok teljesítési pontjait. 300 XP egy szint.',`
@@ -75,6 +76,7 @@ export function seven(root,route,signal){
  const hub={s,show,finish,button:b};
  function draw(){
  hub.s=s;
+ if(s.chapter)return coast(hub);
  if(game)return strategy(hub);
  if(crime)return detective(hub);
  if(world)return space(hub);
@@ -83,12 +85,13 @@ export function seven(root,route,signal){
  <div class="tiles6"><a href="#space">${cover('fest-vault')}<b>Térkapuk · 40 szoba</b></a><a href="#cases">${cover('fest-casebook')}<b>Ügytár · 30 nyomozás</b></a>
  ${titles.map((v,i)=>'<a href="#seven/'+i+'">'+cover(art[i])+'<b>'+(crew[active].stamps.includes('g'+i)?'✓ ':'')+v+'</b><small>'+['2 fő','4 fő','2 fő','1–6 fő','1–6 fő','4 fő','2 fő','1–6 fő'][i]+'</small><p>'+rules[i]+'</p></a>').join('')}</div><a class="primary" href="#profile">Profilok és szezonok</a>`);
  }
- const advance=k=>game?play(s,k):crime?investigate(s,k):roomAction(s,k);
+ const advance=k=>s.chapter||k==='tower'||k==='dive'?coastMove(s,k):game?play(s,k):crime?investigate(s,k):roomAction(s,k);
  const old=canSave?read(store):null;
  if(Array.isArray(old)&&old.length&&old.length<1000&&old.every(k=>typeof k==='string'&&/^[a-z0-9]{1,14}$/.test(k))){
  try{
  for(const k of old){
- if(id===3&&/^wave[012]{6}$/.test(k))s.threat=k.slice(4).split('').map(Number);
+ if(id===2&&/^news[0-5]{6}$/.test(k)&&new Set(k.slice(4)).size===6&&!s.round&&!s.market){advance('market');s.market=k.slice(4).split('').map(Number)}
+ else if(id===3&&/^wave[012]{6}$/.test(k))s.threat=k.slice(4).split('').map(Number);
  else {draw();if(!root.querySelector('[data-seven="'+k+'"]'))throw Error();advance(k);if(s.result||s.won||s.closed)throw Error()}
  }
  history=old;note='A mentett játék folytatódik.';
@@ -113,10 +116,10 @@ export function seven(root,route,signal){
  }else{
  advance(k);
  if(k!=='open'&&!s.result&&!s.won&&!s.closed)feedback(k==='link'||k.startsWith('tool')?(s.linked||s.fixed?'correct':'miss'):crime?'paper':world?'gate':'piece');
- if(canSave){history.push(k);note=save(store,history)?'Automatikus mentés ezen az eszközön.':'A mentés nem sikerült.'}
+ if(canSave){history.push(k==='market'?'news'+s.market.join(''):k);note=save(store,history)?'Automatikus mentés ezen az eszközön.':'A mentés nem sikerült.'}
  }
  draw();
- scroll.scrollTop=awarded||/^(reset|site|file|gate|story|review|board)/.test(k)?0:y;
+ scroll.scrollTop=awarded||/^(reset|tower|dive|trial|return|site|file|gate|story|review|board)/.test(k)?0:y;
  },{signal});
  signal.addEventListener('abort',releaseFeedback,{once:true});
  draw();
