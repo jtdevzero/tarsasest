@@ -8,13 +8,13 @@ module.exports=async(browser,base)=>{
  await visit('seven');
  await p.waitForFunction(()=>navigator.serviceWorker.controller!==null,null,{timeout:60000});
  await p.context().setOffline(true);
- await visit('space');await hit('site0');await hit('forward');await hit('forward');await hit('lamp');
+ await visit('space');await hit('gate0');await hit('forward');await hit('forward');await hit('lamp');
  await p.reload();await p.locator('[data-seven=search]').waitFor();
- for(const k of ['search','right','search','right','right','search','turn','turn','left','dial0','dial1','dial1','open'])await hit(k);
+ for(const k of ['search','right','search','right','right','search','tool1','tool0','turn','turn','left',...Array(4).fill('dial1'),'open'])await hit(k);
  await finish();
- await visit('cases');await hit('file0');
+ await visit('cases');await hit('story0');
  for(let i=0;i<4;i++)for(const prefix of ['find','ask','check','time'])await hit(prefix+i);
- for(const k of ['clue0','coat1','link','blame1'])await hit(k);await finish();
+ for(const k of ['clue0','coat1','link','review','reason2','blame1'])await hit(k);await finish();
  const scripts=[
  Array(12).fill('rest'),
  [...Array(4).fill(['view','hide']).flat(),...Array(4).fill(['view','v1']).flat()],
@@ -30,7 +30,7 @@ module.exports=async(browser,base)=>{
   for(const k of script){if(await p.locator('.award7').count())break;await hit(k)}
   await finish();
  }
- await visit('profile');await p.locator('.profile7').first().waitFor();
+ await visit('profile');assert.match(await p.locator('.journal8 summary').innerText(),/10 \/ 78/);await p.locator('.profile7').first().waitFor();
  assert.match(await p.locator('.profile7').first().innerText(),/10 játék/);
  await p.goto(base+'#activity');await p.selectOption('#teams7','6');await p.selectOption('#level','kids');await p.check('#steal7');
  const act=k=>p.locator('[data-act="'+k+'"]').click();

@@ -27,11 +27,13 @@ export function feedback(kind='tap',options=null){
   try{
     const ctx=prepareFeedback(settings);
     if(!ctx)return;
-    const notes=kind==='end'?[523,659,784,1047]:kind==='correct'?[659,988]:kind==='miss'?[392,330]:[560];
+    const effects={paper:[1720,1280],gate:[116,174],piece:[340,190]};
+    const notes=effects[kind]??(kind==='end'?[523,659,784,1047]:kind==='correct'?[659,988]:kind==='miss'?[392,330]:[560]);
     notes.forEach((hz,i)=>{
       const start=ctx.currentTime+i*.085, tone=ctx.createOscillator(), gain=ctx.createGain();
       tone.type=typeof location!=='undefined'&&location.hash==='#escape'?'triangle':'sine';
       tone.frequency.value=hz;
+      if(effects[kind]){tone.type='triangle';tone.frequency.exponentialRampToValueAtTime(hz*.35,start+.075)}
       gain.gain.setValueAtTime(.001,start);
       gain.gain.linearRampToValueAtTime(.035*volume(),start+.012);
       gain.gain.exponentialRampToValueAtTime(.001,start+.19);
