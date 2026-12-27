@@ -5,15 +5,27 @@ module.exports=async(browser,base)=>{
  const hit=k=>p.locator('[data-seven="'+k+'"]').click();
  const visit=async r=>{await p.goto(base+'#'+r);await p.locator('.hub7 h1').waitFor()};
  const finish=async()=>{await p.locator('.award7').waitFor();assert.ok(await p.evaluate(()=>document.querySelector('#shell').scrollWidth<=innerWidth+1))};
+ const layout=async()=>{
+ for(const width of [320,375,412,768,1366]){
+ await p.setViewportSize({width,height:812});
+ const bad=await p.evaluate(()=>[...document.querySelectorAll('#shell,.stage7,.stage7 button')].filter(el=>el.scrollWidth>el.clientWidth+2).map(el=>el.dataset.seven||el.className));
+ assert.deepEqual(bad,[],width+'px · '+bad.join(', '));
+ }
+ await p.setViewportSize({width:375,height:812});
+ };
  await visit('seven');
  await p.waitForFunction(()=>navigator.serviceWorker.controller!==null,null,{timeout:60000});
  await p.context().setOffline(true);
  await visit('space');await hit('gate0');await hit('forward');await hit('forward');await hit('lamp');
  await p.reload();await p.locator('[data-seven=search]').waitFor();
- for(const k of ['search','right','search','right','right','search','tool1','tool0','turn','turn','left',...Array(4).fill('dial1'),'open'])await hit(k);
+ for(const k of ['search','right','search','right','right','search','tool1','tool0','turn','turn','left'])await hit(k);
+ await layout();
+ for(const css of ['.world7','.gem7','.wall7:nth-child(2)'])assert.notEqual(await p.locator(css).evaluate(el=>getComputedStyle(el).transform),'none');
+ for(const k of [...Array(4).fill('dial1'),'open'])await hit(k);
  await finish();
  await visit('cases');await hit('story0');
  for(let i=0;i<4;i++)for(const prefix of ['find','ask','check','time'])await hit(prefix+i);
+ await layout();
  for(const k of ['clue0','coat1','link','review','reason2','blame1'])await hit(k);await finish();
  const scripts=[
  Array(12).fill('rest'),
@@ -26,7 +38,7 @@ module.exports=async(browser,base)=>{
  ['m2','m0','m1']
  ];
  for(const [id,script] of scripts.entries()){
-  await visit('seven/'+id);
+  await visit('seven/'+id);await layout();
   for(const k of script){if(await p.locator('.award7').count())break;await hit(k)}
   await finish();
  }

@@ -48,6 +48,14 @@ export function seven(root,route,signal){
  <h1>${esc(title)}</h1><p>${esc(description)}</p>${route==='profile'||route==='seven'||crime&&s.caseId==null||world&&s.site==null?journal():''}<div class="panel stage7">${game||crime&&s.caseId!=null?skyline(game?id:8):''}${body}</div>
  ${game||world||crime?'<div class="row">'+b('Újrakezdés','reset')+'<a href="#profile">Profil · '+esc(names[active])+'</a></div>':''}
  <small role="status">${esc(note)}</small></section>`;
+ const viewport=root.querySelector('.viewport7');
+ if(viewport){
+ viewport.style.setProperty('--h',String(s.site*47));
+ viewport.style.setProperty('--light',s.lamp?'1':'.48');
+ viewport.querySelectorAll('.wall7').forEach((wall,k)=>wall.style.setProperty('--angle',k*90+'deg'));
+ viewport.querySelector('.world7').style.transform=`translateZ(${s.zone*28}px) rotateY(${-90*s.wall}deg)`;
+ const gem=root.querySelector('.gem7');if(gem)gem.style.transform=`perspective(300px) rotateY(${s.turn*90}deg)`;
+ }
  }
  function finish(title,msg,xp){
  const p=crew[active];
@@ -104,7 +112,7 @@ export function seven(root,route,signal){
  }
  }else{
  advance(k);
- if(!s.result&&!s.won&&!s.closed)feedback(k==='link'||k.startsWith('tool')?(s.linked||s.fixed?'correct':'miss'):crime?'paper':world?'gate':'piece');
+ if(k!=='open'&&!s.result&&!s.won&&!s.closed)feedback(k==='link'||k.startsWith('tool')?(s.linked||s.fixed?'correct':'miss'):crime?'paper':world?'gate':'piece');
  if(canSave){history.push(k);note=save(store,history)?'Automatikus mentés ezen az eszközön.':'A mentés nem sikerült.'}
  }
  draw();
