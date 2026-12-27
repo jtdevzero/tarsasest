@@ -11,7 +11,7 @@ export const games6=[
  ['Túlélők','fest-vault',1,'Öt nap a szigeten. A készletek egyike sem fogyhat el. A döntéseket együtt hozzátok meg.'],
  ['Ki vagyok én?','homlok',2,'A többiek látják a nevet. Igen-nem kérdésekkel találd ki, ki vagy!']
 ];
-import {people,prompts,missions} from './content7.mjs';
+import {people,prompts,missions,island} from './content7.mjs';
 export const days=[
  ['Vihar közeleg.',['Építs tetőt',-1,-1,3],['Gyűjts esővizet',3,0,-1]],
  ['A zátonyon halraj villan.',['Halássz',-1,4,-1],['Javítsd meg a hálót',0,-1,2]],
@@ -33,7 +33,7 @@ export function table(root,g,signal){
   root.innerHTML='<section class="section six"><a href="#home">← Klub</a><h1>Asztali játékok</h1><p>Egy telefon elég. A válaszok csak a játék végéig maradnak meg.</p><div class="tiles6">'+games6.map(([title,img,min,desc],i)=>'<a href="#table/'+i+'">'+cover(img)+'<b>'+title+'</b><small>'+min+'–8 fő</small><p>'+desc+'</p></a>').join('')+'</div></section>';return;
  }
  const [title,img,min,desc]=games6[g];
- let N,n,r,score,cash,secret,rows,choices,answers,chain,stock,words,done,seconds,timer;
+ let island7,N,n,r,score,cash,secret,rows,choices,answers,chain,stock,words,done,seconds,timer;
  const player=k=>'Játékos '+(k+1);
  const btn=(text,key='ok',secondary=false)=>'<button type="button" class="'+(secondary?'secondary':'primary')+'" data-six="'+key+'">'+esc(text)+'</button>';
  const input=(key,label)=>'<label class="field">'+label+'<input autocomplete="off" name="'+key+'" required maxlength="90" pattern=".*\\S.*"></label>';
@@ -47,8 +47,8 @@ export function table(root,g,signal){
  root.querySelectorAll('[data-picture]').forEach(c=>c.getContext('2d').drawImage(chain[+c.dataset.picture],0,0));
  root.closest('#shell').scrollTop=0;
  }
- function setup(){show(cover(img)+'<p>'+desc+'</p>'+form('<label class="field">Játékosok<select name="players">'+Array.from({length:9-min},(_,i)=>'<option>'+(min+i)+'</option>').join('')+'</select></label>','Kezdés'),(_,data)=>{
- N=+data.get('players');n=r=0;score=Array(N).fill(0);cash=Array(N).fill(20);stock=[4,4,4];choices=[];chain=[];answers=[];words=mix([prompts,missions,people][g===7?2:g===5?1:0]);
+ function setup(){show(cover(img)+'<p>'+desc+'</p>'+form((g===6?'<label class="field">Sziget<select name="island">'+Array.from({length:30},(_,i)=>'<option value="'+i+'">'+island(i).name+'</option>').join('')+'</select></label>':'')+'<label class="field">Játékosok<select name="players">'+Array.from({length:9-min},(_,i)=>'<option>'+(min+i)+'</option>').join('')+'</select></label>','Kezdés'),(_,data)=>{
+ N=+data.get('players');n=r=0;score=Array(N).fill(0);cash=Array(N).fill(20);island7=island(+data.get("island"));stock=island7.stock;choices=[];chain=[];answers=[];words=mix([prompts,missions,people][g===7?2:g===5?1:0]);
  [lie,bid,match,time,draw,mission,survive,guess][g]();
  })}
  function end(body){feedback('end');show('<h2 class="win6">Vége a játéknak</h2>'+body+btn('Új játék'),setup)}
@@ -107,8 +107,8 @@ export function table(root,g,signal){
  }
  function check(){show('<h2>'+player(n)+'</h2><p>'+words[n]+'</p>'+list(['Sikerült','Kimaradt']),k=>{score[n]=+k===0?1:0;if(++n<N)check();else end(state())})}
  function survive(){
- const [event,...actions]=days[r];
- show('<h2>'+(r+1)+'. nap · '+event+'</h2><p>Víz · Étel · Menedék</p><strong>'+stock.join(' / ')+'</strong>'+list(actions.map(([label,...delta])=>label+' ('+delta.map(x=>x>0?'+'+x:x).join(' / ')+')')),k=>{
+ const [event,...actions]=days[island7.order[r]];
+ show('<p>'+island7.name+' · '+island7.intro+'</p><h2>'+(r+1)+'. nap · '+event+'</h2><p>Víz · Étel · Menedék</p><strong>'+stock.join(' / ')+'</strong>'+list(actions.map(([label,...delta])=>label+' ('+delta.map(x=>x>0?'+'+x:x).join(' / ')+')')),k=>{
  stock=stock.map((x,j)=>x+actions[k][j+1]);if(Math.min(...stock)<=0)return end('<p class="loss6">Elfogyott egy készlet. A csapat visszafordult.</p>');
  if(++r===5)end('Megmenekültetek! Maradt: '+stock.join(' / '));else survive()
  })

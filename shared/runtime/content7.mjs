@@ -16,3 +16,8 @@ export function extend(packs){
   }
  }
 }
+export const scenarios=`Zátony|Egy hullám elsodorta a hordót.|Viharpart|Szél tépte meg a vitorlát.|Csendes öböl|Üresen sodródott partra egy tutaj.|Mangrove|A gyökerek közé szorult egy láda.|Korallsziget|A búvárok kötélre bukkantak.|Pálmaliget|Egy kidőlt fa elzárja az utat.|Lagúna|Az apály felfedett egy ösvényt.|Vulkánpart|Hamu lepte be a tábort.|Sirályszirt|A madarak megdézsmálták az ételt.|Fekete homok|A nap felforrósítja a talajt.|Barlangszáj|Hideg légáram jelzi a kijáratot.|Kettős öböl|Két csapat érkezik egyszerre.|Sós tó|A tó vize ihatatlan.|Északi part|Éjjel erős lehűlés várható.|Rejtett forrás|A vízhez csak kötéllel lehet lejutni.|Bambuszerdő|A tábor mellett bambuszt találtok.|Árapály|A dagály minden nap előbb érkezik.|Cápazátony|Egy árnyék köröz a hajóroncsnál.|Homokpad|Elfogyott a száraz hely.|Kókuszpart|A parti ösvényen kókuszok hevernek.|Füstölgő hegy|A füst elnyomja a jelzőtüzet.|Kalózöböl|Valaki kifosztotta a rejtekhelyet.|Bálnapart|A hullámok felborították a csónakot.|Teknőssziget|Kerülnötök kell a fészkeket.|Ködös fok|Tíz lépésre sem láttok.|Kagylópart|Éles kagylók szúrták ki a víztömlőt.|Tűzsziget|A száraz bozót lángra kapott.|Pelikánöböl|A halraj elhagyja az öblöt.|Zöld pokol|A liánok benőtték a partot.|Utolsó őrség|A rádió utoljára fog jelet.`.split('|');
+export function island(i){
+ const a=i%3,b=Math.floor(i/3)%3;
+ return {name:scenarios[2*i],intro:scenarios[2*i+1],stock:[4+a,4+b,6-Math.min(2,a+b)],order:[[0,1,2,3],[2,1,0,3],[1,3,2,0],[3,0,1,2]][Math.floor(i/9)].concat(4)};
+}

@@ -86,7 +86,7 @@ export function localGame(root,id,signal){
  function setup(){
    round=null;stage='setup';
    const participantCount=party||Math.min(8,Math.max(draftNames.length,game.minPlayers));
-   show(`${cover(game.id)}<h1>${game.title}</h1>${id==='vault'?'<a class="primary" href="#escape">Tárgyvadászat · 15 szoba</a>':''}<p>${game.description}</p>
+   show(`${cover(game.id)}<h1>${game.title}</h1>${id==='casebook'?'<a class="primary" href="#cases">Új ügytár · 30 eset</a>':''}${id==='vault'?'<a class="primary" href="#space">40 térbeli szoba</a><a class="secondary" href="#escape">Tárgyvadászat · 15 szoba</a>':''}<p>${game.description}</p>
    <p>${cooperative?'Közös küldetés. Három hibáig próbálkozhattok.':tale?'Az utolsó döntés után olvassátok fel a saját meséteket.':team?'Alkossatok két csapatot. Felváltva jöttök, minden találat 1 pont.':id==='echo'?'Az előadó csak hangokkal segíthet. Sikeres megfejtésnél ő kap pontot.':'Játékonként egy pont jár minden helyes válaszért. A körökben felváltva válaszoltok.'}</p>
    ${cooperative?`${id==='casebook'?'<p>A 20 ügyben gyűjts nyomokat a táblán, majd hasonlítsd össze a négy vallomást!</p>':''}<label class="field">Küldetés<select id="mission5"><option value="auto">Következő új kaland</option>${missionBank.map(([symbol,name],i)=>`<option value="${i}">${symbol} ${name}</option>`).join('')}<option value="classic">Klasszikus · ${id==='vault'?'Világítótorony':'Színház'}</option></select></label><p>10 kérdés egy fejezet. Hosszabb játékban új helyszínre léptek.</p>`:''}
    ${id==='era'?'<label class="field">Korszakok<select id="era5"><option value="">Minden téma</option><option>történelem</option><option>film</option><option>Nobel</option></select></label>':''}

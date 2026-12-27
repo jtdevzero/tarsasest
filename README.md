@@ -1,4 +1,4 @@
-# Társasest · Nexus 6.0 · Party Edition
+# Társasest · Nexus 7.0 · Party Edition
 
 A Társasest és Páros est közös magyar nyelvű játékklubja. A katalógusból helyi játékok, többtelefonos szobák és a korábbi játékoldalak érhetők el.
 
@@ -179,3 +179,11 @@ A visual59.cjs az összes katalóguscímet, a klub fő oldalait és a tíz Ultim
 
 ## 7.0 · Első szakasz
 Az Activity-játékok külön-külön 3000 kártyával, az Emoji rejtély 5000 képsorral, a hangfelismerő 300 saját mintával működik. A kiegészítések szerkesztett szókészletből kombinált jeleneteket is tartalmaznak. Az Activity egy telefonon 2–6 csapatot, négy nehézséget, gyerek- és családi módot, rablást és színes rajzot támogat.
+
+## 7.0 · Kalandok és stratégia
+
+A #seven központból elérhető nyolc stratégiai minijáték, a #space 40 léptethető CSS 3D szobája és a #cases 30 külön esete. A meglévő 20 ügy a #solo/casebook, a 15 eredeti szoba a #escape címen marad. Az ügyek és szobák közös szabályrendszerre épülnek. A privát Astra motor nem része a nyilvános kliensnek.
+
+A #profile az aktív helyi profilhoz írja a kalandok XP-jét. Az avatarok, szezonpontok és rekordok az adott böngészőben maradnak. A meghívott játékosokat a Játékosok névsora vagy az aktív bajnokság adja. Az Alvilág és A Tanács titkos fordulói nem mentődnek. Más új kalandok az adott eszközön folytathatók. A 6.0-s, átadással játszott játékok érzékeny válaszai továbbra is csak memóriában élnek.
+
+Ellenőrzés: node --test tests/framework/seven.test.mjs. A club4-browser.cjs az offline végigjátszást és a profil jóváírását a seven-browser.cjs segítségével ellenőrzi. Az új oldalak szerepelnek a visual59.cjs képernyőképes tesztjében.
